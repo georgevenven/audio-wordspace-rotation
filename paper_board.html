@@ -654,7 +654,7 @@ footer {
     <div class="kpi">
       <span class="kpi-label">Lossless Birdsong</span>
       <span class="kpi-val hi">102,000 / 102,000</span>
-      <span class="kpi-sub">Frames in 24 anchor cells · inv err <code>&lt;8.5e-8</code> · 51.8% intra-word var</span>
+      <span class="kpi-sub">Frames in 24 anchor cells · <code>&lt;8.5e-8</code> inv err · 51.8% var kept</span>
     </div>
     <div class="kpi">
       <span class="kpi-label">Robotic-TTS Speech</span>
@@ -1229,7 +1229,7 @@ footer {
       { label: "Non-Closest Swaps (1,800)", val: 0.023, lo: 0.016, hi: 0.030, pct: "55.1%", col: "var(--other)", sub: "Near-zero shift when closest sound is uninvolved (Δ +0.402)" }
     ];
 
-    const W = 720, H = 372, ml = 212, mr = 104;
+    const W = 720, H = 372, ml = 212, mr = 184;
     const pw = W - ml - mr;
     const minX = -0.45, maxX = 0.55;
     const xOf = v => ml + ((v - minX) / (maxX - minX)) * pw;
