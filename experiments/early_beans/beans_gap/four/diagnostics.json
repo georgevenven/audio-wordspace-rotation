@@ -1,0 +1,194 @@
+{
+ "taxa": 1212,
+ "questions": 4940,
+ "metadata_mismatch": 0,
+ "date_pairs": 2593,
+ "verified": 2590,
+ "recent": 2161,
+ "macro_interval": [
+  0.9081388460771991,
+  0.9319879234392284
+ ],
+ "macro_gain_over_top": [
+  0.09046856433703435,
+  0.14116722339059523
+ ],
+ "tasks": {
+  "bird-presence": {
+   "post_snapshot": {
+    "n": 1229,
+    "positive": 453,
+    "auroc": 0.9739935367879656,
+    "scores": {
+     "prior": {
+      "hits": 1132,
+      "accuracy": 0.9210740439381611,
+      "sensitivity": 0.8874172185430463,
+      "specificity": 0.9407216494845361,
+      "balanced": 0.9140694340137911,
+      "tp": 402,
+      "tn": 730
+     },
+     "rank": {
+      "hits": 1131,
+      "accuracy": 0.9202603742880391,
+      "sensitivity": 0.8962472406181016,
+      "specificity": 0.9342783505154639,
+      "balanced": 0.9152627955667827,
+      "tp": 406,
+      "tn": 725
+     },
+     "top": {
+      "hits": 1056,
+      "accuracy": 0.8592351505288853,
+      "sensitivity": 0.9867549668874173,
+      "specificity": 0.7847938144329897,
+      "balanced": 0.8857743906602035,
+      "tp": 447,
+      "tn": 609
+     }
+    }
+   },
+   "interval": [
+    0.9072364488344795,
+    0.9359449041673834
+   ],
+   "n_species": 851,
+   "equal_species": 0.8889328594905154,
+   "recovered": 182,
+   "regressed": 68
+  },
+  "amphibian-presence": {
+   "post_snapshot": {
+    "n": 1201,
+    "positive": 766,
+    "auroc": 0.9902133789502116,
+    "scores": {
+     "prior": {
+      "hits": 1155,
+      "accuracy": 0.9616985845129059,
+      "sensitivity": 0.9778067885117493,
+      "specificity": 0.9333333333333333,
+      "balanced": 0.9555700609225413,
+      "tp": 749,
+      "tn": 406
+     },
+     "rank": {
+      "hits": 1153,
+      "accuracy": 0.9600333055786844,
+      "sensitivity": 0.9608355091383812,
+      "specificity": 0.9586206896551724,
+      "balanced": 0.9597280993967768,
+      "tp": 736,
+      "tn": 417
+     },
+     "top": {
+      "hits": 1081,
+      "accuracy": 0.9000832639467111,
+      "sensitivity": 0.8485639686684073,
+      "specificity": 0.9908045977011494,
+      "balanced": 0.9196842831847784,
+      "tp": 650,
+      "tn": 431
+     }
+    }
+   },
+   "interval": [
+    0.9379441741893974,
+    0.9633803962915001
+   ],
+   "n_species": 688,
+   "equal_species": 0.9224553437565628,
+   "recovered": 123,
+   "regressed": 60
+  },
+  "insect-presence": {
+   "post_snapshot": {
+    "n": 359,
+    "positive": 206,
+    "auroc": 0.9657338663620788,
+    "scores": {
+     "prior": {
+      "hits": 324,
+      "accuracy": 0.9025069637883009,
+      "sensitivity": 0.9077669902912622,
+      "specificity": 0.8954248366013072,
+      "balanced": 0.9015959134462848,
+      "tp": 187,
+      "tn": 137
+     },
+     "rank": {
+      "hits": 326,
+      "accuracy": 0.9080779944289693,
+      "sensitivity": 0.9223300970873787,
+      "specificity": 0.8888888888888888,
+      "balanced": 0.9056094929881338,
+      "tp": 190,
+      "tn": 136
+     },
+     "top": {
+      "hits": 259,
+      "accuracy": 0.7214484679665738,
+      "sensitivity": 0.5194174757281553,
+      "specificity": 0.9934640522875817,
+      "balanced": 0.7564407640078685,
+      "tp": 107,
+      "tn": 152
+     }
+    }
+   },
+   "interval": [
+    0.8846813875924248,
+    0.9313436328497916
+   ],
+   "n_species": 396,
+   "equal_species": 0.9057130369630371,
+   "recovered": 124,
+   "regressed": 24
+  },
+  "mammal-presence": {
+   "post_snapshot": {
+    "n": 254,
+    "positive": 141,
+    "auroc": 0.9528651227013117,
+    "scores": {
+     "prior": {
+      "hits": 225,
+      "accuracy": 0.8858267716535433,
+      "sensitivity": 0.9361702127659575,
+      "specificity": 0.8230088495575221,
+      "balanced": 0.8795895311617398,
+      "tp": 132,
+      "tn": 93
+     },
+     "rank": {
+      "hits": 222,
+      "accuracy": 0.8740157480314961,
+      "sensitivity": 0.8936170212765957,
+      "specificity": 0.8495575221238938,
+      "balanced": 0.8715872717002447,
+      "tp": 126,
+      "tn": 96
+     },
+     "top": {
+      "hits": 178,
+      "accuracy": 0.7007874015748031,
+      "sensitivity": 0.46099290780141844,
+      "specificity": 1.0,
+      "balanced": 0.7304964539007093,
+      "tp": 65,
+      "tn": 113
+     }
+    }
+   },
+   "interval": [
+    0.8657065392462149,
+    0.9285714285714286
+   ],
+   "n_species": 259,
+   "equal_species": 0.8751179751179751,
+   "recovered": 126,
+   "regressed": 30
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "number": 34,
+  "trial": "4cfabe",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "tier": "default",
+  "passed_prompt_check": true,
+  "command_count": 1,
+  "final_matched": true,
+  "started": "2026-12-18T21:12:15.939Z",
+  "ended": "2026-12-18T21:12:26.235Z",
+  "inputs_sha256": "cc063290a49648d764f791987be5abe79403c3631ada9b43cb96de58ac3ddc16",
+  "responses_sha256": "70692384b4a940da3a29f9b1ca27566d22a29e00d50a6a178d21c2c63370fc4c"
+}

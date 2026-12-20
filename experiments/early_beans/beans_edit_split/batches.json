@@ -1,0 +1,50 @@
+{
+ "u43": {
+  "method": "perch_f",
+  "letters": "LMNX",
+  "chars": 11661,
+  "tokens": 6259
+ },
+ "h76": {
+  "method": "song_t",
+  "letters": "BJE",
+  "chars": 10181,
+  "tokens": 5281
+ },
+ "q21": {
+  "method": "mel_f",
+  "letters": "LMNX",
+  "chars": 11661,
+  "tokens": 6259
+ },
+ "a57": {
+  "method": "perch_ft",
+  "letters": "BJELMNX",
+  "chars": 16081,
+  "tokens": 9163
+ },
+ "d83": {
+  "method": "song_f",
+  "letters": "LMNX",
+  "chars": 11661,
+  "tokens": 6259
+ },
+ "w35": {
+  "method": "perch_t",
+  "letters": "BJE",
+  "chars": 10181,
+  "tokens": 5281
+ },
+ "c64": {
+  "method": "song_ft",
+  "letters": "BJELMNX",
+  "chars": 16081,
+  "tokens": 9163
+ },
+ "z92": {
+  "method": "mel_t",
+  "letters": "BJE",
+  "chars": 10181,
+  "tokens": 5281
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "revision": "d47970abb03ad01c575bd98ed21932283d00eaa0",
+ "selection": "82cb3c6b96fcb15fdaa67edebdde8ced729cddf740f6911a9b3c76ab97d5024f",
+ "source": "f7cc345f929bfb45a788554690128fa2ef955e0f2e99795221f07461136bda72",
+ "files": {
+  "config.json": "69068ec9fe0e996fb65d3593df4f84772f38b3cca71c31717867188d2af1fca0",
+  "configuration_songmae.py": "89ab046184b3f679cbbfbf21ad76c8bc5c0c12d5387d07c3a53ed60f039e077e",
+  "model.py": "368c116719346ccd006126f83684eab35fe025af5c441799c035358723d0eee3",
+  "model.safetensors": "8fcad031264cb96f7ddbe50e37b3d88af4543461537da2731bd15251520b223b",
+  "modeling_songmae.py": "1fb2946306032cdf39748857369bf9a01d7e778c3dd3f0eb411e2c85bb5185f5"
+ },
+ "layer": 6,
+ "clips": {
+  "C1": {
+   "spec_sha": "e39b02e95184b0c6155baf3ed31ce93343cc7bf7e714dc97eacd7978378aa36f",
+   "bird": "llb3_annot",
+   "dataset": "canary",
+   "recording": "llb3_4021_2018_05_02_15_20_44",
+   "frame_sha": "6b6879f12143f046a669df666557ac5188548bd99ef682fe26cabcba66e4e3c2"
+  },
+  "C2": {
+   "spec_sha": "6091efd6e7b0f8f64b3686d239f32b51615efc980744db6988df4e5eb629950d",
+   "bird": "llb16_annot",
+   "dataset": "canary",
+   "recording": "llb16_1114_2018_05_08_17_06_01",
+   "frame_sha": "bd626d35f6ff99f40bf8bfa3ee91d18ee76754142bfe5b911c85a4bd96a0d8ec"
+  },
+  "C3": {
+   "spec_sha": "b718b11db67d09c78f37850665d58e7f0f5d9f6cd4308cdd125327f0553ee28b",
+   "bird": "llb11_annot",
+   "dataset": "canary",
+   "recording": "llb11_04643_2018_05_13_12_07_37",
+   "frame_sha": "734195c19331ad0c5b78ea119eba7ab717ff0c5c8a61aff5a8d5ab404ee418c6"
+  },
+  "C4": {
+   "spec_sha": "48e2dcdda33840b210091fb394405d9aa12699c5c2454fe66692da2fb142abec",
+   "bird": "llb3_annot",
+   "dataset": "canary",
+   "recording": "llb3_4005_2018_05_02_14_47_42",
+   "frame_sha": "5ab6071c05cd809cece8bb0f4e20f16e200fa48b4cba9f2533edff36c3626954"
+  },
+  "B1": {
+   "spec_sha": "243fe2d0d35586c18eb3cf23431317817ec8bcec3d166d1d3a09bc87be62b33d",
+   "bird": "bird1",
+   "dataset": "bf",
+   "recording": "275_bird1",
+   "frame_sha": "801da1299d8ad5399b4a913e4bd3d4bee253ad8b4136f78f66e0a57ec8da2fbb"
+  },
+  "B2": {
+   "spec_sha": "18dd236be2ff069d0d3d08856ae2906324d1cbb3de719f9869607d8e8bd8da54",
+   "bird": "bird2",
+   "dataset": "bf",
+   "recording": "200_bird2",
+   "frame_sha": "206ba282ce2e0c2278432f39d255ac9842b49b9f6381710285dc37e0dfc1572a"
+  },
+  "B3": {
+   "spec_sha": "af7d3e118367cbdac95e4d33523bb11bb03b63df96a93d0681d4023f9257450c",
+   "bird": "bird6",
+   "dataset": "bf",
+   "recording": "96_bird6",
+   "frame_sha": "bd99cffcdbedbe3c0fa36bae2ce780f4cfc38b28ca12e12ffce04b0fd4bf40f2"
+  },
+  "B4": {
+   "spec_sha": "4b7648a9fc86dfe31fc8a56e5e868b052751d0c926c8b8264bfd4bc636bdb6c4",
+   "bird": "bird9",
+   "dataset": "bf",
+   "recording": "5_bird9",
+   "frame_sha": "49f87425363fb4d71703bb4dbcf8283d5a6c1481ed7d2ee31d5a8dc3b2229f84"
+  },
+  "Z1": {
+   "spec_sha": "99ab1516c0015b18969f959de44e6e74386bfaf093e3988afb92d82cc6593355",
+   "bird": "Y440",
+   "dataset": "zf",
+   "recording": "Y440_43458.53568091_12_24_14_52_48",
+   "frame_sha": "7e9048c22c3ff7d10f6519e0890f516abbd84948a6d68c46ce173bc3c83cf548"
+  },
+  "Z2": {
+   "spec_sha": "7ccac2c243c4aa910804285e2a4cdd08fb74a73a9396fd469f3546d0495a82f1",
+   "bird": "G397",
+   "dataset": "zf",
+   "recording": "G397_43339.24087209_8_27_6_41_27",
+   "frame_sha": "70ef004bf5ad2088ed3013de42e0b8a510d7940f4caf8ac27f612ade1cd03728"
+  },
+  "Z3": {
+   "spec_sha": "7190415b361503eb066cda52a39057b287783774d5d7defeb050d1e131e6009f",
+   "bird": "G528",
+   "dataset": "zf",
+   "recording": "G528_43798.22758697_11_29_6_19_18",
+   "frame_sha": "426d4ec1de7be112f381e691c49f3d536fcbc5102f43af08698f57b49a74ecbd"
+  },
+  "Z4": {
+   "spec_sha": "af3356ea30ecd92ae63c38d0d2843969436d7eec292e7e789af9940e4220d3a8",
+   "bird": "G524",
+   "dataset": "zf",
+   "recording": "G524_43767.35542912_10_29_9_52_22",
+   "frame_sha": "4bd7bb93c99097ab3c320e9d66df4671b7ff36751f18d2dc38357f5517f7300a"
+  }
+ }
+}

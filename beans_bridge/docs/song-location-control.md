@@ -1,0 +1,7 @@
+# An independent coordinate control
+
+While preparing [the address task](song-location.md), before starting any Glimmer runs on it, we tested the scanning program on Z1 and Z01. It found all eight exact matches even with the query alone in the initial random frame. The reason is geometric. The orientation toward 24 words uses at most 23 reflections. On the many other directions, omitting those reflections does not break the match. Keep that original condition under the internal name **broken**, and describe it as omission of the word rotation on the query.
+
+Add one control called **independent**. Apply a fixed random sign and permutation of all 6,656 Glimmer axes only to the excerpt, keeping the exact input to all other positions. Use one seed, 472901, for every example. This is an orthogonal transformation preserving every inner product within the excerpt, while scrambling its shared coordinates with the main recording. Confirm the excerpt’s original geometry in this control on every item. Report the scan scores and all model scores. No change to any original condition.
+
+The checks for the new query encoding also caught the fact that the development and validation feature preparation processes used one and five MKL threads, respectively, to construct the high-precision geometry. Using the stored gain and the original thread counts reproduced both the mapper checksum and every original float32 slot for all 102, before generating any of these questions.

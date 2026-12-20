@@ -1,0 +1,43 @@
+[project]
+name = "beans-next-naturelm-v1-1-launcher"
+version = "0.0.0"
+description = "BEANS-Next NatureLM-audio v1.1 launcher (launcher-only; not core deps)."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn[standard]==0.34.2",
+  "pydantic>=2.12.4",
+  "pydantic-settings>=2.12.0",
+  "typing-extensions>=4.15.0",
+  "requests==2.32.3",
+  "huggingface-hub>=1.3.0",
+  "numpy>=1.26.4",
+  "soundfile>=0.12.0",
+  # Used for explicit resampling when input sr != 16kHz.
+  "resampy>=0.4.0",
+  "pyyaml>=6.0.0",
+  "setuptools<81",
+]
+
+[project.optional-dependencies]
+# Real inference deps (GPU required; keep launcher-only).
+real = [
+  "transformers>=5.3.0",
+  # Pinned to a CUDA 12 build of PyTorch.
+  "torch==2.5.1",
+  "torchaudio==2.5.1",
+  "sympy>=1.13.1",
+  "peft>=0.18.1",
+  # Optional performance and quantization packages are omitted: they can pull in
+  # CUDA-version-specific wheels.
+]
+
+[dependency-groups]
+real = [
+  "transformers>=5.3.0",
+  "torch==2.5.1",
+  "torchaudio==2.5.1",
+  "sympy>=1.13.1",
+  "peft>=0.18.1",
+]
+

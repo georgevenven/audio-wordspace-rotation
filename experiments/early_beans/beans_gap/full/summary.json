@@ -1,0 +1,870 @@
+{
+ "bird-presence": {
+  "all": {
+   "n": 2000,
+   "yes": 1000,
+   "no": 1000,
+   "n_unique": 1998,
+   "mass_auc": 0.971765,
+   "scores": {
+    "rank": {
+     "hits": 1842,
+     "accuracy": 0.921,
+     "sensitivity": 0.921,
+     "specificity": 0.921,
+     "balanced": 0.921,
+     "tp": 921,
+     "tn": 921
+    },
+    "bank": {
+     "hits": 1839,
+     "accuracy": 0.9195,
+     "sensitivity": 0.904,
+     "specificity": 0.935,
+     "balanced": 0.9195,
+     "tp": 904,
+     "tn": 935
+    },
+    "top": {
+     "hits": 1731,
+     "accuracy": 0.8655,
+     "sensitivity": 0.984,
+     "specificity": 0.747,
+     "balanced": 0.8654999999999999,
+     "tp": 984,
+     "tn": 747
+    },
+    "mass": {
+     "hits": 1514,
+     "accuracy": 0.757,
+     "sensitivity": 0.999,
+     "specificity": 0.515,
+     "balanced": 0.757,
+     "tp": 999,
+     "tn": 515
+    },
+    "uniform": {
+     "hits": 1696,
+     "accuracy": 0.848,
+     "sensitivity": 0.99,
+     "specificity": 0.706,
+     "balanced": 0.848,
+     "tp": 990,
+     "tn": 706
+    },
+    "astra_knn": {
+     "hits": 1397,
+     "accuracy": 0.6985,
+     "sensitivity": 0.57,
+     "specificity": 0.827,
+     "balanced": 0.6984999999999999,
+     "tp": 570,
+     "tn": 827
+    },
+    "clap_knn": {
+     "hits": 1660,
+     "accuracy": 0.83,
+     "sensitivity": 0.811,
+     "specificity": 0.849,
+     "balanced": 0.8300000000000001,
+     "tp": 811,
+     "tn": 849
+    }
+   }
+  },
+  "fresh": {
+   "n": 1434,
+   "yes": 786,
+   "no": 648,
+   "n_unique": 1433,
+   "mass_auc": 0.9754146640278956,
+   "scores": {
+    "rank": {
+     "hits": 1337,
+     "accuracy": 0.9323570432357043,
+     "sensitivity": 0.9351145038167938,
+     "specificity": 0.9290123456790124,
+     "balanced": 0.9320634247479032,
+     "tp": 735,
+     "tn": 602
+    },
+    "bank": {
+     "hits": 1334,
+     "accuracy": 0.9302649930264993,
+     "sensitivity": 0.9211195928753181,
+     "specificity": 0.941358024691358,
+     "balanced": 0.9312388087833381,
+     "tp": 724,
+     "tn": 610
+    },
+    "top": {
+     "hits": 1267,
+     "accuracy": 0.8835425383542538,
+     "sensitivity": 0.9847328244274809,
+     "specificity": 0.7608024691358025,
+     "balanced": 0.8727676467816416,
+     "tp": 774,
+     "tn": 493
+    },
+    "mass": {
+     "hits": 1156,
+     "accuracy": 0.806136680613668,
+     "sensitivity": 1.0,
+     "specificity": 0.5709876543209876,
+     "balanced": 0.7854938271604939,
+     "tp": 786,
+     "tn": 370
+    },
+    "uniform": {
+     "hits": 1261,
+     "accuracy": 0.8793584379358438,
+     "sensitivity": 0.9910941475826972,
+     "specificity": 0.7438271604938271,
+     "balanced": 0.8674606540382621,
+     "tp": 779,
+     "tn": 482
+    },
+    "astra_knn": {
+     "hits": 998,
+     "accuracy": 0.6959553695955369,
+     "sensitivity": 0.5826972010178118,
+     "specificity": 0.8333333333333334,
+     "balanced": 0.7080152671755726,
+     "tp": 458,
+     "tn": 540
+    },
+    "clap_knn": {
+     "hits": 1189,
+     "accuracy": 0.8291492329149233,
+     "sensitivity": 0.8180661577608143,
+     "specificity": 0.8425925925925926,
+     "balanced": 0.8303293751767034,
+     "tp": 643,
+     "tn": 546
+    }
+   }
+  },
+  "post_snapshot": {
+   "n": 1229,
+   "yes": 453,
+   "no": 776,
+   "n_unique": 1227,
+   "mass_auc": 0.9739935367879656,
+   "scores": {
+    "rank": {
+     "hits": 1131,
+     "accuracy": 0.9202603742880391,
+     "sensitivity": 0.8962472406181016,
+     "specificity": 0.9342783505154639,
+     "balanced": 0.9152627955667827,
+     "tp": 406,
+     "tn": 725
+    },
+    "bank": {
+     "hits": 1128,
+     "accuracy": 0.9178193653376729,
+     "sensitivity": 0.8719646799116998,
+     "specificity": 0.9445876288659794,
+     "balanced": 0.9082761543888396,
+     "tp": 395,
+     "tn": 733
+    },
+    "top": {
+     "hits": 1056,
+     "accuracy": 0.8592351505288853,
+     "sensitivity": 0.9867549668874173,
+     "specificity": 0.7847938144329897,
+     "balanced": 0.8857743906602035,
+     "tp": 447,
+     "tn": 609
+    },
+    "mass": {
+     "hits": 896,
+     "accuracy": 0.7290480065093572,
+     "sensitivity": 1.0,
+     "specificity": 0.5708762886597938,
+     "balanced": 0.7854381443298969,
+     "tp": 453,
+     "tn": 443
+    },
+    "uniform": {
+     "hits": 1039,
+     "accuracy": 0.8454027664768105,
+     "sensitivity": 0.9933774834437086,
+     "specificity": 0.759020618556701,
+     "balanced": 0.8761990510002048,
+     "tp": 450,
+     "tn": 589
+    },
+    "astra_knn": {
+     "hits": 898,
+     "accuracy": 0.7306753458096013,
+     "sensitivity": 0.5584988962472406,
+     "specificity": 0.8311855670103093,
+     "balanced": 0.694842231628775,
+     "tp": 253,
+     "tn": 645
+    },
+    "clap_knn": {
+     "hits": 1037,
+     "accuracy": 0.8437754271765663,
+     "sensitivity": 0.8211920529801324,
+     "specificity": 0.8569587628865979,
+     "balanced": 0.8390754079333651,
+     "tp": 372,
+     "tn": 665
+    }
+   }
+  },
+  "post_snapshot_fresh": {
+   "n": 813,
+   "yes": 288,
+   "no": 525,
+   "n_unique": 812,
+   "mass_auc": 0.9791997354497355,
+   "scores": {
+    "rank": {
+     "hits": 760,
+     "accuracy": 0.9348093480934809,
+     "sensitivity": 0.9201388888888888,
+     "specificity": 0.9428571428571428,
+     "balanced": 0.9314980158730158,
+     "tp": 265,
+     "tn": 495
+    },
+    "bank": {
+     "hits": 760,
+     "accuracy": 0.9348093480934809,
+     "sensitivity": 0.9027777777777778,
+     "specificity": 0.9523809523809523,
+     "balanced": 0.9275793650793651,
+     "tp": 260,
+     "tn": 500
+    },
+    "top": {
+     "hits": 702,
+     "accuracy": 0.8634686346863468,
+     "sensitivity": 0.9861111111111112,
+     "specificity": 0.7961904761904762,
+     "balanced": 0.8911507936507936,
+     "tp": 284,
+     "tn": 418
+    },
+    "mass": {
+     "hits": 613,
+     "accuracy": 0.7539975399753998,
+     "sensitivity": 1.0,
+     "specificity": 0.6190476190476191,
+     "balanced": 0.8095238095238095,
+     "tp": 288,
+     "tn": 325
+    },
+    "uniform": {
+     "hits": 702,
+     "accuracy": 0.8634686346863468,
+     "sensitivity": 0.9965277777777778,
+     "specificity": 0.7904761904761904,
+     "balanced": 0.8935019841269841,
+     "tp": 287,
+     "tn": 415
+    },
+    "astra_knn": {
+     "hits": 610,
+     "accuracy": 0.7503075030750308,
+     "sensitivity": 0.5868055555555556,
+     "specificity": 0.84,
+     "balanced": 0.7134027777777778,
+     "tp": 169,
+     "tn": 441
+    },
+    "clap_knn": {
+     "hits": 688,
+     "accuracy": 0.8462484624846248,
+     "sensitivity": 0.8402777777777778,
+     "specificity": 0.8495238095238096,
+     "balanced": 0.8449007936507937,
+     "tp": 242,
+     "tn": 446
+    }
+   }
+  },
+  "inat": {
+   "n": 1482,
+   "yes": 538,
+   "no": 944,
+   "n_unique": 1480,
+   "mass_auc": 0.9655858168987461,
+   "scores": {
+    "rank": {
+     "hits": 1346,
+     "accuracy": 0.9082321187584346,
+     "sensitivity": 0.8884758364312267,
+     "specificity": 0.9194915254237288,
+     "balanced": 0.9039836809274777,
+     "tp": 478,
+     "tn": 868
+    },
+    "bank": {
+     "hits": 1348,
+     "accuracy": 0.9095816464237517,
+     "sensitivity": 0.8661710037174721,
+     "specificity": 0.934322033898305,
+     "balanced": 0.9002465188078885,
+     "tp": 466,
+     "tn": 882
+    },
+    "top": {
+     "hits": 1244,
+     "accuracy": 0.8394062078272605,
+     "sensitivity": 0.9776951672862454,
+     "specificity": 0.760593220338983,
+     "balanced": 0.8691441938126142,
+     "tp": 526,
+     "tn": 718
+    },
+    "mass": {
+     "hits": 1039,
+     "accuracy": 0.7010796221322537,
+     "sensitivity": 0.9981412639405205,
+     "specificity": 0.5317796610169492,
+     "balanced": 0.7649604624787348,
+     "tp": 537,
+     "tn": 502
+    },
+    "uniform": {
+     "hits": 1212,
+     "accuracy": 0.8178137651821862,
+     "sensitivity": 0.9888475836431226,
+     "specificity": 0.7203389830508474,
+     "balanced": 0.854593283346985,
+     "tp": 532,
+     "tn": 680
+    },
+    "astra_knn": {
+     "hits": 1063,
+     "accuracy": 0.7172739541160594,
+     "sensitivity": 0.533457249070632,
+     "specificity": 0.8220338983050848,
+     "balanced": 0.6777455736878584,
+     "tp": 287,
+     "tn": 776
+    },
+    "clap_knn": {
+     "hits": 1230,
+     "accuracy": 0.8299595141700404,
+     "sensitivity": 0.8066914498141264,
+     "specificity": 0.8432203389830508,
+     "balanced": 0.8249558943985886,
+     "tp": 434,
+     "tn": 796
+    }
+   }
+  },
+  "xc": {
+   "n": 518,
+   "yes": 462,
+   "no": 56,
+   "n_unique": 518,
+   "mass_auc": 0.9813311688311688,
+   "scores": {
+    "rank": {
+     "hits": 496,
+     "accuracy": 0.9575289575289575,
+     "sensitivity": 0.9588744588744589,
+     "specificity": 0.9464285714285714,
+     "balanced": 0.9526515151515151,
+     "tp": 443,
+     "tn": 53
+    },
+    "bank": {
+     "hits": 491,
+     "accuracy": 0.9478764478764479,
+     "sensitivity": 0.948051948051948,
+     "specificity": 0.9464285714285714,
+     "balanced": 0.9472402597402597,
+     "tp": 438,
+     "tn": 53
+    },
+    "top": {
+     "hits": 487,
+     "accuracy": 0.9401544401544402,
+     "sensitivity": 0.9913419913419913,
+     "specificity": 0.5178571428571429,
+     "balanced": 0.7545995670995671,
+     "tp": 458,
+     "tn": 29
+    },
+    "mass": {
+     "hits": 475,
+     "accuracy": 0.916988416988417,
+     "sensitivity": 1.0,
+     "specificity": 0.23214285714285715,
+     "balanced": 0.6160714285714286,
+     "tp": 462,
+     "tn": 13
+    },
+    "uniform": {
+     "hits": 484,
+     "accuracy": 0.9343629343629344,
+     "sensitivity": 0.9913419913419913,
+     "specificity": 0.4642857142857143,
+     "balanced": 0.7278138528138528,
+     "tp": 458,
+     "tn": 26
+    },
+    "astra_knn": {
+     "hits": 334,
+     "accuracy": 0.6447876447876448,
+     "sensitivity": 0.6125541125541125,
+     "specificity": 0.9107142857142857,
+     "balanced": 0.761634199134199,
+     "tp": 283,
+     "tn": 51
+    },
+    "clap_knn": {
+     "hits": 430,
+     "accuracy": 0.8301158301158301,
+     "sensitivity": 0.816017316017316,
+     "specificity": 0.9464285714285714,
+     "balanced": 0.8812229437229437,
+     "tp": 377,
+     "tn": 53
+    }
+   }
+  }
+ },
+ "amphibian-presence": {
+  "all": {
+   "n": 1856,
+   "yes": 928,
+   "no": 928,
+   "n_unique": 1854,
+   "mass_auc": 0.9883706617865636,
+   "scores": {
+    "rank": {
+     "hits": 1774,
+     "accuracy": 0.9558189655172413,
+     "sensitivity": 0.9558189655172413,
+     "specificity": 0.9558189655172413,
+     "balanced": 0.9558189655172413,
+     "tp": 887,
+     "tn": 887
+    },
+    "bank": {
+     "hits": 1771,
+     "accuracy": 0.9542025862068966,
+     "sensitivity": 0.9364224137931034,
+     "specificity": 0.9719827586206896,
+     "balanced": 0.9542025862068966,
+     "tp": 869,
+     "tn": 902
+    },
+    "top": {
+     "hits": 1704,
+     "accuracy": 0.9181034482758621,
+     "sensitivity": 0.84375,
+     "specificity": 0.9924568965517241,
+     "balanced": 0.9181034482758621,
+     "tp": 783,
+     "tn": 921
+    },
+    "mass": {
+     "hits": 1557,
+     "accuracy": 0.8389008620689655,
+     "sensitivity": 0.6799568965517241,
+     "specificity": 0.9978448275862069,
+     "balanced": 0.8389008620689655,
+     "tp": 631,
+     "tn": 926
+    },
+    "uniform": {
+     "hits": 1755,
+     "accuracy": 0.9455818965517241,
+     "sensitivity": 0.9137931034482759,
+     "specificity": 0.9773706896551724,
+     "balanced": 0.9455818965517242,
+     "tp": 848,
+     "tn": 907
+    },
+    "astra_knn": {
+     "hits": 1291,
+     "accuracy": 0.6955818965517241,
+     "sensitivity": 0.8329741379310345,
+     "specificity": 0.5581896551724138,
+     "balanced": 0.6955818965517242,
+     "tp": 773,
+     "tn": 518
+    },
+    "clap_knn": {
+     "hits": 1612,
+     "accuracy": 0.8685344827586207,
+     "sensitivity": 0.8114224137931034,
+     "specificity": 0.9256465517241379,
+     "balanced": 0.8685344827586207,
+     "tp": 753,
+     "tn": 859
+    }
+   }
+  },
+  "fresh": {
+   "n": 1370,
+   "yes": 660,
+   "no": 710,
+   "n_unique": 1369,
+   "mass_auc": 0.9897353819889031,
+   "scores": {
+    "rank": {
+     "hits": 1321,
+     "accuracy": 0.9642335766423358,
+     "sensitivity": 0.9651515151515152,
+     "specificity": 0.9633802816901409,
+     "balanced": 0.9642658984208281,
+     "tp": 637,
+     "tn": 684
+    },
+    "bank": {
+     "hits": 1319,
+     "accuracy": 0.9627737226277372,
+     "sensitivity": 0.95,
+     "specificity": 0.9746478873239437,
+     "balanced": 0.9623239436619718,
+     "tp": 627,
+     "tn": 692
+    },
+    "top": {
+     "hits": 1276,
+     "accuracy": 0.9313868613138686,
+     "sensitivity": 0.8651515151515151,
+     "specificity": 0.9929577464788732,
+     "balanced": 0.9290546308151941,
+     "tp": 571,
+     "tn": 705
+    },
+    "mass": {
+     "hits": 1192,
+     "accuracy": 0.8700729927007299,
+     "sensitivity": 0.7333333333333333,
+     "specificity": 0.9971830985915493,
+     "balanced": 0.8652582159624413,
+     "tp": 484,
+     "tn": 708
+    },
+    "uniform": {
+     "hits": 1312,
+     "accuracy": 0.9576642335766423,
+     "sensitivity": 0.9348484848484848,
+     "specificity": 0.9788732394366197,
+     "balanced": 0.9568608621425523,
+     "tp": 617,
+     "tn": 695
+    },
+    "astra_knn": {
+     "hits": 938,
+     "accuracy": 0.6846715328467153,
+     "sensitivity": 0.8196969696969697,
+     "specificity": 0.5591549295774648,
+     "balanced": 0.6894259496372173,
+     "tp": 541,
+     "tn": 397
+    },
+    "clap_knn": {
+     "hits": 1208,
+     "accuracy": 0.8817518248175182,
+     "sensitivity": 0.8318181818181818,
+     "specificity": 0.928169014084507,
+     "balanced": 0.8799935979513445,
+     "tp": 549,
+     "tn": 659
+    }
+   }
+  },
+  "post_snapshot": {
+   "n": 1201,
+   "yes": 766,
+   "no": 435,
+   "n_unique": 1199,
+   "mass_auc": 0.9902133789502116,
+   "scores": {
+    "rank": {
+     "hits": 1153,
+     "accuracy": 0.9600333055786844,
+     "sensitivity": 0.9608355091383812,
+     "specificity": 0.9586206896551724,
+     "balanced": 0.9597280993967768,
+     "tp": 736,
+     "tn": 417
+    },
+    "bank": {
+     "hits": 1140,
+     "accuracy": 0.9492089925062448,
+     "sensitivity": 0.9373368146214099,
+     "specificity": 0.9701149425287356,
+     "balanced": 0.9537258785750728,
+     "tp": 718,
+     "tn": 422
+    },
+    "top": {
+     "hits": 1081,
+     "accuracy": 0.9000832639467111,
+     "sensitivity": 0.8485639686684073,
+     "specificity": 0.9908045977011494,
+     "balanced": 0.9196842831847784,
+     "tp": 650,
+     "tn": 431
+    },
+    "mass": {
+     "hits": 978,
+     "accuracy": 0.8143213988343048,
+     "sensitivity": 0.7088772845953003,
+     "specificity": 1.0,
+     "balanced": 0.8544386422976502,
+     "tp": 543,
+     "tn": 435
+    },
+    "uniform": {
+     "hits": 1131,
+     "accuracy": 0.9417152373022482,
+     "sensitivity": 0.9216710182767625,
+     "specificity": 0.9770114942528736,
+     "balanced": 0.949341256264818,
+     "tp": 706,
+     "tn": 425
+    },
+    "astra_knn": {
+     "hits": 889,
+     "accuracy": 0.7402164862614488,
+     "sensitivity": 0.8263707571801566,
+     "specificity": 0.5885057471264368,
+     "balanced": 0.7074382521532967,
+     "tp": 633,
+     "tn": 256
+    },
+    "clap_knn": {
+     "hits": 1041,
+     "accuracy": 0.8667776852622814,
+     "sensitivity": 0.8211488250652742,
+     "specificity": 0.9471264367816092,
+     "balanced": 0.8841376309234417,
+     "tp": 629,
+     "tn": 412
+    }
+   }
+  },
+  "post_snapshot_fresh": {
+   "n": 837,
+   "yes": 568,
+   "no": 269,
+   "n_unique": 836,
+   "mass_auc": 0.9915702392795435,
+   "scores": {
+    "rank": {
+     "hits": 808,
+     "accuracy": 0.965352449223417,
+     "sensitivity": 0.9665492957746479,
+     "specificity": 0.9628252788104089,
+     "balanced": 0.9646872872925284,
+     "tp": 549,
+     "tn": 259
+    },
+    "bank": {
+     "hits": 799,
+     "accuracy": 0.954599761051374,
+     "sensitivity": 0.948943661971831,
+     "specificity": 0.966542750929368,
+     "balanced": 0.9577432064505995,
+     "tp": 539,
+     "tn": 260
+    },
+    "top": {
+     "hits": 758,
+     "accuracy": 0.9056152927120669,
+     "sensitivity": 0.8644366197183099,
+     "specificity": 0.9925650557620818,
+     "balanced": 0.9285008377401958,
+     "tp": 491,
+     "tn": 267
+    },
+    "mass": {
+     "hits": 696,
+     "accuracy": 0.8315412186379928,
+     "sensitivity": 0.7517605633802817,
+     "specificity": 1.0,
+     "balanced": 0.8758802816901409,
+     "tp": 427,
+     "tn": 269
+    },
+    "uniform": {
+     "hits": 795,
+     "accuracy": 0.9498207885304659,
+     "sensitivity": 0.9383802816901409,
+     "specificity": 0.9739776951672863,
+     "balanced": 0.9561789884287135,
+     "tp": 533,
+     "tn": 262
+    },
+    "astra_knn": {
+     "hits": 625,
+     "accuracy": 0.7467144563918757,
+     "sensitivity": 0.8098591549295775,
+     "specificity": 0.6133828996282528,
+     "balanced": 0.7116210272789152,
+     "tp": 460,
+     "tn": 165
+    },
+    "clap_knn": {
+     "hits": 733,
+     "accuracy": 0.8757467144563919,
+     "sensitivity": 0.8345070422535211,
+     "specificity": 0.9628252788104089,
+     "balanced": 0.898666160531965,
+     "tp": 474,
+     "tn": 259
+    }
+   }
+  },
+  "inat": {
+   "n": 1418,
+   "yes": 902,
+   "no": 516,
+   "n_unique": 1416,
+   "mass_auc": 0.9876953024287114,
+   "scores": {
+    "rank": {
+     "hits": 1352,
+     "accuracy": 0.9534555712270804,
+     "sensitivity": 0.9556541019955654,
+     "specificity": 0.9496124031007752,
+     "balanced": 0.9526332525481703,
+     "tp": 862,
+     "tn": 490
+    },
+    "bank": {
+     "hits": 1342,
+     "accuracy": 0.9464033850493653,
+     "sensitivity": 0.9356984478935698,
+     "specificity": 0.9651162790697675,
+     "balanced": 0.9504073634816687,
+     "tp": 844,
+     "tn": 498
+    },
+    "top": {
+     "hits": 1277,
+     "accuracy": 0.9005641748942173,
+     "sensitivity": 0.8481152993348116,
+     "specificity": 0.9922480620155039,
+     "balanced": 0.9201816806751577,
+     "tp": 765,
+     "tn": 512
+    },
+    "mass": {
+     "hits": 1137,
+     "accuracy": 0.8018335684062059,
+     "sensitivity": 0.688470066518847,
+     "specificity": 1.0,
+     "balanced": 0.8442350332594235,
+     "tp": 621,
+     "tn": 516
+    },
+    "uniform": {
+     "hits": 1329,
+     "accuracy": 0.9372355430183357,
+     "sensitivity": 0.9168514412416852,
+     "specificity": 0.9728682170542635,
+     "balanced": 0.9448598291479744,
+     "tp": 827,
+     "tn": 502
+    },
+    "astra_knn": {
+     "hits": 1052,
+     "accuracy": 0.7418899858956276,
+     "sensitivity": 0.8303769401330376,
+     "specificity": 0.5872093023255814,
+     "balanced": 0.7087931212293095,
+     "tp": 749,
+     "tn": 303
+    },
+    "clap_knn": {
+     "hits": 1215,
+     "accuracy": 0.8568406205923836,
+     "sensitivity": 0.8093126385809313,
+     "specificity": 0.939922480620155,
+     "balanced": 0.8746175596005432,
+     "tp": 730,
+     "tn": 485
+    }
+   }
+  },
+  "xc": {
+   "n": 438,
+   "yes": 26,
+   "no": 412,
+   "n_unique": 438,
+   "mass_auc": 0.987957430918596,
+   "scores": {
+    "rank": {
+     "hits": 422,
+     "accuracy": 0.9634703196347032,
+     "sensitivity": 0.9615384615384616,
+     "specificity": 0.9635922330097088,
+     "balanced": 0.9625653472740852,
+     "tp": 25,
+     "tn": 397
+    },
+    "bank": {
+     "hits": 429,
+     "accuracy": 0.9794520547945206,
+     "sensitivity": 0.9615384615384616,
+     "specificity": 0.9805825242718447,
+     "balanced": 0.9710604929051532,
+     "tp": 25,
+     "tn": 404
+    },
+    "top": {
+     "hits": 427,
+     "accuracy": 0.9748858447488584,
+     "sensitivity": 0.6923076923076923,
+     "specificity": 0.9927184466019418,
+     "balanced": 0.8425130694548171,
+     "tp": 18,
+     "tn": 409
+    },
+    "mass": {
+     "hits": 420,
+     "accuracy": 0.958904109589041,
+     "sensitivity": 0.38461538461538464,
+     "specificity": 0.9951456310679612,
+     "balanced": 0.6898805078416729,
+     "tp": 10,
+     "tn": 410
+    },
+    "uniform": {
+     "hits": 426,
+     "accuracy": 0.9726027397260274,
+     "sensitivity": 0.8076923076923077,
+     "specificity": 0.9830097087378641,
+     "balanced": 0.895351008215086,
+     "tp": 21,
+     "tn": 405
+    },
+    "astra_knn": {
+     "hits": 239,
+     "accuracy": 0.545662100456621,
+     "sensitivity": 0.9230769230769231,
+     "specificity": 0.5218446601941747,
+     "balanced": 0.722460791635549,
+     "tp": 24,
+     "tn": 215
+    },
+    "clap_knn": {
+     "hits": 397,
+     "accuracy": 0.906392694063927,
+     "sensitivity": 0.8846153846153846,
+     "specificity": 0.9077669902912622,
+     "balanced": 0.8961911874533234,
+     "tp": 23,
+     "tn": 374
+    }
+   }
+  }
+ }
+}

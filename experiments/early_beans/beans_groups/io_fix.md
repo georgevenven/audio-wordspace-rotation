@@ -1,0 +1,1 @@
+After saving model replies, the first run stopped on a duplicate NumPy output field named pitch. Renamed the stored unsmoothed group votes to pitch_seeds. No change to any calculations, inputs, decisions, or scoring. The initial script and checksums are preserved. No key had been opened.

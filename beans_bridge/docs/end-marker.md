@@ -1,0 +1,5 @@
+# What follows the line break?
+
+On 600 recognition questions the pattern completion returned a valid first token 598 times, stopped immediately in 38 and followed the letter with a line break 560 times. This does not by itself establish that more non-whitespace text would follow. The user-message form stopped 600 times. Keep the immediate-stop, first-token and user-message endpoints unchanged.
+
+For the primary pattern on all 640 questions re-create each input hash, then use the two already verified greedy tokens. Whenever the first letter is legal and the second token is whitespace, continue greedy decoding until the first actual end marker or a non-whitespace token, with a hard cap of four further tokens. Save the continuation and flag any cases unresolved at the cap. An answer has the supplemental whitespace-tolerant score if a correct legal first token is followed only by whitespace and a real end marker. Keep every question in the final denominator. This analysis is diagnostic and is reported separately.

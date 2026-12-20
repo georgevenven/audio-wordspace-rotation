@@ -1,0 +1,1306 @@
+{
+ "benchmarks": {
+  "t1-caption": {
+   "v1.0": {
+    "value": 0.3,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.0,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 2.8,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 2.8,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t1-description-mcq": {
+   "v1.0": {
+    "value": 0.284,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.287,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.979,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.979,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "crow-description": {
+   "v1.0": {
+    "value": 0.335,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.3,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.275,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.335,
+    "parsed": null,
+    "source": "v1.0"
+   }
+  },
+  "t1-snr-mcq": {
+   "v1.0": {
+    "value": 0.346,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.267,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.608,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.608,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t1-snr-regression": {
+   "v1.0": {
+    "value": 22.6,
+    "parsed": 0.922
+   },
+   "v1.1": {
+    "value": 19.1,
+    "parsed": 0.521
+   },
+   "specialist": {
+    "value": 10.4,
+    "parsed": 1.0
+   },
+   "strongest": {
+    "value": 10.4,
+    "parsed": 1.0,
+    "source": "specialist"
+   }
+  },
+  "f0-mean-seen-taxa": {
+   "v1.0": {
+    "value": 4086.0,
+    "parsed": 1.0
+   },
+   "v1.1": {
+    "value": 4334.0,
+    "parsed": 0.84
+   },
+   "specialist": {
+    "value": 253.0,
+    "parsed": 1.0
+   },
+   "strongest": {
+    "value": 253.0,
+    "parsed": 1.0,
+    "source": "specialist"
+   }
+  },
+  "f0-mean-heldout-taxa": {
+   "v1.0": {
+    "value": 208.0,
+    "parsed": 1.0
+   },
+   "v1.1": {
+    "value": 360.0,
+    "parsed": 0.9109999999999999
+   },
+   "specialist": {
+    "value": 125.0,
+    "parsed": 1.0
+   },
+   "strongest": {
+    "value": 125.0,
+    "parsed": 1.0,
+    "source": "specialist"
+   }
+  },
+  "bird-presence": {
+   "v1.0": {
+    "value": 0.557,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.547,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.915,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.915,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "amphibian-presence": {
+   "v1.0": {
+    "value": 0.68,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.532,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.964,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.964,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "mammal-presence": {
+   "v1.0": {
+    "value": 0.634,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.652,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.879,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.879,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "insect-presence": {
+   "v1.0": {
+    "value": 0.56,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.593,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.934,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.934,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "alarm-call-presence": {
+   "v1.0": {
+    "value": 0.503,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.588,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.699,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.699,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "flight-call-presence": {
+   "v1.0": {
+    "value": 0.517,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.715,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.822,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.822,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "begging-call-presence": {
+   "v1.0": {
+    "value": 0.502,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.625,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.746,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.746,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "call-type-fixed-vocab": {
+   "v1.0": {
+    "value": 0.482,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.395,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.59,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.59,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t2-behavior": {
+   "v1.0": {
+    "value": 0.399,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.337,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.871,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.871,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t2-captioning": {
+   "v1.0": {
+    "value": 1.7,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 1.1,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 1.2,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 1.7,
+    "parsed": null,
+    "source": "v1.0"
+   }
+  },
+  "t3-species-count-oe": {
+   "v1.0": {
+    "value": 1.54,
+    "parsed": 0.861
+   },
+   "v1.1": {
+    "value": 1.5,
+    "parsed": 0.767
+   },
+   "specialist": {
+    "value": 1.78,
+    "parsed": 1.0
+   },
+   "strongest": {
+    "value": 1.5,
+    "parsed": 0.767,
+    "source": "v1.1"
+   }
+  },
+  "t3-vocalization-count-total-oe": {
+   "v1.0": {
+    "value": 4.09,
+    "parsed": 1.0
+   },
+   "v1.1": {
+    "value": 4.57,
+    "parsed": 0.934
+   },
+   "specialist": {
+    "value": 3.81,
+    "parsed": 1.0
+   },
+   "strongest": {
+    "value": 3.81,
+    "parsed": 1.0,
+    "source": "specialist"
+   }
+  },
+  "t3-vocalization-count-per-species-oe": {
+   "v1.0": {
+    "value": 1.94,
+    "parsed": 0.016
+   },
+   "v1.1": {
+    "value": 1.49,
+    "parsed": 0.128
+   },
+   "specialist": {
+    "value": 1.72,
+    "parsed": 0.9990000000000001
+   },
+   "strongest": {
+    "value": 1.49,
+    "parsed": 0.128,
+    "source": "v1.1"
+   }
+  },
+  "t3-vocalization-referring-mcq": {
+   "v1.0": {
+    "value": 0.28,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.3,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.48,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.48,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-vocalization-cooccurrence-binary": {
+   "v1.0": {
+    "value": 0.59,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.471,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.617,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.617,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-frequency-range-description": {
+   "v1.0": {
+    "value": 0.0,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.0,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.113,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.113,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-ordered-species-summary": {
+   "v1.0": {
+    "value": 0.1,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 2.4,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 5.0,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 5.0,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-structural-captioning": {
+   "v1.0": {
+    "value": 0.0,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.1,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 1.6,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 1.6,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-vocalization-order-oe": {
+   "v1.0": {
+    "value": 0.347,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.306,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.419,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.419,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-highest-pitch-oe": {
+   "v1.0": {
+    "value": 0.159,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.333,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.37,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.37,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-lowest-pitch-oe": {
+   "v1.0": {
+    "value": 0.138,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.259,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.32,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.32,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-longest-vocalization-oe": {
+   "v1.0": {
+    "value": 0.142,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.373,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.332,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.373,
+    "parsed": null,
+    "source": "v1.1"
+   }
+  },
+  "t3-species-by-vocalization-frequency-oe": {
+   "v1.0": {
+    "value": 0.27,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.36,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.387,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.387,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-vocalization-order-mcq": {
+   "v1.0": {
+    "value": 0.377,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.292,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.472,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.472,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-highest-pitch-mcq": {
+   "v1.0": {
+    "value": 0.434,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.316,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.618,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.618,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-lowest-pitch-mcq": {
+   "v1.0": {
+    "value": 0.362,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.32,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.581,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.581,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-longest-vocalization-mcq": {
+   "v1.0": {
+    "value": 0.435,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.295,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.486,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.486,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "t3-species-by-vocalization-frequency-mcq": {
+   "v1.0": {
+    "value": 0.407,
+    "parsed": null
+   },
+   "v1.1": {
+    "value": 0.301,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.511,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.511,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "gibbon-fewshot-detection-balanced": {
+   "v1.1": {
+    "value": 0.176,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.243,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.243,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "giant-otter-4way": {
+   "v1.1": {
+    "value": 0.2,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.645,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.645,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "dcase-fewshot-detection-balanced": {
+   "v1.1": {
+    "value": 0.048,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.452,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.452,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "crow-4way": {
+   "v1.1": {
+    "value": 0.24,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.715,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.715,
+    "parsed": null,
+    "source": "specialist"
+   }
+  },
+  "unseen-species-4way": {
+   "v1.1": {
+    "value": 0.27,
+    "parsed": null
+   },
+   "specialist": {
+    "value": 0.65,
+    "parsed": null
+   },
+   "strongest": {
+    "value": 0.65,
+    "parsed": null,
+    "source": "specialist"
+   }
+  }
+ },
+ "groups": {
+  "all": {
+   "initial": {
+    "v1.0": {
+     "n": 35,
+     "ahead": 26,
+     "behind": 9,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 40,
+     "ahead": 30,
+     "behind": 9,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 40,
+     "ahead": 14,
+     "behind": 25,
+     "tie": 1
+    },
+    "strongest": {
+     "n": 40,
+     "ahead": 14,
+     "behind": 25,
+     "tie": 1
+    }
+   },
+   "language": {
+    "v1.0": {
+     "n": 35,
+     "ahead": 26,
+     "behind": 9,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 40,
+     "ahead": 30,
+     "behind": 9,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 40,
+     "ahead": 14,
+     "behind": 24,
+     "tie": 2
+    },
+    "strongest": {
+     "n": 40,
+     "ahead": 14,
+     "behind": 24,
+     "tie": 2
+    }
+   },
+   "control": {
+    "v1.0": {
+     "n": 35,
+     "ahead": 28,
+     "behind": 7,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 40,
+     "ahead": 30,
+     "behind": 9,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 40,
+     "ahead": 21,
+     "behind": 19,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 40,
+     "ahead": 19,
+     "behind": 21,
+     "tie": 0
+    }
+   }
+  },
+  "same_size": {
+   "initial": {
+    "v1.0": {
+     "n": 28,
+     "ahead": 21,
+     "behind": 7,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 33,
+     "ahead": 23,
+     "behind": 9,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 33,
+     "ahead": 13,
+     "behind": 19,
+     "tie": 1
+    },
+    "strongest": {
+     "n": 33,
+     "ahead": 13,
+     "behind": 19,
+     "tie": 1
+    }
+   },
+   "language": {
+    "v1.0": {
+     "n": 28,
+     "ahead": 21,
+     "behind": 7,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 33,
+     "ahead": 23,
+     "behind": 9,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 33,
+     "ahead": 13,
+     "behind": 18,
+     "tie": 2
+    },
+    "strongest": {
+     "n": 33,
+     "ahead": 13,
+     "behind": 18,
+     "tie": 2
+    }
+   },
+   "control": {
+    "v1.0": {
+     "n": 28,
+     "ahead": 23,
+     "behind": 5,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 33,
+     "ahead": 24,
+     "behind": 8,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 33,
+     "ahead": 20,
+     "behind": 13,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 33,
+     "ahead": 18,
+     "behind": 15,
+     "tie": 0
+    }
+   }
+  },
+  "strict": {
+   "initial": {
+    "v1.0": {
+     "n": 24,
+     "ahead": 17,
+     "behind": 7,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 26,
+     "ahead": 17,
+     "behind": 8,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 32,
+     "ahead": 12,
+     "behind": 19,
+     "tie": 1
+    },
+    "strongest": {
+     "n": 30,
+     "ahead": 11,
+     "behind": 18,
+     "tie": 1
+    }
+   },
+   "language": {
+    "v1.0": {
+     "n": 24,
+     "ahead": 17,
+     "behind": 7,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 26,
+     "ahead": 17,
+     "behind": 8,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 32,
+     "ahead": 12,
+     "behind": 18,
+     "tie": 2
+    },
+    "strongest": {
+     "n": 30,
+     "ahead": 11,
+     "behind": 17,
+     "tie": 2
+    }
+   },
+   "control": {
+    "v1.0": {
+     "n": 24,
+     "ahead": 19,
+     "behind": 5,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 26,
+     "ahead": 18,
+     "behind": 7,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 32,
+     "ahead": 19,
+     "behind": 13,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 30,
+     "ahead": 16,
+     "behind": 14,
+     "tie": 0
+    }
+   }
+  },
+  "T1": {
+   "initial": {
+    "v1.0": {
+     "n": 7,
+     "ahead": 6,
+     "behind": 1,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 7,
+     "ahead": 6,
+     "behind": 0,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 7,
+     "ahead": 3,
+     "behind": 4,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 7,
+     "ahead": 3,
+     "behind": 4,
+     "tie": 0
+    }
+   },
+   "language": {
+    "v1.0": {
+     "n": 7,
+     "ahead": 6,
+     "behind": 1,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 7,
+     "ahead": 6,
+     "behind": 0,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 7,
+     "ahead": 3,
+     "behind": 4,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 7,
+     "ahead": 3,
+     "behind": 4,
+     "tie": 0
+    }
+   },
+   "control": {
+    "v1.0": {
+     "n": 7,
+     "ahead": 6,
+     "behind": 1,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 7,
+     "ahead": 6,
+     "behind": 0,
+     "tie": 1
+    },
+    "specialist": {
+     "n": 7,
+     "ahead": 3,
+     "behind": 4,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 7,
+     "ahead": 3,
+     "behind": 4,
+     "tie": 0
+    }
+   }
+  },
+  "T2": {
+   "initial": {
+    "v1.0": {
+     "n": 10,
+     "ahead": 7,
+     "behind": 3,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 10,
+     "ahead": 6,
+     "behind": 4,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 10,
+     "ahead": 3,
+     "behind": 7,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 10,
+     "ahead": 3,
+     "behind": 7,
+     "tie": 0
+    }
+   },
+   "language": {
+    "v1.0": {
+     "n": 10,
+     "ahead": 7,
+     "behind": 3,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 10,
+     "ahead": 6,
+     "behind": 4,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 10,
+     "ahead": 1,
+     "behind": 8,
+     "tie": 1
+    },
+    "strongest": {
+     "n": 10,
+     "ahead": 1,
+     "behind": 8,
+     "tie": 1
+    }
+   },
+   "control": {
+    "v1.0": {
+     "n": 10,
+     "ahead": 6,
+     "behind": 4,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 10,
+     "ahead": 5,
+     "behind": 5,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 10,
+     "ahead": 3,
+     "behind": 7,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 10,
+     "ahead": 3,
+     "behind": 7,
+     "tie": 0
+    }
+   }
+  },
+  "T3": {
+   "initial": {
+    "v1.0": {
+     "n": 18,
+     "ahead": 13,
+     "behind": 5,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 18,
+     "ahead": 13,
+     "behind": 5,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 18,
+     "ahead": 6,
+     "behind": 11,
+     "tie": 1
+    },
+    "strongest": {
+     "n": 18,
+     "ahead": 6,
+     "behind": 11,
+     "tie": 1
+    }
+   },
+   "language": {
+    "v1.0": {
+     "n": 18,
+     "ahead": 13,
+     "behind": 5,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 18,
+     "ahead": 13,
+     "behind": 5,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 18,
+     "ahead": 6,
+     "behind": 11,
+     "tie": 1
+    },
+    "strongest": {
+     "n": 18,
+     "ahead": 6,
+     "behind": 11,
+     "tie": 1
+    }
+   },
+   "control": {
+    "v1.0": {
+     "n": 18,
+     "ahead": 16,
+     "behind": 2,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 18,
+     "ahead": 14,
+     "behind": 4,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 18,
+     "ahead": 11,
+     "behind": 7,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 18,
+     "ahead": 9,
+     "behind": 9,
+     "tie": 0
+    }
+   }
+  },
+  "T4": {
+   "initial": {
+    "v1.0": {
+     "n": 0,
+     "ahead": 0,
+     "behind": 0,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 5,
+     "ahead": 5,
+     "behind": 0,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 5,
+     "ahead": 2,
+     "behind": 3,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 5,
+     "ahead": 2,
+     "behind": 3,
+     "tie": 0
+    }
+   },
+   "language": {
+    "v1.0": {
+     "n": 0,
+     "ahead": 0,
+     "behind": 0,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 5,
+     "ahead": 5,
+     "behind": 0,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 5,
+     "ahead": 4,
+     "behind": 1,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 5,
+     "ahead": 4,
+     "behind": 1,
+     "tie": 0
+    }
+   },
+   "control": {
+    "v1.0": {
+     "n": 0,
+     "ahead": 0,
+     "behind": 0,
+     "tie": 0
+    },
+    "v1.1": {
+     "n": 5,
+     "ahead": 5,
+     "behind": 0,
+     "tie": 0
+    },
+    "specialist": {
+     "n": 5,
+     "ahead": 4,
+     "behind": 1,
+     "tie": 0
+    },
+    "strongest": {
+     "n": 5,
+     "ahead": 4,
+     "behind": 1,
+     "tie": 0
+    }
+   }
+  }
+ }
+}

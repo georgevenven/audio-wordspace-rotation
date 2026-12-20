@@ -1,0 +1,151 @@
+{
+  "paired": {
+    "n": 96,
+    "by_mode": {
+      "neural": {
+        "avg": 0.6354166666666666,
+        "total": 61.0,
+        "ci95": [
+          0.5416666666666666,
+          0.7291666666666666
+        ],
+        "by_source": {
+          "inaturalist": 31.0,
+          "xeno-canto": 30.0
+        }
+      },
+      "reversed": {
+        "avg": 0.59375,
+        "total": 57.0,
+        "ci95": [
+          0.5,
+          0.6875
+        ],
+        "by_source": {
+          "inaturalist": 31.0,
+          "xeno-canto": 26.0
+        }
+      },
+      "mel": {
+        "avg": 0.5416666666666666,
+        "total": 52.0,
+        "ci95": [
+          0.4375,
+          0.6458333333333334
+        ],
+        "by_source": {
+          "inaturalist": 27.0,
+          "xeno-canto": 25.0
+        }
+      },
+      "direct": {
+        "avg": 0.7083333333333334,
+        "total": 68.0,
+        "ci95": [
+          0.6145833333333334,
+          0.7916666666666666
+        ],
+        "by_source": {
+          "inaturalist": 32.0,
+          "xeno-canto": 36.0
+        }
+      },
+      "combined": {
+        "avg": 0.7083333333333334,
+        "total": 68.0,
+        "ci95": [
+          0.6145833333333334,
+          0.7916666666666666
+        ],
+        "by_source": {
+          "inaturalist": 33.0,
+          "xeno-canto": 35.0
+        }
+      },
+      "averaged": {
+        "avg": 0.6145833333333334,
+        "total": 59.0,
+        "ci95": [
+          0.5260416666666666,
+          0.6979166666666666
+        ],
+        "by_source": {
+          "inaturalist": 31.0,
+          "xeno-canto": 28.0
+        }
+      }
+    },
+    "two_sided_p": 0.01389795139862434,
+    "both_right": 49,
+    "both_wrong": 27,
+    "unchanged_letter": 20,
+    "comparisons": {
+      "neural vs mel": {
+        "gains": 21,
+        "losses": 12,
+        "avg": 0.09375,
+        "total": 9.0,
+        "ci95": [
+          -0.020833333333333332,
+          0.20833333333333334
+        ],
+        "by_source": {
+          "inaturalist": 4.0,
+          "xeno-canto": 5.0
+        }
+      },
+      "combined vs direct": {
+        "gains": 3,
+        "losses": 3,
+        "avg": 0.0,
+        "total": 0.0,
+        "ci95": [
+          -0.052083333333333336,
+          0.052083333333333336
+        ],
+        "by_source": {
+          "inaturalist": 1.0,
+          "xeno-canto": -1.0
+        }
+      },
+      "direct vs neural": {
+        "gains": 18,
+        "losses": 11,
+        "avg": 0.07291666666666667,
+        "total": 7.0,
+        "ci95": [
+          -0.03125,
+          0.17708333333333334
+        ],
+        "by_source": {
+          "inaturalist": 1.0,
+          "xeno-canto": 6.0
+        }
+      }
+    }
+  },
+  "text": {
+    "initial": {
+      "n": 96,
+      "text": 91,
+      "rarity": 71,
+      "longest": 27
+    },
+    "permuted": {
+      "n": 192,
+      "text": 183,
+      "rarity": 146,
+      "longest": 82
+    },
+    "all": {
+      "n": 288,
+      "text": 274,
+      "rarity": 217,
+      "longest": 109
+    },
+    "singleton_word_counts": {
+      "correct": 110,
+      "distractors": 24
+    }
+  }
+}

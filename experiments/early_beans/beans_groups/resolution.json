@@ -1,0 +1,60 @@
+{
+ "perch": [
+  {
+   "resolution": 2.0,
+   "communities": 27,
+   "files": 3572,
+   "largest_share": 0.8275475923852184,
+   "mammal_majority": 0,
+   "mammals_in_majority": 0,
+   "mammals": 211
+  },
+  {
+   "resolution": 4.0,
+   "communities": 48,
+   "files": 3572,
+   "largest_share": 0.8443449048152296,
+   "mammal_majority": 1,
+   "mammals_in_majority": 19,
+   "mammals": 211
+  },
+  {
+   "resolution": 8.0,
+   "communities": 89,
+   "files": 3572,
+   "largest_share": 0.8482642777155656,
+   "mammal_majority": 1,
+   "mammals_in_majority": 18,
+   "mammals": 211
+  }
+ ],
+ "song": [
+  {
+   "resolution": 3.6,
+   "communities": 27,
+   "files": 3572,
+   "largest_share": 0.6858902575587906,
+   "mammal_majority": 0,
+   "mammals_in_majority": 0,
+   "mammals": 211
+  },
+  {
+   "resolution": 7.2,
+   "communities": 61,
+   "files": 3572,
+   "largest_share": 0.6900895856662934,
+   "mammal_majority": 0,
+   "mammals_in_majority": 0,
+   "mammals": 211
+  },
+  {
+   "resolution": 14.4,
+   "communities": 140,
+   "files": 3572,
+   "largest_share": 0.7096864501679732,
+   "mammal_majority": 1,
+   "mammals_in_majority": 9,
+   "mammals": 211
+  }
+ ]
+}

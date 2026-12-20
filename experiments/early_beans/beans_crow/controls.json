@@ -1,0 +1,20 @@
+{
+  "whole": {
+    "songmae": 108,
+    "mel": 88,
+    "only_songmae": 39,
+    "only_mel": 19
+  },
+  "loud": {
+    "songmae": 132,
+    "mel": 118,
+    "only_songmae": 27,
+    "only_mel": 13
+  },
+  "local": {
+    "songmae": 140,
+    "mel": 115,
+    "only_songmae": 35,
+    "only_mel": 10
+  }
+}

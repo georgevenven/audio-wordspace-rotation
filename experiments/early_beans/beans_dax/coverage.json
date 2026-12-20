@@ -1,0 +1,73 @@
+{
+ "by_size": {
+  "4": {
+   "total": 272,
+   "song": {
+    "distinctive_refs": 60,
+    "events_overlap": 159,
+    "events_exclusive": 130,
+    "cases_without_overlap": 5,
+    "identical_refs": 7
+   },
+   "mel": {
+    "distinctive_refs": 58,
+    "events_overlap": 153,
+    "events_exclusive": 142,
+    "cases_without_overlap": 7,
+    "identical_refs": 3
+   }
+  },
+  "6": {
+   "total": 255,
+   "song": {
+    "distinctive_refs": 77,
+    "events_overlap": 145,
+    "events_exclusive": 129,
+    "cases_without_overlap": 8,
+    "identical_refs": 2
+   },
+   "mel": {
+    "distinctive_refs": 75,
+    "events_overlap": 134,
+    "events_exclusive": 126,
+    "cases_without_overlap": 14,
+    "identical_refs": 0
+   }
+  },
+  "8": {
+   "total": 232,
+   "song": {
+    "distinctive_refs": 84,
+    "events_overlap": 127,
+    "events_exclusive": 117,
+    "cases_without_overlap": 13,
+    "identical_refs": 1
+   },
+   "mel": {
+    "distinctive_refs": 89,
+    "events_overlap": 118,
+    "events_exclusive": 115,
+    "cases_without_overlap": 21,
+    "identical_refs": 0
+   }
+  },
+  "12": {
+   "total": 186,
+   "song": {
+    "distinctive_refs": 92,
+    "events_overlap": 109,
+    "events_exclusive": 103,
+    "cases_without_overlap": 24,
+    "identical_refs": 0
+   },
+   "mel": {
+    "distinctive_refs": 93,
+    "events_overlap": 85,
+    "events_exclusive": 83,
+    "cases_without_overlap": 38,
+    "identical_refs": 0
+   }
+  }
+ },
+ "selected": 4
+}

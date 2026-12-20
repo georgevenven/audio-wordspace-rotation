@@ -1,0 +1,12 @@
+{
+ "sha": "65426f3a951dd6a7294b52a60a522a45740d9295bebd07c869416eb8152201cf",
+ "input_length": 166,
+ "generated": 2,
+ "ended": true,
+ "tokens": [
+  63047,
+  200008
+ ],
+ "answer": "orange",
+ "first_probability": 0.9974459731288077
+}

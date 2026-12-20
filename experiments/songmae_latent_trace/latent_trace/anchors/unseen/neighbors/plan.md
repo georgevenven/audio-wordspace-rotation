@@ -1,0 +1,5 @@
+# Exploratory event-level representation
+
+Use the same automatically detected energy intervals as the local Ward comparison. Center the mean layer-six event embeddings across events in each clip, normalize and print the indices and integer cosine scores of the four nearest other events. Row IDs preserve order. Give no durations, pitch, level, clock times, species, raw code IDs, other predictions or human labels. Use one separate GPT-6.3 Astra Low trial per clip and require one letter per row. Do not repair missing or duplicated IDs silently. Report any format failures.
+
+This is an exploratory test on the 12 previously evaluated recordings. All valid labelings use identical intervals. Compare joint event F1 and adjusted Rand on these intervals with Ward plus silhouette and a simple local graph reader that joins each pair connected by any reported similarity of at least 50. Also show the all-one-type baseline to quantify the effect of type imbalance. The comparison with the original span ablation changes several things at once. It cannot isolate the benefit of neighbors by itself.

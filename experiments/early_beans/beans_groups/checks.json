@@ -1,0 +1,33 @@
+{
+ "perch": {
+  "groups": 27,
+  "wins": 9,
+  "losses": 1,
+  "matched_exact_p": 0.021484375,
+  "modes": {
+   "Aves": 18,
+   "Amphibia": 7,
+   "Insecta": 2
+  },
+  "majority": 27,
+  "ties": 0
+ },
+ "song": {
+  "groups": 27,
+  "wins": 4,
+  "losses": 0,
+  "matched_exact_p": 0.125,
+  "modes": {
+   "Aves": 22,
+   "Amphibia": 4,
+   "Insecta": 1
+  },
+  "majority": 23,
+  "ties": 0
+ },
+ "verified_rows": 4940,
+ "unshown": 4724,
+ "displayed": 159,
+ "valid_answers": 216,
+ "tiles": 324
+}

@@ -1,0 +1,1060 @@
+{
+ "summaries": [
+  {
+   "method": "nearest",
+   "n": 64,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.8605,
+   "Amphibia": 0.8949353448275862,
+   "Mammalia": 0.5022321428571429,
+   "Insecta": 0.860062893081761,
+   "hidden_Aves": 0.971172574990261,
+   "hidden_Amphibia": 0.3504083147735709,
+   "hidden_Mammalia": 0.053175775480059084,
+   "hidden_Insecta": 0.5274519005161896,
+   "score": 0.7794325951916226,
+   "macro_hidden": 0.4755521414400201,
+   "range": [
+    0.7794325951916226,
+    0.7794325951916226
+   ]
+  },
+  {
+   "method": "original",
+   "n": 64,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.9005,
+   "Amphibia": 0.8626077586206896,
+   "Mammalia": 0.7834821428571429,
+   "Insecta": 0.7767295597484277,
+   "hidden_Aves": 0.905726529022205,
+   "hidden_Amphibia": 0.6985894580549369,
+   "hidden_Mammalia": 0.5908419497784343,
+   "hidden_Insecta": 0.5030502111684655,
+   "score": 0.830829865306565,
+   "macro_hidden": 0.6745520370060104,
+   "range": [
+    0.830829865306565,
+    0.830829865306565
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 64,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.8545,
+   "Amphibia": 0.8830818965517241,
+   "Mammalia": 0.5044642857142857,
+   "Insecta": 0.6745283018867925,
+   "hidden_Aves": 0.9239384495520062,
+   "hidden_Amphibia": 0.7951002227171492,
+   "hidden_Mammalia": 0.2673559822747415,
+   "hidden_Insecta": 0.2707648991083998,
+   "score": 0.7291436210382005,
+   "macro_hidden": 0.5642898884130741,
+   "range": [
+    0.7291436210382005,
+    0.7291436210382005
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 64,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.521,
+   "Amphibia": 0.46551724137931033,
+   "Mammalia": 0.5245535714285714,
+   "Insecta": 0.6446540880503144,
+   "hidden_Aves": 0.861901051811453,
+   "hidden_Amphibia": 0.008166295471417966,
+   "hidden_Mammalia": 0.0,
+   "hidden_Insecta": 0.06194274988268419,
+   "score": 0.5389312252145491,
+   "macro_hidden": 0.23300252429138882,
+   "range": [
+    0.5389312252145491,
+    0.5389312252145491
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 64,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.892,
+   "Amphibia": 0.9024784482758621,
+   "Mammalia": 0.8169642857142857,
+   "Insecta": 0.8632075471698113,
+   "hidden_Aves": 0.9146864043630697,
+   "hidden_Amphibia": 0.4840386043058649,
+   "hidden_Mammalia": 0.31314623338257014,
+   "hidden_Insecta": 0.7686532144533083,
+   "score": 0.8686625702899897,
+   "macro_hidden": 0.6201311141262033,
+   "range": [
+    0.8686625702899897,
+    0.8686625702899897
+   ]
+  },
+  {
+   "method": "nearest",
+   "n": 256,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.813,
+   "Amphibia": 0.8572198275862069,
+   "Mammalia": 0.7924107142857143,
+   "Insecta": 0.9135220125786163,
+   "hidden_Aves": 0.958230472992989,
+   "hidden_Amphibia": 0.42117117117117114,
+   "hidden_Mammalia": 0.3402985074626866,
+   "hidden_Insecta": 0.6571699905033238,
+   "score": 0.8440381386126343,
+   "macro_hidden": 0.5942175355325426,
+   "range": [
+    0.8440381386126343,
+    0.8440381386126343
+   ]
+  },
+  {
+   "method": "original",
+   "n": 256,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.8855,
+   "Amphibia": 0.9186422413793104,
+   "Mammalia": 0.8169642857142857,
+   "Insecta": 0.7389937106918238,
+   "hidden_Aves": 0.9662288930581614,
+   "hidden_Amphibia": 0.5525525525525525,
+   "hidden_Mammalia": 0.3701492537313433,
+   "hidden_Insecta": 0.3646723646723647,
+   "score": 0.840025059446355,
+   "macro_hidden": 0.5634007660036054,
+   "range": [
+    0.840025059446355,
+    0.840025059446355
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 256,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.7895,
+   "Amphibia": 0.8480603448275862,
+   "Mammalia": 0.8370535714285714,
+   "Insecta": 0.7405660377358491,
+   "hidden_Aves": 0.960106645600869,
+   "hidden_Amphibia": 0.47297297297297297,
+   "hidden_Mammalia": 0.3850746268656716,
+   "hidden_Insecta": 0.2070275403608737,
+   "score": 0.8037949884980017,
+   "macro_hidden": 0.5062954464500968,
+   "range": [
+    0.8037949884980017,
+    0.8037949884980017
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 256,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.48,
+   "Amphibia": 0.4331896551724138,
+   "Mammalia": 0.53125,
+   "Insecta": 0.49056603773584906,
+   "hidden_Aves": 0.9102399526019551,
+   "hidden_Amphibia": 0.02177177177177177,
+   "hidden_Mammalia": 0.005970149253731343,
+   "hidden_Insecta": 0.16999050332383667,
+   "score": 0.48375142322706566,
+   "macro_hidden": 0.2769930942378237,
+   "range": [
+    0.48375142322706566,
+    0.48375142322706566
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 256,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.91,
+   "Amphibia": 0.9197198275862069,
+   "Mammalia": 0.8102678571428571,
+   "Insecta": 0.9229559748427673,
+   "hidden_Aves": 0.9634640071097067,
+   "hidden_Amphibia": 0.481981981981982,
+   "hidden_Mammalia": 0.32238805970149254,
+   "hidden_Insecta": 0.758309591642925,
+   "score": 0.8907359148929579,
+   "macro_hidden": 0.6315359101090265,
+   "range": [
+    0.8907359148929579,
+    0.8907359148929579
+   ]
+  },
+  {
+   "method": "nearest",
+   "n": 1024,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.909,
+   "Amphibia": 0.9342672413793104,
+   "Mammalia": 0.7991071428571429,
+   "Insecta": 0.9245283018867925,
+   "hidden_Aves": 0.950187969924812,
+   "hidden_Amphibia": 0.5341269841269841,
+   "hidden_Mammalia": 0.33075734157650694,
+   "hidden_Insecta": 0.8241482965931863,
+   "score": 0.8917256715308114,
+   "macro_hidden": 0.6598051480553724,
+   "range": [
+    0.8917256715308114,
+    0.8917256715308114
+   ]
+  },
+  {
+   "method": "original",
+   "n": 1024,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.9155,
+   "Amphibia": 0.9299568965517241,
+   "Mammalia": 0.8169642857142857,
+   "Insecta": 0.9119496855345912,
+   "hidden_Aves": 0.9756683375104428,
+   "hidden_Amphibia": 0.5642857142857143,
+   "hidden_Mammalia": 0.3261205564142195,
+   "hidden_Insecta": 0.6367735470941884,
+   "score": 0.8935927169501502,
+   "macro_hidden": 0.6257120388261412,
+   "range": [
+    0.8935927169501502,
+    0.8935927169501502
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 1024,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.9095,
+   "Amphibia": 0.921875,
+   "Mammalia": 0.8214285714285714,
+   "Insecta": 0.9009433962264151,
+   "hidden_Aves": 0.9589598997493735,
+   "hidden_Amphibia": 0.5841269841269842,
+   "hidden_Mammalia": 0.37248840803709427,
+   "hidden_Insecta": 0.564629258517034,
+   "score": 0.8884367419137467,
+   "macro_hidden": 0.6200511376076214,
+   "range": [
+    0.8884367419137467,
+    0.8884367419137467
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 1024,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.521,
+   "Amphibia": 0.49299568965517243,
+   "Mammalia": 0.5133928571428571,
+   "Insecta": 0.5770440251572327,
+   "hidden_Aves": 0.9520676691729323,
+   "hidden_Amphibia": 0.004761904761904762,
+   "hidden_Mammalia": 0.017001545595054096,
+   "hidden_Insecta": 0.023547094188376753,
+   "score": 0.5261081429888156,
+   "macro_hidden": 0.24934455342956696,
+   "range": [
+    0.5261081429888156,
+    0.5261081429888156
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 1024,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.917,
+   "Amphibia": 0.9358836206896551,
+   "Mammalia": 0.8102678571428571,
+   "Insecta": 0.9119496855345912,
+   "hidden_Aves": 0.9572890559732665,
+   "hidden_Amphibia": 0.5134920634920634,
+   "hidden_Mammalia": 0.312210200927357,
+   "hidden_Insecta": 0.8942885771543087,
+   "score": 0.8937752908417759,
+   "macro_hidden": 0.669319974386749,
+   "range": [
+    0.8937752908417759,
+    0.8937752908417759
+   ]
+  },
+  {
+   "method": "nearest",
+   "n": 4096,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.929,
+   "Amphibia": 0.9380387931034483,
+   "Mammalia": 0.8772321428571429,
+   "Insecta": 0.9261006289308176,
+   "hidden_Aves": 0.9452569435126794,
+   "hidden_Amphibia": 0.6690573770491803,
+   "hidden_Mammalia": 0.39156626506024095,
+   "hidden_Insecta": 0.8872422680412371,
+   "score": 0.9175928912228521,
+   "macro_hidden": 0.7232807134158343,
+   "range": [
+    0.9175928912228521,
+    0.9175928912228521
+   ]
+  },
+  {
+   "method": "original",
+   "n": 4096,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.9245,
+   "Amphibia": 0.9353448275862069,
+   "Mammalia": 0.8616071428571429,
+   "Insecta": 0.9198113207547169,
+   "hidden_Aves": 0.963504629008453,
+   "hidden_Amphibia": 0.7161885245901639,
+   "hidden_Mammalia": 0.3815261044176707,
+   "hidden_Insecta": 0.8041237113402062,
+   "score": 0.9103158227995167,
+   "macro_hidden": 0.7163357423391234,
+   "range": [
+    0.9103158227995167,
+    0.9103158227995167
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 4096,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.93,
+   "Amphibia": 0.931573275862069,
+   "Mammalia": 0.8660714285714286,
+   "Insecta": 0.9119496855345912,
+   "hidden_Aves": 0.9467328592513082,
+   "hidden_Amphibia": 0.7161885245901639,
+   "hidden_Mammalia": 0.41365461847389556,
+   "hidden_Insecta": 0.7268041237113402,
+   "score": 0.9098985974920223,
+   "macro_hidden": 0.700845031506677,
+   "range": [
+    0.9098985974920223,
+    0.9098985974920223
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 4096,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.4845,
+   "Amphibia": 0.49461206896551724,
+   "Mammalia": 0.5669642857142857,
+   "Insecta": 0.5424528301886793,
+   "hidden_Aves": 0.9416342412451362,
+   "hidden_Amphibia": 0.0194672131147541,
+   "hidden_Mammalia": 0.002008032128514056,
+   "hidden_Insecta": 0.03286082474226804,
+   "score": 0.5221322962171207,
+   "macro_hidden": 0.2489925778076681,
+   "range": [
+    0.5221322962171207,
+    0.5221322962171207
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 4096,
+   "acquisition": "coverage",
+   "draws": 1,
+   "Aves": 0.9265,
+   "Amphibia": 0.9418103448275862,
+   "Mammalia": 0.8526785714285714,
+   "Insecta": 0.9229559748427673,
+   "hidden_Aves": 0.9545149604186234,
+   "hidden_Amphibia": 0.6618852459016393,
+   "hidden_Mammalia": 0.3493975903614458,
+   "hidden_Insecta": 0.9072164948453608,
+   "score": 0.9109862227747312,
+   "macro_hidden": 0.7182535728817673,
+   "range": [
+    0.9109862227747312,
+    0.9109862227747312
+   ]
+  },
+  {
+   "method": "closed",
+   "n": 14795,
+   "acquisition": "full",
+   "draws": 1,
+   "Aves": 0.9395,
+   "Amphibia": 0.9498922413793104,
+   "Mammalia": 0.9040178571428571,
+   "Insecta": 0.9323899371069182,
+   "hidden_Aves": null,
+   "hidden_Amphibia": null,
+   "hidden_Mammalia": null,
+   "hidden_Insecta": null,
+   "score": 0.9314500089072715,
+   "macro_hidden": null,
+   "range": [
+    0.9314500089072715,
+    0.9314500089072715
+   ]
+  },
+  {
+   "method": "direct",
+   "n": 14795,
+   "acquisition": "full",
+   "draws": 1,
+   "Aves": 0.903,
+   "Amphibia": 0.9498922413793104,
+   "Mammalia": 0.9040178571428571,
+   "Insecta": 0.8286163522012578,
+   "hidden_Aves": null,
+   "hidden_Amphibia": null,
+   "hidden_Mammalia": null,
+   "hidden_Insecta": null,
+   "score": 0.8963816126808564,
+   "macro_hidden": null,
+   "range": [
+    0.8963816126808564,
+    0.8963816126808564
+   ]
+  },
+  {
+   "method": "genus",
+   "n": 14795,
+   "acquisition": "full",
+   "draws": 1,
+   "Aves": 0.9395,
+   "Amphibia": 0.9498922413793104,
+   "Mammalia": 0.9040178571428571,
+   "Insecta": 0.9339622641509434,
+   "hidden_Aves": null,
+   "hidden_Amphibia": null,
+   "hidden_Mammalia": null,
+   "hidden_Insecta": null,
+   "score": 0.9318430906682778,
+   "macro_hidden": null,
+   "range": [
+    0.9318430906682778,
+    0.9318430906682778
+   ]
+  },
+  {
+   "method": "nearest",
+   "n": 64,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.684625,
+   "Amphibia": 0.6375942887931034,
+   "Mammalia": 0.642578125,
+   "Insecta": 0.7448899371069182,
+   "hidden_Aves": 0.8735380600583189,
+   "hidden_Amphibia": 0.24259872783389946,
+   "hidden_Mammalia": 0.23470135416617982,
+   "hidden_Insecta": 0.5839762477724101,
+   "score": 0.6774218377250054,
+   "macro_hidden": 0.4837035974577021,
+   "range": [
+    0.5697062798199957,
+    0.7772327489388728
+   ]
+  },
+  {
+   "method": "original",
+   "n": 64,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.7843125,
+   "Amphibia": 0.7196928879310345,
+   "Mammalia": 0.658203125,
+   "Insecta": 0.7124606918238994,
+   "hidden_Aves": 0.9123160797178125,
+   "hidden_Amphibia": 0.31923263675092683,
+   "hidden_Mammalia": 0.2947695582094343,
+   "hidden_Insecta": 0.44434069543971977,
+   "score": 0.7186673011887335,
+   "macro_hidden": 0.49266474252947334,
+   "range": [
+    0.5305323275862069,
+    0.7773671315875081
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 64,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.623,
+   "Amphibia": 0.6475619612068966,
+   "Mammalia": 0.6311383928571428,
+   "Insecta": 0.5455974842767296,
+   "hidden_Aves": 0.9143592881643041,
+   "hidden_Amphibia": 0.2777955189987256,
+   "hidden_Mammalia": 0.23274983658508253,
+   "hidden_Insecta": 0.16028041105290397,
+   "score": 0.6118244595851923,
+   "macro_hidden": 0.39629626370025406,
+   "range": [
+    0.5162963362068965,
+    0.7079377904545032
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 64,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.5458125,
+   "Amphibia": 0.4830280172413793,
+   "Mammalia": 0.564453125,
+   "Insecta": 0.546187106918239,
+   "hidden_Aves": 0.8103078965863881,
+   "hidden_Amphibia": 0.014751799565076568,
+   "hidden_Mammalia": 0.028031568178513752,
+   "hidden_Insecta": 0.2244998849617414,
+   "score": 0.5348701872899045,
+   "macro_hidden": 0.26939778732292996,
+   "range": [
+    0.4445657124268055,
+    0.6633889456888806
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 64,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.8005625000000001,
+   "Amphibia": 0.6848733836206896,
+   "Mammalia": 0.66796875,
+   "Insecta": 0.8126965408805031,
+   "hidden_Aves": 0.8897550673255163,
+   "hidden_Amphibia": 0.24259907440856776,
+   "hidden_Mammalia": 0.2892309506693278,
+   "hidden_Insecta": 0.7934213776045382,
+   "score": 0.7415252936252982,
+   "macro_hidden": 0.5537516175019876,
+   "range": [
+    0.615166002494036,
+    0.8686198831598351
+   ]
+  },
+  {
+   "method": "nearest",
+   "n": 256,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.8321875000000001,
+   "Amphibia": 0.84765625,
+   "Mammalia": 0.7845982142857143,
+   "Insecta": 0.8974056603773585,
+   "hidden_Aves": 0.9168549818684164,
+   "hidden_Amphibia": 0.442946979550142,
+   "hidden_Mammalia": 0.2693668160493538,
+   "hidden_Insecta": 0.7503397905772546,
+   "score": 0.8404619061657682,
+   "macro_hidden": 0.5948771420112917,
+   "range": [
+    0.7929999661136413,
+    0.8689840095114167
+   ]
+  },
+  {
+   "method": "original",
+   "n": 256,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.86425,
+   "Amphibia": 0.8667834051724137,
+   "Mammalia": 0.7960379464285714,
+   "Insecta": 0.8461084905660378,
+   "hidden_Aves": 0.9435775269412576,
+   "hidden_Amphibia": 0.5226315604782702,
+   "hidden_Mammalia": 0.319786513524156,
+   "hidden_Insecta": 0.4806305819536685,
+   "score": 0.8432949605417557,
+   "macro_hidden": 0.566656545724338,
+   "range": [
+    0.7869559835564024,
+    0.8803011829243734
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 256,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.7898125,
+   "Amphibia": 0.8316945043103448,
+   "Mammalia": 0.7700892857142857,
+   "Insecta": 0.763561320754717,
+   "hidden_Aves": 0.9319864121608297,
+   "hidden_Amphibia": 0.514409098395181,
+   "hidden_Mammalia": 0.26787757106016785,
+   "hidden_Insecta": 0.34505013922493066,
+   "score": 0.7887894026948369,
+   "macro_hidden": 0.5148308052102772,
+   "range": [
+    0.6869707521997088,
+    0.8691191415326703
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 256,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.4958125,
+   "Amphibia": 0.4949488146551724,
+   "Mammalia": 0.5828683035714286,
+   "Insecta": 0.5359669811320755,
+   "hidden_Aves": 0.9108764409081009,
+   "hidden_Amphibia": 0.09542203501648032,
+   "hidden_Mammalia": 0.03693202248040323,
+   "hidden_Insecta": 0.08788022436015505,
+   "score": 0.5273991498396691,
+   "macro_hidden": 0.28277768069128495,
+   "range": [
+    0.5025942476453822,
+    0.5744915342194132
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 256,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.8716250000000001,
+   "Amphibia": 0.8719692887931034,
+   "Mammalia": 0.8016183035714286,
+   "Insecta": 0.8848270440251572,
+   "hidden_Aves": 0.9354686391726944,
+   "hidden_Amphibia": 0.4403342489317356,
+   "hidden_Mammalia": 0.31514277410788777,
+   "hidden_Insecta": 0.7965221707573664,
+   "score": 0.8575099090974223,
+   "macro_hidden": 0.621866958242421,
+   "range": [
+    0.8061232398457105,
+    0.8893446271725998
+   ]
+  },
+  {
+   "method": "nearest",
+   "n": 1024,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.8948125,
+   "Amphibia": 0.9130522629310345,
+   "Mammalia": 0.8158482142857143,
+   "Insecta": 0.9174528301886793,
+   "hidden_Aves": 0.9410985125529603,
+   "hidden_Amphibia": 0.539219746693516,
+   "hidden_Mammalia": 0.36636001599297163,
+   "hidden_Insecta": 0.8019234929591628,
+   "score": 0.885291451851357,
+   "macro_hidden": 0.6621504420496527,
+   "range": [
+    0.8698012235880038,
+    0.9016422229838584
+   ]
+  },
+  {
+   "method": "original",
+   "n": 1024,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.9119999999999999,
+   "Amphibia": 0.9256465517241379,
+   "Mammalia": 0.8194754464285714,
+   "Insecta": 0.9001572327044025,
+   "hidden_Aves": 0.9619366899534598,
+   "hidden_Amphibia": 0.633587088961347,
+   "hidden_Mammalia": 0.35397176070175573,
+   "hidden_Insecta": 0.6763852572581244,
+   "score": 0.889319807714278,
+   "macro_hidden": 0.6564701992186717,
+   "range": [
+    0.8745214190832482,
+    0.9049587961241751
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 1024,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.8886875,
+   "Amphibia": 0.908270474137931,
+   "Mammalia": 0.8194754464285715,
+   "Insecta": 0.88187893081761,
+   "hidden_Aves": 0.9506998389517017,
+   "hidden_Amphibia": 0.6086079271894749,
+   "hidden_Mammalia": 0.36819034056579725,
+   "hidden_Insecta": 0.5504918009010122,
+   "score": 0.8745780878460281,
+   "macro_hidden": 0.6194974769019965,
+   "range": [
+    0.8521243871409983,
+    0.8944086239814729
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 1024,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.5110625,
+   "Amphibia": 0.5118534482758621,
+   "Mammalia": 0.5636160714285714,
+   "Insecta": 0.5058962264150944,
+   "hidden_Aves": 0.9299184131778335,
+   "hidden_Amphibia": 0.023017355140661208,
+   "hidden_Mammalia": 0.010632253018564713,
+   "hidden_Insecta": 0.05031317095551776,
+   "score": 0.523107061529882,
+   "macro_hidden": 0.2534702980731443,
+   "range": [
+    0.4689052953728661,
+    0.5731335577578461
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 1024,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.9094375,
+   "Amphibia": 0.9304283405172413,
+   "Mammalia": 0.8169642857142858,
+   "Insecta": 0.9115566037735849,
+   "hidden_Aves": 0.9527473196028597,
+   "hidden_Amphibia": 0.5683859078596234,
+   "hidden_Mammalia": 0.3438833045858568,
+   "hidden_Insecta": 0.8566242019707095,
+   "score": 0.8920966825012779,
+   "macro_hidden": 0.6804101835047623,
+   "range": [
+    0.8760188379108963,
+    0.9042490250410509
+   ]
+  },
+  {
+   "method": "nearest",
+   "n": 4096,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.9261250000000001,
+   "Amphibia": 0.9328529094827587,
+   "Mammalia": 0.8565848214285714,
+   "Insecta": 0.9257075471698113,
+   "hidden_Aves": 0.94519995239756,
+   "hidden_Amphibia": 0.6764406035251842,
+   "hidden_Mammalia": 0.4192570716857595,
+   "hidden_Insecta": 0.8733745736824678,
+   "score": 0.9103175695202854,
+   "macro_hidden": 0.7285680503227429,
+   "range": [
+    0.8987879469126623,
+    0.9187083468878768
+   ]
+  },
+  {
+   "method": "original",
+   "n": 4096,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.9265000000000001,
+   "Amphibia": 0.9339304956896551,
+   "Mammalia": 0.8627232142857143,
+   "Insecta": 0.9239386792452831,
+   "hidden_Aves": 0.9601435053067078,
+   "hidden_Amphibia": 0.7266632192863332,
+   "hidden_Mammalia": 0.39497943686831827,
+   "hidden_Insecta": 0.8180523661215332,
+   "score": 0.911773097305163,
+   "macro_hidden": 0.7249596318957231,
+   "range": [
+    0.9061219734640765,
+    0.9154612465920005
+   ]
+  },
+  {
+   "method": "original_nearest",
+   "n": 4096,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.9253125,
+   "Amphibia": 0.9253771551724138,
+   "Mammalia": 0.8518415178571429,
+   "Insecta": 0.9223663522012578,
+   "hidden_Aves": 0.9480881514867663,
+   "hidden_Amphibia": 0.7224713236959084,
+   "hidden_Mammalia": 0.42765746955664985,
+   "hidden_Insecta": 0.719336749758245,
+   "score": 0.9062243813077036,
+   "macro_hidden": 0.7043884236243925,
+   "range": [
+    0.8959677876274127,
+    0.9139871135018743
+   ]
+  },
+  {
+   "method": "shuffled",
+   "n": 4096,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.5422499999999999,
+   "Amphibia": 0.5040409482758621,
+   "Mammalia": 0.6177455357142857,
+   "Insecta": 0.5782232704402516,
+   "hidden_Aves": 0.9386779795917835,
+   "hidden_Amphibia": 0.017508780387471116,
+   "hidden_Mammalia": 0.0028132118927887678,
+   "hidden_Insecta": 0.03492059723347386,
+   "score": 0.5605649386075998,
+   "macro_hidden": 0.2484801422763793,
+   "range": [
+    0.5191863042956285,
+    0.5900369109582675
+   ]
+  },
+  {
+   "method": "walk",
+   "n": 4096,
+   "acquisition": "random",
+   "draws": 8,
+   "Aves": 0.928125,
+   "Amphibia": 0.9382408405172413,
+   "Mammalia": 0.8671875,
+   "Insecta": 0.9174528301886793,
+   "hidden_Aves": 0.9553100972285087,
+   "hidden_Amphibia": 0.6690996460386233,
+   "hidden_Mammalia": 0.38216629578080963,
+   "hidden_Insecta": 0.9097331069892944,
+   "score": 0.9127515426764803,
+   "macro_hidden": 0.7290772865093089,
+   "range": [
+    0.9098576695479754,
+    0.9185460225160331
+   ]
+  }
+ ],
+ "primary": {
+  "walk": {
+   "score": 0.8920966825012779,
+   "interval": [
+    0.8817202696394003,
+    0.9024366003453731
+   ],
+   "primary_minus": 0.0,
+   "diff_interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "original": {
+   "score": 0.8893198077142779,
+   "interval": [
+    0.8791995688955511,
+    0.8993612671442593
+   ],
+   "primary_minus": 0.002776874787000061,
+   "diff_interval": [
+    -0.0021175435099193727,
+    0.007460278549235908
+   ]
+  },
+  "nearest": {
+   "score": 0.885291451851357,
+   "interval": [
+    0.8754213636328397,
+    0.8950742305858562
+   ],
+   "primary_minus": 0.00680523064992089,
+   "diff_interval": [
+    0.0029047019713166144,
+    0.01060509377270376
+   ]
+  },
+  "original_nearest": {
+   "score": 0.8745780878460281,
+   "interval": [
+    0.8642637275971767,
+    0.8847158736006228
+   ],
+   "primary_minus": 0.017518594655249853,
+   "diff_interval": [
+    0.010870865221314729,
+    0.02386868815202694
+   ]
+  },
+  "shuffled": {
+   "score": 0.523107061529882,
+   "interval": [
+    0.5090595316080428,
+    0.537142945484959
+   ],
+   "primary_minus": 0.368989620971396,
+   "diff_interval": [
+    0.35270810956862936,
+    0.38498600046521164
+   ]
+  },
+  "soft": {
+   "score": 0.8218826534761595,
+   "interval": [
+    0.8083778009601026,
+    0.8354908599701008
+   ],
+   "primary_minus": 0.07021402902511842,
+   "diff_interval": [
+    0.05459709990314435,
+    0.08554023071959896
+   ]
+  },
+  "hard": {
+   "score": 0.8963816126808564,
+   "interval": [
+    0.885189609717238,
+    0.9074890533297076
+   ],
+   "primary_minus": -0.004284930179578428,
+   "diff_interval": [
+    -0.016258139480038458,
+    0.007751650556958234
+   ]
+  },
+  "registry": {
+   "score": 0.9332904177123028,
+   "interval": [
+    0.9238596907303976,
+    0.9423478154234299
+   ],
+   "primary_minus": -0.04119373521102487,
+   "diff_interval": [
+    -0.04995789443474356,
+    -0.03256401413623572
+   ]
+  },
+  "direct": {
+   "score": 0.8963816126808564,
+   "interval": [
+    0.885189609717238,
+    0.9074890533297076
+   ],
+   "primary_minus": -0.004284930179578428,
+   "diff_interval": [
+    -0.016258139480038458,
+    0.007751650556958234
+   ]
+  },
+  "closed": {
+   "score": 0.9314500089072715,
+   "interval": [
+    0.9218788228953927,
+    0.9407544434966505
+   ],
+   "primary_minus": -0.03935332640599354,
+   "diff_interval": [
+    -0.0482190250894294,
+    -0.03050981035318783
+   ]
+  },
+  "genus": {
+   "score": 0.9318430906682778,
+   "interval": [
+    0.9223657649326503,
+    0.9411484863773917
+   ],
+   "primary_minus": -0.039746408166999814,
+   "diff_interval": [
+    -0.04848140888895806,
+    -0.030940419604397775
+   ]
+  }
+ },
+ "genus": {
+  "genus": {
+   "score": 0.9318430906682778,
+   "interval": [
+    0.9223657649326503,
+    0.9411484863773917
+   ],
+   "primary_minus": 0.0,
+   "diff_interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "closed": {
+   "score": 0.9314500089072715,
+   "interval": [
+    0.9218788228953927,
+    0.9407544434966505
+   ],
+   "primary_minus": 0.00039308176100627534,
+   "diff_interval": [
+    -0.00037055335968372294,
+    0.0015799400456876112
+   ]
+  },
+  "hard": {
+   "score": 0.8963816126808564,
+   "interval": [
+    0.885189609717238,
+    0.9074890533297076
+   ],
+   "primary_minus": 0.035461477987421386,
+   "diff_interval": [
+    0.02680611047415658,
+    0.04407136581729257
+   ]
+  },
+  "registry": {
+   "score": 0.9332904177123028,
+   "interval": [
+    0.9238596907303976,
+    0.9423478154234299
+   ],
+   "primary_minus": -0.0014473270440250596,
+   "diff_interval": [
+    -0.003566274549213383,
+    0.0004222637630201731
+   ]
+  },
+  "soft": {
+   "score": 0.8218826534761595,
+   "interval": [
+    0.8083778009601026,
+    0.8354908599701008
+   ],
+   "primary_minus": 0.10996043719211823,
+   "diff_interval": [
+    0.09723678477158727,
+    0.12264056871805916
+   ]
+  }
+ }
+}

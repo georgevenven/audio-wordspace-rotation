@@ -1,0 +1,545 @@
+{
+ "max_abs_error": 1.121539697224172e-08,
+ "results": {
+  "crow": {
+   "n": 200,
+   "queries": 200,
+   "recordings": 200,
+   "copies": 0,
+   "correct": {
+    "counts": {
+     "cosine": 135,
+     "independent": 63,
+     "independent_first": 56,
+     "centered": 85,
+     "centered_first": 73,
+     "span": 135,
+     "span_first": 113,
+     "quarter": 95,
+     "broken": 58,
+     "residual": 60
+    },
+    "span_minus": {
+     "centered": {
+      "points": 25.0,
+      "gained": 68,
+      "lost": 18,
+      "query_bootstrap_95_points": [
+       16.5,
+       33.5
+      ],
+      "delete_one_recording_range_points": [
+       23.036649214659686,
+       27.368421052631582
+      ]
+     },
+     "cosine": {
+      "points": 0.0,
+      "gained": 6,
+      "lost": 6,
+      "query_bootstrap_95_points": [
+       -3.5000000000000004,
+       3.5000000000000004
+      ],
+      "delete_one_recording_range_points": [
+       -1.0416666666666665,
+       0.5263157894736842
+      ]
+     }
+    }
+   },
+   "agreement": {
+    "counts": {
+     "cosine": 200,
+     "independent": 70,
+     "independent_first": 64,
+     "centered": 89,
+     "centered_first": 70,
+     "span": 182,
+     "span_first": 157,
+     "quarter": 129,
+     "broken": 55,
+     "residual": 51
+    },
+    "span_minus": {
+     "centered": {
+      "points": 46.5,
+      "gained": 97,
+      "lost": 4,
+      "query_bootstrap_95_points": [
+       39.0,
+       54.0
+      ],
+      "delete_one_recording_range_points": [
+       45.0261780104712,
+       48.421052631578945
+      ]
+     },
+     "cosine": {
+      "points": -9.0,
+      "gained": 0,
+      "lost": 18,
+      "query_bootstrap_95_points": [
+       -13.0,
+       -5.0
+      ],
+      "delete_one_recording_range_points": [
+       -9.62566844919786,
+       -7.731958762886598
+      ]
+     }
+    }
+   }
+  },
+  "combined": {
+   "n": 600,
+   "queries": 543,
+   "recordings": 906,
+   "copies": 2,
+   "correct": {
+    "counts": {
+     "cosine": 417,
+     "independent": 210,
+     "independent_first": 199,
+     "centered": 252,
+     "centered_first": 233,
+     "span": 407,
+     "span_first": 364,
+     "quarter": 310,
+     "broken": 161,
+     "residual": 172
+    },
+    "span_minus": {
+     "centered": {
+      "points": 25.833333333333336,
+      "gained": 197,
+      "lost": 42,
+      "query_bootstrap_95_points": [
+       21.192052980132452,
+       30.50918912739016
+      ],
+      "delete_one_recording_range_points": [
+       24.957841483979763,
+       26.610169491525426
+      ]
+     },
+     "cosine": {
+      "points": -1.6666666666666667,
+      "gained": 14,
+      "lost": 24,
+      "query_bootstrap_95_points": [
+       -3.7037037037037033,
+       0.3345042759982933
+      ],
+      "delete_one_recording_range_points": [
+       -2.027027027027027,
+       -1.342281879194631
+      ]
+     }
+    }
+   },
+   "agreement": {
+    "counts": {
+     "cosine": 600,
+     "independent": 242,
+     "independent_first": 230,
+     "centered": 271,
+     "centered_first": 235,
+     "span": 544,
+     "span_first": 468,
+     "quarter": 374,
+     "broken": 165,
+     "residual": 150
+    },
+    "span_minus": {
+     "centered": {
+      "points": 45.5,
+      "gained": 283,
+      "lost": 10,
+      "query_bootstrap_95_points": [
+       41.156462585034014,
+       49.831649831649834
+      ],
+      "delete_one_recording_range_points": [
+       44.8566610455312,
+       46.101694915254235
+      ]
+     },
+     "cosine": {
+      "points": -9.333333333333334,
+      "gained": 0,
+      "lost": 56,
+      "query_bootstrap_95_points": [
+       -11.696869851729819,
+       -7.1180837652332345
+      ],
+      "delete_one_recording_range_points": [
+       -9.572649572649574,
+       -8.754208754208754
+      ]
+     }
+    }
+   }
+  },
+  "no_repeats": {
+   "n": 598,
+   "queries": 542,
+   "recordings": 906,
+   "copies": 0,
+   "correct": {
+    "counts": {
+     "cosine": 415,
+     "independent": 208,
+     "independent_first": 197,
+     "centered": 250,
+     "centered_first": 231,
+     "span": 405,
+     "span_first": 362,
+     "quarter": 308,
+     "broken": 161,
+     "residual": 172
+    },
+    "span_minus": {
+     "centered": {
+      "points": 25.91973244147157,
+      "gained": 197,
+      "lost": 42,
+      "query_bootstrap_95_points": [
+       21.166666666666668,
+       30.653389900321276
+      ],
+      "delete_one_recording_range_points": [
+       25.042301184433164,
+       26.700680272108844
+      ]
+     },
+     "cosine": {
+      "points": -1.6722408026755853,
+      "gained": 14,
+      "lost": 24,
+      "query_bootstrap_95_points": [
+       -3.709949409780776,
+       0.33333333333333337
+      ],
+      "delete_one_recording_range_points": [
+       -2.0338983050847457,
+       -1.3468013468013467
+      ]
+     }
+    }
+   },
+   "agreement": {
+    "counts": {
+     "cosine": 598,
+     "independent": 240,
+     "independent_first": 228,
+     "centered": 269,
+     "centered_first": 233,
+     "span": 542,
+     "span_first": 466,
+     "quarter": 372,
+     "broken": 165,
+     "residual": 150
+    },
+    "span_minus": {
+     "centered": {
+      "points": 45.65217391304348,
+      "gained": 283,
+      "lost": 10,
+      "query_bootstrap_95_points": [
+       41.37353433835846,
+       49.922512234910215
+      ],
+      "delete_one_recording_range_points": [
+       45.008460236886634,
+       46.25850340136054
+      ]
+     },
+     "cosine": {
+      "points": -9.364548494983277,
+      "gained": 0,
+      "lost": 56,
+      "query_bootstrap_95_points": [
+       -11.794019933554816,
+       -7.072368421052631
+      ],
+      "delete_one_recording_range_points": [
+       -9.605488850771868,
+       -8.783783783783784
+      ]
+     }
+    }
+   }
+  },
+  "otter": {
+   "n": 200,
+   "queries": 144,
+   "recordings": 363,
+   "copies": 0,
+   "correct": {
+    "counts": {
+     "cosine": 151,
+     "independent": 78,
+     "independent_first": 73,
+     "centered": 85,
+     "centered_first": 85,
+     "span": 146,
+     "span_first": 130,
+     "quarter": 109,
+     "broken": 48,
+     "residual": 57
+    },
+    "span_minus": {
+     "centered": {
+      "points": 30.5,
+      "gained": 71,
+      "lost": 10,
+      "query_bootstrap_95_points": [
+       22.388059701492537,
+       38.613861386138616
+      ],
+      "delete_one_recording_range_points": [
+       27.979274611398964,
+       32.29166666666667
+      ]
+     },
+     "cosine": {
+      "points": -2.5,
+      "gained": 3,
+      "lost": 8,
+      "query_bootstrap_95_points": [
+       -5.797101449275362,
+       0.5154639175257731
+      ],
+      "delete_one_recording_range_points": [
+       -3.1578947368421053,
+       -2.0100502512562812
+      ]
+     }
+    }
+   },
+   "agreement": {
+    "counts": {
+     "cosine": 200,
+     "independent": 87,
+     "independent_first": 93,
+     "centered": 94,
+     "centered_first": 87,
+     "span": 186,
+     "span_first": 158,
+     "quarter": 129,
+     "broken": 51,
+     "residual": 56
+    },
+    "span_minus": {
+     "centered": {
+      "points": 46.0,
+      "gained": 96,
+      "lost": 4,
+      "query_bootstrap_95_points": [
+       37.878052368343624,
+       53.659095994629666
+      ],
+      "delete_one_recording_range_points": [
+       44.04145077720207,
+       47.44897959183674
+      ]
+     },
+     "cosine": {
+      "points": -7.000000000000001,
+      "gained": 0,
+      "lost": 14,
+      "query_bootstrap_95_points": [
+       -10.769984917043741,
+       -3.755868544600939
+      ],
+      "delete_one_recording_range_points": [
+       -7.4074074074074066,
+       -6.25
+      ]
+     }
+    }
+   }
+  },
+  "unseen": {
+   "n": 200,
+   "queries": 199,
+   "recordings": 343,
+   "copies": 2,
+   "correct": {
+    "counts": {
+     "cosine": 131,
+     "independent": 69,
+     "independent_first": 70,
+     "centered": 82,
+     "centered_first": 75,
+     "span": 126,
+     "span_first": 121,
+     "quarter": 106,
+     "broken": 55,
+     "residual": 55
+    },
+    "span_minus": {
+     "centered": {
+      "points": 22.0,
+      "gained": 58,
+      "lost": 14,
+      "query_bootstrap_95_points": [
+       14.07035175879397,
+       29.7029702970297
+      ],
+      "delete_one_recording_range_points": [
+       20.3125,
+       23.783783783783786
+      ]
+     },
+     "cosine": {
+      "points": -2.5,
+      "gained": 5,
+      "lost": 10,
+      "query_bootstrap_95_points": [
+       -6.5,
+       1.4851485148514851
+      ],
+      "delete_one_recording_range_points": [
+       -3.296703296703297,
+       -1.530612244897959
+      ]
+     }
+    }
+   },
+   "agreement": {
+    "counts": {
+     "cosine": 200,
+     "independent": 85,
+     "independent_first": 73,
+     "centered": 88,
+     "centered_first": 78,
+     "span": 176,
+     "span_first": 153,
+     "quarter": 116,
+     "broken": 59,
+     "residual": 43
+    },
+    "span_minus": {
+     "centered": {
+      "points": 44.0,
+      "gained": 90,
+      "lost": 2,
+      "query_bootstrap_95_points": [
+       36.76064144250665,
+       51.256281407035175
+      ],
+      "delete_one_recording_range_points": [
+       42.473118279569896,
+       45.3125
+      ]
+     },
+     "cosine": {
+      "points": -12.0,
+      "gained": 0,
+      "lost": 24,
+      "query_bootstrap_95_points": [
+       -16.582914572864322,
+       -7.537688442211055
+      ],
+      "delete_one_recording_range_points": [
+       -12.972972972972974,
+       -10.309278350515463
+      ]
+     }
+    }
+   }
+  },
+  "zebra": {
+   "n": 40,
+   "queries": 40,
+   "recordings": 40,
+   "copies": 0,
+   "correct": {
+    "counts": {
+     "cosine": 30,
+     "independent": 15,
+     "independent_first": 11,
+     "centered": 14,
+     "centered_first": 11,
+     "span": 30,
+     "span_first": 29,
+     "quarter": 18,
+     "broken": 11,
+     "residual": 10
+    },
+    "span_minus": {
+     "centered": {
+      "points": 40.0,
+      "gained": 16,
+      "lost": 0,
+      "query_bootstrap_95_points": [
+       25.0,
+       55.00000000000001
+      ],
+      "delete_one_recording_range_points": [
+       32.35294117647059,
+       45.714285714285715
+      ]
+     },
+     "cosine": {
+      "points": 0.0,
+      "gained": 1,
+      "lost": 1,
+      "query_bootstrap_95_points": [
+       -7.5,
+       7.5
+      ],
+      "delete_one_recording_range_points": [
+       -3.125,
+       3.0303030303030303
+      ]
+     }
+    }
+   },
+   "agreement": {
+    "counts": {
+     "cosine": 40,
+     "independent": 13,
+     "independent_first": 12,
+     "centered": 17,
+     "centered_first": 11,
+     "span": 37,
+     "span_first": 32,
+     "quarter": 22,
+     "broken": 11,
+     "residual": 10
+    },
+    "span_minus": {
+     "centered": {
+      "points": 50.0,
+      "gained": 21,
+      "lost": 1,
+      "query_bootstrap_95_points": [
+       32.5,
+       67.5
+      ],
+      "delete_one_recording_range_points": [
+       42.857142857142854,
+       57.14285714285714
+      ]
+     },
+     "cosine": {
+      "points": -7.5,
+      "gained": 0,
+      "lost": 3,
+      "query_bootstrap_95_points": [
+       -17.5,
+       0.0
+      ],
+      "delete_one_recording_range_points": [
+       -9.375,
+       -2.7777777777777777
+      ]
+     }
+    }
+   }
+  }
+ }
+}

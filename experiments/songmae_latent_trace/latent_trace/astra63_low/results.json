@@ -1,0 +1,166 @@
+{
+  "crow": {
+    "n": 29,
+    "hits": {
+      "local": 9,
+      "lcs": 15,
+      "equal_z": 15,
+      "scores": 17,
+      "strings": 18
+    },
+    "shared_n": 171,
+    "shared_correct": 131,
+    "full_n": 200,
+    "full_hits": {
+      "local": 140,
+      "lcs": 146,
+      "equal_z": 146,
+      "scores": 148,
+      "strings": 149
+    },
+    "strings_vs_scores": {
+      "changed": 3,
+      "wins": 2,
+      "losses": 1,
+      "both_wrong": 0,
+      "exact_p": 1.0
+    },
+    "scores_vs_baseline": {
+      "changed": 2,
+      "wins": 2,
+      "losses": 0,
+      "both_wrong": 0,
+      "exact_p": 0.5
+    },
+    "strings_vs_baseline": {
+      "changed": 3,
+      "wins": 3,
+      "losses": 0,
+      "both_wrong": 0,
+      "exact_p": 0.25
+    }
+  },
+  "otter": {
+    "n": 28,
+    "hits": {
+      "local": 11,
+      "lcs": 12,
+      "equal_z": 14,
+      "scores": 11,
+      "strings": 9
+    },
+    "shared_n": 172,
+    "shared_correct": 128,
+    "full_n": 200,
+    "full_hits": {
+      "local": 139,
+      "lcs": 140,
+      "equal_z": 142,
+      "scores": 139,
+      "strings": 137
+    },
+    "strings_vs_scores": {
+      "changed": 7,
+      "wins": 2,
+      "losses": 4,
+      "both_wrong": 1,
+      "exact_p": 0.6875
+    },
+    "scores_vs_baseline": {
+      "changed": 3,
+      "wins": 0,
+      "losses": 3,
+      "both_wrong": 0,
+      "exact_p": 0.25
+    },
+    "strings_vs_baseline": {
+      "changed": 8,
+      "wins": 1,
+      "losses": 6,
+      "both_wrong": 1,
+      "exact_p": 0.125
+    }
+  },
+  "unseen": {
+    "n": 15,
+    "hits": {
+      "local": 6,
+      "lcs": 6,
+      "equal_z": 7,
+      "scores": 6,
+      "strings": 6
+    },
+    "shared_n": 185,
+    "shared_correct": 114,
+    "full_n": 200,
+    "full_hits": {
+      "local": 120,
+      "lcs": 120,
+      "equal_z": 121,
+      "scores": 120,
+      "strings": 120
+    },
+    "strings_vs_scores": {
+      "changed": 5,
+      "wins": 2,
+      "losses": 2,
+      "both_wrong": 1,
+      "exact_p": 1.0
+    },
+    "scores_vs_baseline": {
+      "changed": 1,
+      "wins": 0,
+      "losses": 1,
+      "both_wrong": 0,
+      "exact_p": 1.0
+    },
+    "strings_vs_baseline": {
+      "changed": 6,
+      "wins": 2,
+      "losses": 3,
+      "both_wrong": 1,
+      "exact_p": 1.0
+    }
+  },
+  "total": {
+    "n": 72,
+    "hits": {
+      "local": 26,
+      "lcs": 33,
+      "equal_z": 36,
+      "scores": 34,
+      "strings": 33
+    },
+    "shared_n": 528,
+    "shared_correct": 373,
+    "full_n": 600,
+    "full_hits": {
+      "local": 399,
+      "lcs": 406,
+      "equal_z": 409,
+      "scores": 407,
+      "strings": 406
+    },
+    "strings_vs_scores": {
+      "changed": 15,
+      "wins": 6,
+      "losses": 7,
+      "both_wrong": 2,
+      "exact_p": 1.0
+    },
+    "scores_vs_baseline": {
+      "changed": 6,
+      "wins": 2,
+      "losses": 4,
+      "both_wrong": 0,
+      "exact_p": 0.6875
+    },
+    "strings_vs_baseline": {
+      "changed": 17,
+      "wins": 6,
+      "losses": 9,
+      "both_wrong": 2,
+      "exact_p": 0.6072387695312499
+    }
+  }
+}

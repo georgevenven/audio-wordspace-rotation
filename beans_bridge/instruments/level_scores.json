@@ -1,0 +1,22 @@
+{
+ "t1-snr-mcq": {
+  "mel_weighted": 0.46787479406919275,
+  "mel_broadband": 0.6754530477759473,
+  "decoder_weighted": 0.2257001647446458,
+  "decoder_broadband": 0.5815485996705108,
+  "inverse_weighted": 0.5947281713344317,
+  "inverse_broadband": 0.6655683690280065,
+  "offset_weighted": 0.09884678747940692,
+  "offset_broadband": 0.4415156507413509
+ },
+ "t1-snr-regression": {
+  "mel_weighted": 13.191435768261965,
+  "mel_broadband": 13.319899244332493,
+  "decoder_weighted": 15.158690176322418,
+  "decoder_broadband": 13.377833753148614,
+  "inverse_weighted": 12.287153652392947,
+  "inverse_broadband": 13.42317380352645,
+  "offset_weighted": 16.591939546599495,
+  "offset_broadband": 13.740554156171285
+ }
+}

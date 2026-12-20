@@ -1,0 +1,2133 @@
+{
+ "summary": {
+  "song_astra": {
+   "mean_corr": 0.07148984424742039,
+   "null95": [
+    -0.10092095673868835,
+    0.10158106087392267
+   ],
+   "similarity_p": 0.08501829963400732,
+   "correct": 78.0,
+   "accuracy": 0.2708333333333333,
+   "assignment_p": 0.2356152876942461,
+   "ties": 19,
+   "degenerate": 0
+  },
+  "song_trigrams": {
+   "mean_corr": 0.03658350301355859,
+   "null95": [
+    -0.105933003239653,
+    0.1062416230898449
+   ],
+   "similarity_p": 0.250114997700046,
+   "correct": 87.0,
+   "accuracy": 0.3020833333333333,
+   "assignment_p": 0.04235915281694366,
+   "ties": 3,
+   "degenerate": 0
+  },
+  "mel_astra": {
+   "mean_corr": 0.06343379798846684,
+   "null95": [
+    -0.10052328656398346,
+    0.10066311108864477
+   ],
+   "similarity_p": 0.10797784044319114,
+   "correct": 73.5,
+   "accuracy": 0.2552083333333333,
+   "assignment_p": 0.4278914421711566,
+   "ties": 19,
+   "degenerate": 0
+  },
+  "mel_trigrams": {
+   "mean_corr": 0.08194708399894383,
+   "null95": [
+    -0.1013531842989047,
+    0.10178369348442806
+   ],
+   "similarity_p": 0.05681886362272755,
+   "correct": 79.0,
+   "accuracy": 0.2743055555555556,
+   "assignment_p": 0.21793564128717427,
+   "ties": 2,
+   "degenerate": 0
+  }
+ },
+ "cases": {
+  "song_astra": [
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.1799519644113537,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.6236957117857385,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": 0.927144097656591,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.03950409434794074,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": 0.44583973025860635,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.20014244396930686,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": 0.6219345977325841,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.4701521026859786,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": -0.8289145764599215,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": -0.10965888293881407,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": -0.0697106942407009,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": -0.018008596906868093,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": 0.2721580726024984,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": 0.7774748992807927,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BDCA",
+     "CABD"
+    ],
+    "true_correlation": -0.08589896538104223,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.44740829350193345,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.1532569148685416,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BDAC",
+     "BDCA"
+    ],
+    "true_correlation": 0.108985359656501,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": 0.6053753270618933,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "BCAD",
+     "DACB"
+    ],
+    "true_correlation": 0.856636836424237,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADBC",
+     "ADCB"
+    ],
+    "true_correlation": 0.5457006525184187,
+    "points": 3.0
+   },
+   {
+    "optimal": [
+     "BDCA"
+    ],
+    "true_correlation": 0.26814401442651353,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.8948770197645508,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": -0.15319455831479506,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD",
+     "BACD"
+    ],
+    "true_correlation": -0.258407198340044,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": -0.3805833717185798,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.1390554043936169,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": 0.38985139867440993,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.3188161534476038,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": -0.49564102986399494,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": 0.024542260608490553,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABDC",
+     "ADBC"
+    ],
+    "true_correlation": 0.7263613291066761,
+    "points": 3.0
+   },
+   {
+    "optimal": [
+     "ADCB",
+     "DACB"
+    ],
+    "true_correlation": -0.1952096026839762,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": 0.4857270561405888,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "ACBD",
+     "ADBC"
+    ],
+    "true_correlation": -0.7005380041959383,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.631416725828478,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": 0.07905219333116276,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABDC",
+     "CDBA"
+    ],
+    "true_correlation": 0.21220809902113297,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BADC",
+     "BCDA"
+    ],
+    "true_correlation": -0.3164469880646695,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.2928009457156418,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.8873696606222679,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.00855665127618549,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": 0.4215519579333078,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": 0.4002891146526106,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACDB",
+     "DCAB"
+    ],
+    "true_correlation": -0.6346839875486128,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "ADCB",
+     "DACB"
+    ],
+    "true_correlation": 0.653044833930433,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBAD"
+    ],
+    "true_correlation": 0.2224845435165841,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": -0.16412041125336338,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CDBA"
+    ],
+    "true_correlation": 0.1944064846416142,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADBC",
+     "BDAC"
+    ],
+    "true_correlation": 0.35120368772816624,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCDA",
+     "BDCA"
+    ],
+    "true_correlation": -0.259167789275663,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "CBAD"
+    ],
+    "true_correlation": 0.09125516268933596,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": -0.00918268064093497,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD",
+     "BCAD"
+    ],
+    "true_correlation": -0.4418271321344996,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.018394502020561865,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": 0.6835279853065512,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": -0.12204097586772661,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.4380912858225071,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": 0.24300712765624904,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": 0.3670649746147233,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BDAC",
+     "DBAC"
+    ],
+    "true_correlation": -0.19629139388676708,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": -0.19663379597152802,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": 0.22370976260340997,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": -0.48109566105925083,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD",
+     "ADCB"
+    ],
+    "true_correlation": 0.6137027685116324,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CADB",
+     "DACB"
+    ],
+    "true_correlation": 0.3414810430799458,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": -0.6131451905669782,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": 0.1379691712853266,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD",
+     "DCBA"
+    ],
+    "true_correlation": 0.3783989141294014,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.13388370229259428,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.17593943410233298,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BDCA"
+    ],
+    "true_correlation": 0.19266741090569858,
+    "points": 2.0
+   }
+  ],
+  "song_trigrams": [
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.033071327124421915,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": 0.3452357905346353,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": 0.3446413687769019,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.11370894986363853,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": -0.42666692225948244,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.19052717550779497,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": -0.3883315658246036,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.5067621187492672,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": -0.6109017869452739,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": -0.38635326517908414,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.24461705520378424,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.2492403994070992,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.17371374035322878,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACDB",
+     "ADCB",
+     "BCDA",
+     "BDCA"
+    ],
+    "true_correlation": 0.6870340336185666,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": -0.33919927873504757,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.08955851586848594,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": -0.4528937825035611,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CADB"
+    ],
+    "true_correlation": -0.6927615485436996,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BDCA"
+    ],
+    "true_correlation": 0.2799885363729318,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.289098828524782,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": 0.8682689185909557,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.6394280034471269,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": -0.4474683910215488,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": -0.6867018872131028,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": -0.7851062833970095,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.01674346981702532,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.2392499199461322,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": 0.4150508740590059,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": -0.8140929061809326,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.5097409648125617,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": -0.35434556360213526,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": -0.377348916515863,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.23289815432025113,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": 0.36706434811102595,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.5951655097633248,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.06930300479063617,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": 0.8847778238861403,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": 0.2379725927617882,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.34648495824782694,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BDCA"
+    ],
+    "true_correlation": 0.3185815280901006,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": -0.37626268759663395,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.30291356099679173,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CDBA"
+    ],
+    "true_correlation": -0.12908380663888552,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": 0.34442392058249494,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.052611821875274495,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": 0.7726424286612688,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": -0.09263493061739878,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": -0.044313657556052904,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.724125548931059,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": 0.03616498668333934,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": -0.26400320910205555,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": -0.7355191954091567,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.04836352063816314,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": -0.126870714176854,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": -0.08757093242023467,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.7327244832452181,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.41116885726743846,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": 0.15796329069444756,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": 0.4401866507927173,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": -0.3000697696351601,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.6698547873731987,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADCB",
+     "DACB"
+    ],
+    "true_correlation": -0.4147325420612527,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": 0.037593593265818806,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ACBD",
+     "ACDB",
+     "CABD",
+     "CADB"
+    ],
+    "true_correlation": -0.29654903203346594,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CADB"
+    ],
+    "true_correlation": 0.3693320592496742,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CADB"
+    ],
+    "true_correlation": 0.6359207923438454,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CDBA"
+    ],
+    "true_correlation": -0.8424603017732042,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.6027490976652938,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": -0.33801544047620846,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBAD"
+    ],
+    "true_correlation": 0.5611339043998343,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.47571047421169066,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.9189733812487342,
+    "points": 0.0
+   }
+  ],
+  "mel_astra": [
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.32381091906095805,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.3471924751319668,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.7190744437776218,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.0003994503085158188,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": 0.3125064319340667,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": -0.7533271169133541,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": 0.5999500664074894,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": -0.4113843482635857,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": -0.7584686120651951,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": 0.1666462378347105,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": -0.5096428769353315,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": 0.5274397303985451,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": 0.520016018878759,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": 0.7598672870618126,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BADC",
+     "CDAB"
+    ],
+    "true_correlation": 0.7041301336007895,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": -0.20743029843956626,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CDBA"
+    ],
+    "true_correlation": 0.13961823318440542,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BDAC",
+     "BDCA"
+    ],
+    "true_correlation": -0.1804305006675175,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": 0.6947390235430378,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "BCAD",
+     "DACB"
+    ],
+    "true_correlation": 0.8191892609256919,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BADC",
+     "CADB"
+    ],
+    "true_correlation": -0.03525741535916155,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.26051818352267053,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.7685636999025275,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": -0.004064179576252019,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABCD",
+     "BACD"
+    ],
+    "true_correlation": -0.10013900154967333,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "CDBA"
+    ],
+    "true_correlation": -0.8164082534784634,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": -0.534082185961228,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": 0.3157517006552858,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.06966572004497326,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": -0.17255256595467042,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": 0.4023508274198603,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABDC",
+     "ADBC"
+    ],
+    "true_correlation": 0.8615400418044008,
+    "points": 3.0
+   },
+   {
+    "optimal": [
+     "ADCB",
+     "DACB"
+    ],
+    "true_correlation": -0.13958865538681184,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.46349531507617536,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCAD",
+     "BDAC"
+    ],
+    "true_correlation": -0.7474677587756247,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.8821138690461967,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.22866824524010593,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ADCB",
+     "CBAD"
+    ],
+    "true_correlation": 0.4023035621496134,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DBAC",
+     "DBCA"
+    ],
+    "true_correlation": 0.33998884062469037,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "CDBA"
+    ],
+    "true_correlation": -0.6647231955022317,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.7732317527896895,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.09605836628787343,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": 0.660504750712771,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.5020164313411608,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD",
+     "BDCA"
+    ],
+    "true_correlation": -0.5789508285296128,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "ADCB",
+     "DACB"
+    ],
+    "true_correlation": 0.42517997283373987,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBAD"
+    ],
+    "true_correlation": -0.10082879166239644,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": 0.16415034882930069,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": -0.13192786228037703,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CDAB",
+     "CDBA"
+    ],
+    "true_correlation": -0.40395668788942046,
+    "points": 0.5
+   },
+   {
+    "optimal": [
+     "BCAD",
+     "BDAC"
+    ],
+    "true_correlation": -0.511754240633156,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "CBAD"
+    ],
+    "true_correlation": 0.22272827322682193,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": -0.4385044172522881,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACBD",
+     "CABD"
+    ],
+    "true_correlation": 0.6945145343575229,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": -0.07422750037761691,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.8727578579286941,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "BDCA"
+    ],
+    "true_correlation": 0.09750608634456959,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CBAD"
+    ],
+    "true_correlation": 0.14508857045181262,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": 0.3184854363969737,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.520703210977822,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BACD",
+     "DACB"
+    ],
+    "true_correlation": -0.40620850643736606,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": -0.2945778152496144,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.05661828364798305,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.2905809439533256,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD",
+     "ADCB"
+    ],
+    "true_correlation": 0.024280188188768197,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CADB",
+     "DACB"
+    ],
+    "true_correlation": 0.16536415110504538,
+    "points": 1.5
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": -0.3665440151851822,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": 0.2937408921879375,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCAD",
+     "CBDA"
+    ],
+    "true_correlation": 0.3979119078141333,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": -0.19848561046512037,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.08969191235085987,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": 0.10831765526171763,
+    "points": 0.0
+   }
+  ],
+  "mel_trigrams": [
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.07605916371674595,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": 0.043690165508845163,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.5455072533645053,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.11974327540343528,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.5467726035104028,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": -0.5593562569571084,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.1689318835255101,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": 0.45220479919948176,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": -0.30579261212000025,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": -0.23216042784443003,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": 0.11833509629877034,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.3600370057427317,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CDBA"
+    ],
+    "true_correlation": 0.35042738504385895,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ACDB",
+     "ADCB",
+     "BCDA",
+     "BDCA"
+    ],
+    "true_correlation": 0.7908110237329473,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": 0.7031447093696269,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": 0.062160161853544706,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": -0.5760515200001136,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CADB"
+    ],
+    "true_correlation": -0.7549884608353313,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BDCA"
+    ],
+    "true_correlation": 0.21542105408545245,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": 0.6415107443828973,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.36750442784767023,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.798552610564765,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABDC"
+    ],
+    "true_correlation": -0.4834247023954191,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": -0.5283754109793419,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": -0.6369462440785295,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BADC"
+    ],
+    "true_correlation": 0.41595060122273486,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CADB"
+    ],
+    "true_correlation": 0.13674672746854816,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ACBD"
+    ],
+    "true_correlation": 0.3865987265853227,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DBCA"
+    ],
+    "true_correlation": -0.6747932280035034,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": -0.09172315526922387,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": -0.18838443113749154,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BCAD"
+    ],
+    "true_correlation": 0.25478832667586415,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.24238472703146116,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.4981290378356186,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": -0.6633293897170882,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "BDAC"
+    ],
+    "true_correlation": 0.4839873349894668,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": 0.6757829647076234,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": 0.450766475639543,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.045643194658555875,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.13650188078938297,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": -0.4952408316507064,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CABD"
+    ],
+    "true_correlation": 0.04713831662830292,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.22010294592619056,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.6344332532345859,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": -0.005808368593013046,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": 0.5740014923262897,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": -0.10225780811002894,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "BACD"
+    ],
+    "true_correlation": 0.4497929686005328,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.26515158810459993,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DCAB"
+    ],
+    "true_correlation": -0.2155836101342582,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": -0.06369709898519597,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": -0.9260331643206917,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": -0.4669078635367919,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": 0.8089893294922595,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "DBAC"
+    ],
+    "true_correlation": 0.03300322201700012,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DACB"
+    ],
+    "true_correlation": 0.5264819163665135,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "CBDA"
+    ],
+    "true_correlation": 0.23624379972045126,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": -0.4988519982839446,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ACDB"
+    ],
+    "true_correlation": 0.23205903091741298,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.49704662440741687,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.5135071166415162,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ADCB"
+    ],
+    "true_correlation": -0.22726411260159385,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CDAB"
+    ],
+    "true_correlation": -0.1222262252852978,
+    "points": 2.0
+   },
+   {
+    "optimal": [
+     "ACBD",
+     "ACDB",
+     "CABD",
+     "CADB"
+    ],
+    "true_correlation": -0.22566392455949752,
+    "points": 1.0
+   },
+   {
+    "optimal": [
+     "ABCD"
+    ],
+    "true_correlation": 0.041904120195830744,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.5660704308310982,
+    "points": 4.0
+   },
+   {
+    "optimal": [
+     "BDCA"
+    ],
+    "true_correlation": -0.8459026837420422,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DABC"
+    ],
+    "true_correlation": 0.6887223448798219,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "ADBC"
+    ],
+    "true_correlation": 0.34447830440979016,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "CBAD"
+    ],
+    "true_correlation": 0.7600289948491408,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "DCBA"
+    ],
+    "true_correlation": -0.4141279168719501,
+    "points": 0.0
+   },
+   {
+    "optimal": [
+     "BCDA"
+    ],
+    "true_correlation": 0.8567571787852346,
+    "points": 4.0
+   }
+  ]
+ }
+}

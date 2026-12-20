@@ -1,0 +1,42 @@
+{
+ "mammal-presence/Yes": {
+  "n": 60,
+  "species": 37,
+  "eligible": 108
+ },
+ "mammal-presence/No": {
+  "n": 60,
+  "species": 53,
+  "eligible": 102
+ },
+ "insect-presence/Yes": {
+  "n": 60,
+  "species": 43,
+  "eligible": 133
+ },
+ "insect-presence/No": {
+  "n": 60,
+  "species": 52,
+  "eligible": 134
+ },
+ "amphibian-presence/Yes": {
+  "n": 60,
+  "species": 33,
+  "eligible": 535
+ },
+ "amphibian-presence/No": {
+  "n": 60,
+  "species": 49,
+  "eligible": 259
+ },
+ "bird-presence/Yes": {
+  "n": 60,
+  "species": 49,
+  "eligible": 279
+ },
+ "bird-presence/No": {
+  "n": 60,
+  "species": 40,
+  "eligible": 494
+ }
+}

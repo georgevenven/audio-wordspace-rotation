@@ -1,0 +1,22 @@
+{
+  "otter": {
+    "forward": 170,
+    "tie": 12,
+    "reverse": 18
+  },
+  "unseen": {
+    "forward": 112,
+    "reverse": 57,
+    "tie": 31
+  },
+  "zebra": {
+    "forward": 10,
+    "tie": 28,
+    "reverse": 2
+  },
+  "crow": {
+    "reverse": 23,
+    "forward": 173,
+    "tie": 4
+  }
+}

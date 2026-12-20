@@ -1,0 +1,50 @@
+{
+ "e02": {
+  "model": "gpt-6.3-astra",
+  "runCount": 1,
+  "completed": "2026-12-18T21:44:36.796Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_alignment/paired/inputs/e02.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "p21": {
+  "model": "gpt-6.3-astra",
+  "runCount": 1,
+  "completed": "2026-12-18T21:46:20.909Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_alignment/paired/inputs/p21.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "v81": {
+  "model": "gpt-6.3-astra",
+  "runCount": 1,
+  "completed": "2026-12-18T21:46:33.747Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_alignment/paired/inputs/v81.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "h34": {
+  "model": "gpt-6.3-astra",
+  "runCount": 1,
+  "completed": "2026-12-18T21:46:47.247Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_alignment/paired/inputs/h34.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "k75": {
+  "model": "gpt-6.3-astra",
+  "runCount": 1,
+  "completed": "2026-12-18T21:47:03.698Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_alignment/paired/inputs/k75.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "w16": {
+  "model": "gpt-6.3-astra",
+  "runCount": 1,
+  "completed": "2026-12-18T21:47:26.378Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_alignment/paired/inputs/w16.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ }
+}

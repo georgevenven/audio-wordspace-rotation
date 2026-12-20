@@ -1,0 +1,95 @@
+{
+ "words": [
+  [
+   "lake",
+   "salt",
+   "rope",
+   "tank"
+  ],
+  [
+   "pen",
+   "wood",
+   "soap",
+   "moon"
+  ]
+ ],
+ "counts": {
+  "crow": {
+   "rigid": 200,
+   "native_gain": 200,
+   "random_gain": 200,
+   "subspace": 200,
+   "radius": 200,
+   "translated": 200,
+   "rigid_other": 200,
+   "translated_other": 200,
+   "shift": 200,
+   "broken": 200,
+   "broken_t": 200,
+   "cycle": 200,
+   "cycle_t": 200
+  },
+  "otter": {
+   "rigid": 200,
+   "native_gain": 200,
+   "random_gain": 200,
+   "subspace": 200,
+   "radius": 200,
+   "translated": 200,
+   "rigid_other": 200,
+   "translated_other": 200,
+   "shift": 200,
+   "broken": 200,
+   "broken_t": 200,
+   "cycle": 200,
+   "cycle_t": 200
+  },
+  "unseen": {
+   "rigid": 200,
+   "native_gain": 200,
+   "random_gain": 200,
+   "subspace": 200,
+   "radius": 200,
+   "translated": 200,
+   "rigid_other": 200,
+   "translated_other": 200,
+   "shift": 200,
+   "broken": 200,
+   "broken_t": 200,
+   "cycle": 200,
+   "cycle_t": 200
+  },
+  "zebra": {
+   "rigid": 40,
+   "native_gain": 40,
+   "random_gain": 40,
+   "subspace": 40,
+   "radius": 40,
+   "translated": 40,
+   "rigid_other": 40,
+   "translated_other": 40,
+   "shift": 40,
+   "broken": 40,
+   "broken_t": 40,
+   "cycle": 40,
+   "cycle_t": 40
+  },
+  "speech": {
+   "rigid": 1639,
+   "translated": 1639,
+   "broken": 1639,
+   "broken_t": 1639,
+   "grid": 1639,
+   "grid_shift": 1639,
+   "grid_broken": 1639,
+   "grid_t": 1639,
+   "grid_t_shift": 1639,
+   "grid_t_broken": 1639
+  }
+ },
+ "worst_error": {
+  "rigid": 4.515269047544734e-09,
+  "spun": 4.8730279811337596e-09,
+  "translated": 1.6818687820219225e-07
+ }
+}

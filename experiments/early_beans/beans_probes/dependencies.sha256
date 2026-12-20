@@ -1,0 +1,10 @@
+1ae8b0a890b71a0dcc8cb4b96806315aeaa50f5a9c04082ecdf21cfc53c1776f  ../beans_crow/cache/metadata.parquet
+40fbaac63d206276b0588baf6280d5e571f2cd905920b9e2cbf1f8bc5b761fb5  ../beans_gap/four/source_dates.csv
+c03b9808da991662e8fc0e135a9890106e6fbc4521c6132ec9d19aa2232300fe  ../beans_groups/measurements.json
+7fce06ec3fc36ed37ab381c138b83a06ac520a118445d16f5e8f670903cdac67  ../beans_groups/features.py
+b05c21c8366ffd11d7cfd481b607cb5c442b74200d96bac24125ab4c996c431e  ../beans_gap/perch_run.py
+1ac48bd81d6b4396e3a399b4f539708c6697017096fe01cc181612bf57e2f0a4  ../beans_alignment/paired/measurements.py
+65afeec8137182884118abab55eedd65cc525e98204dd9b12fb61c84609b1d55  ../beans_alignment/anchors.py
+0b5bd2c3bee986638f47f62481c6e5177f42cbe610387ce840a931357d633a1d  ../beans_crow/prepare.py
+02bd07c479eeb53be85a9c66bf9d5994b615d09b350b076b734bdda08ace4045  ../beans_tier4/official/beans_next/metrics/__init__.py
+60413d2e2ffbf3f3a0d3657c2831296977f17ec32848d3920740e4b573739395  ../beans_tier4/official/beans_next/metrics/classification.py

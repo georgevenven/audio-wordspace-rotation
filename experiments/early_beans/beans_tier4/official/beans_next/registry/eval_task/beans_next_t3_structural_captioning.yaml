@@ -1,0 +1,11 @@
+beans_next_t3_structural_captioning:
+  task_type: captioning
+  dataset: beans_next
+  subset: t3-structural-captioning
+  split: test
+  prompt: classification_beans_zero_official_v1
+  generation_config:
+    max_length_seconds: 30
+    max_tokens: 256
+  metrics:
+  - name: cider

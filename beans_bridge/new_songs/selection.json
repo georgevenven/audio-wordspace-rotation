@@ -1,0 +1,619 @@
+{
+ "records": {
+  "Z01": {
+   "dataset": "zf",
+   "bird": "B145",
+   "name": "B145_42278.34094839_10_1_9_28_14",
+   "signal": "33166f3c161a47f1b6ed1755eebdcbf27721028503157cc581495e0f0bf7cfa2"
+  },
+  "Z02": {
+   "dataset": "zf",
+   "bird": "R425",
+   "name": "R425_43400.46178662_10_27_12_49_38",
+   "signal": "1768be043f0759fdbe8e8c9f64b47d90b84433a12892c8a7532325f4b501ddf0"
+  },
+  "Z03": {
+   "dataset": "zf",
+   "bird": "R402",
+   "name": "R402_43362.55459257_9_19_15_24_19",
+   "signal": "caaa9dce81a769b691d931f3b9fbb03db423dc0f7a7439a8aaf27123c8d2b51d"
+  },
+  "Z04": {
+   "dataset": "zf",
+   "bird": "B258",
+   "name": "B258_42724.822626_12_20_0_13_42",
+   "signal": "05cb8c11ef7e283e9a8e797991dfa5175e1fdfd3233e1488ab192808e7611869"
+  },
+  "Z05": {
+   "dataset": "zf",
+   "bird": "O512",
+   "name": "O512_43738.27742943_9_30_7_42_22",
+   "signal": "7a153e2c10949d1f3117b093aa6b0f2b7fdd29101daa5e319d1ab6afff01628d"
+  },
+  "Z06": {
+   "dataset": "zf",
+   "bird": "G439",
+   "name": "G439_43458.40218207_12_24_11_10_18",
+   "signal": "b5fc1b7088b04d63bab1cf24fbd397bcd60a73472dc60f253b7b20826901f8cb"
+  },
+  "Z07": {
+   "dataset": "zf",
+   "bird": "G528",
+   "name": "G528_43798.26744533_11_29_7_25_44",
+   "signal": "bba2187d4d84e3f1980a82b70c5872909baf9988e023112582797ca9489057bc"
+  },
+  "Z08": {
+   "dataset": "zf",
+   "bird": "G524",
+   "name": "G524_43767.51496251_10_29_14_18_16",
+   "signal": "3f1c0548c74a6a431bc2e3f44b99982f3d2b7a86a35baba59739ea2d5b5e5711"
+  },
+  "Z09": {
+   "dataset": "zf",
+   "bird": "O421",
+   "name": "O421_43408.40114771_11_4_11_8_34",
+   "signal": "1eef9d5abd6384cd37dd270b680d66935fbc80b089a47bdb9d84ebe4b7c9a092"
+  },
+  "Z10": {
+   "dataset": "zf",
+   "bird": "G397",
+   "name": "G397_43339.51609800_8_27_14_20_9",
+   "signal": "8b9130c9859efeabe01f243554f387c2431e43ca0438b8780876be503bbe55b3"
+  },
+  "Z11": {
+   "dataset": "zf",
+   "bird": "O434",
+   "name": "O434_43443.27192065_12_9_7_33_12",
+   "signal": "7e3212b36d1356d815d06de8f50caab3c8ad52dc6bcf8a9266031fc824d7b70c"
+  },
+  "Z12": {
+   "dataset": "zf",
+   "bird": "S421",
+   "name": "S421_43408.60847873_11_4_16_54_7",
+   "signal": "325dad98c1d5162d9e1e8ad3fd25c86d487fae7f2647c0f74bc456501bf33fcd"
+  },
+  "Z13": {
+   "dataset": "zf",
+   "bird": "Y433",
+   "name": "Y433_43443.25925639_12_9_7_12_5",
+   "signal": "f285ffa831979264a75656209f74be2d6d681d7c7dbaa0fae83dcb0eac77efaa"
+  },
+  "Z14": {
+   "dataset": "zf",
+   "bird": "Y440",
+   "name": "Y440_43458.49121023_12_24_13_38_41",
+   "signal": "0b79b7731fb7d0f9b182764c876c775b721233587d6224da883df008d155330f"
+  },
+  "Z15": {
+   "dataset": "zf",
+   "bird": "G437",
+   "name": "G437_43445.36398211_12_11_10_6_38",
+   "signal": "e36cbcdaa2f859a53606a63cef17854d4d2bdc1ff26eb3e3db266ee10598c1eb"
+  },
+  "Z16": {
+   "dataset": "zf",
+   "bird": "B524",
+   "name": "B524_43760.30590568_10_22_8_29_50",
+   "signal": "81d46b3d04b065d01825e3e7eeef3d2776b392efd18c8448e05b10785a92ab5b"
+  },
+  "Z17": {
+   "dataset": "zf",
+   "bird": "Y453",
+   "name": "Y453_43536.37370050_3_12_10_22_50",
+   "signal": "17634c3d3380ca959b26a321c1bf23dd2b91b7ab86459c02003d09d4fba58992"
+  },
+  "Z18": {
+   "dataset": "zf",
+   "bird": "S525",
+   "name": "S525_43788.22897553_11_19_6_21_37",
+   "signal": "e64e53e60e1df936321602c96048e86e5039c2102e7ae94fb1d7828f094978eb"
+  },
+  "Z19": {
+   "dataset": "zf",
+   "bird": "S389",
+   "name": "S389_43301.38258622_7_20_10_37_38",
+   "signal": "e768418a9ee0354791b828935a2ee8cc5398dcf8c762fc1cb9a893139c2487d0"
+  },
+  "Z20": {
+   "dataset": "zf",
+   "bird": "Y425",
+   "name": "Y425_43404.66175705_10_31_18_22_55",
+   "signal": "30b86f2dba93cf72e46fe37507ff3512462c5c0dc2d6c515113f11accc833651"
+  },
+  "Z21": {
+   "dataset": "zf",
+   "bird": "Y397",
+   "name": "Y397_43343.33236621_8_31_9_13_56",
+   "signal": "a2b1b3e3e8cc9be861a444ca0fb2aaa96037d63aeacaa92195854eb2bdccaa52"
+  },
+  "Z22": {
+   "dataset": "zf",
+   "bird": "O440",
+   "name": "O440_43458.27182867_12_24_7_33_2",
+   "signal": "9d707aa51d915436f41ed116d5725221261108e5177b370234577c532ff38b67"
+  },
+  "Z23": {
+   "dataset": "zf",
+   "bird": "B507",
+   "name": "B507_43729.53272551_9_21_14_47_52",
+   "signal": "d323d59e2629944e4c78309d470e4cccc04577cc20dc3726da67e2b048df9912"
+  },
+  "Z24": {
+   "dataset": "zf",
+   "bird": "S132",
+   "name": "S132_42262.31034105_9_15_8_37_14",
+   "signal": "9bc5036ea195a2f06a3891838f41cbfbc63ba35afe0aba18ca1415be24955783"
+  },
+  "Z25": {
+   "dataset": "zf",
+   "bird": "O254",
+   "name": "O254_42723.50822177_12_19_14_7_2",
+   "signal": "4aa32220488c5abd253dc262ca7dc9a0b9a9a010b426ace1c1a8176b5100274a"
+  },
+  "Z26": {
+   "dataset": "zf",
+   "bird": "B236",
+   "name": "B236_42619.32040518_9_6_8_54_0",
+   "signal": "d13bb3ded9e85661df7c044cdf9596c9597cad6602e5726d185a61a1232a799c"
+  },
+  "Z27": {
+   "dataset": "zf",
+   "bird": "R469",
+   "name": "R469_43590.43226427_5_5_12_0_26",
+   "signal": "f24e945bfed1c85151c2141d4e9b8d41106fafb42337a4430763eed495477964"
+  },
+  "Z28": {
+   "dataset": "zf",
+   "bird": "B385",
+   "name": "B385_43280.64821500_6_29_18_0_21",
+   "signal": "0777226eec2f49efd1633596430fd407f3a0ec97b0e4350fec02af7a7bba7fdc"
+  },
+  "Z29": {
+   "dataset": "zf",
+   "bird": "O144",
+   "name": "O144_42278.28296426_10_1_7_51_36",
+   "signal": "9e3e23a3cca6582f55af70e0b4a9420a99704e09e9ce7fe9cc9ff2ce38838c2a"
+  },
+  "Z30": {
+   "dataset": "zf",
+   "bird": "G413",
+   "name": "G413_43375.42513155_10_2_11_48_33",
+   "signal": "956b304e13ff3da7c1f39fb2d8d731e5bb9252e2142c4e0cfd33155421f492ed"
+  },
+  "B01": {
+   "dataset": "bf",
+   "bird": "bird5",
+   "name": "63_bird5",
+   "signal": "e78355f93026e274141835d61d83ebba674de7f619a5c1fe8737e38bdbe4a155"
+  },
+  "B02": {
+   "dataset": "bf",
+   "bird": "bird2",
+   "name": "156_bird2",
+   "signal": "b49eaf9e34b0f04d72c128d80041657b0156e6213bcec856e77aa720a558b9b7"
+  },
+  "B03": {
+   "dataset": "bf",
+   "bird": "bird7",
+   "name": "263_bird7",
+   "signal": "8abc073680e3f1faef9927a28f45144862a2af387000b119f05ee5fa97226b4c"
+  },
+  "B04": {
+   "dataset": "bf",
+   "bird": "bird9",
+   "name": "23_bird9",
+   "signal": "7b668fceec7bdcff919f49ed8a3bf90c2afdc7488ec57e71369cb7a3f07f49ff"
+  },
+  "B05": {
+   "dataset": "bf",
+   "bird": "bird3",
+   "name": "361_bird3",
+   "signal": "673de5da00c3b81b0f1b683161ad1fab70c3949656dc4b124741e977c64e8477"
+  },
+  "B06": {
+   "dataset": "bf",
+   "bird": "bird8",
+   "name": "128_bird8",
+   "signal": "11a0afc513b27893e9cb52cdb838d655fafb4585002445a83feb2fa57e809445"
+  },
+  "B07": {
+   "dataset": "bf",
+   "bird": "bird1",
+   "name": "303_bird1",
+   "signal": "f91583fd34fd533a164ed22c0dece24f568d4f19d0afdc5e7f7a027a54293198"
+  },
+  "B08": {
+   "dataset": "bf",
+   "bird": "bird6",
+   "name": "49_bird6",
+   "signal": "9ec304d79d4b7c88f0653ca8d1f3e64ab4d722e1e11f75d84093b98bbdf804e7"
+  },
+  "B09": {
+   "dataset": "bf",
+   "bird": "bird4",
+   "name": "364_bird4",
+   "signal": "1332ff169e3295cbd0d88a2ebcf59d0aba403f626e6dbb7c682e4b0e3236e99d"
+  },
+  "B10": {
+   "dataset": "bf",
+   "bird": "bird0",
+   "name": "74_bird0",
+   "signal": "aedc9afede4467a3d002520a2731f5b649e747f5ed3d06c2028dcf45f93c851e"
+  },
+  "B11": {
+   "dataset": "bf",
+   "bird": "bird2",
+   "name": "276_bird2",
+   "signal": "05888859e6591a733799d5845504b7f8b19a24b26f4ed6df45f1b987ce20088d"
+  },
+  "B12": {
+   "dataset": "bf",
+   "bird": "bird7",
+   "name": "72_bird7",
+   "signal": "83f085930a77057294e3480e5cafdd1cbe8cd8774d7a3739d05942ca42c67a92"
+  },
+  "B13": {
+   "dataset": "bf",
+   "bird": "bird5",
+   "name": "140_bird5",
+   "signal": "5aa5dc7ca10db45a9ac3790c39af10e025dbda4300cf85616ac8fad6c05111e6"
+  },
+  "B14": {
+   "dataset": "bf",
+   "bird": "bird3",
+   "name": "128_bird3",
+   "signal": "c4fb2f339356b8a584a240783ba370e90ebacaaddd1f57be90234b7947d67b63"
+  },
+  "B15": {
+   "dataset": "bf",
+   "bird": "bird6",
+   "name": "68_bird6",
+   "signal": "98dbd36a93bc2126e8ce5de7bc2062d5faa530b84a2920bb47a8b39f60003fae"
+  },
+  "B16": {
+   "dataset": "bf",
+   "bird": "bird1",
+   "name": "271_bird1",
+   "signal": "bc28129566a3b1b772bd85db06acf0e73fa974248f4bb9c706d13cd3f983f0a3"
+  },
+  "B17": {
+   "dataset": "bf",
+   "bird": "bird9",
+   "name": "16_bird9",
+   "signal": "976f754520b65d01590902d59fac6c47141a446702a51815677c508c67c9762f"
+  },
+  "B18": {
+   "dataset": "bf",
+   "bird": "bird8",
+   "name": "129_bird8",
+   "signal": "4ec3b2b6ee16240ee943ac6a29afd6d6d22449492facd8f2ce91dc279d5c4da3"
+  },
+  "B19": {
+   "dataset": "bf",
+   "bird": "bird4",
+   "name": "348_bird4",
+   "signal": "409b0c1a1a0f641df5351de518cd4e85e06a72a602e4020223d2c59699dff581"
+  },
+  "B20": {
+   "dataset": "bf",
+   "bird": "bird0",
+   "name": "125_bird0",
+   "signal": "f8cf9f777925a0a24d9f12b8d07cf702d9a0c43f23e8469b07fa346d01a52b7f"
+  },
+  "B21": {
+   "dataset": "bf",
+   "bird": "bird2",
+   "name": "190_bird2",
+   "signal": "35c89d7b80eae84872d1c7e66b0af393896534f709ac157514b6b088a61b9a1c"
+  },
+  "B22": {
+   "dataset": "bf",
+   "bird": "bird5",
+   "name": "285_bird5",
+   "signal": "edf06eb8c5f7f22e34656433192e1963fa6aa2b811df3af85d58511ada03e5d9"
+  },
+  "B23": {
+   "dataset": "bf",
+   "bird": "bird6",
+   "name": "32_bird6",
+   "signal": "74bae73c648a729c63f75e5a899ba0b27203efaca57a6c1f8fe179557b0968dc"
+  },
+  "B24": {
+   "dataset": "bf",
+   "bird": "bird3",
+   "name": "155_bird3",
+   "signal": "dc0e46a4478beafc3bb1a0951badba180ea61e43a98f932952ad0e662dc57147"
+  },
+  "B25": {
+   "dataset": "bf",
+   "bird": "bird7",
+   "name": "56_bird7",
+   "signal": "9b0aa0690dd7008c1970d717220f1922e62cbdc9218e6e8fb9f0bed6c6f3fcab"
+  },
+  "B26": {
+   "dataset": "bf",
+   "bird": "bird8",
+   "name": "49_bird8",
+   "signal": "558a40fbcfc2fc87d69aa01c6879dfbb9f87abc680498ba82c95a3795d1a38f4"
+  },
+  "B27": {
+   "dataset": "bf",
+   "bird": "bird1",
+   "name": "253_bird1",
+   "signal": "a36362bcd7f1ac396d2e58ee25c967c567b447658f1d0397e036432130db3830"
+  },
+  "B28": {
+   "dataset": "bf",
+   "bird": "bird4",
+   "name": "233_bird4",
+   "signal": "4e6aabfce62daa26b867c5956edb3c980cecef38d06562b8d68b50a3444161bc"
+  },
+  "B29": {
+   "dataset": "bf",
+   "bird": "bird9",
+   "name": "54_bird9",
+   "signal": "4dce82acb48594b8848ab7c179d4e7ac6e668426151d1beafac949c3c1bed733"
+  },
+  "B30": {
+   "dataset": "bf",
+   "bird": "bird0",
+   "name": "65_bird0",
+   "signal": "a3f2755808a784fe6aa8cc97ef07b5400b1e14faaa718cd5f48b369a26d530ab"
+  },
+  "C01": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_2416_2018_04_28_16_08_34",
+   "signal": "af0ab54df675fd39c1148e5260bd120a14e9e8645d128166312425665ea9f805"
+  },
+  "C02": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_0872_2018_05_08_09_02_24",
+   "signal": "530017b78af5cc8a05ba4b8cf54faa02caf296800da7143786cadf80668a07bb"
+  },
+  "C03": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_04502_2018_05_13_08_33_17",
+   "signal": "412e1918153a585db653a39203366d2b10b0935c15f44ca2881a7a6feec1ba08"
+  },
+  "C04": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_0672_2018_05_07_17_07_08",
+   "signal": "8dff31a7a00acdc939850150f3322edf1991714688e0e4f8a0d9b2f4d7df10e5"
+  },
+  "C05": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_4266_2018_05_03_13_23_02",
+   "signal": "82b151a114d8106e5522c1e5ff9dbe0659ddf4eb390a48a6933433560bc87585"
+  },
+  "C06": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_02688_2018_05_09_13_20_29",
+   "signal": "83ad84f780cd28715a4e0a4aeb55cc169e77f0d2ae2a9ba5e6b16abd5fa37054"
+  },
+  "C07": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_0437_2018_05_06_15_52_24",
+   "signal": "83cf628a63e248f4bf992fb9476a18e2fb44ab9708f5d6c53f92c6d2bf07ddef"
+  },
+  "C08": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_01212_2018_05_07_16_05_53",
+   "signal": "97db0795d80d2539ac313f5b36eb7bc9779fcc78420808733773a808ccd862e5"
+  },
+  "C09": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_1035_2018_04_26_09_53_57",
+   "signal": "c4eaf0eaeb82fc9bd8eb7e3f1f85be6c594126e993a581418a6d33f7d45ad960"
+  },
+  "C10": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_3215_2018_04_30_16_55_51",
+   "signal": "be240e277481d84f2acb5dd44f693bbe472a817695308a97ef0378c876bcc79c"
+  },
+  "C11": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_0432_2018_05_06_14_00_18",
+   "signal": "d9a7d05e7220ea971002b2c16f5ae817c1b6b0f5b1ee9a9e77a9a5bc57815111"
+  },
+  "C12": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_04163_2018_05_12_11_52_49",
+   "signal": "43b3926056634dd109fd8fb00e9389a97b54f1a2301478ec88488cb253875876"
+  },
+  "C13": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_3025_2018_04_30_07_00_12",
+   "signal": "e4c7d79c9332ae2b6dc3f2f54349777c05eff3dd0758c6d5ae54b29c61fc3312"
+  },
+  "C14": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_0724_2018_05_08_05_45_57",
+   "signal": "67c91110b9accfc51d2e8a92345f1204b79386f0304c1bebfa4cf0dd2ccb5f14"
+  },
+  "C15": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_02508_2018_05_09_10_34_03",
+   "signal": "d38f59c244357d3c88a53f2c58c453ada6f07fc3c95b9a62dacbf1d38f0f8290"
+  },
+  "C16": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_0867_2018_04_26_06_32_31",
+   "signal": "b644a1b07b7a3da6d74255eeb1b3a9acecbe39faba7f298ce1492e986b21de54"
+  },
+  "C17": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_01265_2018_05_07_17_15_42",
+   "signal": "2e67dd00ce81dda83dc4aa23a1175992abcf9787c83b614c0f160f5e65b17c92"
+  },
+  "C18": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_0210_2018_05_05_08_13_17",
+   "signal": "088366ccb90a9968cd7b984b8d02a5b55c1190fbb4a550a17f21f3072956549a"
+  },
+  "C19": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_0297_2018_04_24_12_12_04",
+   "signal": "3d1675a98ed2f2ca093735bbc9215b4b22fa67516557e5e9b9b239aee5cddd45"
+  },
+  "C20": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_1834_2018_05_11_09_42_23",
+   "signal": "51ab43fffc000deb94eaae21dd3aed3df4b245e4ecee35c891eb7b61733de813"
+  },
+  "C21": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_04225_2018_05_12_13_10_28",
+   "signal": "66357e40311fc31dcedeaa45be6cd319408932f80d193827e907406f11dacd6e"
+  },
+  "C22": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_3636_2018_05_01_18_09_57",
+   "signal": "39cab6fdcae1ee925b7c3dc5f152708066b578fbd7fb76f1de376402549ad91b"
+  },
+  "C23": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_1833_2018_05_11_09_41_01",
+   "signal": "4d5ad98475781c2af8cd2ef961a91154db2a79e2009ec8ca50dac22d7657d6cd"
+  },
+  "C24": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_02960_2018_05_10_09_40_28",
+   "signal": "2aef8bcb8a43613dacbe688c236c56d7fc12e8a2f8fafdcf4b33b93ee6763a02"
+  },
+  "C25": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_3444_2018_05_01_10_55_03",
+   "signal": "36e5407ae71d642f457d6565de2a65bc85b2f50f5366cc11bd48d8860b6d9cc4"
+  },
+  "C26": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_1529_2018_05_10_07_43_58",
+   "signal": "169221dd196d1e47e446f57c7e335e895cb5b42071001a8fb439fa819526bcc6"
+  },
+  "C27": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_04664_2018_05_13_12_38_58",
+   "signal": "78137e385f90ef00d5f60316d2ee995f7a2eb14f474a7fe928df4a332191ff6c"
+  },
+  "C28": {
+   "dataset": "canary",
+   "bird": "llb3_annot",
+   "name": "llb3_3736_2018_05_02_08_08_02",
+   "signal": "d075a71efb5741118bd7683532e3ce9ba11f954c9f1a88ccca21dd8b27e097f7"
+  },
+  "C29": {
+   "dataset": "canary",
+   "bird": "llb16_annot",
+   "name": "llb16_1792_2018_05_11_08_15_20",
+   "signal": "a02642480e49ce3fd468d7454a24d2fd6c2fffea843cea09d368e616c3f6484a"
+  },
+  "C30": {
+   "dataset": "canary",
+   "bird": "llb11_annot",
+   "name": "llb11_02383_2018_05_09_08_24_25",
+   "signal": "c1d5f45b4ff8ce5365f450888dfb2a5ef6fd2f66352e5963678a4d138eee3484"
+  }
+ },
+ "prior_unique": 784,
+ "old_12": "82cb3c6b96fcb15fdaa67edebdde8ced729cddf740f6911a9b3c76ab97d5024f",
+ "old_300": "02b0c95d2521d0e0cd23032f295bc7acdb154af52464357351f26910950b592a",
+ "cohorts": {
+  "zf": {
+   "blocked_names": 241,
+   "pool": 499,
+   "birds": 36,
+   "sampled_birds": 30,
+   "split": {
+    "B145": 1,
+    "R425": 1,
+    "R402": 1,
+    "B258": 1,
+    "O512": 1,
+    "G439": 1,
+    "G528": 1,
+    "G524": 1,
+    "O421": 1,
+    "G397": 1,
+    "O434": 1,
+    "S421": 1,
+    "Y433": 1,
+    "Y440": 1,
+    "G437": 1,
+    "B524": 1,
+    "Y453": 1,
+    "S525": 1,
+    "S389": 1,
+    "Y425": 1,
+    "Y397": 1,
+    "O440": 1,
+    "B507": 1,
+    "S132": 1,
+    "O254": 1,
+    "B236": 1,
+    "R469": 1,
+    "B385": 1,
+    "O144": 1,
+    "G413": 1
+   },
+   "duplicates": 0
+  },
+  "bf": {
+   "blocked_names": 302,
+   "pool": 2409,
+   "birds": 10,
+   "sampled_birds": 10,
+   "split": {
+    "bird5": 3,
+    "bird2": 3,
+    "bird7": 3,
+    "bird9": 3,
+    "bird3": 3,
+    "bird8": 3,
+    "bird1": 3,
+    "bird6": 3,
+    "bird4": 3,
+    "bird0": 3
+   },
+   "duplicates": 0
+  },
+  "canary": {
+   "blocked_names": 241,
+   "pool": 4470,
+   "birds": 3,
+   "sampled_birds": 3,
+   "split": {
+    "llb3_annot": 10,
+    "llb16_annot": 10,
+    "llb11_annot": 10
+   },
+   "duplicates": 0
+  }
+ }
+}

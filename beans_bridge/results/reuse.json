@@ -1,0 +1,74 @@
+{
+ "crow": {
+  "n": 200,
+  "queries": 200,
+  "supports": 187,
+  "unique": 200,
+  "both_roles": 187,
+  "max_query": 1,
+  "max_support": 15,
+  "same_within": 0,
+  "disjoint_sizes": [
+   15.0,
+   17.0,
+   20.0,
+   23.0,
+   25.0
+  ],
+  "retained_at_least_once": 200
+ },
+ "otter": {
+  "n": 200,
+  "queries": 144,
+  "supports": 338,
+  "unique": 363,
+  "both_roles": 119,
+  "max_query": 4,
+  "max_support": 9,
+  "same_within": 0,
+  "disjoint_sizes": [
+   26.0,
+   29.0,
+   33.0,
+   36.0,
+   39.0
+  ],
+  "retained_at_least_once": 200
+ },
+ "unseen": {
+  "n": 200,
+  "queries": 199,
+  "supports": 291,
+  "unique": 343,
+  "both_roles": 147,
+  "max_query": 2,
+  "max_support": 21,
+  "same_within": 2,
+  "disjoint_sizes": [
+   19.0,
+   22.0,
+   25.0,
+   28.0,
+   29.0
+  ],
+  "retained_at_least_once": 198
+ },
+ "combined": {
+  "n": 600,
+  "queries": 543,
+  "supports": 816,
+  "unique": 906,
+  "both_roles": 453,
+  "max_query": 4,
+  "max_support": 21,
+  "same_within": 2,
+  "disjoint_sizes": [
+   70.0,
+   72.0,
+   77.0,
+   83.0,
+   87.0
+  ],
+  "retained_at_least_once": 598
+ }
+}

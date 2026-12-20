@@ -1,0 +1,88 @@
+{
+  "n": 200,
+  "routed": 80,
+  "answered": {
+    "sol6": 20,
+    "sol62": 80,
+    "astra63": 80
+  },
+  "unanimous_correct": 90,
+  "calls": 3,
+  "whole": {
+    "correct": 108,
+    "on_80": 18,
+    "on_first_20": 2
+  },
+  "loud": {
+    "correct": 132,
+    "on_80": 42,
+    "on_first_20": 13
+  },
+  "local": {
+    "correct": 140,
+    "on_80": 50,
+    "on_first_20": 13
+  },
+  "average": {
+    "correct": 136,
+    "on_80": 46,
+    "on_first_20": 12
+  },
+  "vote": {
+    "correct": 137,
+    "on_80": 47,
+    "on_first_20": 12
+  },
+  "sol6_fallback": {
+    "correct": 137,
+    "on_80": 47,
+    "on_first_20": 13
+  },
+  "sol62": {
+    "correct": 139,
+    "on_80": 49,
+    "on_first_20": 13
+  },
+  "astra63": {
+    "correct": 143,
+    "on_80": 53,
+    "on_first_20": 15
+  },
+  "local_rounded": {
+    "correct": 141,
+    "on_80": 51,
+    "on_first_20": 13
+  },
+  "comparisons": {
+    "astra63_vs_local": {
+      "changed": 12,
+      "wins": 7,
+      "losses": 4,
+      "exact_p": 0.548828125
+    },
+    "astra63_vs_local_rounded": {
+      "changed": 11,
+      "wins": 6,
+      "losses": 4,
+      "exact_p": 0.75390625
+    },
+    "astra63_vs_sol62": {
+      "changed": 9,
+      "wins": 6,
+      "losses": 2,
+      "exact_p": 0.2890625
+    },
+    "sol62_vs_local": {
+      "changed": 19,
+      "wins": 8,
+      "losses": 9,
+      "exact_p": 1.0
+    },
+    "local_vs_whole": {
+      "changed": 69,
+      "wins": 45,
+      "losses": 13,
+      "exact_p": 3.011590962911926e-05
+    }
+  }
+}

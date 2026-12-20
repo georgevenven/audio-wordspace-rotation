@@ -1,0 +1,109 @@
+{
+ "spec": {
+  "n": 200,
+  "right": 82,
+  "score": 0.41,
+  "ci95": [
+   0.34,
+   0.475
+  ],
+  "diff": 0.0,
+  "diff_ci95": [
+   -0.02999999999999997,
+   0.025000000000000022
+  ],
+  "wins": 4,
+  "losses": 4,
+  "paired_exact_two_sided": 1.0,
+  "mean_legal_probability": 0.9852999970518662
+ },
+ "joint": {
+  "n": 200,
+  "right": 82,
+  "score": 0.41,
+  "ci95": [
+   0.34,
+   0.475
+  ],
+  "diff": 0.0,
+  "diff_ci95": [
+   0.0,
+   0.0
+  ],
+  "wins": 0,
+  "losses": 0,
+  "mean_legal_probability": 0.9851260963745727
+ },
+ "conventional": {
+  "n": 200,
+  "right": 79,
+  "score": 0.395,
+  "ci95": [
+   0.325,
+   0.465
+  ],
+  "diff": 0.015,
+  "diff_ci95": [
+   -0.010000000000000009,
+   0.040000000000000036
+  ],
+  "wins": 5,
+  "losses": 2,
+  "paired_exact_two_sided": 0.453125,
+  "mean_legal_probability": 0.9858777356406718
+ },
+ "wrong": {
+  "n": 200,
+  "right": 79,
+  "score": 0.395,
+  "ci95": [
+   0.325,
+   0.46
+  ],
+  "diff": 0.015,
+  "diff_ci95": [
+   -0.015000000000000013,
+   0.044999999999999984
+  ],
+  "wins": 6,
+  "losses": 3,
+  "paired_exact_two_sided": 0.5078125,
+  "mean_legal_probability": 0.984713829053552
+ },
+ "matrix": {
+  "n": 200,
+  "right": 78,
+  "score": 0.39,
+  "ci95": [
+   0.3247500000000001,
+   0.46
+  ],
+  "diff": 0.02,
+  "diff_ci95": [
+   -0.05499999999999999,
+   0.09499999999999997
+  ],
+  "wins": 30,
+  "losses": 26,
+  "paired_exact_two_sided": 0.6888797607233395,
+  "mean_legal_probability": 0.9404447955543717
+ },
+ "blank": {
+  "n": 200,
+  "right": 80,
+  "score": 0.4,
+  "ci95": [
+   0.335,
+   0.465
+  ],
+  "diff": 0.01,
+  "diff_ci95": [
+   -0.08000000000000002,
+   0.10000000000000003
+  ],
+  "wins": 46,
+  "losses": 44,
+  "paired_exact_two_sided": 0.9161288770112892,
+  "mean_legal_probability": 0.5713314711306912
+ }
+}

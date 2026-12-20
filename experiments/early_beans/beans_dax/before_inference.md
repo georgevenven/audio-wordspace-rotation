@@ -1,0 +1,5 @@
+# Pre-inference alphabet check
+
+The original design specified twelve symbols. Before sending any prompts, the feature-only audit found that neither of the first two events shared a single symbol with either reference in 23 of 64 new-recording SongMAE cases and 32 of 64 log-mel cases. This comparison did not distinguish a correct match from a wrong one. The original twelve-letter strings and provisional request sizes are saved separately. No reply was collected on the provisional inputs.
+
+Use one common alphabet size for the main experiment. Consider cuts of the same clustering tree at 4, 6, 8 and 12 states. For each first or second event, count whether it contains a state exclusive to either reference, meaning that the state occurs in one reference but is absent from the other. Pool across the two encoders and all 96 scenes, regardless of class, recording condition, reference name or correct assignment. Choose the size with the highest count. Prefer more symbols on a tie. Keep all other parts of the design unchanged. This is an unsupervised choice using these stimuli. We will report what changed and the twelve-letter offline baseline.

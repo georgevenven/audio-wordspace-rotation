@@ -1,0 +1,48 @@
+{
+ "bird-presence": {
+  "eigenvalues": [
+   0.8560572621304255,
+   0.905429754649066,
+   1.000000000000001
+  ],
+  "orientation_agrees": {
+   "astra": true,
+   "pitch": true,
+   "swapped": true,
+   "clap": true
+  },
+  "correlations": {
+   "astra": 0.7795258220243538,
+   "pitch": 0.49070945141161865,
+   "swapped": 0.17307966473655603,
+   "clap": 0.8722432361674344
+  },
+  "n": 1434,
+  "axis": 0.8423988842398884,
+  "graph": 0.8584379358437936,
+  "agreement": 0.8947001394700139
+ },
+ "amphibian-presence": {
+  "eigenvalues": [
+   0.8727713029412547,
+   0.9050024500068783,
+   0.9999999999999996
+  ],
+  "orientation_agrees": {
+   "astra": true,
+   "pitch": true,
+   "swapped": true,
+   "clap": true
+  },
+  "correlations": {
+   "astra": 0.8567801129427725,
+   "pitch": 0.6373740339129069,
+   "swapped": 0.3698346266586043,
+   "clap": 0.9057149891351026
+  },
+  "n": 1370,
+  "axis": 0.8963503649635036,
+  "graph": 0.908029197080292,
+  "agreement": 0.9678832116788321
+ }
+}

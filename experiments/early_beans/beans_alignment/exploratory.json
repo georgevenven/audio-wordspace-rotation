@@ -1,0 +1,24 @@
+{
+ "rarity_on_other_source": {
+  "xeno-canto": {
+   "n": 144,
+   "correct": 111
+  },
+  "inaturalist": {
+   "n": 144,
+   "correct": 99
+  }
+ },
+ "post_hoc_pitch_subsets": {
+  "pitch words": {
+   "n": 56,
+   "neural_mean_correct": 37.0,
+   "measurements_correct": 42
+  },
+  "no pitch words": {
+   "n": 40,
+   "neural_mean_correct": 22.0,
+   "measurements_correct": 26
+  }
+ }
+}

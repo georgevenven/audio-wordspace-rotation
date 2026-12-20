@@ -1,0 +1,94 @@
+{
+ "pilot": {
+  "bird-presence": {
+   "balanced": {
+    "hits": 178,
+    "tp": 89,
+    "tn": 89
+   },
+   "clap_balanced": {
+    "hits": 164,
+    "tp": 82,
+    "tn": 82
+   },
+   "mean_rank": {
+    "hits": 178,
+    "tp": 89,
+    "tn": 89
+   }
+  },
+  "amphibian-presence": {
+   "balanced": {
+    "hits": 192,
+    "tp": 96,
+    "tn": 96
+   },
+   "clap_balanced": {
+    "hits": 170,
+    "tp": 85,
+    "tn": 85
+   },
+   "mean_rank": {
+    "hits": 184,
+    "tp": 92,
+    "tn": 92
+   }
+  }
+ },
+ "transfer": {
+  "bird-presence": {
+   "balanced": {
+    "hits": 170,
+    "tp": 85,
+    "tn": 85
+   },
+   "clap_balanced": {
+    "hits": 156,
+    "tp": 78,
+    "tn": 78
+   },
+   "mean_rank": {
+    "hits": 170,
+    "tp": 85,
+    "tn": 85
+   },
+   "bank_cutoff": {
+    "hits": 169,
+    "tp": 77,
+    "tn": 92
+   },
+   "clap_knn": {
+    "hits": 159,
+    "tp": 73,
+    "tn": 86
+   }
+  },
+  "amphibian-presence": {
+   "balanced": {
+    "hits": 186,
+    "tp": 93,
+    "tn": 93
+   },
+   "clap_balanced": {
+    "hits": 164,
+    "tp": 82,
+    "tn": 82
+   },
+   "mean_rank": {
+    "hits": 182,
+    "tp": 91,
+    "tn": 91
+   },
+   "bank_cutoff": {
+    "hits": 179,
+    "tp": 83,
+    "tn": 96
+   },
+   "clap_knn": {
+    "hits": 157,
+    "tp": 66,
+    "tn": 91
+   }
+  }
+ }
+}

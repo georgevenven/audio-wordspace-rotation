@@ -1,0 +1,50 @@
+{
+ "labels": [
+  "Aves",
+  "Amphibia",
+  "Mammalia",
+  "Insecta",
+  "Other"
+ ],
+ "rows_registry_columns_glimmer": [
+  [
+   8991,
+   3,
+   1,
+   2,
+   1312
+  ],
+  [
+   3,
+   1277,
+   0,
+   0,
+   75
+  ],
+  [
+   1,
+   0,
+   575,
+   0,
+   103
+  ],
+  [
+   6,
+   0,
+   0,
+   559,
+   1574
+  ],
+  [
+   0,
+   0,
+   1,
+   2,
+   310
+  ]
+ ],
+ "rows": 14795,
+ "agreement": 0.7916187901318013,
+ "in_scope_binomials": 14479,
+ "binomial_agreement": 0.7874162580288694
+}

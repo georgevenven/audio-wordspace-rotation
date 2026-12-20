@@ -1,0 +1,108 @@
+{
+ "n": 2000,
+ "files": 1998,
+ "metric": "accuracy",
+ "scores": {
+  "full": {
+   "n": 2000,
+   "right": 1187,
+   "score": 0.5935,
+   "ci95": [
+    0.5717141429285357,
+    0.6148074037018509
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 0,
+   "sensitivity": 0.29,
+   "specificity": 0.897,
+   "predicted_yes": 393,
+   "true_yes": 1000
+  },
+  "acoustic": {
+   "n": 2000,
+   "right": 972,
+   "score": 0.486,
+   "ci95": [
+    0.4637318659329665,
+    0.5082380552110365
+   ],
+   "diff": 0.1075,
+   "diff_ci95": [
+    0.08895552223888059,
+    0.1260031515757879
+   ],
+   "wins": 300,
+   "losses": 85,
+   "sensitivity": 0.029,
+   "specificity": 0.943,
+   "predicted_yes": 86,
+   "true_yes": 1000
+  },
+  "names": {
+   "n": 2000,
+   "right": 1392,
+   "score": 0.696,
+   "ci95": [
+    0.6765,
+    0.7157191407191407
+   ],
+   "diff": -0.1025,
+   "diff_ci95": [
+    -0.1283716283716284,
+    -0.07792013278783129
+   ],
+   "wins": 238,
+   "losses": 443,
+   "sensitivity": 0.709,
+   "specificity": 0.683,
+   "predicted_yes": 1026,
+   "true_yes": 1000
+  },
+  "always_yes": {
+   "n": 2000,
+   "right": 1000,
+   "score": 0.5,
+   "ci95": [
+    0.4777388694347174,
+    0.522
+   ],
+   "diff": 0.0935,
+   "diff_ci95": [
+    0.05449863818090954,
+    0.1325
+   ],
+   "wins": 897,
+   "losses": 710,
+   "sensitivity": 1.0,
+   "specificity": 0.0,
+   "predicted_yes": 2000,
+   "true_yes": 1000
+  },
+  "always_no": {
+   "n": 2000,
+   "right": 1000,
+   "score": 0.5,
+   "ci95": [
+    0.478,
+    0.5222611305652827
+   ],
+   "diff": 0.0935,
+   "diff_ci95": [
+    0.07483651315986645,
+    0.11250000000000004
+   ],
+   "wins": 290,
+   "losses": 103,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "predicted_yes": 0,
+   "true_yes": 1000
+  }
+ },
+ "primary": "full"
+}

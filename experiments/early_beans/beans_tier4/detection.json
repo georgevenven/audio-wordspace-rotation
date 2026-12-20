@@ -1,0 +1,150 @@
+{
+  "gibbon": {
+    "local": {
+      "macro_f1": 0.10847408511342937,
+      "tp": 15,
+      "fp": 113,
+      "fn": 76,
+      "empty_correct": 69,
+      "missed_all": 48,
+      "exact": 74
+    },
+    "rounded": {
+      "macro_f1": 0.10876959338766105,
+      "tp": 15,
+      "fp": 112,
+      "fn": 76,
+      "empty_correct": 69,
+      "missed_all": 48,
+      "exact": 75
+    },
+    "vote": {
+      "macro_f1": 0.11688311688311688,
+      "tp": 16,
+      "fp": 105,
+      "fn": 75,
+      "empty_correct": 69,
+      "missed_all": 47,
+      "exact": 76
+    },
+    "forced": {
+      "macro_f1": 0.19289717583386198,
+      "tp": 32,
+      "fp": 168,
+      "fn": 59,
+      "empty_correct": 0,
+      "missed_all": 0,
+      "exact": 32
+    },
+    "sol62": {
+      "macro_f1": 0.08888888888888889,
+      "tp": 13,
+      "fp": 108,
+      "fn": 78,
+      "empty_correct": 72,
+      "missed_all": 54,
+      "exact": 75
+    },
+    "astra63": {
+      "macro_f1": 0.09494949494949495,
+      "tp": 14,
+      "fp": 105,
+      "fn": 77,
+      "empty_correct": 71,
+      "missed_all": 55,
+      "exact": 75
+    },
+    "bg_as_option": {
+      "macro_f1": 0.1822194357366771,
+      "tp": 27,
+      "fp": 146,
+      "fn": 64,
+      "empty_correct": 20,
+      "missed_all": 7,
+      "exact": 47
+    },
+    "mutual": {
+      "macro_f1": 0.07861380798274002,
+      "tp": 11,
+      "fp": 58,
+      "fn": 80,
+      "empty_correct": 73,
+      "missed_all": 58,
+      "exact": 84
+    }
+  },
+  "dcase": {
+    "local": {
+      "macro_f1": 0.3715447406255583,
+      "tp": 58,
+      "fp": 131,
+      "fn": 67,
+      "empty_correct": 37,
+      "missed_all": 29,
+      "exact": 76
+    },
+    "rounded": {
+      "macro_f1": 0.37386942098200926,
+      "tp": 58,
+      "fp": 129,
+      "fn": 67,
+      "empty_correct": 37,
+      "missed_all": 29,
+      "exact": 77
+    },
+    "vote": {
+      "macro_f1": 0.38609986992339934,
+      "tp": 60,
+      "fp": 128,
+      "fn": 65,
+      "empty_correct": 37,
+      "missed_all": 27,
+      "exact": 75
+    },
+    "forced": {
+      "macro_f1": 0.45791021227768214,
+      "tp": 75,
+      "fp": 125,
+      "fn": 50,
+      "empty_correct": 0,
+      "missed_all": 0,
+      "exact": 67
+    },
+    "sol62": {
+      "macro_f1": 0.3988095238095238,
+      "tp": 57,
+      "fp": 102,
+      "fn": 68,
+      "empty_correct": 46,
+      "missed_all": 28,
+      "exact": 86
+    },
+    "astra63": {
+      "macro_f1": 0.3997068732370032,
+      "tp": 59,
+      "fp": 111,
+      "fn": 66,
+      "empty_correct": 43,
+      "missed_all": 27,
+      "exact": 81
+    },
+    "bg_as_option": {
+      "macro_f1": 0.47108504660555606,
+      "tp": 75,
+      "fp": 116,
+      "fn": 50,
+      "empty_correct": 7,
+      "missed_all": 2,
+      "exact": 74
+    },
+    "mutual": {
+      "macro_f1": 0.44959544423830133,
+      "tp": 54,
+      "fp": 62,
+      "fn": 71,
+      "empty_correct": 47,
+      "missed_all": 37,
+      "exact": 97
+    }
+  }
+}

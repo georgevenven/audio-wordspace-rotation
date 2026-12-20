@@ -1,0 +1,22 @@
+{
+ "sets": {
+  "scenes/structure/captions": {
+   "n": 964,
+   "at_limit": 10,
+   "empty": 0
+  },
+  "meaning/t1-caption": {
+   "n": 213,
+   "at_limit": 0,
+   "empty": 0
+  },
+  "meaning/t2-captioning": {
+   "n": 2999,
+   "at_limit": 0,
+   "empty": 0
+  }
+ },
+ "model": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+ "context": 1792,
+ "max_new_tokens": 128
+}

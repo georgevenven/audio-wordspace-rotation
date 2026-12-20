@@ -1,0 +1,27 @@
+# Paired probes of frozen audio embeddings
+
+We have already explored this benchmark. Use a new sample for direct LLM decisions. Do not infer a result for the full test split from the sample. Freeze the selection, signal processing, prompt generator, decoding and comparisons before asking Astra. No training, parameter updates, labeled examples in context, taxonomic model outputs or selecting prompts by answers.
+
+## Sample
+
+Use BEANS-Next revision bef51eaa9cba023266505ccbd276f87e19c7fef1. Draw 60 positive and 60 negative questions for each of bird, amphibian, insect and mammal presence. Select only iNaturalist recordings at least one second long. Require the observation creation time to be on or after April 1 2025 UTC with a verified public sound ID. This reduces one source of possible overlap and does not certify absence from pretraining. Exclude recordings in the earlier presence, transfer, group-prompt, alignment, crow and Tier 4 panels. Use fixed hash order in each cell, scarce cells first, at most three examples per species per task and outcome. No repeated file, observation or sound ID. The selection stage sees strata, not model answers. Keep 128 disjoint recordings selected by hash without using their labels for feature centering and percentile calculations. Only task names and acoustic evidence reach the LLM. All prompts use the same precomputed, answer-blind order. Directly score each question without fitting a cutoff.
+
+Read the first ten seconds or less of 16 kHz mono audio. Trim trailing partial 50 ms. For clips longer than five seconds, choose one five-second window by the largest sum of log relative band power in 50 ms intervals. Use all available complete blocks for shorter files. The reference classifier and all probes see that same excerpt. Earlier full-split numbers used a different protocol.
+
+## Directions
+
+Create 32 matched pairs per axis. Vary one synthesis parameter while sharing nuisance parameters, including random seeds. Higher register, more tonal, more overtones, rising contours, greater between-note pitch variation, faster pulse rate, more regular pulse timing, shorter duty cycle. Generate 16 additional pairs per axis with different seeds, duration and SNR range as held-out checks. The checks compare the dot scores within each pair. Keep all axes irrespective of the checks. They are synthetic probes, with no claim of physical disentanglement on field audio.
+
+Use the frozen SongMAE base 32×1 layer 6 and frozen Perch v2 embeddings. Match SongMAE with an untrained log-mel control. For SongMAE and log-mel summarize active frames by mean, spread, and absolute change at 20 and 160 ms, weighting the four blocks 0.50, 0.24, 0.13, 0.13. For each encoder center each block on the unedited 128-clip reference pool and normalize its length. Concatenate weighted blocks with square-root weights to get a unit vector h. For Perch use the whole embedding as one block. Define an axis as the unit normalized mean of the 32 differences h(positive) minus h(negative). Project each test clip onto each axis.
+
+## Counterfactuals
+
+Use cosine distance, 1 minus the dot product of unit representations. Reverse time, shuffle 50 ms blocks with a matched boundary-fade control, flatten amplitude with a gain derived from the 32 ms moving RMS, shift pitch up by 20% with a phase vocoder, and remove each of four frequency bands independently using a 6th order Butterworth design applied forward and backward. The four bands are below 1 kHz, 1–2, 2–4 and above 4 kHz. The shuffling comparison uses the same fades in original order as the reference. Other edits use the original. Changes measure sensitivity to an operation, including possible artifacts.
+
+## Model and controls
+
+Convert each direction and counterfactual score to a decile 0 through 9 using scores on the independent 128-file reference bank. No score uses a test-set class prior. A single fresh GPT-6.3 Astra, low reasoning, default service tier batch per condition. Three calls each for SongMAE and Perch, testing directions alone, counterfactuals alone, and both. Two more controls use joint log-mel probes and the prior eight direct acoustic measurements. Eight bounded calls total. No encoder name, source, species, file references, any other condition or solved examples in prompts. Silence always maps to an explicit silence message.
+
+## Analysis
+
+Ask for a graded 0–9 response per row, with 5–9 as Yes. Check with the official binary accuracy evaluator. Primary metric is the equal mean of the four task accuracies. Each task has equal positive and negative counts. Report all task scores, sensitivity, specificity and AUROC. Secondary diagnostics include per-task confusion, performance on non-bird negatives and the fixed 2 kHz rule for birds and amphibians. Primary paired contrasts are directions versus counterfactuals, combined versus each component for both encoders, combined versus direct, combined versus the joint log-mel control for both, and combined Perch versus combined SongMAE. Report paired bootstrap intervals resampling focal species together across tasks. A within-task label permutation is a separate chance check, not a new LLM run. Evaluate synthetic held-out orientation without tuning against it. All uncertainty is conditional on one batch per condition and this selected population. No retries for better scores. Require intact output, flag missing or invalid rows, and save the raw replies.

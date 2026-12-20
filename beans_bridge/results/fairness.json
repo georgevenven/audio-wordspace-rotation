@@ -1,0 +1,694 @@
+{
+ "cohorts": {
+  "all": {
+   "initial": {
+    "scored": 40,
+    "missing": 0,
+    "ahead": 14,
+    "tie": 1,
+    "behind": 25
+   },
+   "language": {
+    "scored": 40,
+    "missing": 0,
+    "ahead": 14,
+    "tie": 2,
+    "behind": 24
+   },
+   "control": {
+    "scored": 40,
+    "missing": 0,
+    "ahead": 21,
+    "tie": 0,
+    "behind": 19
+   }
+  },
+  "same_size": {
+   "initial": {
+    "scored": 33,
+    "missing": 0,
+    "ahead": 13,
+    "tie": 1,
+    "behind": 19
+   },
+   "language": {
+    "scored": 33,
+    "missing": 0,
+    "ahead": 13,
+    "tie": 2,
+    "behind": 18
+   },
+   "control": {
+    "scored": 33,
+    "missing": 0,
+    "ahead": 20,
+    "tie": 0,
+    "behind": 13
+   }
+  },
+  "changed_size": {
+   "initial": {
+    "scored": 7,
+    "missing": 0,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 6
+   },
+   "language": {
+    "scored": 7,
+    "missing": 0,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 6
+   },
+   "control": {
+    "scored": 7,
+    "missing": 0,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 6
+   }
+  },
+  "accuracy": {
+   "initial": {
+    "scored": 26,
+    "missing": 0,
+    "ahead": 9,
+    "tie": 0,
+    "behind": 17
+   },
+   "language": {
+    "scored": 26,
+    "missing": 0,
+    "ahead": 8,
+    "tie": 1,
+    "behind": 17
+   },
+   "control": {
+    "scored": 26,
+    "missing": 0,
+    "ahead": 14,
+    "tie": 0,
+    "behind": 12
+   }
+  },
+  "regression": {
+   "initial": {
+    "scored": 6,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3
+   },
+   "language": {
+    "scored": 6,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3
+   },
+   "control": {
+    "scored": 6,
+    "missing": 0,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2
+   }
+  },
+  "t1_t4": {
+   "initial": {
+    "scored": 12,
+    "missing": 0,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 7
+   },
+   "language": {
+    "scored": 12,
+    "missing": 0,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 5
+   },
+   "control": {
+    "scored": 12,
+    "missing": 0,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 5
+   }
+  },
+  "t3_t4": {
+   "initial": {
+    "scored": 23,
+    "missing": 0,
+    "ahead": 8,
+    "tie": 1,
+    "behind": 14
+   },
+   "language": {
+    "scored": 23,
+    "missing": 0,
+    "ahead": 10,
+    "tie": 1,
+    "behind": 12
+   },
+   "control": {
+    "scored": 23,
+    "missing": 0,
+    "ahead": 15,
+    "tie": 0,
+    "behind": 8
+   }
+  },
+  "t1_t4_same_size": {
+   "initial": {
+    "scored": 11,
+    "missing": 0,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 6
+   },
+   "language": {
+    "scored": 11,
+    "missing": 0,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 4
+   },
+   "control": {
+    "scored": 11,
+    "missing": 0,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 4
+   }
+  },
+  "tier1": {
+   "initial": {
+    "scored": 7,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 4
+   },
+   "language": {
+    "scored": 7,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 4
+   },
+   "control": {
+    "scored": 7,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 4
+   }
+  },
+  "tier1_same_size": {
+   "initial": {
+    "scored": 6,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3
+   },
+   "language": {
+    "scored": 6,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3
+   },
+   "control": {
+    "scored": 6,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3
+   }
+  },
+  "tier2": {
+   "initial": {
+    "scored": 10,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 7
+   },
+   "language": {
+    "scored": 10,
+    "missing": 0,
+    "ahead": 1,
+    "tie": 1,
+    "behind": 8
+   },
+   "control": {
+    "scored": 10,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 7
+   }
+  },
+  "tier2_same_size": {
+   "initial": {
+    "scored": 8,
+    "missing": 0,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 6
+   },
+   "language": {
+    "scored": 8,
+    "missing": 0,
+    "ahead": 0,
+    "tie": 1,
+    "behind": 7
+   },
+   "control": {
+    "scored": 8,
+    "missing": 0,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 5
+   }
+  },
+  "tier3": {
+   "initial": {
+    "scored": 18,
+    "missing": 0,
+    "ahead": 6,
+    "tie": 1,
+    "behind": 11
+   },
+   "language": {
+    "scored": 18,
+    "missing": 0,
+    "ahead": 6,
+    "tie": 1,
+    "behind": 11
+   },
+   "control": {
+    "scored": 18,
+    "missing": 0,
+    "ahead": 11,
+    "tie": 0,
+    "behind": 7
+   }
+  },
+  "tier3_same_size": {
+   "initial": {
+    "scored": 14,
+    "missing": 0,
+    "ahead": 6,
+    "tie": 1,
+    "behind": 7
+   },
+   "language": {
+    "scored": 14,
+    "missing": 0,
+    "ahead": 6,
+    "tie": 1,
+    "behind": 7
+   },
+   "control": {
+    "scored": 14,
+    "missing": 0,
+    "ahead": 10,
+    "tie": 0,
+    "behind": 4
+   }
+  },
+  "tier4": {
+   "initial": {
+    "scored": 5,
+    "missing": 0,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 3
+   },
+   "language": {
+    "scored": 5,
+    "missing": 0,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 1
+   },
+   "control": {
+    "scored": 5,
+    "missing": 0,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 1
+   }
+  },
+  "tier4_same_size": {
+   "initial": {
+    "scored": 5,
+    "missing": 0,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 3
+   },
+   "language": {
+    "scored": 5,
+    "missing": 0,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 1
+   },
+   "control": {
+    "scored": 5,
+    "missing": 0,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 1
+   }
+  }
+ },
+ "contrasts": {
+  "t1-caption": {
+   "tier": 1,
+   "metric": "cider_x100",
+   "language": "meaning.glimmer",
+   "control": "meaning.raw",
+   "delta_in_preferred_direction": 0.01497044657546127,
+   "shared": false
+  },
+  "t1-description-mcq": {
+   "tier": 1,
+   "metric": "accuracy",
+   "language": "meaning.notes",
+   "control": "transfer.direct",
+   "delta_in_preferred_direction": 0.010380622837370235,
+   "shared": false
+  },
+  "crow-description": {
+   "tier": 1,
+   "metric": "accuracy",
+   "language": "crow.neural",
+   "control": "crow.mel",
+   "delta_in_preferred_direction": 0.0,
+   "shared": false
+  },
+  "t1-snr-mcq": {
+   "tier": 1,
+   "metric": "accuracy",
+   "language": "snr.lm_meter",
+   "control": "snr.weighted",
+   "delta_in_preferred_direction": -0.05271828665568368,
+   "shared": false
+  },
+  "t1-snr-regression": {
+   "tier": 1,
+   "metric": "dB",
+   "language": "snr.weighted",
+   "control": "snr.weighted",
+   "delta_in_preferred_direction": -0.0,
+   "shared": true
+  },
+  "f0-mean-seen-taxa": {
+   "tier": 1,
+   "metric": "Hz",
+   "language": "pitch.glimmer",
+   "control": "pitch.native",
+   "delta_in_preferred_direction": 2793.23585810163,
+   "shared": false
+  },
+  "f0-mean-heldout-taxa": {
+   "tier": 1,
+   "metric": "Hz",
+   "language": "pitch.glimmer",
+   "control": "pitch.native",
+   "delta_in_preferred_direction": -9.649737302977243,
+   "shared": false
+  },
+  "bird-presence": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "catalog.soft",
+   "control": "presence.tta",
+   "delta_in_preferred_direction": -0.1964999999999999,
+   "shared": false
+  },
+  "amphibian-presence": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "catalog.soft",
+   "control": "presence.tta",
+   "delta_in_preferred_direction": -0.07543103448275867,
+   "shared": false
+  },
+  "mammal-presence": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "catalog.soft",
+   "control": "presence.tta",
+   "delta_in_preferred_direction": -0.1674107142857142,
+   "shared": false
+  },
+  "insect-presence": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "catalog.soft",
+   "control": "presence.tta",
+   "delta_in_preferred_direction": -0.0062893081761006275,
+   "shared": false
+  },
+  "alarm-call-presence": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "meaning.full",
+   "control": "meaning.names",
+   "delta_in_preferred_direction": 0.005133470225872738,
+   "shared": false
+  },
+  "flight-call-presence": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "meaning.full",
+   "control": "meaning.names",
+   "delta_in_preferred_direction": -0.10249999999999992,
+   "shared": false
+  },
+  "begging-call-presence": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "meaning.full",
+   "control": "meaning.names",
+   "delta_in_preferred_direction": 0.0,
+   "shared": false
+  },
+  "call-type-fixed-vocab": {
+   "tier": 2,
+   "metric": "macro_f1",
+   "language": "meaning.full",
+   "control": "meaning.names",
+   "delta_in_preferred_direction": -0.10826612408158452,
+   "shared": false
+  },
+  "t2-behavior": {
+   "tier": 2,
+   "metric": "accuracy",
+   "language": "meaning.notes_names",
+   "control": "transfer.direct",
+   "delta_in_preferred_direction": -0.011139674378748965,
+   "shared": false
+  },
+  "t2-captioning": {
+   "tier": 2,
+   "metric": "cider_x100",
+   "language": "meaning.glimmer",
+   "control": "meaning.raw",
+   "delta_in_preferred_direction": 2.2638610525625005,
+   "shared": false
+  },
+  "t3-species-count-oe": {
+   "tier": 3,
+   "metric": "mae",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.11999999999999988,
+   "shared": false
+  },
+  "t3-vocalization-count-total-oe": {
+   "tier": 3,
+   "metric": "mae",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.6606243705941592,
+   "shared": false
+  },
+  "t3-vocalization-count-per-species-oe": {
+   "tier": 3,
+   "metric": "count_mae",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.14130796070749874,
+   "shared": false
+  },
+  "t3-vocalization-referring-mcq": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": 0.05393258426966291,
+   "shared": false
+  },
+  "t3-vocalization-cooccurrence-binary": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": 0.0022650056625140857,
+   "shared": false
+  },
+  "t3-frequency-range-description": {
+   "tier": 3,
+   "metric": "band_iou",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.06925143684123125,
+   "shared": false
+  },
+  "t3-ordered-species-summary": {
+   "tier": 3,
+   "metric": "cider_x100",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.7156294164479942,
+   "shared": false
+  },
+  "t3-structural-captioning": {
+   "tier": 3,
+   "metric": "cider_x100",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.33150904355758215,
+   "shared": false
+  },
+  "t3-species-by-vocalization-order-oe": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": 0.1029723991507431,
+   "shared": false
+  },
+  "t3-species-by-highest-pitch-oe": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.06336405529953915,
+   "shared": false
+  },
+  "t3-species-by-lowest-pitch-oe": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.014943960149439606,
+   "shared": false
+  },
+  "t3-species-by-longest-vocalization-oe": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.13268998793727385,
+   "shared": false
+  },
+  "t3-species-by-vocalization-frequency-oe": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.06990521327014221,
+   "shared": false
+  },
+  "t3-species-by-vocalization-order-mcq": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": 0.019277108433734924,
+   "shared": false
+  },
+  "t3-species-by-highest-pitch-mcq": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": 0.09335038363171355,
+   "shared": false
+  },
+  "t3-species-by-lowest-pitch-mcq": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": 0.10606060606060608,
+   "shared": false
+  },
+  "t3-species-by-longest-vocalization-mcq": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.11587485515643098,
+   "shared": false
+  },
+  "t3-species-by-vocalization-frequency-mcq": {
+   "tier": 3,
+   "metric": "accuracy",
+   "language": "scenes.glimmer",
+   "control": "scenes.rule",
+   "delta_in_preferred_direction": -0.15729047072330654,
+   "shared": false
+  },
+  "gibbon-fewshot-detection-balanced": {
+   "tier": 4,
+   "metric": "macro_f1",
+   "language": "sequence.soft",
+   "control": "sequence.scale",
+   "delta_in_preferred_direction": 0.023521992466252722,
+   "shared": false
+  },
+  "giant-otter-4way": {
+   "tier": 4,
+   "metric": "accuracy",
+   "language": "sequence.soft",
+   "control": "sequence.scale",
+   "delta_in_preferred_direction": -0.05500000000000005,
+   "shared": false
+  },
+  "dcase-fewshot-detection-balanced": {
+   "tier": 4,
+   "metric": "macro_f1",
+   "language": "sequence.soft",
+   "control": "sequence.scale",
+   "delta_in_preferred_direction": -0.004326743080276807,
+   "shared": false
+  },
+  "crow-4way": {
+   "tier": 4,
+   "metric": "accuracy",
+   "language": "sequence.soft",
+   "control": "sequence.scale",
+   "delta_in_preferred_direction": -0.015000000000000013,
+   "shared": false
+  },
+  "unseen-species-4way": {
+   "tier": 4,
+   "metric": "accuracy",
+   "language": "sequence.soft",
+   "control": "sequence.scale",
+   "delta_in_preferred_direction": -0.0050000000000000044,
+   "shared": false
+  }
+ }
+}

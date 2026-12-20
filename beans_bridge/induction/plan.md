@@ -1,0 +1,9 @@
+# Recording lookup protocol
+
+This is the scoring plan for the test in [the induction protocol](../docs/induction.md). It was written before the synthetic or natural model checks completed. All BEANS-Next tasks below are revisits.
+
+* Primary interface uses one projected vector per clip with the projection and prompt selected from synthetic data. Primary score uses the mean of the four-way conditional probabilities for fixed projections 100, 101 and 102. Report projection 100 as the single-pass counterpart.
+* Compare independent inputs and subtraction of the four-example mean. The independent inputs are primary. Use the same three projections after subtraction. This second version has access to the mean but does not receive nearest neighbors, ranks or distances.
+* For each version, compare to the same embeddings matched by cosine outside the model. Compare single-seed to independent coordinates for the query, a cyclic permutation of references scored against shifted labels, a repeated reference in the query slot with balanced positions, three slots, omission of the Perch embedding, and SongMAE by itself. Repeat and cycle differ in their ground truth. Report exact copy performance separately from natural discrimination. Compute agreement with nearest neighbor, fraction of predictions that rotate correctly with the cue, and accuracy of each class of inputs. Always report the wrong-coordinate null. Secondary comparisons are descriptive.
+* Match the official four-way metric and compute percentile intervals for the primary score and differences resampling query identities within each task. Exclude the two exact query overlaps in a separate sensitivity analysis. Report the raw counts. The three published tasks and the additional zebra task are kept separate. These comparisons do not account for shared support files or dependencies across neighboring original recordings. No significance tests against unpaired paper numbers.
+

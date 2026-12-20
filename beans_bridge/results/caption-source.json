@@ -1,0 +1,63 @@
+{
+ "n": 2999,
+ "changed": 2557,
+ "distinct_sources": 895,
+ "eligible": 2540,
+ "groups": 436,
+ "pairs": 30050,
+ "interval": [
+  -0.09949563438949652,
+  0.07158485772134539
+ ],
+ "mean_difference": -0.014851302758537204,
+ "scores": {
+  "original": {
+   "eligible_mean": 2.247690210231615,
+   "full_mean": 2.263944747128589,
+   "difference": 0.0,
+   "diff_interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "mean_other": {
+   "eligible_mean": 2.2625415129901523
+  },
+  "name": {
+   "eligible_mean": 4.770287519273371,
+   "full_mean": 4.885878036995422,
+   "difference": -2.6219332898668326,
+   "diff_interval": [
+    -2.977497506896185,
+    -2.273820841437289
+   ]
+  },
+  "sentence": {
+   "eligible_mean": 1.4117791186409017,
+   "full_mean": 1.5086589331836395,
+   "difference": 0.7552858139449495,
+   "diff_interval": [
+    0.5884034435634674,
+    0.9267953324855166
+   ]
+  },
+  "redacted": {
+   "eligible_mean": 0.1776301719032904,
+   "full_mean": 0.18378935140244196,
+   "difference": 2.080155395726147,
+   "diff_interval": [
+    1.886399776897716,
+    2.290556992026537
+   ]
+  },
+  "selected_other": {
+   "eligible_mean": 2.2151568473316736,
+   "full_mean": 2.236390648507098,
+   "difference": 0.02755409862149094,
+   "diff_interval": [
+    -0.13168412752808828,
+    0.17835190327185502
+   ]
+  }
+ }
+}

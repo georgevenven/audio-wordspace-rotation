@@ -1,0 +1,370 @@
+{
+  "otter": {
+    "n": 200,
+    "metrics": {
+      "local": 0.695,
+      "cosine": 0.68,
+      "lcs": 0.7,
+      "trace4": 0.69,
+      "trace12": 0.695,
+      "trace32": 0.695
+    },
+    "agreement": {
+      "cosine": 0.86,
+      "lcs": 0.86,
+      "trace4": 0.99,
+      "trace12": 0.99,
+      "trace32": 0.99
+    },
+    "tokens_p50_p90": {
+      "old": [
+        26.0,
+        26.0
+      ],
+      "alphabet": [
+        38.0,
+        48.0
+      ],
+      "trace4": [
+        61.0,
+        61.0
+      ],
+      "trace12": [
+        70.0,
+        79.0
+      ],
+      "trace32": [
+        70.0,
+        97.0
+      ]
+    },
+    "order": {
+      "alphabet": {
+        "forward": 102,
+        "reversed": 9,
+        "tied": 89,
+        "accuracy": 0.7325
+      },
+      "trace4": {
+        "forward": 159,
+        "reversed": 21,
+        "tied": 20,
+        "accuracy": 0.845,
+        "time_only": 0.3725,
+        "correct_beats_mistake": 0.5655737704918032
+      },
+      "trace12": {
+        "forward": 170,
+        "reversed": 18,
+        "tied": 12,
+        "accuracy": 0.88,
+        "time_only": 0.38583333333333336,
+        "correct_beats_mistake": 0.5409836065573771
+      },
+      "trace32": {
+        "forward": 175,
+        "reversed": 13,
+        "tied": 12,
+        "accuracy": 0.905,
+        "time_only": 0.4058333333333334,
+        "correct_beats_mistake": 0.5737704918032787
+      }
+    }
+  },
+  "unseen": {
+    "n": 200,
+    "metrics": {
+      "local": 0.6,
+      "cosine": 0.61,
+      "lcs": 0.6,
+      "trace4": 0.605,
+      "trace12": 0.605,
+      "trace32": 0.6
+    },
+    "agreement": {
+      "cosine": 0.93,
+      "lcs": 0.925,
+      "trace4": 0.99,
+      "trace12": 0.995,
+      "trace32": 1.0
+    },
+    "tokens_p50_p90": {
+      "old": [
+        26.0,
+        26.0
+      ],
+      "alphabet": [
+        157.5,
+        209.2
+      ],
+      "trace4": [
+        61.0,
+        61.0
+      ],
+      "trace12": [
+        79.0,
+        79.0
+      ],
+      "trace32": [
+        128.5,
+        142.0
+      ]
+    },
+    "order": {
+      "alphabet": {
+        "forward": 35,
+        "reversed": 16,
+        "tied": 149,
+        "accuracy": 0.5475
+      },
+      "trace4": {
+        "forward": 95,
+        "reversed": 50,
+        "tied": 55,
+        "accuracy": 0.6125,
+        "time_only": 0.285,
+        "correct_beats_mistake": 0.58125
+      },
+      "trace12": {
+        "forward": 112,
+        "reversed": 57,
+        "tied": 31,
+        "accuracy": 0.6375,
+        "time_only": 0.30833333333333335,
+        "correct_beats_mistake": 0.43125
+      },
+      "trace32": {
+        "forward": 118,
+        "reversed": 55,
+        "tied": 27,
+        "accuracy": 0.6575,
+        "time_only": 0.3116666666666667,
+        "correct_beats_mistake": 0.5
+      }
+    }
+  },
+  "zebra": {
+    "n": 40,
+    "metrics": {
+      "local": 0.7,
+      "cosine": 0.625,
+      "lcs": 0.625,
+      "trace4": 0.7,
+      "trace12": 0.7,
+      "trace32": 0.7
+    },
+    "agreement": {
+      "cosine": 0.9,
+      "lcs": 0.9,
+      "trace4": 1.0,
+      "trace12": 1.0,
+      "trace32": 1.0
+    },
+    "tokens_p50_p90": {
+      "old": [
+        26.0,
+        26.0
+      ],
+      "alphabet": [
+        25.0,
+        30.0
+      ],
+      "trace4": [
+        52.0,
+        61.0
+      ],
+      "trace12": [
+        52.0,
+        61.0
+      ],
+      "trace32": [
+        52.0,
+        61.0
+      ]
+    },
+    "order": {
+      "alphabet": {
+        "forward": 8,
+        "reversed": 0,
+        "tied": 32,
+        "accuracy": 0.6
+      },
+      "trace4": {
+        "forward": 10,
+        "reversed": 2,
+        "tied": 28,
+        "accuracy": 0.6,
+        "time_only": 0.2625,
+        "correct_beats_mistake": 0.25
+      },
+      "trace12": {
+        "forward": 10,
+        "reversed": 2,
+        "tied": 28,
+        "accuracy": 0.6,
+        "time_only": 0.275,
+        "correct_beats_mistake": 0.25
+      },
+      "trace32": {
+        "forward": 10,
+        "reversed": 2,
+        "tied": 28,
+        "accuracy": 0.6,
+        "time_only": 0.275,
+        "correct_beats_mistake": 0.25
+      }
+    }
+  },
+  "gibbon": {
+    "n": 200,
+    "metrics": {
+      "local": 0.10847408511342937,
+      "cosine": 0.17252057613168725,
+      "lcs": 0.19109647563630014,
+      "trace4": 0.11354144375221659,
+      "trace12": 0.11382489046423473,
+      "trace32": 0.10819063840141123
+    },
+    "agreement": {
+      "cosine": 0.25,
+      "lcs": 0.235,
+      "trace4": 0.99,
+      "trace12": 0.995,
+      "trace32": 0.995
+    },
+    "tokens_p50_p90": {
+      "old": [
+        20.0,
+        20.0
+      ],
+      "alphabet": [
+        138.5,
+        166.0
+      ],
+      "trace4": [
+        49.0,
+        49.0
+      ],
+      "trace12": [
+        63.0,
+        63.0
+      ],
+      "trace32": [
+        77.0,
+        98.0
+      ]
+    }
+  },
+  "dcase": {
+    "n": 200,
+    "metrics": {
+      "local": 0.3715447406255583,
+      "cosine": 0.4308931098160539,
+      "lcs": 0.42490360036617403,
+      "trace4": 0.3716715897654096,
+      "trace12": 0.3714175292141858,
+      "trace32": 0.3714175292141858
+    },
+    "agreement": {
+      "cosine": 0.395,
+      "lcs": 0.41,
+      "trace4": 0.96,
+      "trace12": 0.97,
+      "trace32": 0.97
+    },
+    "tokens_p50_p90": {
+      "old": [
+        27.0,
+        27.0
+      ],
+      "alphabet": [
+        62.0,
+        77.1
+      ],
+      "trace4": [
+        61.0,
+        61.0
+      ],
+      "trace12": [
+        70.0,
+        79.0
+      ],
+      "trace32": [
+        70.0,
+        97.0
+      ]
+    }
+  },
+  "crow": {
+    "n": 200,
+    "metrics": {
+      "local": 0.7,
+      "cosine": 0.705,
+      "lcs": 0.73,
+      "trace4": 0.705,
+      "trace12": 0.71,
+      "trace32": 0.7
+    },
+    "agreement": {
+      "cosine": 0.875,
+      "lcs": 0.855,
+      "trace4": 0.98,
+      "trace12": 0.98,
+      "trace32": 0.99
+    },
+    "tokens_p50_p90": {
+      "old": [
+        26.0,
+        26.0
+      ],
+      "alphabet": [
+        76.0,
+        88.0
+      ],
+      "trace4": [
+        61.0,
+        61.0
+      ],
+      "trace12": [
+        79.0,
+        79.0
+      ],
+      "trace32": [
+        97.0,
+        133.0
+      ]
+    },
+    "order": {
+      "alphabet": {
+        "forward": 99,
+        "reversed": 14,
+        "tied": 87,
+        "accuracy": 0.7125
+      },
+      "trace4": {
+        "forward": 153,
+        "reversed": 22,
+        "tied": 25,
+        "accuracy": 0.8275,
+        "time_only": 0.3116666666666667,
+        "correct_beats_mistake": 0.475
+      },
+      "trace12": {
+        "forward": 173,
+        "reversed": 23,
+        "tied": 4,
+        "accuracy": 0.875,
+        "time_only": 0.31083333333333335,
+        "correct_beats_mistake": 0.4583333333333333
+      },
+      "trace32": {
+        "forward": 170,
+        "reversed": 25,
+        "tied": 5,
+        "accuracy": 0.8625,
+        "time_only": 0.34916666666666674,
+        "correct_beats_mistake": 0.45
+      }
+    }
+  }
+}

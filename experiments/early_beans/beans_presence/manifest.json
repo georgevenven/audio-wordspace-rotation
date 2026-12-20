@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "beans_next_60a2ff15f0d9fa99f880ea100f41a0dc",
+  "path": "audio/04/040ce03842c8f89fa85e0911ce8b56670331cb5d293c6c72de87630e02911090.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_a0a5e62b152e685b6b7faa1a15bd2cd7",
+  "path": "audio/3d/3d35efc298677255922c5b174c683a7ac312d642ead4e0e3a11c7c21f2ef4256.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c0ea384a2c4b86a66fbcc589845329d8",
+  "path": "audio/a0/a008d18a8c1100b451bc5a6c370cf25ba7b759254458ef67545061b4437fcc05.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_bd302dbde660afcee0dbed9372ee6dc3",
+  "path": "audio/eb/eb617a7a16b855855be67a5ff5945b173b341422c78e9632d6ad7df540c6b6c8.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f1d2986f30a75e4e8fa0ba1c23a6b074",
+  "path": "audio/47/47bea8b0b9c956d56248b3df03872347d758a93a6fd7e5d638a666d3f336465b.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_509b9c7e6f46b99bb7ee51fe29e76c10",
+  "path": "audio/3b/3bffea75e7826912c9f938a69e5d96dd97b3e308e00f953b940f994b6e332667.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_4f51f5293938a991a8b8471bc8af1234",
+  "path": "audio/07/07089b084e7df111c3c648375b21a4ddc24cf070d081c123aa183939bcb94c8c.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_510668af36c6eb839a66a66485c774bb",
+  "path": "audio/d7/d7f441329a416e33271eb93db7b0412d89df5947530a9104dc28319d31b90089.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_636620f7e0d037671df6c5a6f017ec54",
+  "path": "audio/36/364fe33b46bf80e68978b69e157e0b13a75e5f1c9bb6d062986e93b136c494c5.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_1d73205d6ebff19fadf21f6a2ff9a127",
+  "path": "audio/30/3085947ca6ae438a8eb54283071d52ad7a87ec173f90fe114e8ef8e1d2e3510d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1926fab1ace9348d31d1023d6f80bcd9",
+  "path": "audio/98/981597b7fe7dcf92f61cf2fb5a0a981b47e7176f83283f8e005abe4755e4c6ee.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_010e5a0fbf10d9298c0adfe555641efa",
+  "path": "audio/6f/6f2f1413d9cbf93fd98c47dbcf37ce9e611e70f1913c2b201bcf57d6dce077f4.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_dda48c4cfaca132de4dfb5093e9f0533",
+  "path": "audio/cd/cdabb12abf34e1b83a1aa67e0efb43ceaee9592e17c6c7237150bbcf91899a4e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_4354aeb3036110ce2d0b317f12dd81e0",
+  "path": "audio/68/685e6a774cb05459e7910d7bfef857fdd3ffab2f736903e389bb2d0469bd6119.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_bc2a7fd5d58c159c73234d28e209327a",
+  "path": "audio/90/90066f72d4f5a9257193008a541058ab83f383d74d4c154ef03b7a6cb8e277e8.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_822899d87fc7ca0898f32bc22267dce3",
+  "path": "audio/d9/d96e640793ecbb99236cce12acb97a3e070ed6b4b6380fbc1ca433ce3721a927.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f35a4a9394eb1c231bf14a0560323420",
+  "path": "audio/74/743c9c7c3d7cbf078c73fbbae04cc869fdff5ad0e81092d64091404d76a7cc91.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7b2d12d4ef1e58a62883eee08b99f3df",
+  "path": "audio/42/42bc362539aa45db14800b5a45726d3bf9838f64f677fb4712230cd5b7709235.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_04ba5e58e5bf7163bac8d5f2cf044115",
+  "path": "audio/1d/1d42d7483cf7cb3a8410fddc1d761462ebfeb65f252d64273a4be8fb12a28410.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8e8f5f8d464061bc8569688182036301",
+  "path": "audio/c1/c12d8200ee4b22e5ce22b52a5144333b32d15a6da67850b9caadfaa1df90a148.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ac187e25c4a574f8477c02b7a056c737",
+  "path": "audio/80/802e7cb8441042f05bc917b71dd9b69d9bcc4ccca064ad5bba509fd762a7213e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6d3d51b561405d3ffe7225d8d82679a8",
+  "path": "audio/ae/ae6a109ec7eb2ab708ea8d99c649b6747c4e936bf338d821c8487e622330769f.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_cd55e1bd4f85cd8528715a992685efb9",
+  "path": "audio/63/63f39787e9ce608ba72eed9f2c16c1e39edf258323a819772070f03be4a24f7e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e0871965c8680d2ed7e93ba47327d1b8",
+  "path": "audio/e8/e83944f9abe2ee0064917f8651eae7cbef3d3669899221b8a484d559ab26d118.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_5ee445ceabc6aa5d015fd6961bb56bde",
+  "path": "audio/43/43e57b8ae5bafdbd232bffd315e1f6926218cfbec9cd7b278bce7e8f2d6976b9.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_ca376dacdc69e804e5657d009797f1b0",
+  "path": "audio/2c/2c8d3a4144d227335592765a2fa2f4e889cc5462f94ffe76b7b02595a6b1d46d.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_f439032741f27b11da0af83daae10c0b",
+  "path": "audio/ad/ad17d74c19d0846f4ad632dba8c5dbf86b30c93ad8bfb3868fabd1da45e23a59.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_34f423f0459acae6b66b19abe97045c3",
+  "path": "audio/b6/b6aac20d4aaba4a25b923dd85edb653ae4c71a90fe6f327075d2806d000d482c.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ecc447162eff16ee17d17e73d9d5b8bf",
+  "path": "audio/a8/a80344d1facff8aeb62aeba9d74df34ef1130d4e51060808ba8c8b753619f32d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8bec93719a58dc2dd3527faeef47e13d",
+  "path": "audio/ba/bae829c47c36b2d9f45b874ab6c7ed27e6778e5d67418d3f357e284c5ecf5874.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_bbf6c3e3529d2792d6811c1052451d76",
+  "path": "audio/e7/e7f3398c7d59bd6f5b6472ccf079f396eb7953e7486ce746d36219a063052c33.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8f26ed5b5f7eabb3e6fda45d97d14de8",
+  "path": "audio/1c/1c8282f7d53bb8c69235fa7cc34d619004e10b94f47218ea2e1c0fbd93444814.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ef3a8caf730290dd4d1f59cb84aa75cc",
+  "path": "audio/9d/9d6afc9ae3ccd50672eaff26d207139f5ae46bdd60ddec07afa38fe1f6ebc1f5.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_db8fa47669002905d57797fd36e3375a",
+  "path": "audio/29/2936bc6b5868df3582638ee200189872d1595b541afc7dda1369848490fcae2f.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ab8fd7800508599118bc93df85c13e9c",
+  "path": "audio/d3/d372e54a40055ad68858241f95c4e1cc42e18e29be3a78563344cd0cb09f8e07.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_719c7d4bcb666d5449c99367e8b18162",
+  "path": "audio/5a/5aeb95dac6ac84e7219eb6e65aff98424b0aa171e7d3e6f484f5b53cbdab1c77.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_fab8d00ee5522c8c8858961de6fd39c3",
+  "path": "audio/a9/a94fdf221de3fa6a4e8024f897df6892003dbf532aa9582b5e47091403e97b3b.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_20bedc7ac6c6c676cb93bdbd553e171a",
+  "path": "audio/84/84ba6518014028fc8323c15930b29b0872c42ea176d286853292c41f493cece7.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f454081e818b441a638261916b1b7232",
+  "path": "audio/13/1371a717b8438402d10ae1da65e4b7719cfaec87c1cd5783fb0e7047833e8af1.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_66e9bdeb51be71696ff788edd8acdc03",
+  "path": "audio/67/67be4d2b70c2c57421b7c9f84e5340b89d4334e592edc148bbf3164322489237.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_de5e0ff2d03fd491f17d160cabced60c",
+  "path": "audio/d8/d812eaff690ae45047f718f8ede15e0cf0cf691b38fb802ffe6f4aa7754e2d5c.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_75835a0acb7e1df4ab2dea9fed94a21b",
+  "path": "audio/09/0983c069a007523f494e672f0e5d346205f7004e522ea0f460834b304bec561e.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_2bced80fc910540e8c30099a5f1b4815",
+  "path": "audio/a0/a0e201de2954f2ef2a9a3a5dd0c116b2057e940289bb2db29557382f1372da15.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_604e7fcf80d4035b056a869aa0b47e73",
+  "path": "audio/bc/bcb8d4ddfc3456869d20eb8cc3337c006a96416bd9adf9ede3c3f2198e469496.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c7599a1b229e43fe90af6da576b33e52",
+  "path": "audio/6b/6be9c2098ebd9b65468ae69cc8e3778701977619aaaca068b9017292a18c8064.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e26903126f97d805058bcb83f7266422",
+  "path": "audio/c4/c46c7fb163678a83b3aa322c5e9faa1815910b39947f5a4df01814562c686c84.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0e8b54e94f808d37e5f6c464fd6d1880",
+  "path": "audio/71/71b9f0e868f47666e7ee5a5d22ec43d20c1a6112d4cac486bd6d27428fa4de5c.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_7715c47773fc963a9d7247926f501bd9",
+  "path": "audio/f3/f3e11549fe068fe19686e27beb8c70e0fc9e861ad044554099077cf85358cd5f.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2fbd9e3bed8f5144051cad975ac66d09",
+  "path": "audio/48/4870b1c203ce9bcd02fbe38da0632ee289eafd67ea584a00391d8360b0560e56.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5e71ce2b277265ce51849b065ae407aa",
+  "path": "audio/9a/9a6594ac4ee2513b31da371652835a8b9bcd0e57d22d9d29bd3c6dd632bad7ff.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a5cd046e7055068ccfb7a4ba28af2a5f",
+  "path": "audio/ca/ca135d92663056aff7eca5848d0f67bbc55e2fd57b1372cb7bb06b5b97116c6f.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e7c2760b7ce69bf39eb3c36c14888f73",
+  "path": "audio/ed/ed7f1976894cc56de61e34f17dddcef9e08ca0909207d65f43cf05fc6f2dd3d7.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_44681efef83dfdf8eec9dd3b8775eb30",
+  "path": "audio/49/491dc64192ab9a5f780ffe2e1a7db183cc96b394a2bd612243f0fa403adaa98d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0e73b2004a818d77c158a3a15d3c51e7",
+  "path": "audio/44/44889e364157d62d2c563bd33d7dac458ee97c2df6066a28c6752c7e136ce7c5.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_eb5d931f865f9b77f580506bad159067",
+  "path": "audio/ba/bac8120cd3d41198ccc1f9d8846249f6435c0aa2a3d73fe5906b3a0518e31f57.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f5fc08ce9925663e65a10b5158816845",
+  "path": "audio/43/431bfbbbb8fa091dbdb23f296b3fa628a09d3ad76ff3a634b496601a9a5383a8.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_cb279ba4b2e045c982a88be06c3f0211",
+  "path": "audio/b3/b3cb4d62763691e685d247d1f5341008305a82a5261ff74621bccbaa72ee36b7.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_4311de95505770fc5bff92d67645a260",
+  "path": "audio/5c/5c091b9702818250b12b987b0a8e8ac6b094ae9b5086a149024ac22303e20cc2.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_69c6136be2ea6cc7670e483931f68323",
+  "path": "audio/77/777aca9f9cc5e90b0a63ed18a441a7129b0d516bea876e5f730a0f99cdb24a0d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2cf74fac41105a891befde6ce7dd812b",
+  "path": "audio/55/5507454760adb8e9455cb83b424be5ed6194a7f04c9b334df53de51239e6caa6.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b3a1c6fbfc0020b3bad495444eb3134f",
+  "path": "audio/24/24e6302043955b3ff9e0022ac3926988a18b2f441314f43ff8eede3b3320e114.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5a374b93f4c0750e42f06d559aa68a10",
+  "path": "audio/8e/8ee38f52a42dacf41aa52e7a21333053c1db7d6b7ce72d5fe2372b43537edfc0.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d134b060aa3820f20d664fdef7cb9916",
+  "path": "audio/df/df698c2081e4cd7ab7fd289814a2c9c78f1d6f3ddeaa52fff87b12207a161ee3.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b7216d68e44d2b1c909665062ec9359f",
+  "path": "audio/bd/bdf9e266cc0e395fa225c9ae7121d847658f198667c6335f87e00d1de460474e.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_8035f6ea5fa466e75b74730aeb57a192",
+  "path": "audio/7b/7ba8bb00eb298a49480ba5fd6971b90acbd72ee6ec6d90ccf141d9ff4997a3ac.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_86118b1adf081d932b8bd3207b0f5fca",
+  "path": "audio/36/363b47f9859fc08ecb08029104d3227452b2bf44e384036f657972fa6adaafad.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ebf9d926522f8cfcc90d25f91920b86f",
+  "path": "audio/c6/c65f5fadd4f73c3fca3c4fd543739e03fea63c53e8e9d971cb1ecf7e8bd3d6e1.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_bfe92f3428e376578f0c8af7639f957e",
+  "path": "audio/9e/9e77cb01c246b7cb5de31aeb767416d31e35e5076af645ba199544593e0132dd.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_84240855c1c18585afc324ca80e58b96",
+  "path": "audio/97/97bb2330114831ca570822609067ea801f419fcbf474a7ece123476081b2e124.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e76b3694549375fc0fdeb56c85462aac",
+  "path": "audio/c3/c3ff0464ed47fc1b1ab0509ac971c7e5f774936a4f0c85add4281a99f2ae8567.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_70c43d9e540417651827381c320b8e63",
+  "path": "audio/aa/aafc6755b8b24eecf53ec2dbe5af2fdd0e0a721df52d07a8a221cd97a62e32bb.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ce7cd0002ebf033bec59c05eb309f629",
+  "path": "audio/de/deef091920e9c8be8ef5242fccd98f5f22319ddc88190c19f17377a1c77cc27f.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_0ddb1a517cd5233e914b65d87ef71e2b",
+  "path": "audio/4b/4b1a0613cbbd2347f7dc4a8e78d1c692b4a48bbbe1865e6e84fc0ef848458990.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_dd0bb45466b7aaf3332048d8f9d40331",
+  "path": "audio/40/40143074ebfa67c5a5f7870e09120e838876251eb773d6334f388a99dcdd2671.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9c957feacdc3701146fd51980ff1e216",
+  "path": "audio/a5/a55c8e81013a3802b562586e7a91ad93271d5bc97cf809211b5e1227aebba46f.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_842199b6dbbb2d3ee915e1be5990a684",
+  "path": "audio/7c/7ca9b1180488b0a64085004f9d8e1c8ed5288c1bbedc7f1510ee51f0f0b04e32.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e4c912a2b7badf79fabc90352848d1fb",
+  "path": "audio/fc/fc1c77ea282f9f2466561c771fae9cf7e7f2bc80c4eb43f2bc481dbbb4790c72.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_dc71c36c20250fcef548898afb50d32c",
+  "path": "audio/68/68e116798c8011fce8239837d890a5d277674b965b53256f89e24b4c4df13e98.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7fb4a0349270ef476a5a003c20e80d3a",
+  "path": "audio/5b/5bb1f83e8524c9a7765a5b3ed74d8335a0eca0eafafea754847567da24cac885.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_23a7ad15ecb1cc8a37c199b08ccc3b52",
+  "path": "audio/93/9354653b35f25cca3b9481cd5c2e070355dcf196c74ceb076a65794f55808c3f.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_e0c47a3289138b81d13730f969be6452",
+  "path": "audio/81/81d1bfcea82e699a589cee2ac3ab1b8a28981a0900e8dde4df4d5192109fd99e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_4aca4b01417f43fae1b825f57588b240",
+  "path": "audio/37/37ce0d0beaa7477b29a7743f3ed5fc957f414384be55b3e26e5b665c16ed7cd8.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_60558968c84a72be3bfb494a96afe3d2",
+  "path": "audio/8b/8b3d138d118218ced3b46675058c19d44ece1316064f7ef8c0cde7b827721473.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1efe76b5fccae3dbe1a782439a4b1ed6",
+  "path": "audio/20/200a1951dd167bc9cb1525dfe919e57ea692efc6e49067037607ec9ba5b40295.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_58b15c20b3476bf502ae3c756670a7d4",
+  "path": "audio/0e/0e5cae800c013928a44f326e6666eb85d58188be6e45c8fc38d20eb59845f32e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9a091a2c482004174c6e5257f77a2bd9",
+  "path": "audio/be/be9dc7a8d1021cf35abbb15abfb27352f891357e7c120041e61f4735f34e90b5.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f21b8099a62f2e97f90f8e9dc3a28763",
+  "path": "audio/a0/a0e119051aca0cb815589e3d7376828570af65ef31deb032b5a24e460e582202.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_a663d39a691a501b3af32edce9dc3a25",
+  "path": "audio/af/af217befdf5d6812a1173f94d74bb09699cbe34ff864dd985112e229eaec4076.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_60ca522aba7fd1c5a5318112f248e469",
+  "path": "audio/8b/8b66104ebee858a5f6b47bf7aae8cdb2282ef4024377f9c9da25f510f2f30e2a.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2f533559197bd36f6ade6e8efab8898a",
+  "path": "audio/7c/7ce4ae5766f4695769403f839999659d2237ab39ec2f24e9139557ed85ba1225.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f0c14c7e919964fc8d2c1acc0d92b881",
+  "path": "audio/00/00db1beb7c9ab3d9991efebebedede8eaef276d50b6c4d9525d33fcaa242fded.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_cd0396b6fdb6c52e20fa3c3a70ff7782",
+  "path": "audio/97/9795ff4bc5c9bf5f22ae55f91d5390a692ea9da36d43359707c74fd065d79b98.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_451c2e94a7b9dfe1d74d39ad33fb2a03",
+  "path": "audio/8a/8a97d609319be13413f7643f88a780d8a7aa35d844d9cafea648a07e225ceab3.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6d12b7fd524ed81641e71b318fcdacbc",
+  "path": "audio/0e/0e0fa9abcdc4d4b6ccee41206051dd3cd10e694e5d1d84275364ad5ba9d4c17f.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_400bb29d27a3e169a510ce1c9bbd49df",
+  "path": "audio/03/03d7a6785dab095f049428791b4b5d7e7f850237933e1805c94d77c587bead4e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6975fc951394f75f5cccb2ad02b3580d",
+  "path": "audio/2f/2f7d68600fa3c9fdf0785a6ac1f51668e01fccf5f97a2fbc5f6ca609dd9630f0.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_479010bf7a0d1c7dc249a593a9510fe3",
+  "path": "audio/8d/8d74d95f97154efc33d29f3df8e67e027e958f1687ba56273fa86eff0ea3c22b.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a77bd8ffc6cdf2fece2d5b5c1172360b",
+  "path": "audio/7a/7a1333092235e178c22ec5299816683151da9a3df3cd05155b8e17c6da052bd5.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_65af3929a419994e5fd44c3488fc1cbd",
+  "path": "audio/90/90ae193b2e6102aae8fdd5d1bf67f15a60bf86e4b9ebbf9279560f372198852d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_743f19145b87fc7972ad28fa17c75ea9",
+  "path": "audio/91/91573599ee3bc3a0d2d82439fbb6b6400f52903ea01bfaee88f67154fe31d343.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7b692868173f94fe87a579db6a86130e",
+  "path": "audio/86/866b0fb7e50d64e3a3f2914beaf29508269ad4498e257840cc081d9320f4fac0.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_32a33df0dea6ec5c28bd69fd67e4c85e",
+  "path": "audio/c9/c9bcacb567aa4254771d86ef9755cbec87699e99a940978896719024ae300091.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_af70503bd614eff9bf32b9afe299f164",
+  "path": "audio/6d/6d8a14fea0375d680ef158adaee65f6850165cf9f74d36bd1e79fadf9ea873b0.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d4e0689f33940ca64777fc75dac22f96",
+  "path": "audio/ba/ba1947911fc8459d807817f0b4be0eb1e88eb07d13cca61ada59765dacb74be2.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b2ac7b916b6943bf232fbcba9135e430",
+  "path": "audio/97/97a1f940aac0e2a8d99625f7415278d66d0787cd8f77a7555a6a709bbeb15e41.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_556208f27e06d63607abd824d1d828cb",
+  "path": "audio/04/0421aacd46b425d9b9aaf4f10c1e6408e4c838fbf6cf0792ed4444e3dbfb096b.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8639ecd3c3ea3e4ce3918b20b7e0eeb4",
+  "path": "audio/06/0634f38eb01abac9d798bd76d9c8ff4146b244d869d2809718f08715c1b14a5b.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0f9a14352cc300ec081856dba2229597",
+  "path": "audio/21/21e41e3ecd739f97f8d7082251d99d3e4a8966ca4be92699c3c81eed82278297.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_f4672d6299d08a8c43deb178e0bd236f",
+  "path": "audio/f7/f7f4fe99e9240eaea041a8343215eec5164c4c7203f88633edf3e203c421af9e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_831170261d41a981953f458933aa18b9",
+  "path": "audio/f8/f8576fdc1dbd542b0f6f9c4a0df09715e23e3c1c3c95d79bd97b32b403166ad7.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ac8b975540e824d8b8ac584ae1fbe25d",
+  "path": "audio/a9/a99dfd4ce02d08b0b45b727860bbcfc853db054a7c4a60c184b3b22f7aee518c.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c3da5176d643babf6065d51b3bf51991",
+  "path": "audio/e0/e04c6dfd11ae8d4316ee385a651523c55edf67139ba333598700be3e669cf608.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_762686567db84cb5b79e4c12a52f009d",
+  "path": "audio/7a/7a38e8e48ac75fc9c7649adc88391e0146212aedbd5c1164a9acdf738b7f607a.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_5e428e8a214ccd21ccfd464af60e0acf",
+  "path": "audio/5f/5f870fcbfbabfdbd2145ee8cca84be1b525fa9b0e0f14309714bb56dd2828084.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3de66a2f1ce10ec0bf23934e1c1fcf73",
+  "path": "audio/c8/c8ec244254d7a6b956a219394bd1e88efe65cb5df422c58fdd1dbba0c051596a.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_513f72d8e352f8c12674e63e4c9f72cd",
+  "path": "audio/a6/a6e0b66caa5de399372b47b234d7d2048d6cfd1bfdedbceb5a7f52aa9efd63a8.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3049327716c71e20fe4efb09e6b3dafb",
+  "path": "audio/57/57af86cc525a1fe7ff28593bd8e5a0fddb6dad4fbe22e64d4ee1b919107c6ccb.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_ade59b740a73e691b1c0455e352fb9aa",
+  "path": "audio/73/735017621c738b469222db3992a144b8a11aeeff8c108f5c574af64768b5a2f8.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_26ad26477ca8f92524888ba96ee8eed2",
+  "path": "audio/c4/c4d56476971cc7c7496db76d2827021d916f165aeff7665daeea9c9bc8d1766e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_611bf04f6c14daf333f3fa9e767728b5",
+  "path": "audio/84/849bc7fb11733b66f476051493f1f1eda3c2273360a459e3fd417d2c13fd39c5.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5d35877193ab777f4a69057c1653d4f3",
+  "path": "audio/59/5915967c34d0076903dfb2b235b0121b69361f8c3ffae6bc7c8b2c9dd4614d6e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0ce9ef477b4f66f4e23624933205059f",
+  "path": "audio/9a/9a15fdec4558a6ba04d461d6df7fb00978aa5a26a976a063685251a03929e60d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1bf97fd5341a91fe2fc247d258de2e97",
+  "path": "audio/e5/e5667a38ddb8c48c7e45c0724b203d2a3288733c4eb44beed9a835c97aa18508.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_991445986cb549c8ce26741d0e854f4f",
+  "path": "audio/af/af2b9f3f7e24f505f00771f94dc28db25ca67095b09bd5d3cdf576bb15a80b88.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_fb10cb639e061c707c256187d8b92118",
+  "path": "audio/3d/3dc8c1781be4cdcb5f1cd784f6e99e04155a6446a6193369dfc6ffaecf33a199.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6819eeb0a89fabc6b846d9e547ca2b14",
+  "path": "audio/52/523bea0638c10e3439a255cb4376fe99322d75c6fd0d01577664d17b675b67a6.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9d48d004308f3b293dbfecdf7219fd20",
+  "path": "audio/fa/fa5bb902542b7bdd42b52dc7f1c854debe3f87b6d764f3d5ca8e2a255f723cc2.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_d2e740a0f581bdb86051b533e37fa284",
+  "path": "audio/d4/d44496cfde1e5c3c9f636fca1763ec37e583167f5abaaa297244ca854cc0903f.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8fe48e546b8be128a94e6d9caae6e8fd",
+  "path": "audio/6f/6f9771c8daa62613fa9eb166472cfebb482241b530d13a97f6cae114dc07e741.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_af4d32eb1e625c15f588d259848adef5",
+  "path": "audio/e6/e614a51881e969508be631794410aa3ec86b0a62c9a619b7d1c63c36e6b893b9.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_c0f9f978328096ea1343a687eb148e6e",
+  "path": "audio/37/37665a395b6f7967bae5d5eb600573422b163669e02211ab53db40175288f775.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7bb139301ed4a27b9646b3452fe01525",
+  "path": "audio/48/4880a9c531a744130d07f0c51da6086de6c922e3487457004195c937dfe551c2.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7f088460ebeb7b78073756ae051b5090",
+  "path": "audio/48/48e1e213301b2b76b9e34a279f1ee23a53bc7d68829073e687179a89525f4b25.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_8fc4ded8651d939ecf0c9ef218630a47",
+  "path": "audio/00/00bbee58f8bce0402e46dcabd27ca3a48beeab934dc05b07f9b65852412ec3c2.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ca4949e4c9aa0970af3394402384199d",
+  "path": "audio/2b/2bdf12fa5f3907bbe807a2a589688bd937f5a64333ea5afdc56e7b9bc921eab3.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1df567f438dceeef545285407fc0c02e",
+  "path": "audio/d1/d118111a6dd9bc5f674cd5ba6cac64811ccfa5e6b570c485e03c69978469aeec.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_40b9e9b6730f84d31d30cb0878227c8c",
+  "path": "audio/c8/c8865d03785364d78f73e8f9c1b2c626e73379d37a9b311e02cdec28f0e7ab36.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_ae2775eefae7fddde98a3b5846ff7f3f",
+  "path": "audio/53/53aa92ce05f0436282aec0972da5561c990ae07a24e9d5f13a8bcb16aae639c2.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a6bfd1df700f9cd7cd8b358e83a8a4f2",
+  "path": "audio/3a/3a7cf5e74d4e04bf401ecc7fc5d0e23af19829272f96dcb026e81eea90e73bb0.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_21d6dc0572d1e84812c45af8b21b655d",
+  "path": "audio/5c/5c25bedc05dec92b6b298e57cdc5fa3e0e54d70e56cbda39f8be8288b8848113.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f6fe86d3b935d79d0b965e7b412d9ef4",
+  "path": "audio/db/db1c35af39d4e9f1039f25dc7c37a6913371e9ee2fde4e7dcc9e7f1e6b8ee225.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_cf393ad033de3b69c793e3aa05ae51ee",
+  "path": "audio/7a/7ade9a808856d7505ae835c9964cbd1350cb387f6d9c644b8c53dcac6d0826c4.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2a29fe7bbe05ac403df608c74524357a",
+  "path": "audio/ca/ca8269701e06672d73cf3362c04f1321bd75018d97775f24ec89dc3c89c79911.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c88d8fe61599b1540bec5ea7f68a481a",
+  "path": "audio/77/773bf4f017e362c2f1ba7cc0afad47939a2cc6bbcc60b699f7047ce74de46bdb.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7ce09bdd7722ca620d53478b3d42c8ac",
+  "path": "audio/7f/7f8032160f46edf1c24f9a2b23656ac3df7b02edbb093f8a9e9dbffd749dc310.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_125896000482267605e74827a7b8714a",
+  "path": "audio/09/09b8e7d3c7e216644759dbd7c7b7c5dd5b2891453a9c4b02d165dd031b9f97b1.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e96b8bf15f4c1e01c2c463b7ac8c5e26",
+  "path": "audio/f2/f26c7e9e9ecedf6120bdf72244a5794b05ab5d85dd8d737e336da2fc21d2f5f7.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5f7accc20764d0786d0a0371c583cc05",
+  "path": "audio/a5/a5592f10437064e0d6d7066d898bc2755e4095888db9676775dc79ecaeb48e99.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_62df99b4f8ffca8f4b7781e8f3cfe7b0",
+  "path": "audio/cf/cf90d0268a03c40b7fef8fe3889c9e51d562195985b36a89a12de8f7d5ac3618.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c12f3dd06f9f6116576c92102bf76826",
+  "path": "audio/2b/2b0e038ee62033946e41ed24f16445890bfb134f2a825ccaef229fffc2886790.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_630ec832febc6c6f25f8605f4c45b924",
+  "path": "audio/84/84c70eec3280ad539189cca59abed246bd2ff5a3b7c4d3202dbd85a553ecc7fc.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_9f1cd6395f5931c25e97896fcc10facd",
+  "path": "audio/de/dec073fa5e1ead4b0ea3d24967bbd47c6fb0400360be8ef71c4e74e5632683ff.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ffb0cdcd4b47f32793f009e6d078a588",
+  "path": "audio/07/07fc36baaec7cc1d7501ea30dfc5d783236d4ebb1cdc754a25837964a1cfe012.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_57f0880391ac18faf3cf4938c904578f",
+  "path": "audio/eb/eb1b4b63b3303695edbd58e8c228507c44a3c86d1c031ab00b486de52e85c166.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_73c8d7f0cded8ce7e50293eb74e14db7",
+  "path": "audio/5e/5ec6a0f20ba6e2c18ab6df731d0a472974e18b803dbc64f4f40b2135a82d090d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3da03be3b5132944d3578fdcccfc5787",
+  "path": "audio/48/482787992ad7580e3857bc437cef37bfe9f6cbb3f28b29c83909d8b299c08be1.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_176c5eb36e79f10f74f2849883f37296",
+  "path": "audio/b8/b806ccfd6ae75630966ffbe6f1b18d814329e57aeaaf7aa32b502a9c340a4737.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1d8038cb0b42c56f7ffd6a6891a4a0be",
+  "path": "audio/e5/e5bb4afb65e7de681d4894cbd9c9a83ee930c2c9672eb5ad26f72b17a72c3eac.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_287ecd0827319011a7c34bf0af946432",
+  "path": "audio/f1/f1a4fb46c7ad79d6f165ab601a9bb5cffcd0bee274a8a3f553a1a9b627d8df63.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6b86e6a13f945a5a8fef86ece95da299",
+  "path": "audio/89/89c17d942a60354fdc4aa219788077754097b4d34fb30645eb28870344e81d9c.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e27601eaa848cf23b7d0d9e221d41304",
+  "path": "audio/d5/d589dbf31c2994155289d03a02e83d70f4d858b44b214811f1e186c1439952db.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7ef9b3b8b621406ede7f0093b37992d1",
+  "path": "audio/0d/0d340f67740648958357135dce8713444c5134edbfeacf9f1d0c01ebf5d4cec0.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3d51fcdf1861eaa630372b16b8f53708",
+  "path": "audio/a1/a1dd60632f023d3e99cd12e3cd75fe8cf649111994e38778418e6cd89eca2f2d.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ee502acbb24ae7f1c9541d8acdb553bf",
+  "path": "audio/0b/0bcbff0c8924d7d705059f5e677e99005243ba884f04f30e0cfc8d85b996e6d4.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e3823565e21d83fcb119d731b90d7af9",
+  "path": "audio/e6/e61d8f90a2e3fd8a73bff2b42295e6cef2958a9321ba83ccab50fa73587cadf0.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_bc7482b6d17bd86b9ef18de8f8a8c639",
+  "path": "audio/7d/7d09c16814aa755c6a5f6b6207b45d71d99031dccddc4187eb4e21c6a3f336f5.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c7def6675534dc3763a81a4b69dae743",
+  "path": "audio/3a/3aa535878e2b4493cdd20973adcc4c76dd8a833749bac9ff41405775cd6d0d77.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_640b8c9d1d5233cbe23755aa6b0b1393",
+  "path": "audio/22/2254e5d898b138fc5155c884b7662db5a258bc48af23eaf5b0edc987c00442b2.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_fe6a893b47cb1673cc7d2ca2f34494f4",
+  "path": "audio/29/29020b7b1ef2a61ef22f8dbe80b85e29065b19c56233c5c2486f744b082106d5.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_f5e3330d417d827fa23df1eab23736a1",
+  "path": "audio/92/924a67977e2a7f95d926b51127d237ce22d48433dbe5f6c02a6e7f8f3ff4a8fb.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_573485ad76a6ae1a91b3cbf522c163cf",
+  "path": "audio/58/58f3e3ecfe8cc7b7d04582f4359aa8bc6f0b1748379e6b4b69b1e97ecaa91d0e.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_4aff6caf789526a5886efedd6e837b99",
+  "path": "audio/08/0809072b853ddc970e2a67001d8a4e404c4e191d4067401e1857ef292805a6ad.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_51c35f7a6ade20bafb36b9c145e0ffbf",
+  "path": "audio/08/081226411416c151f1f7d4ea815cbb146b3328601f70099a25f678d04cbdacb5.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_931708f7eeeaf8b6eb189375d23e8088",
+  "path": "audio/b5/b5610d1a96ac66ac0b79ed17e29f8d403f4941c8b803ba545586f7d532f349dc.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_25d8492dc1389aefb531722d70e1aa37",
+  "path": "audio/91/91b1d7d5f9697f7b5d5beccbfb9987d19872b2cefff828e9a53eb744f4ed9e18.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5ebbff7805d1369e790db447858941be",
+  "path": "audio/ea/eac94ab773d56c12aae4fb98dd8108bc423858bab135a9c6be32793f52032e90.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_042dbe68a076219d48af468ef28d5b28",
+  "path": "audio/ae/aee2d1ba91c6626f3b6103e88b5c57e03bbd536b794da5c6dbc03216a691424b.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3a2290e7b43e3543eff99784bb1443e9",
+  "path": "audio/8d/8d1e074742c42ba55deafe48b486bbed91bbd284c7dca5862c9b8fd3e6beb7d7.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_72df5b9e742d6b0d6086d19b91e17646",
+  "path": "audio/a8/a8b1c807671a219d57bf88598ec028b9109576e453a69b015ced66bfcdb39bd9.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_561b98960cabf0b6fcf2d7a9ec692f0a",
+  "path": "audio/54/54d5ee1f8201e346120186b5d9abd2e862094f1e0f03d9fc156d3e3855d170e5.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_9becdb0db9bb08a6cd3f55484185e78f",
+  "path": "audio/7f/7f67e22a2bb3ab1e28a8a1fc37ba7f1d09605c3e2df1bf96be756eb706a52789.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_efa3f958c46eecdaba7f6aaf231f291d",
+  "path": "audio/df/df18edf5c8753c642ab233b68a22486993faa6b80918badc4d5ea9e6f6f09a44.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ac8c794e08383b90756f609881045927",
+  "path": "audio/81/817efd8b08cc591b48e8158eb186eb5787ef7fb4b1cf1a754ea345a34d0633a3.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_75b4366afbc3d8102c8ffe08d91082f2",
+  "path": "audio/b6/b6deb243d9398946cd7f1d07bf12e4997785add14d2115646272feb0ce361bef.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_015a4459ef28500547934ca11a94eb85",
+  "path": "audio/3e/3e29c7a7f38479732c411e23db19616ca1bb6c1a9dec025fe532d9cfe8ef815c.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_266e8983aee4af288b64d673b073e63e",
+  "path": "audio/07/07fcac47c291a24f5cb935205f071c2b850c6dd2d1587f5c433f0fb955f19596.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f37f15d65d989106ef47a24112f6202f",
+  "path": "audio/f6/f63af71fb1fd324c8618e42060909cabb7c2f08ced80f10253df6a2cc700eda2.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6fca713cc9a171cab87165676ad66922",
+  "path": "audio/d3/d30900726523d8dc507d2c557002aa8541a585f1269f44b13a50cf511a8749ab.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_56b0ec3f56e9da6f0080049e36906457",
+  "path": "audio/74/74bdd08ed916a5bddf2f6ce203c58f3eca8bf86a21a24acd5fdc653b35e6b5d3.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b7ba0d66552fba0fb97f2c722b7667cb",
+  "path": "audio/ba/badd0f803fb2ef863c00db29fd1272f709710887c67f81a5460f1c134617cb33.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5e289e327cd6bcf6257c34492f543c93",
+  "path": "audio/49/49647bd68426d1ba423e64972dea0b08d1cb46bebfb2eb7ff88f79e6ba822411.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_994efb124ba27ade2d892a12de601375",
+  "path": "audio/02/022fc4b1bd352654ec9eaf7e96e877f766d0fa278d9dcfc9604bf5f722c2b009.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ea5302de8b04bbfb2267e04a29eb4224",
+  "path": "audio/3f/3f5ea2527bf22f36437b145b585c0eaf07ad3e36a1c0dacd1a170df74a736ad1.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d30d52b78db6c915515add19ca04b267",
+  "path": "audio/cb/cba72a6281b050074b89aa99b56d515c1873d22923582ae2ab8878d5c922326a.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_65ed5f45e8a58245368cfac466650c74",
+  "path": "audio/dd/ddc23307d225622df48687fa9cb4ec3171ce60ea2fc24b74a5a7fe12344948bd.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6cf6cc91a9db32ccb5ae0f76c1e45b6f",
+  "path": "audio/c0/c0424cbf258bd75544d6e79eaad4f7852f5b95d068c5143f54c7fc54696d6231.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_83d524caa63d4564d6acc499378e1171",
+  "path": "audio/f1/f167872255de509557258e2f94d7356b1f185b5f585d41936a678e8a5b5dd723.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_feeff9866da7c8488fc975f1cf2bf92f",
+  "path": "audio/f7/f7ddc687bf33b67deac35482a369f1de814f58229218fc76edcead4be9589515.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_fb40af566746fa8aaacbf076ee0207f1",
+  "path": "audio/34/3410fc9efd1d3ca1e728751741e5532f1bed89b1e0abd01d6b993df1a9431328.wav",
+  "task": "bird-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_337aa7d88e6415d0a23e999826b86ca0",
+  "path": "audio/16/160972ee46cfd302ca069e55393c67275aa44eb5eb9249aaa3535b23bec8d56b.wav",
+  "task": "bird-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_ba92ca7a84a6f555180bc8a97cc5c37d",
+  "path": "audio/8a/8a335f3e0acef1993870f07bd9520cadf58edf123889e51542a91600c4167619.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_d80a66ac29081c11710058122aa7cd28",
+  "path": "audio/07/07c9ae1dc7c9bbf84ba057111c5f4c4ff011e023307089b0c26730acda7ee6b9.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_c098abcd12f7c253f392c36fc4899db8",
+  "path": "audio/2e/2eb22d6a53c68306bb7249a010274a7d97642a9820d77a3ccecbea15076b0b0b.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_38ea225aef9b5cee86c92d5e22d8940c",
+  "path": "audio/1a/1aa750f6ecf46e9f697f83cf633b3fa9759c8874b8c0ca6c4de2ec9a204539c2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_63794e7547e2416e99736d39c032757d",
+  "path": "audio/fd/fd401bfe7002d7c04451a4c145274a5fe315b0d0863c72ebbe003a0c04be6ffb.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a49636a3d4489d821bd1b6545a28775d",
+  "path": "audio/ad/ad751f9bea6edf833b5d3b2bbb95fcbc0440bf2b2b36ccd1b5b44808c2a28c41.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e2c7250f429c159a31529016b2175c2f",
+  "path": "audio/59/5919d90f1dbb101574862a96e7dd1b861a910c3392839fc923020368c506ea24.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_505c25e4693b98484ce27ca04c31653e",
+  "path": "audio/f5/f5a25033eb45fa44cb3527696f0485899710ad63ffffadc5f6b0bea8818ef878.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_335ed2cf77d06e92c26ded8f9cd6d77c",
+  "path": "audio/39/39ea0bee28306571b13bfe95b240faa7ec01bae511890d3d568ce507d2f9b529.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_78cc39a51b0ee1e2d423e9b71f1068cd",
+  "path": "audio/b1/b1cf9d45f0d3687382c0e43fd6a1cdc6b44d6d718481210c2dff2ad8a83d5775.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_67d9e5bb7473936c416c0fde2fefb3ee",
+  "path": "audio/c8/c87ec5dc7bf22a632868a8e38bfb6bdbf80a0fa979b644acc5592311b5345a9e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_70bcfac536398840043901c9566f6847",
+  "path": "audio/10/10882c3ee874996d9358ef8cb2ae772f174d039c5e891ee550ada373375f7765.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b5c5364a7a47dcc7cfd570222f40e2b1",
+  "path": "audio/e7/e7b5be2d978371fb0d12bada1024843afd20a4b477fa2dd625536367ac8d66c7.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d8f2b6bebd3430dbfced05a902cefaf2",
+  "path": "audio/2b/2b00d0e93153d681fd648247776ec7daf3fcdfbc183eb4a2c04fd94eefd4065c.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_4d76a9dbf34ca7470328b9061717c60c",
+  "path": "audio/4f/4f3c9518883093f6e8b36af83f4426ed025996c85cb75f6942f2e8d0b273daf9.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_54ac3863ea3daa30a4c021ef6231b311",
+  "path": "audio/76/769c73741ad42adb6ea5b77fcdd890981e635f299877cf44e7556a2aa0559f96.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_eed297e2e527011d6e1fb53a9870d4e3",
+  "path": "audio/97/9771667302d86bc7a3771a1357efc9b14ba30dcc1f2caad4b63b37f58432fd30.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8147d2ac6ebb95396fd8c83d7aa2f8a2",
+  "path": "audio/0b/0b92a04a2ed7e4a2fe3e59c6635f18a76ae0a40a2eac70b1a43b925380ca05c9.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_70b4cd572463b8a5f48d276cd2a2315c",
+  "path": "audio/e7/e78bdd79eafd9aa86010389f9a9f96f6909d4709e88f7cc5b0c87f0edafe7784.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_c6bbba80ee5f112a271f75d13ad18f58",
+  "path": "audio/3e/3e395f0665869f3791b11115c27af60da6ca847c4ea1bee868f09c460814b193.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5bf025016254f1a16fcf947e360e78af",
+  "path": "audio/be/be6f42982990749bce1362badd867d537b73ad123b1646c09bf15c1ede248d7c.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_40dd96499e4176029991d3f495eb3afd",
+  "path": "audio/9c/9ccb32b201eb2761b5f84578b9b2471ce1f838f232aedf4fe71f7d342aa86adf.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_aef00f3ede1c8437827136057ed1a149",
+  "path": "audio/04/04ec9e037ffb69fe11fc455290b4e1dee3a4e7fe4286393453623cc618ad0760.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_604cd3accd67978134d12a74d28ed625",
+  "path": "audio/2f/2f7a984f6a8492e55bc815300af33802b5389bc8803a03a4c2b171fc4d4b4c29.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8e13069c273ab3a7ab3aca26d37361b9",
+  "path": "audio/2a/2a320d313eead0d727cd3d0668c8d6d0647072a13d74da662358134b3f8c4fb2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a5604a713d444f798b6c63c7f4aa0550",
+  "path": "audio/f8/f878496ab346aa5831dd6e5070863beb3130179a2ccf41ad73b3d673109e8ae8.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ee0d09967b40b8e1529017851560305b",
+  "path": "audio/47/47fea7830f2cf8cdeedef278d0b46e77211708ffd74535615f7b9ebab6f05caf.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8ee33c9c396b44147f140eae8be2d0e7",
+  "path": "audio/a4/a4488700d1be227d53a1362368ea46a93be0873849e6d8ffd0dffcc257508ff4.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1fda3ad709c20356a2565ec3157e5480",
+  "path": "audio/49/4974f2e415f707094e7358529b22b2909407e748020da7a37a3db6f1842ed878.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_be17cd258d5f1289484afaaa63e250ff",
+  "path": "audio/0c/0c3f85d4653413266c590c1bf4c9e49e85fa86cafbfdbf014a2790917bb1ac18.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_219e9856dce54adfe85e2febbafd42b2",
+  "path": "audio/a3/a309b4091b65aa6a3b55d7339b960526f89018b9608c09813bc6a691e1369231.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_170278677a3631f856efb6cba037aba8",
+  "path": "audio/e5/e5d66aedf20cfde2ab35df8c5f1f94677fa294ded77dd6b2566b32f93845eb22.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_bc3fbe88cd512dea47ce242dc7d7dbc8",
+  "path": "audio/7d/7d411f8ec96401d2d7e0af103e59b02646808e949db51632ed8d1e6111e78a8e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_99f3bd7a5793c8a3dec413c0305e7ef0",
+  "path": "audio/0d/0d9cec3507fe210714a8ba9a5c0e96938705f60780de3874c2ba6ddfd0e8d50d.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_5d323c1ff1387e48bde547d8c34898e4",
+  "path": "audio/43/43c8ac26eda2515a37beeda7a74ead9df7607f0e48abcd5511eed67cf271c0fd.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_04ce54c56e35bccc3bdd3c9248a4bb78",
+  "path": "audio/67/67b4f2e1885063a135e344b2d98c9bb5cdc07f711d01fcef4923a5638af5da30.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_14253db8e326db3c1d87c02e0234a132",
+  "path": "audio/31/312c8962f1dd7266a4a0166955f81bab0d0ef1c2a414a26877fffdb982070ecf.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7344c0eab60b6a09aae78f51bfffbc2e",
+  "path": "audio/d0/d0f41d75664ea2f90b67ad770128d398549e82664e510b2031254cb01edefd05.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5d1d0fac4657e9866eceb3baaf5ede1f",
+  "path": "audio/e3/e31541b810f8e5857f1c2b4ff32f0806271eb2e428c2192cd202d56482ac4458.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d799a084916339a0a95ddf817863755f",
+  "path": "audio/26/2636b31e3aa224b3d694ccaf2ba21b4d4bb6a7e0f874a73d149c8433d02a2171.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5bc8af7eae50fa0d4fb47a3d3e74f2a7",
+  "path": "audio/78/781fa0997f230b20c25869cf80300b45dff82219e950a9fa24307653f34d252d.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1d3728e731eaefcf8f9487e7c21f259c",
+  "path": "audio/4a/4a391a1ffa41de49bc8b817e6d8b75c0d1c5a0c31aca5cb786594d5d2f5ffc44.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2149e5c14b6412ac444c5790175acfbf",
+  "path": "audio/5c/5cfbab71bdd38db21ca184f26714ed8da23c85d97a639efd45895b62128f51b7.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_338dee60f7db9ed471753e4f0278c00d",
+  "path": "audio/50/5063a3c26e2729af9d4c34766578ae1dd2f81ee930f854e1d511327a9531fd3c.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7f01547a667baadbac6ce4b980befee7",
+  "path": "audio/05/05d3ffea38f1bb89e4e60e2d538c418f70cbade3a9b50d2aa66326cc734cadd2.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_ef72b27f31020a1d3d963e2c4f7307c9",
+  "path": "audio/ce/ce497250811b5ebf4235377ebfa0e065c6dbce8149ee493ee51debf7dfc2159d.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_4bdbb850755a7cf98b35c731041e4163",
+  "path": "audio/6c/6c243732a64166b2cb00d528ad950d33048ede21e8471ab220046dd196567332.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_dd92567dec4e865a0308ad8ad0fe0417",
+  "path": "audio/17/1731d668558370be9660ec0d3d0746993261bade7985f7e30aad370b5ccd06d1.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_942da957acca497f27907d41d849deaa",
+  "path": "audio/a4/a4e4c978ff8c7057c80626c507de11480cb0bc2672858e5dbd297bbfee783fd3.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_ac379ff6ea8c6124b59c9a2d893ae701",
+  "path": "audio/30/3047a7061c69d712c1fae3057f23e4a76bf34db87fa43ec3842627233dd4cd70.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_cba13c5e434edd176a0fae0cf8e63289",
+  "path": "audio/ef/ef5d1fb20d58978c8980c4850aba8727a9f8fdde84d1208b3562961f6ff818fd.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b42251c867a89419ce114d44971f7b33",
+  "path": "audio/56/569ffd3f591f4fb408bcc989227e9f9f74364a0ac9a4aebcbfa6deabc3c61353.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b0b10aa27d518a98425d9b6bfad90890",
+  "path": "audio/8f/8f8fe19197acc3c84dc58af32d11cbe38b4077e9ab058f039907cf69b334ae56.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_604b4c6df66660ede82330b68ae21b9e",
+  "path": "audio/1f/1f127dd7926e5169519c7fc673ec80b388df0b76f99d21ab0d4da283df4ebc6e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e20ebaff3888699e16c34cb272b7d7f0",
+  "path": "audio/64/6476f722a6ea738f0f32de8b48d7a365beb3ccd6f02027d41d1322a835d14ba5.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ce1bf5e141711c73274da96a0b4453a9",
+  "path": "audio/b4/b4daba4a1f03ad2d71ed1f1702338c621cf9f6b4684ce1c278b30deebb6232ec.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ff8f15e74969ea40da2e103f8ce06c6f",
+  "path": "audio/d4/d44be63b516d64283ab2276f5bebfdbd33b76a7ccf0462633d0ea74397e6ca1b.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1b5f889251f7988d89c8227d90352749",
+  "path": "audio/75/75fb797f3e454650f4e638ee784b49da69704e78265112c9aad84ee3b20b120a.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3d2edde9bacddfb148cf9ef3b892d2a1",
+  "path": "audio/e9/e99412680924e0577145fdcfbb02313c4c3d99df3b26c5c31a9ced13ebbced96.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1d5913b0f4d36e7bd88dbd9ac44546be",
+  "path": "audio/bc/bc773cdd05478d6d8366eb4fcfef769029ce9a69e23d89cbf309f34bfcc3cd6b.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b4f03e1344e26151bbbf62dfadc3866f",
+  "path": "audio/31/318dc0675317eab3955270c0c6acc6ffdb7ec657bb4f0b665943edd3bfd63c25.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_fa8e17af6ccb7b20560bd7de12d1e588",
+  "path": "audio/63/63fb7c4eaccc48a9815b85a462c1e819ccff5b7f91c16ab18b0b88bcae937667.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_5e5fac16b18f3e69ef06a4fee683a426",
+  "path": "audio/84/844e1607c42c73bdd8c0805b431e6f3df77ce6662a4bc8b28eab58f37e0043f3.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_425020f84b1d93042af0ed92c4edcb5d",
+  "path": "audio/72/72d1e50846930df80614e8e6a56e9a5077201015e70f112f7ecb73636a30aea2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e4a71386a24ad31c8d905c8a490c77c5",
+  "path": "audio/8e/8e7567995ba2bf82ba7a9e7cc04ecb6beb9455b664b2bb7e3134a6473ae6ab9d.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2a11321f122e6020f681a446046faf09",
+  "path": "audio/b3/b3608fbff045b6b124fd08519b95e48d6fbdad4e1fe323eb5e5c42983a3ed091.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0157d6109e1e4518b8cb768f6d690054",
+  "path": "audio/75/759ecf9966fb69b7722d988f846da8ad4a2ad868b4a79fe49ea892269da2ed79.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e7cbfca3405729c638eeef8713acacee",
+  "path": "audio/70/70f9fef3e954293da43d674ffdd6f9d5bdadfe2b04ab22327de86650ffbabde1.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3ef1fbd467858737d58a69449f18c535",
+  "path": "audio/de/ded90bfd6c83f28c0963a8ca444a330e5a84f57eb8c31b3e3f804c5b0f8d06dd.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_54af5e1708821f2ba776955091c3400b",
+  "path": "audio/83/834482025e8f3f704f315bb03dd58238a7d725011281aefc9c12f5570a18ec0e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_fd1d788033dff5e0f50ee22499213f30",
+  "path": "audio/b4/b4a5c439263317bbe31ceb17f4efe8332bfd57dd2ad1f9d8fba053074f473962.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a0adf5d9bd293c7e545bb94d70291bdf",
+  "path": "audio/81/811a62f6d47f48a98e3237ffe66f9d533be118b1411e1ed8b41afae5af580c8c.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_caff12bf76b4b40bdc9703642b36459c",
+  "path": "audio/85/85a4bff8457ae46c656dda61563f4480f30dcfa22f45c6b4aa6a9f08055e9ce0.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_4b583b5a15e224feaa5910be547e438f",
+  "path": "audio/dc/dc05b94476f745f438243111ed39500c5b69c609c77f2a294abf7def7181ffbd.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_b442cfd24b946c2fd901bfa72aee3416",
+  "path": "audio/88/883eb3002a0368a9c7f6ea772dfc812e824b80d37e0a067c22d9139082d12af2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_65b622fb159da977081f8cd886599c69",
+  "path": "audio/08/082d2149ccf8be6174d5386e309ed8e215529bc1411f0713c84c24de6f04ac76.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_103f2bd8a8512536d781076e34d15eb1",
+  "path": "audio/47/47b2401e67f6868e0a36dbfb2e0547d918b77cca514e1a1b4b50b261ad91a08e.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_d50a63a5a9fb32fbeebf6ddb834af2f2",
+  "path": "audio/52/52416344d45e0fabcfb055093b3997acfd613b103a82f0ed7e124f032efc0e37.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_ad46828e745ee76309bd313196440269",
+  "path": "audio/2c/2c5114dbc4fab17747d40e28f388b881c19edad0b66073863dc1ecd37c897fc6.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c9bb027a0fccc1fc6dc2acea527ed5e6",
+  "path": "audio/49/4927d54ae5c6a62dcb17cd3ccd5dbdce13d8dfa1e0cf29f2eff87afacd1e54a9.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_13005e29c1dbe4f3d6d0db452fd16023",
+  "path": "audio/b8/b82d744cde83fbd069c0ae08ee33b67e5f4ec356b6f1e4ab838c786104e8e2ff.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_12555f9d624d8726f6003e6486e05f9f",
+  "path": "audio/b5/b5d02cc940eb95ae9d5aae4efe34f7fc110dce30497d385a4d593bedb9b70e6f.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_987c67db217a077a935981d588af109c",
+  "path": "audio/08/0815e17d72d2912fc2c075def6f7d6440322309c349cba0a2ccd8c6caf2dfec3.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_41906eb638e2643e27c09947c4bc60a3",
+  "path": "audio/7c/7c6f71f8d3a8048f64caae3e172a189549bb5496290701ad3e4d6f08da7c2285.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e391e06c49d276b3e00af8847e357b1d",
+  "path": "audio/b0/b076271931b5531abcbecd4b79b6525ea896a7757a10f9d148d1ea5378e849a8.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d489236a8a2f4158bd3c7f6b8b1ebe7b",
+  "path": "audio/7f/7f0de3b8c854ace0a546c1b6c2f993e2800d52774f519c513918a6a18af311e7.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9f65eb6268bf21b769a6bb8e655cb57a",
+  "path": "audio/c2/c2f7388a80862823bbc7515c72aae42d7395e0e5f56a165babe3e1f41356dfb0.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_611badb10ccf73a1a1f62bf80e4de341",
+  "path": "audio/df/dff8311b3a72c81945215c73993b15963f9e21e90c1e6702d7fa20945f1fb1ed.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_548fe0a91c569d806115093b009b606a",
+  "path": "audio/aa/aab5fbee2dfc5ec4e952831ab1d9f9775570a271c4ba3f76297421c65e185cd5.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_dd0777150413b5db18e9855867e3b037",
+  "path": "audio/6a/6aa55c5777b47c7e6ca77bf2068a129caadf7bee4fe24e8621e61e63f84d089c.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b880b4334a10943ec7a808ed5652473a",
+  "path": "audio/a0/a0ad8fd7840979c298031f30aee8b3b0c8c46865ba483a3cc5c59974f835252e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_18803d7b1db3846ed49d8c2fc9b1b4ff",
+  "path": "audio/dc/dc26db6051b6fd6e54032436bab87a309cd1c108dbfedfe89ffd69c8b2e9d084.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9d22562901187a18ccc57d15d8b3526d",
+  "path": "audio/74/7425153e9e371c611fc625da9da1d7f345945d9ca55b5fa764d86f2bcb4ab8c1.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8fd1d53b5a289fe34751efedace57e44",
+  "path": "audio/87/87d0880ca2a07a2a2d45970c51465f380f0d6712636ca88c7657b479e382d658.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1cefb848a796f635adeac5108400fe78",
+  "path": "audio/f1/f106758945c106c0038f0a95cbffe70b4cc88f003fb340c83e7a1d3dd8ae87ac.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_e43c9904d4cd1cdf0d9b3e572052af45",
+  "path": "audio/16/16fd7d1d3cc3ad2e924ab308ae106887667f558cbcb5b169b0528c75780158a3.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a5c7c2dba4b5cee95b59643539b347dd",
+  "path": "audio/c9/c98bc5602325267dc314a196e4dbca6d5e7d5cf23b19fde9769b87478d8068c4.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_0d9621f64916dc9444dc1ce7f06b80d6",
+  "path": "audio/1b/1b6894f7466fee718cd834833172719171a6007b52016c365277a26848abc3ca.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f6cb0f0e124ed1d1b46f835c217572a8",
+  "path": "audio/99/9975cada960871022f4f1fc871a3fbf2d47600ba11c2e1ae7ad86b814c6210e2.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_579d28bdddf99c56ff8e8aca55687636",
+  "path": "audio/9c/9c88d9c5cf9edfd7223e46003138c8795d76769cef82459e018144717ad6a838.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_11d241bed21b9691e3a46c33f695c85d",
+  "path": "audio/22/22b329523afe377173f27aaeaf464af8f728ea35757d818c4ba5108dfa48983d.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8a9a92bdbc9a761d31269c06044f45c4",
+  "path": "audio/60/603c42ec66162fcee90e60373279036268f5ff622133efe8322fd24741786eb8.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_543f46a69e5b18e4eedb1a3dbad29cc2",
+  "path": "audio/aa/aa1731fd22cb35acfc680ff8d5e55b1a6a50175f9df586405e0ee55a9e9a9a37.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_0077e3f333d0fa22e2a21bed190d7abe",
+  "path": "audio/f1/f12970ea5e037a8f765a744a281dd607f80d28e49f6e94319e330d00cf5867ef.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_171cc5aa46c4b145b829c4a3d53a1815",
+  "path": "audio/54/54540c5233b7e94b9565c92efbe9b95d01b28dbb454c650643fd44096b94eaa3.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_84ea39ebf4094e9d2e0fe8759905c9ff",
+  "path": "audio/a8/a87ad0f2914cddace76fda5bb25ec35084b7eae2d3cfa25926e8a62de2bba26f.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6555733c7423b7c5918658209d614add",
+  "path": "audio/b8/b817c9cd7db73c80dbad41a6da06c3f7266cdbf035cb0aaf82901d3fd0a826fa.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_da7346f618570b93c9396dc75479da2e",
+  "path": "audio/ba/ba3428c8db639c107b1fad3ae69b83d3808646927f18c82d1cbf8526c2685118.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_4d6a99d0012a68cf23707b96fdc51cff",
+  "path": "audio/af/afc9291f39411b4bb1d21f674917a93d751d42c95f99bb9053f74b447c628cbd.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0ad644bce2a9f73ef6a71afa017df154",
+  "path": "audio/54/54dbc7bc7521e40062c9ec01833e5f7665011063f262dbb1546709b0918b3688.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_6b08ee36b1bd3ff15cc54d677c152a64",
+  "path": "audio/2d/2d8d1e127536e4c7dde874763884f71ca2791c34320408f598a8907769b908da.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2583f4211b6aa03cadc9a661bfe63df1",
+  "path": "audio/2c/2cb896ab637dca2c34e53f80ec5273c833428540c2b262c18a6db49d9e028795.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d72504d7d491f9b512966bb8242691e3",
+  "path": "audio/54/546cfb888ef1341e12ccd52a4497fa6627202af63333c0266caab3897c50a305.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9eaa103bb5164c50f3d15074e8d49b57",
+  "path": "audio/1b/1bb2960118a7714a72ab94ca6eec7a8ce4cd7d0f655336d268e0a8926ae4d92b.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b10f2ed4fc0692dcba6c7bae73ac6335",
+  "path": "audio/d6/d66997b73bcde5dbd819054948c180141c75537456fda389032042c67cb4ed75.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_b2de7baabf451e17f55337eb5a556e01",
+  "path": "audio/59/5960ce8969ae8fe117f0812296b6eb696288ba0fdb01d9fa81ca4143b1c45d53.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_aa879a792c3f1fb3ffe640f3f0db2081",
+  "path": "audio/94/942d1e3d5c0f8d9f1e4e7083f56c59931e64c58b51e0eae8ada49fe31f3d872b.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7ff7d23125d0e5a86f5bfb717f5eb082",
+  "path": "audio/b1/b1ceddd899d8966078b4fb2b2debeb164c82881a3ad648bd6aec38d2efa597eb.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_b9f772d4b988d26dd6c284def40eae50",
+  "path": "audio/2c/2c3fc568bb4aec4bc1dae879810772e8142fcaed56e691531da79cc151d35978.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_26c4678ece997960d0e19d481e67af03",
+  "path": "audio/42/421b06f45bd8cc0467fb28aabe3c41ec4b8b38add7a7bca303615ad5a74d4184.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_28b9f7be5f42ad108335c075b81f0a12",
+  "path": "audio/4f/4f5cd504a0c9d405921014c7662f540218997488ac942f9f2086aa98171de6cf.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3fff80bccc26050f91397d9d88f054d7",
+  "path": "audio/2f/2f722daa62bf5fc78e2fdb6d16b29e631e95a453dc82711fb1d4b4c6f4701f52.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_1dcd540b94867c6c9cb2fba01ce40e0c",
+  "path": "audio/4a/4aeb3e4ac576e9ac7d9af09729696bc351078c55fa6c4cc3f78385d150040fe5.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a87bdaab4d11db00c1c18ae12b545fb1",
+  "path": "audio/34/3466988b0b170ee2fd6b6a0fe0f60a294170e8775a502355eb0e60638cd691a5.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9330a86042d5cc7385b4cd2f8ac3f469",
+  "path": "audio/9c/9c12d2eb3c6fa02b5abe13af8147c1c95c9a92ae16d4629d8443844d912ce121.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a00a0e562cb2fa0c593413eb1ee04169",
+  "path": "audio/d9/d9c648acb092edbb3e248ce7ca9d59f786ee5647a8ab0c21c5c7e378677ae08c.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_d0845b4bc0874664cf6fa8750cc93689",
+  "path": "audio/b0/b0106fa29b840b0dc579923a9702851f5c466b52d4e1a32e343a42842b659760.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_c09d3b6d2b97f8773d75ae4f38a5e9f6",
+  "path": "audio/b8/b844f514b826c5baa222ee46ede5e4dab570235875e87701e2e85b83b675d25c.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_65113d45004b39440c7aeefbac8660b5",
+  "path": "audio/ce/ce597d074cb3fd3e9eb00cf1ab18ed31844eaf7da66f20e505528907b089f389.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_914873428f2f60088dcf49220f284c86",
+  "path": "audio/a1/a1b5e9f4e17710ff9a461ccab5e0922bc30b4eb225122b9aea63d61a84c99c77.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d7980e61cf98f64af5590cefc86f7678",
+  "path": "audio/f0/f0a3409ccd8b4d6feaf7ef95d44e7cfb339d825cd6622bf20fc1c22ca48953d1.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_62130f65a12d6f2660e013b8a5d40c39",
+  "path": "audio/2e/2ec9be5b33981b81ed0bb05a00b78119b6b100b284264b5e20c0519bc1023a3a.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_145c70122763e54a09678ffd9aa801da",
+  "path": "audio/a8/a80682d2be5002c8a3e7923f901f0913b72930237c4d9c3700f62f0883cbaad2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7f0f19cc42b989f76eaf2151205247d4",
+  "path": "audio/88/886ebc13fbce2407f6aa3147d11f778fbf898eed74c4a4224ae769fdfbaf89b8.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_7cdafacd9fb6955eb36fc939621ecb0d",
+  "path": "audio/4e/4e67f61a4420033716b6932c72478e6b9c8e45df31e545c8b16b8e04b419dfe9.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b3816f0ba7842fec2b76e6094c1416d5",
+  "path": "audio/8c/8cc627dc45700eb8ebee629a8159d704558009ac1befe2e7b1dd7ac5a7c4cbe9.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ebcecaa0b09701c9c19f57ef15d04b25",
+  "path": "audio/97/97da615c7f95801e0c51f7f5a840fcf12e25539fe77b8238a94e8425d858dcd9.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_6f66802a7e3c9ef000feebacd60be4d5",
+  "path": "audio/ba/ba365bb9ef652197291738d53a3a8ed2210699b8efa0c1eb0948aa8623072737.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_eaf1774806494940b1a80f33688d0fa0",
+  "path": "audio/08/08a6e31c0282d323ba45f8fd7ebc192fe3ecddb815be7f1142989b0da5d853e9.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_8e9ee60c9f408d254b40d0592ceb9949",
+  "path": "audio/84/84b1224d9b92ae410ce2b690d43976d765915b6ea335f8c4419adf225b25e719.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7fac7e44c71b1a888e69339c3e2228cf",
+  "path": "audio/25/25c98043d58e4eb12d911d64ba809a93f1f5fc9d6a0981cf22e9cd690c27922f.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b6ea1cb2c3c1fcd98158f8541e27eeb4",
+  "path": "audio/ac/acf43c3b8f1dbb2a9237b58e35d68fd038855c15e1b64b4683d412a5635dee15.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_544853d28818bd1c27813fe305e4bd27",
+  "path": "audio/8e/8e5468514f64326f464cf009b894b56a117ba76ba129e224e1e691eeec7e8600.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f80a1987af0b7b16066086607e418e02",
+  "path": "audio/6b/6b6cb25a7dc17e8bd1dc3a7d649254a9e89cd0ba49b2485ae8a67670a564d5e2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_64874294605bafee6030b763a3a174d9",
+  "path": "audio/ac/ac4734e552181a093f8d6b4f052c000271d3b2a0a7ab3dbf7b385cb624a0fbd9.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_daa144f1c2e8e5cdf34c2919acd7be38",
+  "path": "audio/e5/e5808f53e631735d7f337a227a0c24c8a3d610a0355be0de21b2f0362e57089f.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_66dd0569335b53eb0a1112de08f2ef2d",
+  "path": "audio/f6/f6d8cb2396ba2a89ae9b26539d6c3e1b830defb6709c949437b98dace80a6689.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d10f8a11f312d53de049a29b47742922",
+  "path": "audio/b3/b33e97416da7693d323961eca9fcf00df75896413a7c490e6faf7115baa0a7c6.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_71bf009f764068e429dc3b7905e992bd",
+  "path": "audio/9d/9db75eefb938923937eebb49367dd386d2b404ea8ecdde0ec40ecf2db4c6aba0.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_654598ec0eeada89c693f965cf263ad6",
+  "path": "audio/78/7893539e0686bf5ecf1ad6320b405ce6673c18503c039a34b90ac247b899f555.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_0e5597e8c50017f46e6448563e0f50f5",
+  "path": "audio/fd/fdc8bcdf545f9b5f9fec9fedf0e438f5ffc656646aaeff917bda79ec0fdeec6a.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ba286bd35902b8f92e7e8774c642ef78",
+  "path": "audio/70/709f6dfdaef5846b293d319abd8ddcc66003334bd1568f52b6216b727ec529ba.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c982343010bd3eb6470aebe67abd9abc",
+  "path": "audio/bc/bcfcf67f792b87bd690fd24e402eb7c7de1df161c5774fe007923c633733fa3b.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_55b2949ef7caf776559f17cb8601359c",
+  "path": "audio/cd/cdc95f14b2d93e3377f7a85e6af9380b906fcb68f2229e885a2a5d5c14b2a0e2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2588f0980e0b79a1c5b01b4201170021",
+  "path": "audio/a5/a58debbf1a557d6e8b37b2fba21cc32648535ba14b5c917126be8d92a474babb.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_dc483a0c99265a966dfc2740c7a78d3c",
+  "path": "audio/59/59329fba7ba85f7d17ad0823428f438e225534d04c34ab90059fc45f92d7de48.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_cdcdb8220f64262d70e805a5e9f15847",
+  "path": "audio/16/16863452a54385a69684eda0009eb8149d943c74947c05d1a6a06d9f53c29013.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3cfdeafa74ae3f4f94143a86588ca9eb",
+  "path": "audio/65/65bba90ed3ec397f0b0b53413dacfc499442b1e3440b2eb3554f2833bd5ba868.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_00b71df8440e7365f24498fb786049f9",
+  "path": "audio/cb/cb76256ae50038453c02c96fb14675c54b99d899fecb496f9a2c699973473fe3.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e650e8eabe9fc9c4ca01736c343057de",
+  "path": "audio/10/10cb85f1e4916f2bfa9ebd3386b8386120922cfc2f06b9c5a16a2dddcbe02643.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_1a74dfa016cd39aeebe66c1ba09a6299",
+  "path": "audio/62/62f50c1ad53251d78e1fa37755cd1b5b495acee36fe97427eb17cb3e6380898e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_923cf23b5b4cae970b9b15ce28e9eb83",
+  "path": "audio/48/48985c85ea200dd6b05733e3829e2c0b161348d0ef53d7808296fc11cb3b7a93.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d4d5f5e74acca4de1b340a49cc3d0b16",
+  "path": "audio/63/636fa7ea3e4d3ce168bbef31e1498375e1773c58ffc488e7f58749ebcb0082cb.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_c7f07d8bd7ebd8059a85db56c55e6217",
+  "path": "audio/af/afe230557792d93c4b356c4d1afe20f84eb9d0902a89801bc39c781f2090faf0.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d88f4fb6b5834ddb2c9841f1ad61d8b5",
+  "path": "audio/45/4569b204d5575bd9234a3c3c2444054847256433818e4ed89f0211cc01d120ce.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7386fe977d3f959422cfaf081c48ab35",
+  "path": "audio/7a/7a2f5e460752fa33031caac29a3652917d37cb8b9f8eab56e580062e2308e2c2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_11ae334d62636a2f10b987f4a6e7599f",
+  "path": "audio/5d/5dd4aa6edc326f340a3c25ddf7dd44d9325f41763cbbbd1f1e69b66e8aac77fa.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9589fea33de171ed43e48336995574a8",
+  "path": "audio/f9/f96b1a12efda8f1af466bbe956eecc904a948a707511910d2e0130ba62260377.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d2de24e47517ccc8f7ac985cf544d637",
+  "path": "audio/f4/f4a99e31025db4179eb8a36486c6d204c82e2c197599c80b5d138abfabc6dbaf.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_f5641e9c66366b3185a3d407c758cdd2",
+  "path": "audio/43/4317d26650e5321fe09c03759a1351c0f325fd02f8f2ec3e07eb22dca2603838.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0365a72790d5ccc281f01a81390aeabd",
+  "path": "audio/80/809a9f39b3f1ad25c797375c43b4e201309c9dd7895081e2f55e68cfb7c35b29.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_6eaa54219b8ab577041f26759cc2383f",
+  "path": "audio/73/73aece9819ebdc053f92b8e74b463b349a19b16780b68f898eb5cfa9268ab4c6.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_647149c51cef67d6eccb4adb32fc96f3",
+  "path": "audio/6f/6f810c2a4c1baae6fd35b683df31bd3aec58890d2fa9f6b7c69e3af91f924c1e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_250f8b40c4728bb5920b123f38632ecb",
+  "path": "audio/45/45aa3d9336ddefa035ab08db8e7aece115b4b50b22f8bd181d3cc702ccea694b.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_87b5adfa3660b622215c650f82df0fa3",
+  "path": "audio/1b/1bcca5be0270d6cce27e54fe598e69c69e4bcd44357b51bcc1d9f41a44affa4b.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_597f77203066a3398264710c09dba9e6",
+  "path": "audio/29/290be9926cf27b4f94c36450187e3cb9a31f97b1d3068b8aa41db72b5346131e.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_b0543b8207d97ee038e315432435c7b4",
+  "path": "audio/c4/c498b33ce3a1260369e816933d7d79486e8264636ec51f2cf6e88a62e54237c0.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_85325e481b2e0432c66848dcb55a2b24",
+  "path": "audio/11/11225ca3046aa20ef7ae4bfb50306c0cfab0bd3b0e96323c658869b0bac2c208.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_833818bcea4149dc6bbe8b11d3acdd3f",
+  "path": "audio/bf/bf3a7139919609fc4637e126f083223a8351be8c6b5f58f422539e1216e07689.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_d94c47caa09dc0f28532b42845529062",
+  "path": "audio/92/9231fbab418f16351704ee472fbffb90edd6c434f4dc822213f65a05d189c1c4.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9cc46b9025b781649ca269a03ff21672",
+  "path": "audio/20/20c4709adb97d97835b513665effea4303ce6089a8733253ce5ad110a64f0dcc.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_656ee7f08d97b20bf42448391b1ef5ea",
+  "path": "audio/b7/b7c97db65eef74f229731eb0357edd39e2e75c4e7b1de7ec73677a739c5e6abc.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7ff5203afb15ae644058e96d1d058f09",
+  "path": "audio/ef/ef40d527340c33d71ceb4d5ad3e0421360e87f31fb05b1aede05f97afe9be000.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_2ed78db7d4a79eade4d6eefbaf6a9480",
+  "path": "audio/64/644efaed74c620ee33e5c1d9f969578c89713c16a3f59f2c3ddb38e36184c56d.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_48055246d7bb7e6db4fc694f02f28f84",
+  "path": "audio/86/8644aafd3ca2fb2028c5e259da56c12a15cf84e555e4baf65b315a6160643046.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_88af49da721bb226f64597dbfbb3ab1f",
+  "path": "audio/d2/d255276869046e0bdf24fa0e6f944decefbb59d8778602a8ea40cfad6f7e32ea.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_811e88fbf51f34b062613bcb9bcaa906",
+  "path": "audio/03/039ef340d338b7dec547a1607b95f14cbdb35fd46b35146a360d1d1dfaeef5be.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_019391b512055e9ceed5405316270b99",
+  "path": "audio/50/50de3128aaf7d3ed887e33756f4fcd176cbdf76e2308101ae31d0aae867e0366.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_a50102b7e60fe91a3611decbf5b46525",
+  "path": "audio/1c/1cd3ed6f4b3ff3d1ec013f79f6c01eb4447e36834abfef9e3746ffae2c535634.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0513720db7084b9fcbf5f2911776bf83",
+  "path": "audio/e8/e84e41775eb6ebaf5808baa8df4fca155cc57510525022cfab88d1878925870c.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_9ece7bb96bfc3274ec525f82f4ab96ca",
+  "path": "audio/e1/e15962394f95b85e1758508b87c8dd2c933e336ea5dbe380498136951e7ee636.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_ff832313b5ff6ad5232cd070b2546772",
+  "path": "audio/e9/e928f85ecf527cea04a11eab93022bd06858f594ec478dc7bd5e31ec1a16face.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7340e65887009052f2e896a8abf91cd2",
+  "path": "audio/8a/8af0099f008e500fcafd6ce4d5335d61518e61bb2b745b81791ff93eb4ec17a2.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_09823e8db14a7abd96d954f52ae779c3",
+  "path": "audio/87/878f31d2d49c80043d200ee8f841b4bb325bba6520e017df316705be27574846.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_e63a713169bcc12913391a4a867017e2",
+  "path": "audio/f4/f48305fcb948494e2fd92abe432da3e2d994a4782990f7971af5a9355d9f2f40.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_7e61a8ee50b38ef74742963c3ff05700",
+  "path": "audio/7a/7ad1d179dd4fde71b7b27a95c2f517e2b178e535a76b76896f6776abbed4ea6a.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3a43cd343deede168cdb2afe31c9d5c7",
+  "path": "audio/07/070d1f6e14d26a41a1e9c5dcf207cb664119338cd72dd64461a2c2566dd934da.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_3acfddbc73a96fd8642d0a07761ee286",
+  "path": "audio/cf/cf8e74914a2a4ef70deed757415209240cdddd953ef9c4fbaf886ff44085311a.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ },
+ {
+  "id": "beans_next_0ef638e4b030f11622732abea7f38de5",
+  "path": "audio/72/72f215128961f97635175f4b9a9a38c2011cf33875ade89492c637bcfe786037.wav",
+  "task": "amphibian-presence",
+  "source": "xeno-canto"
+ },
+ {
+  "id": "beans_next_8cdc575e0fd8ad01a3629f2adbb7adbd",
+  "path": "audio/59/59054c16b9e360fb886f01a081e40f3dd248561479edb384dae910e3082faf04.wav",
+  "task": "amphibian-presence",
+  "source": "inaturalist"
+ }
+]

@@ -1,0 +1,398 @@
+{
+ "development": {
+  "full": {
+   "all": {
+    "n": 12000,
+    "inside": 12000,
+    "assigned": 0,
+    "changes": 3568,
+    "near": 0,
+    "mean_cos": 0.45736289490014315,
+    "assigned_cos": null,
+    "span": 0.5303960288731175,
+    "scale": 5.1652148652684025,
+    "mean_distinct": 24.0,
+    "all_in_bank": 12,
+    "mean_run_frames": 3.35195530726257
+   },
+   "anchors": {
+    "n": 288,
+    "inside": 288,
+    "assigned": 288,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.8853441302975019,
+    "assigned_cos": 0.8853441310527128,
+    "span": 1.000000000128792,
+    "scale": 5.227011932102297,
+    "mean_distinct": 24.0,
+    "all_in_bank": 12
+   },
+   "other": {
+    "n": 11712,
+    "inside": 11712,
+    "assigned": 0,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.4468387661608638,
+    "assigned_cos": null,
+    "span": 0.518848390235683,
+    "scale": 5.163695265264289,
+    "mean_distinct": 24.0,
+    "all_in_bank": 12
+   },
+   "means": {
+    "n": 429,
+    "inside": 429,
+    "assigned": 0,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.4931996442151792,
+    "assigned_cos": null,
+    "span": 0.6341462810728442,
+    "scale": 3.9299796197869887,
+    "mean_distinct": 11.833333333333334,
+    "all_in_bank": 12
+   },
+   "angles": {
+    "cosine": 1.566252541551627e-08,
+    "distance": 1.522230086324986e-08,
+    "length": 7.998785469395575e-09
+   },
+   "pairs": 5994000
+  },
+  "random": {
+   "all": {
+    "n": 12000,
+    "inside": 4,
+    "assigned": 0,
+    "changes": 10778,
+    "near": 21,
+    "mean_cos": 0.055058282291827104,
+    "assigned_cos": null,
+    "span": 0.003631122757727156,
+    "scale": 5.185994694341788,
+    "mean_distinct": 656.25,
+    "all_in_bank": 0,
+    "mean_run_frames": 1.1121408711770158
+   },
+   "anchors": {
+    "n": 288,
+    "inside": 0,
+    "assigned": 0,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.05502344797261887,
+    "assigned_cos": -0.0008769159903609829,
+    "span": 0.0036631933284481995,
+    "scale": 5.24856932963854,
+    "mean_distinct": 24.0,
+    "all_in_bank": 0
+   },
+   "other": {
+    "n": 11712,
+    "inside": 4,
+    "assigned": 0,
+    "changes": 0,
+    "near": 21,
+    "mean_cos": 0.055059138873446975,
+    "assigned_cos": null,
+    "span": 0.0036303341371356546,
+    "scale": 5.184455973801703,
+    "mean_distinct": 640.1666666666666,
+    "all_in_bank": 0
+   },
+   "means": {
+    "n": 429,
+    "inside": 0,
+    "assigned": 0,
+    "changes": 0,
+    "near": 2,
+    "mean_cos": 0.055752865883298135,
+    "assigned_cos": null,
+    "span": 0.003664911607634274,
+    "scale": 3.945294277487219,
+    "mean_distinct": 29.5,
+    "all_in_bank": 0
+   },
+   "angles": {
+    "cosine": 2.270154453309914e-09,
+    "distance": 3.788688268293436e-09,
+    "length": 2.635103317572197e-09
+   },
+   "pairs": 5994000
+  },
+  "loss": {
+   "adjacent": 8420,
+   "identical": 0,
+   "residual": 0.5068717610378589,
+   "cosine": 0.560069656969093
+  }
+ },
+ "validation": {
+  "full": {
+   "all": {
+    "n": 90000,
+    "inside": 90000,
+    "assigned": 0,
+    "changes": 27320,
+    "near": 1,
+    "mean_cos": 0.4556226770316561,
+    "assigned_cos": null,
+    "span": 0.5171079749686988,
+    "scale": 5.26724890235574,
+    "mean_distinct": 24.0,
+    "all_in_bank": 90,
+    "mean_run_frames": 3.2834731849689893
+   },
+   "anchors": {
+    "n": 2160,
+    "inside": 2160,
+    "assigned": 2160,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.8905188211688289,
+    "assigned_cos": 0.8905188213385745,
+    "span": 1.0000000000378455,
+    "scale": 5.274848759004209,
+    "mean_distinct": 24.0,
+    "all_in_bank": 90
+   },
+   "other": {
+    "n": 87840,
+    "inside": 87840,
+    "assigned": 0,
+    "changes": 0,
+    "near": 1,
+    "mean_cos": 0.44492850955287316,
+    "assigned_cos": null,
+    "span": 0.5052335809096214,
+    "scale": 5.267062020634876,
+    "mean_distinct": 24.0,
+    "all_in_bank": 90
+   },
+   "means": {
+    "n": 2886,
+    "inside": 2886,
+    "assigned": 0,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.4909992086199614,
+    "assigned_cos": null,
+    "span": 0.619743537495709,
+    "scale": 4.237218313136868,
+    "mean_distinct": 10.488888888888889,
+    "all_in_bank": 90
+   },
+   "angles": {
+    "cosine": 1.280150209448383e-08,
+    "distance": 2.2130865114600624e-08,
+    "length": 1.3856157098138204e-08
+   },
+   "pairs": 44955000
+  },
+  "random": {
+   "all": {
+    "n": 90000,
+    "inside": 31,
+    "assigned": 0,
+    "changes": 80754,
+    "near": 167,
+    "mean_cos": 0.05515215232806901,
+    "assigned_cos": null,
+    "span": 0.003546408889529449,
+    "scale": 5.287922429406618,
+    "mean_distinct": 672.4,
+    "all_in_bank": 0,
+    "mean_run_frames": 1.1132551580822325
+   },
+   "anchors": {
+    "n": 2160,
+    "inside": 1,
+    "assigned": 0,
+    "changes": 0,
+    "near": 5,
+    "mean_cos": 0.055261918119396326,
+    "assigned_cos": -0.0003432793333088872,
+    "span": 0.003586040497705465,
+    "scale": 5.296656568109214,
+    "mean_distinct": 23.988888888888887,
+    "all_in_bank": 0
+   },
+   "other": {
+    "n": 87840,
+    "inside": 30,
+    "assigned": 0,
+    "changes": 0,
+    "near": 162,
+    "mean_cos": 0.05514945316926588,
+    "assigned_cos": null,
+    "span": 0.0035454343417874157,
+    "scale": 5.287707655504094,
+    "mean_distinct": 656.6666666666666,
+    "all_in_bank": 0
+   },
+   "means": {
+    "n": 2886,
+    "inside": 0,
+    "assigned": 0,
+    "changes": 0,
+    "near": 5,
+    "mean_cos": 0.05567305325062549,
+    "assigned_cos": null,
+    "span": 0.003734709872622914,
+    "scale": 4.255635844208187,
+    "mean_distinct": 26.9,
+    "all_in_bank": 0
+   },
+   "angles": {
+    "cosine": 2.371091448183371e-09,
+    "distance": 5.618772219706871e-09,
+    "length": 4.114797740955233e-09
+   },
+   "pairs": 44955000
+  },
+  "loss": {
+   "adjacent": 62590,
+   "identical": 0,
+   "residual": 0.5193111770875136,
+   "cosine": 0.539091997875322
+  }
+ },
+ "both": {
+  "full": {
+   "all": {
+    "n": 102000,
+    "inside": 102000,
+    "assigned": 0,
+    "changes": 30888,
+    "near": 1,
+    "mean_cos": 0.4558274085455958,
+    "assigned_cos": null,
+    "span": 0.5186712754280421,
+    "scale": 5.255244897992523,
+    "mean_distinct": 24.0,
+    "all_in_bank": 102,
+    "mean_run_frames": 3.291384317521781
+   },
+   "anchors": {
+    "n": 2448,
+    "inside": 2448,
+    "assigned": 2448,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.8899100340074964,
+    "assigned_cos": 0.8899100342461204,
+    "span": 1.000000000048545,
+    "scale": 5.2692208970157495,
+    "mean_distinct": 24.0,
+    "all_in_bank": 102
+   },
+   "other": {
+    "n": 99552,
+    "inside": 99552,
+    "assigned": 0,
+    "changes": 0,
+    "near": 1,
+    "mean_cos": 0.4451532456244015,
+    "assigned_cos": null,
+    "span": 0.5068353231832758,
+    "scale": 5.254901225885395,
+    "mean_distinct": 24.0,
+    "all_in_bank": 102
+   },
+   "means": {
+    "n": 3315,
+    "inside": 3315,
+    "assigned": 0,
+    "changes": 0,
+    "near": 0,
+    "mean_cos": 0.49128397087346015,
+    "assigned_cos": null,
+    "span": 0.6216074219586322,
+    "scale": 4.197458011644531,
+    "mean_distinct": 10.647058823529411,
+    "all_in_bank": 102
+   },
+   "angles": {
+    "cosine": 1.566252541551627e-08,
+    "distance": 2.2130865114600624e-08,
+    "length": 1.3856157098138204e-08
+   },
+   "pairs": 50949000
+  },
+  "random": {
+   "all": {
+    "n": 102000,
+    "inside": 35,
+    "assigned": 0,
+    "changes": 91532,
+    "near": 188,
+    "mean_cos": 0.05514110879439349,
+    "assigned_cos": null,
+    "span": 0.0035563752269644725,
+    "scale": 5.275930931163696,
+    "mean_distinct": 670.5,
+    "all_in_bank": 0,
+    "mean_run_frames": 1.1131239496256848
+   },
+   "anchors": {
+    "n": 2448,
+    "inside": 1,
+    "assigned": 0,
+    "changes": 0,
+    "near": 5,
+    "mean_cos": 0.05523386280801074,
+    "assigned_cos": -0.0004060601164914867,
+    "span": 0.003595117301322257,
+    "scale": 5.290999245936194,
+    "mean_distinct": 23.99019607843137,
+    "all_in_bank": 0
+   },
+   "other": {
+    "n": 99552,
+    "inside": 34,
+    "assigned": 0,
+    "changes": 0,
+    "near": 183,
+    "mean_cos": 0.05513882795799307,
+    "assigned_cos": null,
+    "span": 0.0035554225530048554,
+    "scale": 5.275560398833225,
+    "mean_distinct": 654.7254901960785,
+    "all_in_bank": 0
+   },
+   "means": {
+    "n": 3315,
+    "inside": 0,
+    "assigned": 0,
+    "changes": 0,
+    "near": 7,
+    "mean_cos": 0.05568338194426548,
+    "assigned_cos": null,
+    "span": 0.0037256771559773254,
+    "scale": 4.215473994397239,
+    "mean_distinct": 27.205882352941178,
+    "all_in_bank": 0
+   },
+   "angles": {
+    "cosine": 2.371091448183371e-09,
+    "distance": 5.618772219706871e-09,
+    "length": 4.114797740955233e-09
+   },
+   "pairs": 50949000
+  },
+  "loss": {
+   "adjacent": 71010,
+   "identical": 0,
+   "residual": 0.5178477163757895,
+   "cosine": 0.541675790671174
+  }
+ },
+ "numeric_check": {
+  "verified": 1063,
+  "difference_threshold": 0.001,
+  "changes": [],
+  "changes_membership": 0
+ }
+}

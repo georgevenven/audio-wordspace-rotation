@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "beans_next_60a2ff15f0d9fa99f880ea100f41a0dc",
+  "neural": "clicks 5400/62 + wavy trill 5400/33",
+  "mel": "clicks 5400/78 + raspy noise 5400/63",
+  "direct": "4928 5406 6656 13 -2 14 21 32"
+ },
+ {
+  "id": "beans_next_a0a5e62b152e685b6b7faa1a15bd2cd7",
+  "neural": "varied notes 5400/53 + rising whistle 5400/45",
+  "mel": "rising whistle 5400/45 + falling whistle 5400/44",
+  "direct": "2125 4438 6938 60 -5 43 50 32"
+ },
+ {
+  "id": "beans_next_c0ea384a2c4b86a66fbcc589845329d8",
+  "neural": "varied notes 2000/29 + steady tone 3300/27",
+  "mel": "steady tone 230/36 + varied notes 5400/35",
+  "direct": "1188 2344 7144 45 -2 9 10 56"
+ },
+ {
+  "id": "beans_next_bd302dbde660afcee0dbed9372ee6dc3",
+  "neural": "varied notes 2000/28 + falling whistle 2000/26",
+  "mel": "rising whistle 2000/42 + falling whistle 2000/41",
+  "direct": "2188 2625 6469 47 -5 11 10 40"
+ },
+ {
+  "id": "beans_next_f1d2986f30a75e4e8fa0ba1c23a6b074",
+  "neural": "varied notes 5400/58 + harmonic moan 3300/48",
+  "mel": "varied notes 5400/72 + rough buzz 5400/65",
+  "direct": "6625 7344 7500 29 -4 21 33 64"
+ },
+ {
+  "id": "beans_next_509b9c7e6f46b99bb7ee51fe29e76c10",
+  "neural": "raspy noise 230/53 + wavy trill 230/49",
+  "mel": "varied notes 230/67 + short chirps 230/63",
+  "direct": "188 219 2556 57 -3 9 9 40"
+ },
+ {
+  "id": "beans_next_4f51f5293938a991a8b8471bc8af1234",
+  "neural": "clicks 5400/20 + varied notes 5400/18",
+  "mel": "clicks 230/60 + raspy noise 230/37",
+  "direct": "438 5875 6031 14 -1 19 12 204"
+ },
+ {
+  "id": "beans_next_510668af36c6eb839a66a66485c774bb",
+  "neural": "varied notes 5400/24 + clicks 5400/19",
+  "mel": "clicks 230/47 + varied notes 5400/37",
+  "direct": "188 1391 3772 30 -2 8 16 40"
+ },
+ {
+  "id": "beans_next_636620f7e0d037671df6c5a6f017ec54",
+  "neural": "harmonic moan 700/62 + clicks 3300/39",
+  "mel": "harmonic moan 700/63 + wavy trill 3300/63",
+  "direct": "2812 3312 3531 45 -2 22 9 232"
+ },
+ {
+  "id": "beans_next_1d73205d6ebff19fadf21f6a2ff9a127",
+  "neural": "steady tone 400/28 + raspy noise 230/28",
+  "mel": "varied notes 230/50 + rising whistle 230/47",
+  "direct": "281 375 3562 14 0 32 12 24"
+ },
+ {
+  "id": "beans_next_1926fab1ace9348d31d1023d6f80bcd9",
+  "neural": "short chirps 3300/53 + varied notes 3300/51",
+  "mel": "rising whistle 3300/77 + falling whistle 3300/74",
+  "direct": "2625 3109 3438 45 -1 19 12 164"
+ },
+ {
+  "id": "beans_next_010e5a0fbf10d9298c0adfe555641efa",
+  "neural": "varied notes 5400/27 + short chirps 3300/21",
+  "mel": "rough buzz 230/47 + raspy noise 400/42",
+  "direct": "206 438 2981 20 0 39 7 128"
+ },
+ {
+  "id": "beans_next_dda48c4cfaca132de4dfb5093e9f0533",
+  "neural": "steady tone 3300/46 + raspy noise 230/45",
+  "mel": "steady tone 230/50 + raspy noise 230/46",
+  "direct": "344 3938 6438 48 -9 11 16 48"
+ },
+ {
+  "id": "beans_next_4354aeb3036110ce2d0b317f12dd81e0",
+  "neural": "varied notes 5400/40 + rough buzz 5400/33",
+  "mel": "varied notes 5400/48 + harmonic moan 3300/46",
+  "direct": "2781 3281 7500 24 7 30 18 140"
+ },
+ {
+  "id": "beans_next_bc2a7fd5d58c159c73234d28e209327a",
+  "neural": "varied notes 5400/64 + rising whistle 5400/58",
+  "mel": "rising whistle 5400/68 + falling whistle 5400/68",
+  "direct": "3000 4000 6438 40 -8 34 35 64"
+ },
+ {
+  "id": "beans_next_822899d87fc7ca0898f32bc22267dce3",
+  "neural": "varied notes 5400/40 + steady tone 3300/35",
+  "mel": "steady tone 230/47 + raspy noise 230/34",
+  "direct": "2781 3188 3562 21 10 21 17 80"
+ },
+ {
+  "id": "beans_next_f35a4a9394eb1c231bf14a0560323420",
+  "neural": "pulsed trill 3300/50 + steady tone 3300/48",
+  "mel": "steady tone 3300/57 + pulsed trill 3300/45",
+  "direct": "2688 2906 3156 25 0 84 13 40"
+ },
+ {
+  "id": "beans_next_7b2d12d4ef1e58a62883eee08b99f3df",
+  "neural": "varied notes 3300/35 + steady tone 3300/32",
+  "mel": "rising whistle 3300/42 + falling whistle 3300/42",
+  "direct": "2375 3656 3781 66 16 17 15 80"
+ },
+ {
+  "id": "beans_next_04ba5e58e5bf7163bac8d5f2cf044115",
+  "neural": "varied notes 5400/55 + rising whistle 5400/48",
+  "mel": "varied notes 5400/69 + falling whistle 5400/66",
+  "direct": "3281 4344 6506 26 1 20 8 40"
+ },
+ {
+  "id": "beans_next_8e8f5f8d464061bc8569688182036301",
+  "neural": "varied notes 5400/53 + harmonic moan 3300/45",
+  "mel": "falling whistle 3300/67 + rising whistle 3300/65",
+  "direct": "3750 3906 3938 62 0 13 4 380"
+ },
+ {
+  "id": "beans_next_ac187e25c4a574f8477c02b7a056c737",
+  "neural": "raspy noise 230/30 + pulsed trill 3300/24",
+  "mel": "raspy noise 230/55 + clicks 230/54",
+  "direct": "188 250 281 77 14 5 6 40"
+ },
+ {
+  "id": "beans_next_6d3d51b561405d3ffe7225d8d82679a8",
+  "neural": "raspy noise 230/46 + steady tone 400/42",
+  "mel": "raspy noise 230/44 + rough buzz 230/41",
+  "direct": "219 875 1562 20 -4 40 17 56"
+ },
+ {
+  "id": "beans_next_cd55e1bd4f85cd8528715a992685efb9",
+  "neural": "steady tone 3300/51 + pulsed trill 3300/49",
+  "mel": "steady tone 3300/51 + pulsed trill 3300/37",
+  "direct": "219 2875 3156 16 1 62 6 36"
+ },
+ {
+  "id": "beans_next_e0871965c8680d2ed7e93ba47327d1b8",
+  "neural": "varied notes 5400/28 + clicks 5400/25",
+  "mel": "clicks 230/42 + varied notes 5400/40",
+  "direct": "250 1969 7562 22 2 74 78 24"
+ },
+ {
+  "id": "beans_next_5ee445ceabc6aa5d015fd6961bb56bde",
+  "neural": "clicks 3300/64 + raspy noise 3300/27",
+  "mel": "clicks 3300/77 + rising whistle 3300/57",
+  "direct": "2375 2719 3281 26 0 26 9 296"
+ },
+ {
+  "id": "beans_next_ca376dacdc69e804e5657d009797f1b0",
+  "neural": "clicks 3300/32 + varied notes 3300/17",
+  "mel": "clicks 2000/44 + rising whistle 2000/44",
+  "direct": "1750 1906 1938 55 -2 25 6 52"
+ },
+ {
+  "id": "beans_next_f439032741f27b11da0af83daae10c0b",
+  "neural": "clicks 5400/56 + wavy trill 5400/46",
+  "mel": "clicks 5400/75 + rising whistle 5400/66",
+  "direct": "3775 4938 6531 23 -15 22 25 72"
+ },
+ {
+  "id": "beans_next_34f423f0459acae6b66b19abe97045c3",
+  "neural": "rough buzz 5400/33 + varied notes 5400/30",
+  "mel": "clicks 5400/59 + raspy noise 5400/51",
+  "direct": "2250 4297 6003 10 4 12 16 76"
+ },
+ {
+  "id": "beans_next_ecc447162eff16ee17d17e73d9d5b8bf",
+  "neural": "varied notes 3300/35 + short chirps 5400/34",
+  "mel": "rising whistle 5400/40 + short chirps 5400/39",
+  "direct": "803 4281 6481 52 8 3 9 24"
+ },
+ {
+  "id": "beans_next_8bec93719a58dc2dd3527faeef47e13d",
+  "neural": "varied notes 5400/32 + falling whistle 5400/25",
+  "mel": "clicks 5400/55 + varied notes 5400/51",
+  "direct": "1188 1500 7484 18 10 2 4 8"
+ },
+ {
+  "id": "beans_next_bbf6c3e3529d2792d6811c1052451d76",
+  "neural": "steady tone 400/46 + raspy noise 230/46",
+  "mel": "steady tone 230/60 + pulsed trill 3300/41",
+  "direct": "2997 3656 4531 33 -3 9 7 104"
+ },
+ {
+  "id": "beans_next_8f26ed5b5f7eabb3e6fda45d97d14de8",
+  "neural": "steady tone 3300/35 + raspy noise 230/31",
+  "mel": "rising whistle 3300/31 + falling whistle 3300/30",
+  "direct": "281 2531 2938 39 3 50 29 88"
+ },
+ {
+  "id": "beans_next_ef3a8caf730290dd4d1f59cb84aa75cc",
+  "neural": "short chirps 3300/44 + varied notes 3300/43",
+  "mel": "falling whistle 3300/79 + rising whistle 3300/78",
+  "direct": "2656 2875 3812 31 9 16 28 40"
+ },
+ {
+  "id": "beans_next_db8fa47669002905d57797fd36e3375a",
+  "neural": "steady tone 5400/43 + pulsed trill 5400/41",
+  "mel": "varied notes 5400/47 + falling whistle 5400/43",
+  "direct": "2472 2641 4888 39 13 2 3 72"
+ },
+ {
+  "id": "beans_next_ab8fd7800508599118bc93df85c13e9c",
+  "neural": "varied notes 5400/51 + rising whistle 5400/46",
+  "mel": "rising whistle 5400/74 + falling whistle 5400/73",
+  "direct": "4000 4656 5294 41 0 24 3 72"
+ },
+ {
+  "id": "beans_next_719c7d4bcb666d5449c99367e8b18162",
+  "neural": "varied notes 5400/27 + raspy noise 230/24",
+  "mel": "falling whistle 5400/41 + steady tone 5400/40",
+  "direct": "375 5531 6475 31 -14 8 2 56"
+ },
+ {
+  "id": "beans_next_fab8d00ee5522c8c8858961de6fd39c3",
+  "neural": "raspy noise 230/25 + varied notes 700/22",
+  "mel": "rising whistle 700/35 + falling whistle 700/33",
+  "direct": "531 656 1734 42 -1 16 13 88"
+ },
+ {
+  "id": "beans_next_20bedc7ac6c6c676cb93bdbd553e171a",
+  "neural": "steady tone 400/49 + raspy noise 230/46",
+  "mel": "steady tone 230/63 + rising whistle 230/42",
+  "direct": "250 1625 7438 19 4 9 11 32"
+ },
+ {
+  "id": "beans_next_f454081e818b441a638261916b1b7232",
+  "neural": "varied notes 5400/23 + clicks 230/18",
+  "mel": "steady tone 5400/52 + varied notes 5400/42",
+  "direct": "250 250 800 7 0 0 1 24"
+ },
+ {
+  "id": "beans_next_66e9bdeb51be71696ff788edd8acdc03",
+  "neural": "clicks 700/38 + short chirps 1200/23",
+  "mel": "clicks 700/42 + short chirps 1200/29",
+  "direct": "644 906 969 42 -1 38 2 988"
+ },
+ {
+  "id": "beans_next_de5e0ff2d03fd491f17d160cabced60c",
+  "neural": "steady tone 400/53 + raspy noise 230/48",
+  "mel": "steady tone 230/59 + pulsed trill 5400/41",
+  "direct": "188 281 625 16 1 99 1 9912"
+ },
+ {
+  "id": "beans_next_75835a0acb7e1df4ab2dea9fed94a21b",
+  "neural": "varied notes 5400/58 + rising whistle 5400/50",
+  "mel": "falling whistle 3300/71 + rising whistle 3300/69",
+  "direct": "3438 3938 4250 61 1 12 4 204"
+ },
+ {
+  "id": "beans_next_2bced80fc910540e8c30099a5f1b4815",
+  "neural": "varied notes 5400/42 + pulsed trill 5400/35",
+  "mel": "steady tone 230/44 + rising whistle 5400/39",
+  "direct": "2125 2562 6594 23 -3 23 10 40"
+ },
+ {
+  "id": "beans_next_604e7fcf80d4035b056a869aa0b47e73",
+  "neural": "steady tone 3300/40 + varied notes 5400/39",
+  "mel": "raspy noise 230/33 + rising whistle 5400/32",
+  "direct": "3694 3812 4281 41 3 10 7 144"
+ },
+ {
+  "id": "beans_next_c7599a1b229e43fe90af6da576b33e52",
+  "neural": "raspy noise 3300/33 + rough buzz 5400/29",
+  "mel": "falling whistle 2000/60 + rising whistle 2000/58",
+  "direct": "1594 1750 2500 21 0 45 3 152"
+ },
+ {
+  "id": "beans_next_e26903126f97d805058bcb83f7266422",
+  "neural": "varied notes 1200/22 + rising whistle 700/18",
+  "mel": "clicks 700/50 + varied notes 700/38",
+  "direct": "469 594 4938 55 -1 35 16 136"
+ },
+ {
+  "id": "beans_next_0e8b54e94f808d37e5f6c464fd6d1880",
+  "neural": "clicks 5400/60 + wavy trill 5400/30",
+  "mel": "clicks 5400/63 + raspy noise 5400/60",
+  "direct": "2906 5531 6188 9 3 22 22 32"
+ },
+ {
+  "id": "beans_next_7715c47773fc963a9d7247926f501bd9",
+  "neural": "varied notes 5400/43 + rising whistle 5400/34",
+  "mel": "falling whistle 5400/36 + rising whistle 5400/36",
+  "direct": "3047 4125 5594 49 -2 23 31 32"
+ },
+ {
+  "id": "beans_next_2fbd9e3bed8f5144051cad975ac66d09",
+  "neural": "short chirps 3300/29 + wavy trill 3300/28",
+  "mel": "rising whistle 3300/53 + falling whistle 3300/52",
+  "direct": "2512 3219 3625 48 -4 12 14 56"
+ },
+ {
+  "id": "beans_next_5e71ce2b277265ce51849b065ae407aa",
+  "neural": "raspy noise 230/22 + clicks 230/21",
+  "mel": "clicks 400/70 + rough buzz 230/40",
+  "direct": "188 219 312 70 0 22 8 176"
+ },
+ {
+  "id": "beans_next_a5cd046e7055068ccfb7a4ba28af2a5f",
+  "neural": "raspy noise 2000/26 + clicks 2000/22",
+  "mel": "rising whistle 3300/45 + falling whistle 3300/44",
+  "direct": "1369 2875 3131 28 6 29 27 112"
+ },
+ {
+  "id": "beans_next_e7c2760b7ce69bf39eb3c36c14888f73",
+  "neural": "steady tone 3300/45 + pulsed trill 3300/32",
+  "mel": "short chirps 5400/53 + rising whistle 5400/51",
+  "direct": "4281 4312 4344 76 0 16 1 1608"
+ },
+ {
+  "id": "beans_next_44681efef83dfdf8eec9dd3b8775eb30",
+  "neural": "clicks 3300/27 + varied notes 5400/18",
+  "mel": "clicks 230/52 + rough buzz 230/30",
+  "direct": "281 1625 2844 15 -10 6 8 40"
+ },
+ {
+  "id": "beans_next_0e73b2004a818d77c158a3a15d3c51e7",
+  "neural": "clicks 230/50 + raspy noise 230/49",
+  "mel": "clicks 230/84 + raspy noise 230/59",
+  "direct": "188 219 312 74 -5 21 16 44"
+ },
+ {
+  "id": "beans_next_eb5d931f865f9b77f580506bad159067",
+  "neural": "varied notes 5400/69 + rising whistle 5400/60",
+  "mel": "falling whistle 5400/81 + rising whistle 5400/80",
+  "direct": "3812 5250 7469 41 -14 25 20 76"
+ },
+ {
+  "id": "beans_next_f5fc08ce9925663e65a10b5158816845",
+  "neural": "steady tone 3300/47 + pulsed trill 5400/40",
+  "mel": "steady tone 5400/66 + pulsed trill 5400/47",
+  "direct": "875 3719 6656 6 0 100 1 9984"
+ },
+ {
+  "id": "beans_next_cb279ba4b2e045c982a88be06c3f0211",
+  "neural": "varied notes 5400/45 + rough buzz 5400/34",
+  "mel": "varied notes 5400/60 + falling whistle 5400/51",
+  "direct": "6612 7188 7531 25 -10 8 18 48"
+ },
+ {
+  "id": "beans_next_4311de95505770fc5bff92d67645a260",
+  "neural": "varied notes 3300/47 + short chirps 3300/45",
+  "mel": "clicks 3300/59 + varied notes 3300/55",
+  "direct": "1831 3188 5094 52 -5 19 25 72"
+ },
+ {
+  "id": "beans_next_69c6136be2ea6cc7670e483931f68323",
+  "neural": "varied notes 5400/38 + steady tone 3300/34",
+  "mel": "falling whistle 3300/35 + rising whistle 5400/34",
+  "direct": "3656 3844 4094 58 -2 16 5 264"
+ },
+ {
+  "id": "beans_next_2cf74fac41105a891befde6ce7dd812b",
+  "neural": "short chirps 3300/34 + falling whistle 3300/31",
+  "mel": "short chirps 3300/54 + rising whistle 3300/53",
+  "direct": "1016 2906 3031 65 -1 24 27 64"
+ },
+ {
+  "id": "beans_next_b3a1c6fbfc0020b3bad495444eb3134f",
+  "neural": "clicks 230/43 + raspy noise 230/37",
+  "mel": "clicks 230/89 + raspy noise 230/58",
+  "direct": "188 219 312 72 -2 17 18 64"
+ },
+ {
+  "id": "beans_next_5a374b93f4c0750e42f06d559aa68a10",
+  "neural": "varied notes 5400/30 + clicks 5400/27",
+  "mel": "clicks 230/40 + rising whistle 3300/39",
+  "direct": "188 1188 4263 15 -2 8 12 24"
+ },
+ {
+  "id": "beans_next_d134b060aa3820f20d664fdef7cb9916",
+  "neural": "steady tone 3300/27 + raspy noise 230/21",
+  "mel": "steady tone 3300/34 + rising whistle 1200/32",
+  "direct": "969 2375 3275 16 1 8 7 80"
+ },
+ {
+  "id": "beans_next_b7216d68e44d2b1c909665062ec9359f",
+  "neural": "clicks 5400/64 + wavy trill 5400/34",
+  "mel": "clicks 5400/83 + raspy noise 5400/61",
+  "direct": "2906 5469 7291 19 -1 15 29 48"
+ },
+ {
+  "id": "beans_next_8035f6ea5fa466e75b74730aeb57a192",
+  "neural": "raspy noise 230/28 + varied notes 230/25",
+  "mel": "clicks 230/60 + raspy noise 230/39",
+  "direct": "188 1312 1594 54 -1 12 19 40"
+ },
+ {
+  "id": "beans_next_86118b1adf081d932b8bd3207b0f5fca",
+  "neural": "varied notes 5400/38 + steady tone 3300/28",
+  "mel": "varied notes 5400/44 + falling whistle 5400/40",
+  "direct": "1969 3625 5087 25 -2 17 14 40"
+ },
+ {
+  "id": "beans_next_ebf9d926522f8cfcc90d25f91920b86f",
+  "neural": "varied notes 3300/27 + steady tone 3300/26",
+  "mel": "varied notes 3300/42 + steady tone 230/40",
+  "direct": "1369 4000 6575 35 4 9 7 24"
+ },
+ {
+  "id": "beans_next_bfe92f3428e376578f0c8af7639f957e",
+  "neural": "raspy noise 230/51 + wavy trill 230/44",
+  "mel": "varied notes 230/61 + raspy noise 230/61",
+  "direct": "188 188 219 72 -3 9 19 32"
+ },
+ {
+  "id": "beans_next_84240855c1c18585afc324ca80e58b96",
+  "neural": "clicks 1200/17 + raspy noise 230/15",
+  "mel": "clicks 400/65 + rough buzz 230/41",
+  "direct": "219 391 1281 51 3 38 13 48"
+ },
+ {
+  "id": "beans_next_e76b3694549375fc0fdeb56c85462aac",
+  "neural": "clicks 3300/40 + harmonic moan 1200/39",
+  "mel": "rising whistle 3300/52 + short chirps 3300/52",
+  "direct": "2406 2625 2906 44 10 25 11 176"
+ },
+ {
+  "id": "beans_next_70c43d9e540417651827381c320b8e63",
+  "neural": "varied notes 5400/34 + pulsed trill 3300/26",
+  "mel": "rising whistle 3300/39 + falling whistle 3300/38",
+  "direct": "2594 4250 7316 32 -2 11 19 64"
+ },
+ {
+  "id": "beans_next_ce7cd0002ebf033bec59c05eb309f629",
+  "neural": "varied notes 5400/49 + rising whistle 5400/46",
+  "mel": "falling whistle 3300/74 + rising whistle 3300/74",
+  "direct": "2781 4281 5562 36 0 33 26 64"
+ },
+ {
+  "id": "beans_next_0ddb1a517cd5233e914b65d87ef71e2b",
+  "neural": "steady tone 3300/35 + raspy noise 230/33",
+  "mel": "steady tone 230/44 + raspy noise 230/40",
+  "direct": "4000 4125 4191 51 0 3 3 120"
+ },
+ {
+  "id": "beans_next_dd0bb45466b7aaf3332048d8f9d40331",
+  "neural": "varied notes 5400/44 + pulsed trill 5400/42",
+  "mel": "varied notes 5400/54 + falling whistle 5400/49",
+  "direct": "5812 5875 6062 45 0 37 25 168"
+ },
+ {
+  "id": "beans_next_9c957feacdc3701146fd51980ff1e216",
+  "neural": "falling whistle 3300/41 + varied notes 5400/41",
+  "mel": "clicks 230/54 + falling whistle 3300/49",
+  "direct": "188 3109 3531 59 -2 31 16 228"
+ },
+ {
+  "id": "beans_next_842199b6dbbb2d3ee915e1be5990a684",
+  "neural": "varied notes 5400/51 + harmonic moan 3300/47",
+  "mel": "varied notes 5400/72 + clicks 5400/68",
+  "direct": "4281 6438 6594 44 -1 13 14 48"
+ },
+ {
+  "id": "beans_next_e4c912a2b7badf79fabc90352848d1fb",
+  "neural": "steady tone 1200/34 + pulsed trill 3300/34",
+  "mel": "steady tone 230/38 + raspy noise 230/36",
+  "direct": "716 2281 2562 26 5 28 33 48"
+ },
+ {
+  "id": "beans_next_dc71c36c20250fcef548898afb50d32c",
+  "neural": "varied notes 5400/30 + rising whistle 5400/22",
+  "mel": "clicks 5400/49 + varied notes 5400/41",
+  "direct": "750 5703 7188 17 12 4 3 24"
+ },
+ {
+  "id": "beans_next_7fb4a0349270ef476a5a003c20e80d3a",
+  "neural": "varied notes 5400/48 + rising whistle 5400/46",
+  "mel": "falling whistle 3300/43 + varied notes 3300/42",
+  "direct": "3719 4000 4250 82 -4 49 25 176"
+ },
+ {
+  "id": "beans_next_23a7ad15ecb1cc8a37c199b08ccc3b52",
+  "neural": "steady tone 400/44 + raspy noise 230/42",
+  "mel": "raspy noise 400/61 + steady tone 400/58",
+  "direct": "312 469 1009 21 0 98 1 1424"
+ },
+ {
+  "id": "beans_next_e0c47a3289138b81d13730f969be6452",
+  "neural": "harmonic moan 2000/46 + rising whistle 5400/44",
+  "mel": "clicks 5400/63 + falling whistle 5400/54",
+  "direct": "3375 4812 5381 54 0 7 2 372"
+ },
+ {
+  "id": "beans_next_4aca4b01417f43fae1b825f57588b240",
+  "neural": "varied notes 5400/34 + rising whistle 5400/33",
+  "mel": "clicks 230/46 + rising whistle 5400/43",
+  "direct": "688 4188 4438 47 2 17 27 40"
+ },
+ {
+  "id": "beans_next_60558968c84a72be3bfb494a96afe3d2",
+  "neural": "steady tone 3300/59 + pulsed trill 3300/48",
+  "mel": "steady tone 3300/69 + pulsed trill 3300/51",
+  "direct": "3656 3688 3719 75 0 72 1 7216"
+ },
+ {
+  "id": "beans_next_1efe76b5fccae3dbe1a782439a4b1ed6",
+  "neural": "raspy noise 230/48 + wavy trill 230/40",
+  "mel": "varied notes 230/56 + rising whistle 230/50",
+  "direct": "188 250 1188 39 1 10 17 32"
+ },
+ {
+  "id": "beans_next_58b15c20b3476bf502ae3c756670a7d4",
+  "neural": "varied notes 5400/30 + harmonic moan 3300/21",
+  "mel": "clicks 1200/42 + varied notes 1200/42",
+  "direct": "531 1250 2719 29 2 20 11 56"
+ },
+ {
+  "id": "beans_next_9a091a2c482004174c6e5257f77a2bd9",
+  "neural": "varied notes 5400/38 + steady tone 3300/35",
+  "mel": "varied notes 5400/45 + falling whistle 5400/39",
+  "direct": "4719 6719 7500 16 -2 15 23 48"
+ },
+ {
+  "id": "beans_next_f21b8099a62f2e97f90f8e9dc3a28763",
+  "neural": "varied notes 5400/57 + rising whistle 5400/54",
+  "mel": "clicks 5400/64 + falling whistle 5400/57",
+  "direct": "3094 4406 5516 40 2 8 5 128"
+ },
+ {
+  "id": "beans_next_a663d39a691a501b3af32edce9dc3a25",
+  "neural": "varied notes 5400/55 + rising whistle 5400/43",
+  "mel": "varied notes 5400/62 + falling whistle 5400/55",
+  "direct": "3062 6656 7222 25 0 20 13 56"
+ },
+ {
+  "id": "beans_next_60ca522aba7fd1c5a5318112f248e469",
+  "neural": "pulsed trill 2000/36 + steady tone 2000/35",
+  "mel": "steady tone 2000/50 + pulsed trill 2000/47",
+  "direct": "1853 2094 2219 44 3 17 22 48"
+ },
+ {
+  "id": "beans_next_2f533559197bd36f6ade6e8efab8898a",
+  "neural": "varied notes 5400/53 + rising whistle 5400/47",
+  "mel": "clicks 5400/69 + varied notes 5400/67",
+  "direct": "1438 4906 7188 50 -9 31 39 48"
+ },
+ {
+  "id": "beans_next_f0c14c7e919964fc8d2c1acc0d92b881",
+  "neural": "steady tone 5400/47 + pulsed trill 5400/41",
+  "mel": "steady tone 5400/73 + pulsed trill 5400/57",
+  "direct": "2653 5625 6722 8 1 46 42 56"
+ },
+ {
+  "id": "beans_next_cd0396b6fdb6c52e20fa3c3a70ff7782",
+  "neural": "varied notes 5400/29 + steady tone 2000/25",
+  "mel": "raspy noise 230/40 + steady tone 230/32",
+  "direct": "1684 3578 4469 29 2 11 4 160"
+ },
+ {
+  "id": "beans_next_451c2e94a7b9dfe1d74d39ad33fb2a03",
+  "neural": "raspy noise 230/44 + steady tone 400/40",
+  "mel": "rough buzz 230/46 + raspy noise 230/39",
+  "direct": "250 719 1375 17 -2 58 2 2900"
+ },
+ {
+  "id": "beans_next_6d12b7fd524ed81641e71b318fcdacbc",
+  "neural": "varied notes 5400/46 + rough buzz 5400/42",
+  "mel": "rough buzz 5400/53 + raspy noise 3300/52",
+  "direct": "3031 3484 3753 42 -1 15 2 160"
+ },
+ {
+  "id": "beans_next_400bb29d27a3e169a510ce1c9bbd49df",
+  "neural": "varied notes 5400/51 + rising whistle 5400/38",
+  "mel": "varied notes 5400/52 + falling whistle 5400/48",
+  "direct": "2656 5203 7147 71 -1 23 28 72"
+ },
+ {
+  "id": "beans_next_6975fc951394f75f5cccb2ad02b3580d",
+  "neural": "varied notes 5400/49 + rising whistle 5400/40",
+  "mel": "rising whistle 3300/41 + falling whistle 3300/41",
+  "direct": "2500 3031 4281 47 -10 25 14 104"
+ },
+ {
+  "id": "beans_next_479010bf7a0d1c7dc249a593a9510fe3",
+  "neural": "steady tone 3300/29 + pulsed trill 3300/26",
+  "mel": "rising whistle 3300/28 + falling whistle 3300/27",
+  "direct": "2438 2656 2844 24 4 2 1 248"
+ },
+ {
+  "id": "beans_next_a77bd8ffc6cdf2fece2d5b5c1172360b",
+  "neural": "steady tone 400/56 + raspy noise 230/53",
+  "mel": "raspy noise 230/55 + rough buzz 230/49",
+  "direct": "188 281 2312 22 -2 14 19 32"
+ },
+ {
+  "id": "beans_next_65af3929a419994e5fd44c3488fc1cbd",
+  "neural": "varied notes 5400/40 + steady tone 3300/32",
+  "mel": "falling whistle 3300/41 + rising whistle 3300/40",
+  "direct": "281 3688 7344 20 -2 15 19 48"
+ },
+ {
+  "id": "beans_next_743f19145b87fc7972ad28fa17c75ea9",
+  "neural": "varied notes 2000/31 + falling whistle 2000/27",
+  "mel": "falling whistle 2000/58 + rising whistle 2000/57",
+  "direct": "1625 2031 4188 68 -4 11 12 84"
+ },
+ {
+  "id": "beans_next_7b692868173f94fe87a579db6a86130e",
+  "neural": "varied notes 230/45 + wavy trill 230/45",
+  "mel": "varied notes 230/51 + raspy noise 230/46",
+  "direct": "188 1219 1250 79 0 13 9 96"
+ },
+ {
+  "id": "beans_next_32a33df0dea6ec5c28bd69fd67e4c85e",
+  "neural": "clicks 5400/52 + harmonic moan 1200/43",
+  "mel": "clicks 3300/63 + rising whistle 5400/57",
+  "direct": "2438 3188 5581 31 1 5 5 120"
+ },
+ {
+  "id": "beans_next_af70503bd614eff9bf32b9afe299f164",
+  "neural": "clicks 2000/44 + raspy noise 2000/30",
+  "mel": "clicks 5400/53 + harmonic moan 1200/41",
+  "direct": "1000 2891 4503 29 8 34 30 92"
+ },
+ {
+  "id": "beans_next_d4e0689f33940ca64777fc75dac22f96",
+  "neural": "varied notes 5400/20 + clicks 230/18",
+  "mel": "raspy noise 230/36 + steady tone 230/35",
+  "direct": "688 719 938 31 -5 3 5 24"
+ },
+ {
+  "id": "beans_next_b2ac7b916b6943bf232fbcba9135e430",
+  "neural": "varied notes 5400/45 + rising whistle 5400/33",
+  "mel": "falling whistle 5400/43 + rising whistle 5400/42",
+  "direct": "250 4281 4781 46 -6 22 23 48"
+ },
+ {
+  "id": "beans_next_556208f27e06d63607abd824d1d828cb",
+  "neural": "raspy noise 230/32 + steady tone 400/31",
+  "mel": "varied notes 230/51 + rising whistle 230/50",
+  "direct": "2219 2375 4188 15 9 4 2 192"
+ },
+ {
+  "id": "beans_next_8639ecd3c3ea3e4ce3918b20b7e0eeb4",
+  "neural": "clicks 230/26 + wavy trill 3300/21",
+  "mel": "clicks 230/72 + raspy noise 230/52",
+  "direct": "188 250 344 73 2 25 19 32"
+ },
+ {
+  "id": "beans_next_0f9a14352cc300ec081856dba2229597",
+  "neural": "clicks 5400/70 + wavy trill 5400/28",
+  "mel": "clicks 5400/74 + raspy noise 5400/64",
+  "direct": "2866 5406 6594 9 4 13 31 48"
+ },
+ {
+  "id": "beans_next_f4672d6299d08a8c43deb178e0bd236f",
+  "neural": "clicks 1200/47 + raspy noise 1200/26",
+  "mel": "clicks 1200/71 + harmonic moan 700/32",
+  "direct": "750 1688 2188 31 -5 14 10 144"
+ },
+ {
+  "id": "beans_next_831170261d41a981953f458933aa18b9",
+  "neural": "rising whistle 700/22 + varied notes 700/22",
+  "mel": "clicks 1200/42 + harmonic moan 700/41",
+  "direct": "531 688 4281 74 -4 26 26 72"
+ },
+ {
+  "id": "beans_next_ac8b975540e824d8b8ac584ae1fbe25d",
+  "neural": "raspy noise 230/52 + steady tone 400/49",
+  "mel": "steady tone 230/54 + raspy noise 230/46",
+  "direct": "188 719 1609 21 2 21 14 60"
+ },
+ {
+  "id": "beans_next_c3da5176d643babf6065d51b3bf51991",
+  "neural": "wavy trill 3300/47 + harmonic moan 3300/45",
+  "mel": "falling whistle 3300/69 + rising whistle 3300/69",
+  "direct": "2750 3188 3781 72 1 30 51 40"
+ },
+ {
+  "id": "beans_next_762686567db84cb5b79e4c12a52f009d",
+  "neural": "varied notes 5400/60 + harmonic moan 3300/60",
+  "mel": "rising whistle 5400/58 + falling whistle 5400/57",
+  "direct": "3344 3688 4456 52 -1 25 18 96"
+ },
+ {
+  "id": "beans_next_5e428e8a214ccd21ccfd464af60e0acf",
+  "neural": "pulsed trill 3300/44 + steady tone 3300/41",
+  "mel": "steady tone 230/37 + varied notes 5400/36",
+  "direct": "188 656 3875 16 -1 77 20 84"
+ },
+ {
+  "id": "beans_next_3de66a2f1ce10ec0bf23934e1c1fcf73",
+  "neural": "clicks 230/23 + raspy noise 230/21",
+  "mel": "clicks 230/68 + short chirps 230/44",
+  "direct": "188 250 1906 83 1 7 12 20"
+ },
+ {
+  "id": "beans_next_513f72d8e352f8c12674e63e4c9f72cd",
+  "neural": "steady tone 3300/38 + varied notes 5400/32",
+  "mel": "varied notes 5400/48 + falling whistle 5400/48",
+  "direct": "6781 7000 7125 47 0 43 4 1060"
+ },
+ {
+  "id": "beans_next_3049327716c71e20fe4efb09e6b3dafb",
+  "neural": "wavy trill 5400/57 + falling whistle 5400/57",
+  "mel": "clicks 5400/67 + varied notes 5400/58",
+  "direct": "2897 4219 6031 46 -2 45 13 48"
+ },
+ {
+  "id": "beans_next_ade59b740a73e691b1c0455e352fb9aa",
+  "neural": "short chirps 3300/53 + varied notes 3300/47",
+  "mel": "rising whistle 3300/65 + short chirps 3300/63",
+  "direct": "2219 2781 3141 58 -20 23 8 76"
+ },
+ {
+  "id": "beans_next_26ad26477ca8f92524888ba96ee8eed2",
+  "neural": "pulsed trill 3300/34 + steady tone 3300/33",
+  "mel": "steady tone 230/45 + falling whistle 5400/40",
+  "direct": "256 2844 5281 17 -5 22 31 48"
+ },
+ {
+  "id": "beans_next_611bf04f6c14daf333f3fa9e767728b5",
+  "neural": "clicks 5400/62 + harmonic moan 2000/57",
+  "mel": "clicks 5400/72 + varied notes 5400/54",
+  "direct": "3000 3562 4625 23 -3 41 20 208"
+ },
+ {
+  "id": "beans_next_5d35877193ab777f4a69057c1653d4f3",
+  "neural": "varied notes 5400/24 + rising whistle 5400/18",
+  "mel": "varied notes 5400/41 + falling whistle 2000/36",
+  "direct": "625 2375 7000 27 -5 12 15 48"
+ },
+ {
+  "id": "beans_next_0ce9ef477b4f66f4e23624933205059f",
+  "neural": "steady tone 3300/30 + varied notes 5400/27",
+  "mel": "raspy noise 230/39 + varied notes 230/37",
+  "direct": "2031 2438 2822 49 -2 7 5 88"
+ },
+ {
+  "id": "beans_next_1bf97fd5341a91fe2fc247d258de2e97",
+  "neural": "varied notes 5400/43 + rising whistle 5400/35",
+  "mel": "falling whistle 5400/59 + rising whistle 5400/58",
+  "direct": "3938 4984 5844 23 0 9 13 40"
+ },
+ {
+  "id": "beans_next_991445986cb549c8ce26741d0e854f4f",
+  "neural": "clicks 230/25 + varied notes 5400/19",
+  "mel": "clicks 230/69 + raspy noise 230/34",
+  "direct": "291 500 6181 59 8 11 12 72"
+ },
+ {
+  "id": "beans_next_fb10cb639e061c707c256187d8b92118",
+  "neural": "varied notes 5400/27 + steady tone 3300/23",
+  "mel": "falling whistle 3300/39 + rising whistle 3300/38",
+  "direct": "3969 4188 4344 27 -3 8 4 208"
+ },
+ {
+  "id": "beans_next_6819eeb0a89fabc6b846d9e547ca2b14",
+  "neural": "steady tone 3300/45 + pulsed trill 3300/45",
+  "mel": "steady tone 230/68 + pulsed trill 5400/44",
+  "direct": "188 562 4781 10 1 45 28 60"
+ },
+ {
+  "id": "beans_next_9d48d004308f3b293dbfecdf7219fd20",
+  "neural": "steady tone 3300/45 + raspy noise 230/40",
+  "mel": "steady tone 5400/57 + pulsed trill 5400/40",
+  "direct": "375 781 7128 11 -1 98 1 9760"
+ },
+ {
+  "id": "beans_next_d2e740a0f581bdb86051b533e37fa284",
+  "neural": "steady tone 3300/31 + wavy trill 230/30",
+  "mel": "clicks 230/37 + varied notes 230/34",
+  "direct": "188 2938 4188 24 0 10 13 48"
+ },
+ {
+  "id": "beans_next_8fe48e546b8be128a94e6d9caae6e8fd",
+  "neural": "steady tone 5400/49 + pulsed trill 5400/42",
+  "mel": "steady tone 5400/77 + pulsed trill 5400/60",
+  "direct": "4625 5844 6891 11 -1 81 30 96"
+ },
+ {
+  "id": "beans_next_af4d32eb1e625c15f588d259848adef5",
+  "neural": "steady tone 3300/44 + pulsed trill 5400/39",
+  "mel": "steady tone 5400/63 + pulsed trill 5400/46",
+  "direct": "3906 4531 6531 11 1 75 28 184"
+ },
+ {
+  "id": "beans_next_c0f9f978328096ea1343a687eb148e6e",
+  "neural": "steady tone 400/42 + raspy noise 230/41",
+  "mel": "steady tone 3300/51 + pulsed trill 3300/36",
+  "direct": "594 750 781 91 14 2 1 168"
+ },
+ {
+  "id": "beans_next_7bb139301ed4a27b9646b3452fe01525",
+  "neural": "clicks 5400/46 + short chirps 3300/31",
+  "mel": "wavy trill 3300/65 + rising whistle 3300/64",
+  "direct": "2375 3281 3781 23 0 49 45 88"
+ },
+ {
+  "id": "beans_next_7f088460ebeb7b78073756ae051b5090",
+  "neural": "clicks 5400/57 + rough buzz 5400/49",
+  "mel": "varied notes 5400/75 + falling whistle 5400/72",
+  "direct": "5812 6812 7469 13 0 69 40 24"
+ },
+ {
+  "id": "beans_next_8fc4ded8651d939ecf0c9ef218630a47",
+  "neural": "varied notes 3300/33 + wavy trill 3300/32",
+  "mel": "clicks 2000/38 + falling whistle 3300/37",
+  "direct": "2531 3031 3406 37 2 39 13 312"
+ },
+ {
+  "id": "beans_next_ca4949e4c9aa0970af3394402384199d",
+  "neural": "raspy noise 230/31 + steady tone 400/30",
+  "mel": "raspy noise 230/38 + varied notes 230/33",
+  "direct": "1144 1750 2094 40 -50 4 14 24"
+ },
+ {
+  "id": "beans_next_1df567f438dceeef545285407fc0c02e",
+  "neural": "varied notes 3300/41 + rising whistle 3300/38",
+  "mel": "falling whistle 3300/51 + rising whistle 3300/50",
+  "direct": "1731 3500 3906 36 12 27 18 108"
+ },
+ {
+  "id": "beans_next_40b9e9b6730f84d31d30cb0878227c8c",
+  "neural": "steady tone 3300/37 + varied notes 5400/35",
+  "mel": "raspy noise 230/38 + steady tone 230/37",
+  "direct": "312 672 6938 17 15 8 19 40"
+ },
+ {
+  "id": "beans_next_ae2775eefae7fddde98a3b5846ff7f3f",
+  "neural": "varied notes 400/53 + steady tone 700/50",
+  "mel": "short chirps 700/51 + raspy noise 400/50",
+  "direct": "594 594 625 97 0 22 2 1088"
+ },
+ {
+  "id": "beans_next_a6bfd1df700f9cd7cd8b358e83a8a4f2",
+  "neural": "varied notes 5400/49 + rising whistle 5400/39",
+  "mel": "rising whistle 3300/64 + falling whistle 3300/64",
+  "direct": "2875 6859 7500 30 0 8 9 56"
+ },
+ {
+  "id": "beans_next_21d6dc0572d1e84812c45af8b21b655d",
+  "neural": "steady tone 3300/49 + pulsed trill 3300/43",
+  "mel": "steady tone 2000/68 + pulsed trill 3300/47",
+  "direct": "656 1812 2344 10 0 100 1 9976"
+ },
+ {
+  "id": "beans_next_f6fe86d3b935d79d0b965e7b412d9ef4",
+  "neural": "falling whistle 2000/20 + varied notes 3300/20",
+  "mel": "clicks 230/29 + varied notes 5400/29",
+  "direct": "2062 2156 2250 50 1 10 6 140"
+ },
+ {
+  "id": "beans_next_cf393ad033de3b69c793e3aa05ae51ee",
+  "neural": "varied notes 5400/58 + rising whistle 5400/51",
+  "mel": "falling whistle 5400/79 + rising whistle 5400/77",
+  "direct": "5612 5844 6494 83 4 18 8 80"
+ },
+ {
+  "id": "beans_next_2a29fe7bbe05ac403df608c74524357a",
+  "neural": "short chirps 3300/40 + pulsed trill 3300/38",
+  "mel": "rising whistle 3300/61 + falling whistle 3300/59",
+  "direct": "2438 2562 2925 69 4 6 8 48"
+ },
+ {
+  "id": "beans_next_c88d8fe61599b1540bec5ea7f68a481a",
+  "neural": "varied notes 5400/67 + harmonic moan 3300/60",
+  "mel": "clicks 5400/82 + varied notes 5400/75",
+  "direct": "5750 6781 7438 38 -4 34 20 116"
+ },
+ {
+  "id": "beans_next_7ce09bdd7722ca620d53478b3d42c8ac",
+  "neural": "raspy noise 230/45 + wavy trill 230/45",
+  "mel": "varied notes 230/48 + raspy noise 230/47",
+  "direct": "219 281 4031 29 -1 32 35 56"
+ },
+ {
+  "id": "beans_next_125896000482267605e74827a7b8714a",
+  "neural": "clicks 5400/34 + raspy noise 5400/29",
+  "mel": "clicks 5400/57 + varied notes 5400/53",
+  "direct": "469 4094 6206 10 -1 24 11 64"
+ },
+ {
+  "id": "beans_next_e96b8bf15f4c1e01c2c463b7ac8c5e26",
+  "neural": "varied notes 5400/38 + raspy noise 230/32",
+  "mel": "raspy noise 230/60 + varied notes 230/58",
+  "direct": "188 219 7212 60 -1 16 12 36"
+ },
+ {
+  "id": "beans_next_5f7accc20764d0786d0a0371c583cc05",
+  "neural": "digital silence",
+  "mel": "digital silence",
+  "direct": "digital silence"
+ },
+ {
+  "id": "beans_next_62df99b4f8ffca8f4b7781e8f3cfe7b0",
+  "neural": "clicks 3300/40 + harmonic moan 2000/39",
+  "mel": "clicks 3300/54 + harmonic moan 3300/49",
+  "direct": "2906 3125 3219 71 4 20 10 204"
+ },
+ {
+  "id": "beans_next_c12f3dd06f9f6116576c92102bf76826",
+  "neural": "short chirps 5400/51 + varied notes 5400/50",
+  "mel": "rough buzz 230/33 + short chirps 5400/29",
+  "direct": "4438 4719 4750 59 0 28 21 152"
+ },
+ {
+  "id": "beans_next_630ec832febc6c6f25f8605f4c45b924",
+  "neural": "rising whistle 700/34 + falling whistle 700/32",
+  "mel": "rising whistle 700/45 + falling whistle 700/43",
+  "direct": "531 531 625 99 -1 5 4 116"
+ },
+ {
+  "id": "beans_next_9f1cd6395f5931c25e97896fcc10facd",
+  "neural": "varied notes 2000/30 + short chirps 3300/29",
+  "mel": "rising whistle 3300/55 + falling whistle 3300/53",
+  "direct": "1872 2719 3041 32 1 46 23 56"
+ },
+ {
+  "id": "beans_next_ffb0cdcd4b47f32793f009e6d078a588",
+  "neural": "raspy noise 230/49 + steady tone 400/47",
+  "mel": "raspy noise 230/51 + steady tone 230/50",
+  "direct": "188 531 5750 11 -5 6 10 32"
+ },
+ {
+  "id": "beans_next_57f0880391ac18faf3cf4938c904578f",
+  "neural": "varied notes 5400/35 + falling whistle 3300/29",
+  "mel": "rising whistle 3300/34 + falling whistle 3300/33",
+  "direct": "594 656 2781 26 1 61 1 6056"
+ },
+ {
+  "id": "beans_next_73c8d7f0cded8ce7e50293eb74e14db7",
+  "neural": "raspy noise 230/35 + steady tone 700/34",
+  "mel": "rising whistle 700/42 + falling whistle 700/41",
+  "direct": "656 688 688 85 2 4 3 152"
+ },
+ {
+  "id": "beans_next_3da03be3b5132944d3578fdcccfc5787",
+  "neural": "raspy noise 230/46 + steady tone 400/42",
+  "mel": "steady tone 230/60 + raspy noise 230/57",
+  "direct": "188 250 406 51 4 42 13 64"
+ },
+ {
+  "id": "beans_next_176c5eb36e79f10f74f2849883f37296",
+  "neural": "clicks 3300/42 + harmonic moan 1200/23",
+  "mel": "clicks 2000/44 + short chirps 3300/34",
+  "direct": "594 2625 2938 26 2 35 37 72"
+ },
+ {
+  "id": "beans_next_1d8038cb0b42c56f7ffd6a6891a4a0be",
+  "neural": "steady tone 1200/35 + pulsed trill 2000/33",
+  "mel": "steady tone 1200/41 + raspy noise 1200/39",
+  "direct": "875 1750 1875 24 0 45 32 48"
+ },
+ {
+  "id": "beans_next_287ecd0827319011a7c34bf0af946432",
+  "neural": "harmonic moan 400/26 + varied notes 1200/25",
+  "mel": "falling whistle 700/43 + varied notes 700/43",
+  "direct": "688 781 875 93 -1 23 4 448"
+ },
+ {
+  "id": "beans_next_6b86e6a13f945a5a8fef86ece95da299",
+  "neural": "raspy noise 230/48 + wavy trill 230/46",
+  "mel": "varied notes 230/55 + raspy noise 230/54",
+  "direct": "188 656 3219 35 -2 13 25 40"
+ },
+ {
+  "id": "beans_next_e27601eaa848cf23b7d0d9e221d41304",
+  "neural": "raspy noise 230/47 + varied notes 230/38",
+  "mel": "clicks 230/77 + raspy noise 230/48",
+  "direct": "188 219 281 79 0 22 10 40"
+ },
+ {
+  "id": "beans_next_7ef9b3b8b621406ede7f0093b37992d1",
+  "neural": "clicks 3300/50 + short chirps 3300/40",
+  "mel": "rising whistle 3300/38 + wavy trill 3300/38",
+  "direct": "2875 2938 3281 31 -3 41 89 48"
+ },
+ {
+  "id": "beans_next_3d51fcdf1861eaa630372b16b8f53708",
+  "neural": "varied notes 5400/26 + falling whistle 5400/20",
+  "mel": "varied notes 5400/42 + falling whistle 5400/35",
+  "direct": "219 406 825 43 6 7 7 56"
+ },
+ {
+  "id": "beans_next_ee502acbb24ae7f1c9541d8acdb553bf",
+  "neural": "raspy noise 2000/42 + rough buzz 2000/38",
+  "mel": "varied notes 1200/49 + clicks 1200/48",
+  "direct": "938 1406 1688 32 2 17 5 352"
+ },
+ {
+  "id": "beans_next_e3823565e21d83fcb119d731b90d7af9",
+  "neural": "varied notes 5400/22 + clicks 230/19",
+  "mel": "steady tone 5400/52 + pulsed trill 5400/42",
+  "direct": "538 1688 1712 7 0 0 1 24"
+ },
+ {
+  "id": "beans_next_bc7482b6d17bd86b9ef18de8f8a8c639",
+  "neural": "pulsed trill 3300/54 + steady tone 3300/54",
+  "mel": "steady tone 3300/63 + falling whistle 3300/50",
+  "direct": "3594 3719 3938 36 1 61 17 88"
+ },
+ {
+  "id": "beans_next_c7def6675534dc3763a81a4b69dae743",
+  "neural": "clicks 400/19 + varied notes 1200/15",
+  "mel": "varied notes 700/43 + rising whistle 1200/35",
+  "direct": "781 906 3394 58 -3 20 26 56"
+ },
+ {
+  "id": "beans_next_640b8c9d1d5233cbe23755aa6b0b1393",
+  "neural": "wavy trill 3300/43 + varied notes 5400/37",
+  "mel": "clicks 5400/62 + falling whistle 3300/62",
+  "direct": "2938 3656 3969 48 1 30 57 32"
+ },
+ {
+  "id": "beans_next_fe6a893b47cb1673cc7d2ca2f34494f4",
+  "neural": "clicks 5400/63 + wavy trill 5400/29",
+  "mel": "clicks 5400/64 + raspy noise 5400/59",
+  "direct": "2881 5344 6469 10 0 6 3 48"
+ },
+ {
+  "id": "beans_next_f5e3330d417d827fa23df1eab23736a1",
+  "neural": "steady tone 5400/49 + pulsed trill 5400/44",
+  "mel": "falling whistle 3300/54 + steady tone 5400/54",
+  "direct": "4969 5875 6344 14 0 53 11 16"
+ },
+ {
+  "id": "beans_next_573485ad76a6ae1a91b3cbf522c163cf",
+  "neural": "clicks 5400/52 + varied notes 5400/44",
+  "mel": "clicks 5400/63 + varied notes 5400/57",
+  "direct": "3062 3656 6800 28 -1 24 27 88"
+ },
+ {
+  "id": "beans_next_4aff6caf789526a5886efedd6e837b99",
+  "neural": "clicks 3300/42 + raspy noise 3300/20",
+  "mel": "varied notes 5400/37 + falling whistle 5400/37",
+  "direct": "1062 2281 4950 14 -1 30 11 256"
+ },
+ {
+  "id": "beans_next_51c35f7a6ade20bafb36b9c145e0ffbf",
+  "neural": "varied notes 3300/43 + falling whistle 3300/32",
+  "mel": "rising whistle 3300/57 + falling whistle 3300/56",
+  "direct": "1094 2844 3875 52 -2 21 7 328"
+ },
+ {
+  "id": "beans_next_931708f7eeeaf8b6eb189375d23e8088",
+  "neural": "pulsed trill 3300/50 + short chirps 3300/46",
+  "mel": "falling whistle 3300/50 + rising whistle 3300/48",
+  "direct": "438 3625 3969 33 0 33 67 32"
+ },
+ {
+  "id": "beans_next_25d8492dc1389aefb531722d70e1aa37",
+  "neural": "varied notes 5400/47 + short chirps 5400/42",
+  "mel": "falling whistle 5400/52 + varied notes 5400/51",
+  "direct": "4456 5844 7375 27 3 10 26 32"
+ },
+ {
+  "id": "beans_next_5ebbff7805d1369e790db447858941be",
+  "neural": "varied notes 230/35 + raspy noise 230/33",
+  "mel": "varied notes 230/53 + clicks 230/53",
+  "direct": "188 4047 4750 68 3 20 20 68"
+ },
+ {
+  "id": "beans_next_042dbe68a076219d48af468ef28d5b28",
+  "neural": "steady tone 3300/34 + varied notes 5400/30",
+  "mel": "varied notes 5400/49 + falling whistle 5400/48",
+  "direct": "188 4594 6306 15 14 10 4 316"
+ },
+ {
+  "id": "beans_next_3a2290e7b43e3543eff99784bb1443e9",
+  "neural": "steady tone 2000/44 + pulsed trill 1200/39",
+  "mel": "rising whistle 2000/51 + falling whistle 2000/50",
+  "direct": "1594 1625 1625 94 0 71 2 3540"
+ },
+ {
+  "id": "beans_next_72df5b9e742d6b0d6086d19b91e17646",
+  "neural": "varied notes 5400/54 + rising whistle 5400/37",
+  "mel": "varied notes 5400/60 + falling whistle 5400/53",
+  "direct": "5688 6656 7438 33 2 38 30 108"
+ },
+ {
+  "id": "beans_next_561b98960cabf0b6fcf2d7a9ec692f0a",
+  "neural": "steady tone 5400/44 + pulsed trill 5400/43",
+  "mel": "steady tone 5400/60 + falling whistle 2000/53",
+  "direct": "2250 2312 2481 68 -5 41 58 72"
+ },
+ {
+  "id": "beans_next_9becdb0db9bb08a6cd3f55484185e78f",
+  "neural": "rising whistle 5400/55 + varied notes 5400/55",
+  "mel": "rising whistle 5400/76 + falling whistle 5400/75",
+  "direct": "4656 4875 5469 51 1 39 8 296"
+ },
+ {
+  "id": "beans_next_efa3f958c46eecdaba7f6aaf231f291d",
+  "neural": "varied notes 5400/49 + rising whistle 5400/35",
+  "mel": "falling whistle 5400/43 + varied notes 5400/42",
+  "direct": "219 5844 6875 18 1 26 58 40"
+ },
+ {
+  "id": "beans_next_ac8c794e08383b90756f609881045927",
+  "neural": "steady tone 400/51 + raspy noise 230/47",
+  "mel": "steady tone 230/56 + raspy noise 230/43",
+  "direct": "188 344 2413 16 0 53 47 48"
+ },
+ {
+  "id": "beans_next_75b4366afbc3d8102c8ffe08d91082f2",
+  "neural": "rising whistle 3300/36 + falling whistle 3300/34",
+  "mel": "rising whistle 3300/52 + falling whistle 3300/52",
+  "direct": "2594 2969 3312 91 9 15 7 128"
+ },
+ {
+  "id": "beans_next_015a4459ef28500547934ca11a94eb85",
+  "neural": "varied notes 5400/69 + rising whistle 5400/59",
+  "mel": "falling whistle 5400/78 + rising whistle 5400/77",
+  "direct": "4450 5438 6906 41 0 43 8 276"
+ },
+ {
+  "id": "beans_next_266e8983aee4af288b64d673b073e63e",
+  "neural": "raspy noise 230/30 + varied notes 230/26",
+  "mel": "clicks 230/60 + varied notes 230/55",
+  "direct": "188 250 5281 31 -3 10 14 52"
+ },
+ {
+  "id": "beans_next_f37f15d65d989106ef47a24112f6202f",
+  "neural": "raspy noise 230/37 + varied notes 230/25",
+  "mel": "clicks 400/86 + raspy noise 230/51",
+  "direct": "188 188 250 84 0 41 28 96"
+ },
+ {
+  "id": "beans_next_6fca713cc9a171cab87165676ad66922",
+  "neural": "pulsed trill 3300/26 + steady tone 400/25",
+  "mel": "varied notes 1200/33 + steady tone 230/33",
+  "direct": "375 1094 3156 42 1 16 19 40"
+ },
+ {
+  "id": "beans_next_56b0ec3f56e9da6f0080049e36906457",
+  "neural": "steady tone 3300/32 + pulsed trill 3300/29",
+  "mel": "rough buzz 230/28 + raspy noise 700/26",
+  "direct": "838 3031 3475 31 0 14 16 36"
+ },
+ {
+  "id": "beans_next_b7ba0d66552fba0fb97f2c722b7667cb",
+  "neural": "pulsed trill 2000/41 + steady tone 2000/38",
+  "mel": "rising whistle 2000/36 + falling whistle 2000/36",
+  "direct": "1906 2094 2531 34 0 53 36 64"
+ },
+ {
+  "id": "beans_next_5e289e327cd6bcf6257c34492f543c93",
+  "neural": "falling whistle 2000/41 + rising whistle 2000/40",
+  "mel": "short chirps 2000/60 + rising whistle 2000/59",
+  "direct": "1431 1594 1875 97 20 4 3 136"
+ },
+ {
+  "id": "beans_next_994efb124ba27ade2d892a12de601375",
+  "neural": "raspy noise 3300/41 + steady tone 3300/35",
+  "mel": "rough buzz 3300/51 + raspy noise 3300/51",
+  "direct": "3500 4156 5281 18 -3 31 10 156"
+ },
+ {
+  "id": "beans_next_ea5302de8b04bbfb2267e04a29eb4224",
+  "neural": "pulsed trill 3300/36 + steady tone 3300/33",
+  "mel": "falling whistle 3300/33 + varied notes 3300/32",
+  "direct": "2125 2781 3863 37 4 10 20 28"
+ },
+ {
+  "id": "beans_next_d30d52b78db6c915515add19ca04b267",
+  "neural": "clicks 1200/26 + short chirps 2000/14",
+  "mel": "clicks 1200/36 + varied notes 3300/32",
+  "direct": "453 781 2547 22 23 5 12 24"
+ },
+ {
+  "id": "beans_next_65ed5f45e8a58245368cfac466650c74",
+  "neural": "varied notes 5400/41 + rising whistle 5400/33",
+  "mel": "varied notes 5400/44 + rising whistle 700/44",
+  "direct": "688 3234 6688 83 -3 19 16 72"
+ },
+ {
+  "id": "beans_next_6cf6cc91a9db32ccb5ae0f76c1e45b6f",
+  "neural": "varied notes 400/34 + falling whistle 400/32",
+  "mel": "clicks 230/70 + raspy noise 230/45",
+  "direct": "188 438 438 96 1 44 22 168"
+ },
+ {
+  "id": "beans_next_83d524caa63d4564d6acc499378e1171",
+  "neural": "raspy noise 3300/44 + rough buzz 5400/42",
+  "mel": "clicks 3300/73 + raspy noise 3300/60",
+  "direct": "3009 3406 4188 22 1 52 12 484"
+ },
+ {
+  "id": "beans_next_feeff9866da7c8488fc975f1cf2bf92f",
+  "neural": "steady tone 3300/45 + pulsed trill 3300/40",
+  "mel": "steady tone 230/60 + pulsed trill 5400/42",
+  "direct": "688 4469 5875 24 -4 4 4 128"
+ },
+ {
+  "id": "beans_next_fb40af566746fa8aaacbf076ee0207f1",
+  "neural": "clicks 1200/26 + short chirps 3300/19",
+  "mel": "clicks 2000/47 + short chirps 3300/33",
+  "direct": "188 219 2891 41 0 4 8 48"
+ },
+ {
+  "id": "beans_next_337aa7d88e6415d0a23e999826b86ca0",
+  "neural": "clicks 5400/50 + wavy trill 5400/33",
+  "mel": "clicks 5400/60 + varied notes 5400/51",
+  "direct": "6188 6750 7438 16 3 20 31 72"
+ },
+ {
+  "id": "beans_next_ba92ca7a84a6f555180bc8a97cc5c37d",
+  "neural": "varied notes 5400/55 + wavy trill 5400/52",
+  "mel": "clicks 5400/69 + falling whistle 5400/64",
+  "direct": "5062 5156 5531 33 -2 4 15 24"
+ },
+ {
+  "id": "beans_next_d80a66ac29081c11710058122aa7cd28",
+  "neural": "clicks 3300/42 + raspy noise 2000/35",
+  "mel": "clicks 2000/75 + falling whistle 2000/49",
+  "direct": "1719 2125 2672 33 2 45 41 40"
+ },
+ {
+  "id": "beans_next_c098abcd12f7c253f392c36fc4899db8",
+  "neural": "wavy trill 3300/25 + clicks 230/25",
+  "mel": "clicks 230/71 + short chirps 230/53",
+  "direct": "188 281 4453 63 -9 29 38 60"
+ },
+ {
+  "id": "beans_next_38ea225aef9b5cee86c92d5e22d8940c",
+  "neural": "pulsed trill 3300/28 + varied notes 3300/28",
+  "mel": "steady tone 230/37 + raspy noise 230/32",
+  "direct": "188 281 4197 32 -2 41 7 144"
+ },
+ {
+  "id": "beans_next_63794e7547e2416e99736d39c032757d",
+  "neural": "short chirps 3300/41 + pulsed trill 3300/35",
+  "mel": "rising whistle 3300/50 + short chirps 3300/48",
+  "direct": "2469 2750 2969 34 1 59 33 32"
+ },
+ {
+  "id": "beans_next_a49636a3d4489d821bd1b6545a28775d",
+  "neural": "clicks 700/32 + wavy trill 1200/21",
+  "mel": "clicks 230/59 + short chirps 230/30",
+  "direct": "188 1094 1375 39 -11 19 43 24"
+ },
+ {
+  "id": "beans_next_e2c7250f429c159a31529016b2175c2f",
+  "neural": "steady tone 3300/39 + wavy trill 230/36",
+  "mel": "raspy noise 230/40 + steady tone 230/39",
+  "direct": "188 7000 7531 22 -1 26 20 68"
+ },
+ {
+  "id": "beans_next_505c25e4693b98484ce27ca04c31653e",
+  "neural": "varied notes 2000/31 + pulsed trill 1200/25",
+  "mel": "varied notes 2000/36 + steady tone 230/31",
+  "direct": "2281 2344 2531 42 0 22 3 752"
+ },
+ {
+  "id": "beans_next_335ed2cf77d06e92c26ded8f9cd6d77c",
+  "neural": "wavy trill 1200/43 + pulsed trill 1200/35",
+  "mel": "wavy trill 1200/75 + rising whistle 1200/70",
+  "direct": "969 1188 1312 66 0 26 12 200"
+ },
+ {
+  "id": "beans_next_78cc39a51b0ee1e2d423e9b71f1068cd",
+  "neural": "wavy trill 3300/40 + short chirps 3300/37",
+  "mel": "wavy trill 3300/55 + falling whistle 3300/48",
+  "direct": "188 3344 3719 43 2 26 56 24"
+ },
+ {
+  "id": "beans_next_67d9e5bb7473936c416c0fde2fefb3ee",
+  "neural": "varied notes 3300/39 + falling whistle 3300/32",
+  "mel": "rising whistle 3300/39 + falling whistle 3300/38",
+  "direct": "1438 2719 4188 48 -8 8 6 84"
+ },
+ {
+  "id": "beans_next_70bcfac536398840043901c9566f6847",
+  "neural": "harmonic moan 1200/48 + rising whistle 3300/47",
+  "mel": "rising whistle 3300/64 + falling whistle 3300/62",
+  "direct": "2469 2656 2844 97 6 33 17 192"
+ },
+ {
+  "id": "beans_next_b5c5364a7a47dcc7cfd570222f40e2b1",
+  "neural": "varied notes 5400/45 + rising whistle 5400/30",
+  "mel": "rough buzz 230/41 + raspy noise 230/39",
+  "direct": "188 375 6906 39 1 13 17 40"
+ },
+ {
+  "id": "beans_next_d8f2b6bebd3430dbfced05a902cefaf2",
+  "neural": "steady tone 3300/35 + pulsed trill 3300/26",
+  "mel": "steady tone 230/51 + falling whistle 2000/39",
+  "direct": "2156 2312 2562 36 2 7 5 16"
+ },
+ {
+  "id": "beans_next_4d76a9dbf34ca7470328b9061717c60c",
+  "neural": "raspy noise 230/34 + steady tone 400/27",
+  "mel": "raspy noise 230/57 + steady tone 230/57",
+  "direct": "406 4234 5828 37 -1 6 8 68"
+ },
+ {
+  "id": "beans_next_54ac3863ea3daa30a4c021ef6231b311",
+  "neural": "steady tone 400/49 + raspy noise 230/48",
+  "mel": "steady tone 230/55 + raspy noise 230/50",
+  "direct": "219 500 875 24 0 43 8 156"
+ },
+ {
+  "id": "beans_next_eed297e2e527011d6e1fb53a9870d4e3",
+  "neural": "clicks 5400/36 + varied notes 5400/34",
+  "mel": "clicks 5400/56 + varied notes 5400/53",
+  "direct": "219 3656 6781 17 -45 3 8 40"
+ },
+ {
+  "id": "beans_next_8147d2ac6ebb95396fd8c83d7aa2f8a2",
+  "neural": "short chirps 3300/41 + harmonic moan 2000/38",
+  "mel": "rising whistle 3300/54 + falling whistle 3300/54",
+  "direct": "2844 3453 4219 36 14 15 11 120"
+ },
+ {
+  "id": "beans_next_70b4cd572463b8a5f48d276cd2a2315c",
+  "neural": "harmonic moan 1200/59 + varied notes 2000/43",
+  "mel": "harmonic moan 1200/67 + varied notes 2000/62",
+  "direct": "2062 2188 2562 72 -3 26 4 364"
+ },
+ {
+  "id": "beans_next_c6bbba80ee5f112a271f75d13ad18f58",
+  "neural": "varied notes 5400/60 + wavy trill 5400/54",
+  "mel": "clicks 5400/79 + varied notes 5400/75",
+  "direct": "2681 5469 7469 21 -7 33 21 136"
+ },
+ {
+  "id": "beans_next_5bf025016254f1a16fcf947e360e78af",
+  "neural": "varied notes 5400/32 + rising whistle 5400/23",
+  "mel": "varied notes 5400/51 + falling whistle 5400/46",
+  "direct": "250 4484 7194 14 6 5 9 56"
+ },
+ {
+  "id": "beans_next_40dd96499e4176029991d3f495eb3afd",
+  "neural": "varied notes 2000/34 + steady tone 3300/26",
+  "mel": "steady tone 230/36 + rising whistle 3300/35",
+  "direct": "2500 2688 2969 44 3 20 10 188"
+ },
+ {
+  "id": "beans_next_aef00f3ede1c8437827136057ed1a149",
+  "neural": "steady tone 3300/45 + pulsed trill 3300/44",
+  "mel": "falling whistle 3300/51 + rising whistle 3300/50",
+  "direct": "2781 3281 3406 47 -8 19 26 64"
+ },
+ {
+  "id": "beans_next_604cd3accd67978134d12a74d28ed625",
+  "neural": "raspy noise 700/23 + clicks 700/21",
+  "mel": "rough buzz 230/46 + raspy noise 400/43",
+  "direct": "500 1125 1344 24 15 79 2 164"
+ },
+ {
+  "id": "beans_next_8e13069c273ab3a7ab3aca26d37361b9",
+  "neural": "varied notes 5400/49 + rising whistle 5400/42",
+  "mel": "falling whistle 5400/55 + rising whistle 5400/54",
+  "direct": "1656 4000 4156 20 1 30 48 56"
+ },
+ {
+  "id": "beans_next_a5604a713d444f798b6c63c7f4aa0550",
+  "neural": "varied notes 5400/32 + steady tone 3300/29",
+  "mel": "raspy noise 230/48 + varied notes 230/39",
+  "direct": "4969 5156 5531 67 -13 7 11 64"
+ },
+ {
+  "id": "beans_next_ee0d09967b40b8e1529017851560305b",
+  "neural": "harmonic moan 3300/29 + varied notes 5400/26",
+  "mel": "clicks 230/73 + short chirps 230/48",
+  "direct": "188 281 3312 68 -3 36 17 136"
+ },
+ {
+  "id": "beans_next_8ee33c9c396b44147f140eae8be2d0e7",
+  "neural": "clicks 3300/30 + varied notes 5400/23",
+  "mel": "clicks 230/52 + varied notes 5400/29",
+  "direct": "188 375 906 21 -7 4 7 32"
+ },
+ {
+  "id": "beans_next_1fda3ad709c20356a2565ec3157e5480",
+  "neural": "short chirps 2000/44 + wavy trill 2000/42",
+  "mel": "short chirps 2000/74 + rising whistle 2000/56",
+  "direct": "1594 1656 1750 58 0 60 12 672"
+ },
+ {
+  "id": "beans_next_be17cd258d5f1289484afaaa63e250ff",
+  "neural": "varied notes 5400/44 + rising whistle 5400/30",
+  "mel": "falling whistle 5400/31 + rising whistle 5400/30",
+  "direct": "3625 4562 5650 40 1 19 14 104"
+ },
+ {
+  "id": "beans_next_219e9856dce54adfe85e2febbafd42b2",
+  "neural": "varied notes 5400/39 + rising whistle 5400/38",
+  "mel": "clicks 700/43 + rough buzz 230/29",
+  "direct": "2375 6406 6944 36 -1 24 9 112"
+ },
+ {
+  "id": "beans_next_170278677a3631f856efb6cba037aba8",
+  "neural": "wavy trill 1200/32 + pulsed trill 1200/30",
+  "mel": "falling whistle 1200/48 + rising whistle 1200/47",
+  "direct": "1156 1281 1281 63 0 45 6 704"
+ },
+ {
+  "id": "beans_next_bc3fbe88cd512dea47ce242dc7d7dbc8",
+  "neural": "falling whistle 3300/52 + rising whistle 3300/52",
+  "mel": "rising whistle 3300/55 + falling whistle 3300/55",
+  "direct": "2719 3000 3156 80 3 31 30 104"
+ },
+ {
+  "id": "beans_next_99f3bd7a5793c8a3dec413c0305e7ef0",
+  "neural": "varied notes 5400/69 + rising whistle 5400/61",
+  "mel": "falling whistle 5400/81 + rising whistle 5400/79",
+  "direct": "4188 5969 7441 39 -2 34 14 128"
+ },
+ {
+  "id": "beans_next_5d323c1ff1387e48bde547d8c34898e4",
+  "neural": "raspy noise 230/34 + wavy trill 230/33",
+  "mel": "raspy noise 230/50 + varied notes 230/47",
+  "direct": "188 469 4716 43 -3 8 9 40"
+ },
+ {
+  "id": "beans_next_04ce54c56e35bccc3bdd3c9248a4bb78",
+  "neural": "varied notes 5400/35 + clicks 5400/28",
+  "mel": "varied notes 5400/46 + falling whistle 5400/36",
+  "direct": "1594 3062 4000 19 0 14 11 64"
+ },
+ {
+  "id": "beans_next_14253db8e326db3c1d87c02e0234a132",
+  "neural": "varied notes 5400/32 + rising whistle 5400/22",
+  "mel": "varied notes 5400/50 + falling whistle 5400/45",
+  "direct": "819 4125 7094 40 9 15 16 64"
+ },
+ {
+  "id": "beans_next_7344c0eab60b6a09aae78f51bfffbc2e",
+  "neural": "steady tone 3300/51 + pulsed trill 3300/44",
+  "mel": "steady tone 3300/52 + rising whistle 3300/46",
+  "direct": "2638 2938 3344 39 1 27 25 80"
+ },
+ {
+  "id": "beans_next_5d1d0fac4657e9866eceb3baaf5ede1f",
+  "neural": "short chirps 1200/52 + clicks 700/50",
+  "mel": "short chirps 1200/69 + rising whistle 1200/63",
+  "direct": "906 1031 1156 63 0 8 19 40"
+ },
+ {
+  "id": "beans_next_d799a084916339a0a95ddf817863755f",
+  "neural": "pulsed trill 3300/28 + short chirps 3300/25",
+  "mel": "steady tone 230/47 + falling whistle 3300/39",
+  "direct": "188 1531 3656 18 7 58 12 100"
+ },
+ {
+  "id": "beans_next_5bc8af7eae50fa0d4fb47a3d3e74f2a7",
+  "neural": "varied notes 3300/48 + falling whistle 2000/46",
+  "mel": "falling whistle 2000/60 + rising whistle 2000/58",
+  "direct": "1969 2281 2906 63 2 19 6 284"
+ },
+ {
+  "id": "beans_next_1d3728e731eaefcf8f9487e7c21f259c",
+  "neural": "pulsed trill 3300/27 + steady tone 3300/27",
+  "mel": "rising whistle 3300/54 + falling whistle 3300/54",
+  "direct": "469 2688 3688 32 -6 24 15 48"
+ },
+ {
+  "id": "beans_next_2149e5c14b6412ac444c5790175acfbf",
+  "neural": "varied notes 5400/36 + rising whistle 5400/25",
+  "mel": "steady tone 230/31 + varied notes 230/31",
+  "direct": "1272 4156 5969 73 -8 28 7 88"
+ },
+ {
+  "id": "beans_next_338dee60f7db9ed471753e4f0278c00d",
+  "neural": "raspy noise 230/48 + steady tone 400/44",
+  "mel": "varied notes 400/44 + rising whistle 700/43",
+  "direct": "406 469 531 63 -1 20 9 168"
+ },
+ {
+  "id": "beans_next_7f01547a667baadbac6ce4b980befee7",
+  "neural": "varied notes 5400/56 + rising whistle 5400/50",
+  "mel": "falling whistle 5400/72 + rising whistle 5400/71",
+  "direct": "2062 4688 6312 63 -7 11 8 76"
+ },
+ {
+  "id": "beans_next_ef72b27f31020a1d3d963e2c4f7307c9",
+  "neural": "varied notes 2000/23 + pulsed trill 2000/19",
+  "mel": "steady tone 400/33 + rising whistle 400/32",
+  "direct": "438 2156 2281 43 0 28 37 48"
+ },
+ {
+  "id": "beans_next_4bdbb850755a7cf98b35c731041e4163",
+  "neural": "harmonic moan 230/27 + raspy noise 400/15",
+  "mel": "clicks 230/43 + varied notes 700/33",
+  "direct": "406 531 2141 57 -4 12 4 184"
+ },
+ {
+  "id": "beans_next_dd92567dec4e865a0308ad8ad0fe0417",
+  "neural": "short chirps 3300/47 + falling whistle 3300/46",
+  "mel": "falling whistle 3300/60 + rising whistle 3300/60",
+  "direct": "2812 3000 3188 74 6 14 17 72"
+ },
+ {
+  "id": "beans_next_942da957acca497f27907d41d849deaa",
+  "neural": "varied notes 2000/30 + raspy noise 2000/29",
+  "mel": "clicks 2000/53 + falling whistle 2000/53",
+  "direct": "1875 2375 2656 38 1 63 7 1176"
+ },
+ {
+  "id": "beans_next_ac379ff6ea8c6124b59c9a2d893ae701",
+  "neural": "clicks 5400/46 + harmonic moan 3300/33",
+  "mel": "clicks 5400/57 + varied notes 5400/46",
+  "direct": "2753 4469 6594 31 -1 31 5 40"
+ },
+ {
+  "id": "beans_next_cba13c5e434edd176a0fae0cf8e63289",
+  "neural": "clicks 5400/68 + harmonic moan 3300/44",
+  "mel": "clicks 5400/86 + varied notes 5400/69",
+  "direct": "6594 7156 7375 23 4 18 17 104"
+ },
+ {
+  "id": "beans_next_b42251c867a89419ce114d44971f7b33",
+  "neural": "pulsed trill 3300/31 + varied notes 3300/28",
+  "mel": "clicks 700/34 + rising whistle 5400/33",
+  "direct": "469 781 991 57 -3 3 5 56"
+ },
+ {
+  "id": "beans_next_b0b10aa27d518a98425d9b6bfad90890",
+  "neural": "varied notes 5400/35 + harmonic moan 2000/27",
+  "mel": "rising whistle 2000/39 + falling whistle 2000/38",
+  "direct": "1625 1656 1688 81 0 41 2 2040"
+ },
+ {
+  "id": "beans_next_604b4c6df66660ede82330b68ae21b9e",
+  "neural": "raspy noise 230/43 + wavy trill 230/35",
+  "mel": "clicks 230/60 + raspy noise 230/59",
+  "direct": "188 188 281 68 3 5 10 44"
+ },
+ {
+  "id": "beans_next_e20ebaff3888699e16c34cb272b7d7f0",
+  "neural": "varied notes 5400/41 + rising whistle 5400/30",
+  "mel": "varied notes 5400/50 + falling whistle 5400/45",
+  "direct": "3181 4875 7475 30 -3 15 16 64"
+ },
+ {
+  "id": "beans_next_ce1bf5e141711c73274da96a0b4453a9",
+  "neural": "steady tone 3300/46 + pulsed trill 3300/39",
+  "mel": "steady tone 230/53 + pulsed trill 5400/35",
+  "direct": "2231 2562 2719 72 6 4 3 104"
+ },
+ {
+  "id": "beans_next_ff8f15e74969ea40da2e103f8ce06c6f",
+  "neural": "falling whistle 1200/38 + rising whistle 1200/38",
+  "mel": "rising whistle 1200/50 + falling whistle 1200/47",
+  "direct": "938 969 1031 94 0 18 5 528"
+ },
+ {
+  "id": "beans_next_1b5f889251f7988d89c8227d90352749",
+  "neural": "wavy trill 230/50 + varied notes 230/48",
+  "mel": "varied notes 230/64 + short chirps 230/63",
+  "direct": "188 188 2656 85 -8 5 8 68"
+ },
+ {
+  "id": "beans_next_3d2edde9bacddfb148cf9ef3b892d2a1",
+  "neural": "steady tone 3300/36 + varied notes 3300/30",
+  "mel": "rising whistle 3300/62 + falling whistle 3300/62",
+  "direct": "3000 7406 7438 62 0 39 9 80"
+ },
+ {
+  "id": "beans_next_1d5913b0f4d36e7bd88dbd9ac44546be",
+  "neural": "varied notes 5400/24 + falling whistle 2000/20",
+  "mel": "varied notes 230/38 + clicks 230/33",
+  "direct": "947 1375 5678 17 -5 1 3 16"
+ },
+ {
+  "id": "beans_next_b4f03e1344e26151bbbf62dfadc3866f",
+  "neural": "raspy noise 230/33 + wavy trill 230/28",
+  "mel": "varied notes 230/52 + short chirps 230/51",
+  "direct": "188 422 3656 36 0 17 31 40"
+ },
+ {
+  "id": "beans_next_fa8e17af6ccb7b20560bd7de12d1e588",
+  "neural": "varied notes 3300/48 + falling whistle 3300/42",
+  "mel": "falling whistle 5400/32 + rising whistle 5400/31",
+  "direct": "3625 3812 3906 87 1 22 18 108"
+ },
+ {
+  "id": "beans_next_5e5fac16b18f3e69ef06a4fee683a426",
+  "neural": "falling whistle 700/40 + rising whistle 700/39",
+  "mel": "falling whistle 700/69 + rising whistle 700/68",
+  "direct": "625 750 4344 90 2 23 17 120"
+ },
+ {
+  "id": "beans_next_425020f84b1d93042af0ed92c4edcb5d",
+  "neural": "rough buzz 230/33 + raspy noise 230/31",
+  "mel": "rising whistle 230/42 + varied notes 230/42",
+  "direct": "219 219 312 40 1 34 16 76"
+ },
+ {
+  "id": "beans_next_e4a71386a24ad31c8d905c8a490c77c5",
+  "neural": "rising whistle 700/39 + falling whistle 700/38",
+  "mel": "falling whistle 700/65 + rising whistle 700/64",
+  "direct": "656 750 750 87 -1 36 16 200"
+ },
+ {
+  "id": "beans_next_2a11321f122e6020f681a446046faf09",
+  "neural": "raspy noise 230/22 + varied notes 5400/19",
+  "mel": "raspy noise 700/44 + clicks 700/41",
+  "direct": "406 438 1256 56 -3 8 10 44"
+ },
+ {
+  "id": "beans_next_0157d6109e1e4518b8cb768f6d690054",
+  "neural": "steady tone 3300/46 + pulsed trill 3300/40",
+  "mel": "steady tone 5400/49 + pulsed trill 3300/42",
+  "direct": "188 1812 3081 14 -3 4 10 28"
+ },
+ {
+  "id": "beans_next_e7cbfca3405729c638eeef8713acacee",
+  "neural": "pulsed trill 3300/41 + steady tone 3300/37",
+  "mel": "steady tone 700/50 + raspy noise 230/45",
+  "direct": "344 625 2412 15 -1 8 19 32"
+ },
+ {
+  "id": "beans_next_3ef1fbd467858737d58a69449f18c535",
+  "neural": "varied notes 5400/37 + rising whistle 5400/27",
+  "mel": "varied notes 5400/38 + rising whistle 3300/36",
+  "direct": "847 2156 7431 8 -29 3 2 128"
+ },
+ {
+  "id": "beans_next_54af5e1708821f2ba776955091c3400b",
+  "neural": "varied notes 3300/35 + falling whistle 2000/27",
+  "mel": "rising whistle 3300/56 + falling whistle 3300/54",
+  "direct": "2062 2750 3250 45 0 22 3 672"
+ },
+ {
+  "id": "beans_next_fd1d788033dff5e0f50ee22499213f30",
+  "neural": "varied notes 5400/33 + pulsed trill 3300/31",
+  "mel": "rising whistle 5400/37 + falling whistle 5400/37",
+  "direct": "3594 4156 4969 21 3 23 30 40"
+ },
+ {
+  "id": "beans_next_a0adf5d9bd293c7e545bb94d70291bdf",
+  "neural": "varied notes 400/40 + falling whistle 400/36",
+  "mel": "raspy noise 230/61 + clicks 230/49",
+  "direct": "312 438 531 65 -4 14 3 240"
+ },
+ {
+  "id": "beans_next_caff12bf76b4b40bdc9703642b36459c",
+  "neural": "varied notes 5400/40 + rising whistle 5400/27",
+  "mel": "varied notes 5400/54 + falling whistle 5400/48",
+  "direct": "3619 6469 7312 10 5 5 6 36"
+ },
+ {
+  "id": "beans_next_4b583b5a15e224feaa5910be547e438f",
+  "neural": "varied notes 5400/48 + rising whistle 5400/40",
+  "mel": "falling whistle 5400/55 + rising whistle 5400/54",
+  "direct": "3769 5406 6562 36 -16 9 5 88"
+ },
+ {
+  "id": "beans_next_b442cfd24b946c2fd901bfa72aee3416",
+  "neural": "pulsed trill 3300/46 + steady tone 3300/40",
+  "mel": "steady tone 230/55 + raspy noise 230/41",
+  "direct": "594 2938 3062 36 5 31 60 48"
+ },
+ {
+  "id": "beans_next_65b622fb159da977081f8cd886599c69",
+  "neural": "steady tone 400/44 + raspy noise 230/38",
+  "mel": "raspy noise 700/54 + steady tone 1200/48",
+  "direct": "594 844 844 74 0 13 6 28"
+ },
+ {
+  "id": "beans_next_103f2bd8a8512536d781076e34d15eb1",
+  "neural": "steady tone 400/43 + raspy noise 230/42",
+  "mel": "steady tone 5400/50 + raspy noise 230/42",
+  "direct": "381 6656 7531 14 -3 23 16 96"
+ },
+ {
+  "id": "beans_next_d50a63a5a9fb32fbeebf6ddb834af2f2",
+  "neural": "varied notes 5400/57 + steady tone 3300/54",
+  "mel": "rising whistle 3300/56 + falling whistle 3300/56",
+  "direct": "3000 3078 3375 98 0 13 7 240"
+ },
+ {
+  "id": "beans_next_ad46828e745ee76309bd313196440269",
+  "neural": "falling whistle 2000/29 + rising whistle 2000/28",
+  "mel": "falling whistle 2000/41 + varied notes 5400/41",
+  "direct": "5150 7250 7562 10 0 8 4 172"
+ },
+ {
+  "id": "beans_next_c9bb027a0fccc1fc6dc2acea527ed5e6",
+  "neural": "steady tone 3300/33 + raspy noise 230/30",
+  "mel": "steady tone 700/38 + rough buzz 230/32",
+  "direct": "756 2438 2656 33 2 5 3 168"
+ },
+ {
+  "id": "beans_next_13005e29c1dbe4f3d6d0db452fd16023",
+  "neural": "wavy trill 230/50 + raspy noise 230/49",
+  "mel": "raspy noise 230/48 + varied notes 230/48",
+  "direct": "612 656 825 71 0 12 13 64"
+ },
+ {
+  "id": "beans_next_12555f9d624d8726f6003e6486e05f9f",
+  "neural": "clicks 3300/37 + raspy noise 2000/28",
+  "mel": "clicks 2000/82 + raspy noise 2000/48",
+  "direct": "1541 1938 2312 32 1 44 30 48"
+ },
+ {
+  "id": "beans_next_987c67db217a077a935981d588af109c",
+  "neural": "varied notes 5400/20 + falling whistle 2000/13",
+  "mel": "varied notes 3300/42 + falling whistle 2000/37",
+  "direct": "469 1938 2469 63 3 22 7 88"
+ },
+ {
+  "id": "beans_next_41906eb638e2643e27c09947c4bc60a3",
+  "neural": "raspy noise 230/20 + varied notes 5400/19",
+  "mel": "raspy noise 230/49 + clicks 230/47",
+  "direct": "281 688 1534 19 5 21 9 40"
+ },
+ {
+  "id": "beans_next_e391e06c49d276b3e00af8847e357b1d",
+  "neural": "varied notes 5400/40 + clicks 5400/32",
+  "mel": "falling whistle 3300/53 + rising whistle 3300/53",
+  "direct": "3128 3375 6691 92 6 7 3 32"
+ },
+ {
+  "id": "beans_next_d489236a8a2f4158bd3c7f6b8b1ebe7b",
+  "neural": "steady tone 3300/41 + pulsed trill 3300/36",
+  "mel": "steady tone 2000/44 + rising whistle 3300/39",
+  "direct": "2688 2875 2969 66 -1 8 9 56"
+ },
+ {
+  "id": "beans_next_9f65eb6268bf21b769a6bb8e655cb57a",
+  "neural": "varied notes 5400/68 + wavy trill 5400/64",
+  "mel": "falling whistle 5400/73 + rising whistle 5400/72",
+  "direct": "3781 5656 7344 41 -4 45 17 168"
+ },
+ {
+  "id": "beans_next_611badb10ccf73a1a1f62bf80e4de341",
+  "neural": "varied notes 5400/49 + rising whistle 5400/44",
+  "mel": "clicks 5400/67 + rising whistle 5400/59",
+  "direct": "3562 4062 4344 29 2 8 5 104"
+ },
+ {
+  "id": "beans_next_548fe0a91c569d806115093b009b606a",
+  "neural": "wavy trill 1200/45 + pulsed trill 1200/44",
+  "mel": "falling whistle 1200/65 + rising whistle 1200/63",
+  "direct": "1156 1375 1438 39 -1 25 11 48"
+ },
+ {
+  "id": "beans_next_dd0777150413b5db18e9855867e3b037",
+  "neural": "clicks 5400/31 + varied notes 5400/25",
+  "mel": "short chirps 3300/46 + rising whistle 3300/44",
+  "direct": "1969 2750 2906 54 5 10 13 40"
+ },
+ {
+  "id": "beans_next_b880b4334a10943ec7a808ed5652473a",
+  "neural": "varied notes 5400/65 + rising whistle 5400/56",
+  "mel": "falling whistle 5400/58 + rising whistle 5400/56",
+  "direct": "4000 5812 7438 44 -4 30 12 60"
+ },
+ {
+  "id": "beans_next_18803d7b1db3846ed49d8c2fc9b1b4ff",
+  "neural": "steady tone 3300/50 + pulsed trill 3300/44",
+  "mel": "steady tone 700/54 + raspy noise 400/42",
+  "direct": "406 750 1406 16 -1 99 1 2584"
+ },
+ {
+  "id": "beans_next_9d22562901187a18ccc57d15d8b3526d",
+  "neural": "raspy noise 230/33 + steady tone 3300/28",
+  "mel": "varied notes 5400/39 + steady tone 230/36",
+  "direct": "3531 6719 7341 16 1 10 3 392"
+ },
+ {
+  "id": "beans_next_8fd1d53b5a289fe34751efedace57e44",
+  "neural": "varied notes 5400/41 + rising whistle 5400/30",
+  "mel": "varied notes 5400/59 + falling whistle 5400/55",
+  "direct": "1844 5891 6844 43 0 32 17 144"
+ },
+ {
+  "id": "beans_next_1cefb848a796f635adeac5108400fe78",
+  "neural": "pulsed trill 2000/36 + wavy trill 2000/31",
+  "mel": "short chirps 2000/43 + raspy noise 2000/41",
+  "direct": "1438 1594 1750 41 0 65 12 140"
+ },
+ {
+  "id": "beans_next_e43c9904d4cd1cdf0d9b3e572052af45",
+  "neural": "harmonic moan 230/27 + raspy noise 400/24",
+  "mel": "clicks 230/40 + rising whistle 400/36",
+  "direct": "281 469 2150 35 8 14 8 92"
+ },
+ {
+  "id": "beans_next_a5c7c2dba4b5cee95b59643539b347dd",
+  "neural": "steady tone 5400/58 + pulsed trill 5400/54",
+  "mel": "steady tone 5400/73 + pulsed trill 5400/59",
+  "direct": "5219 5469 6219 22 0 37 47 40"
+ },
+ {
+  "id": "beans_next_0d9621f64916dc9444dc1ce7f06b80d6",
+  "neural": "raspy noise 5400/45 + rough buzz 5400/44",
+  "mel": "falling whistle 3300/66 + rising whistle 3300/65",
+  "direct": "3094 3750 4594 18 -6 28 8 236"
+ },
+ {
+  "id": "beans_next_f6cb0f0e124ed1d1b46f835c217572a8",
+  "neural": "varied notes 400/36 + falling whistle 400/34",
+  "mel": "varied notes 400/63 + rising whistle 400/63",
+  "direct": "375 438 2125 78 0 21 10 136"
+ },
+ {
+  "id": "beans_next_579d28bdddf99c56ff8e8aca55687636",
+  "neural": "raspy noise 230/36 + wavy trill 230/32",
+  "mel": "raspy noise 230/48 + clicks 230/40",
+  "direct": "219 375 1175 31 5 34 17 48"
+ },
+ {
+  "id": "beans_next_11d241bed21b9691e3a46c33f695c85d",
+  "neural": "varied notes 5400/45 + rising whistle 5400/37",
+  "mel": "varied notes 5400/45 + falling whistle 5400/40",
+  "direct": "2594 3438 5428 52 -5 18 15 80"
+ },
+ {
+  "id": "beans_next_8a9a92bdbc9a761d31269c06044f45c4",
+  "neural": "pulsed trill 5400/26 + varied notes 5400/25",
+  "mel": "varied notes 1200/31 + steady tone 400/30",
+  "direct": "750 1344 4444 31 1 9 6 28"
+ },
+ {
+  "id": "beans_next_543f46a69e5b18e4eedb1a3dbad29cc2",
+  "neural": "varied notes 3300/47 + short chirps 3300/41",
+  "mel": "varied notes 3300/65 + falling whistle 2000/61",
+  "direct": "1688 2422 3906 54 22 34 13 192"
+ },
+ {
+  "id": "beans_next_0077e3f333d0fa22e2a21bed190d7abe",
+  "neural": "varied notes 5400/41 + falling whistle 3300/40",
+  "mel": "falling whistle 3300/48 + rising whistle 3300/47",
+  "direct": "2875 3031 3062 91 4 15 8 132"
+ },
+ {
+  "id": "beans_next_171cc5aa46c4b145b829c4a3d53a1815",
+  "neural": "varied notes 2000/29 + short chirps 3300/28",
+  "mel": "steady tone 230/36 + rising whistle 230/34",
+  "direct": "188 2156 2656 41 -16 11 9 32"
+ },
+ {
+  "id": "beans_next_84ea39ebf4094e9d2e0fe8759905c9ff",
+  "neural": "varied notes 5400/23 + raspy noise 230/22",
+  "mel": "short chirps 230/35 + varied notes 230/34",
+  "direct": "188 2188 2419 27 2 14 26 28"
+ },
+ {
+  "id": "beans_next_6555733c7423b7c5918658209d614add",
+  "neural": "wavy trill 1200/32 + varied notes 2000/31",
+  "mel": "wavy trill 1200/59 + varied notes 2000/51",
+  "direct": "1084 1188 2666 77 0 29 8 36"
+ },
+ {
+  "id": "beans_next_da7346f618570b93c9396dc75479da2e",
+  "neural": "steady tone 3300/45 + pulsed trill 3300/44",
+  "mel": "pulsed trill 3300/44 + steady tone 3300/42",
+  "direct": "2875 3125 3331 55 1 19 28 56"
+ },
+ {
+  "id": "beans_next_4d6a99d0012a68cf23707b96fdc51cff",
+  "neural": "raspy noise 230/44 + steady tone 400/41",
+  "mel": "raspy noise 230/51 + steady tone 230/50",
+  "direct": "219 1344 1500 28 5 10 17 32"
+ },
+ {
+  "id": "beans_next_0ad644bce2a9f73ef6a71afa017df154",
+  "neural": "clicks 230/20 + varied notes 1200/19",
+  "mel": "falling whistle 700/42 + rising whistle 700/42",
+  "direct": "625 812 2572 52 2 7 7 48"
+ },
+ {
+  "id": "beans_next_6b08ee36b1bd3ff15cc54d677c152a64",
+  "neural": "varied notes 5400/49 + steady tone 3300/40",
+  "mel": "varied notes 5400/71 + falling whistle 5400/67",
+  "direct": "4781 6625 7156 25 4 12 6 112"
+ },
+ {
+  "id": "beans_next_2583f4211b6aa03cadc9a661bfe63df1",
+  "neural": "varied notes 5400/45 + rising whistle 5400/34",
+  "mel": "rising whistle 3300/55 + falling whistle 3300/55",
+  "direct": "1781 3312 4250 64 -3 16 23 40"
+ },
+ {
+  "id": "beans_next_d72504d7d491f9b512966bb8242691e3",
+  "neural": "short chirps 3300/41 + varied notes 3300/38",
+  "mel": "rising whistle 3300/51 + falling whistle 3300/50",
+  "direct": "2562 2781 3156 63 5 26 29 64"
+ },
+ {
+  "id": "beans_next_9eaa103bb5164c50f3d15074e8d49b57",
+  "neural": "clicks 1200/31 + raspy noise 1200/20",
+  "mel": "clicks 1200/55 + varied notes 1200/28",
+  "direct": "806 1656 4600 24 2 18 25 40"
+ },
+ {
+  "id": "beans_next_b10f2ed4fc0692dcba6c7bae73ac6335",
+  "neural": "steady tone 3300/45 + varied notes 5400/39",
+  "mel": "varied notes 5400/35 + falling whistle 5400/29",
+  "direct": "2250 2281 2375 44 0 2 1 184"
+ },
+ {
+  "id": "beans_next_b2de7baabf451e17f55337eb5a556e01",
+  "neural": "clicks 1200/30 + raspy noise 1200/13",
+  "mel": "clicks 1200/42 + raspy noise 1200/27",
+  "direct": "372 1516 1844 26 4 21 35 40"
+ },
+ {
+  "id": "beans_next_aa879a792c3f1fb3ffe640f3f0db2081",
+  "neural": "varied notes 5400/46 + rising whistle 5400/39",
+  "mel": "falling whistle 5400/56 + rising whistle 5400/54",
+  "direct": "4038 6156 6312 40 18 18 28 60"
+ },
+ {
+  "id": "beans_next_7ff7d23125d0e5a86f5bfb717f5eb082",
+  "neural": "varied notes 3300/24 + falling whistle 2000/21",
+  "mel": "clicks 230/33 + rough buzz 230/33",
+  "direct": "1062 2312 2469 35 8 14 13 72"
+ },
+ {
+  "id": "beans_next_b9f772d4b988d26dd6c284def40eae50",
+  "neural": "steady tone 400/41 + raspy noise 230/33",
+  "mel": "steady tone 400/44 + rising whistle 400/42",
+  "direct": "406 438 5250 88 -2 13 12 32"
+ },
+ {
+  "id": "beans_next_26c4678ece997960d0e19d481e67af03",
+  "neural": "clicks 230/27 + raspy noise 230/24",
+  "mel": "clicks 400/70 + raspy noise 230/43",
+  "direct": "188 219 375 63 6 22 16 84"
+ },
+ {
+  "id": "beans_next_28b9f7be5f42ad108335c075b81f0a12",
+  "neural": "varied notes 1200/22 + raspy noise 230/20",
+  "mel": "falling whistle 2000/42 + rising whistle 2000/41",
+  "direct": "781 1500 2122 40 -2 14 6 80"
+ },
+ {
+  "id": "beans_next_3fff80bccc26050f91397d9d88f054d7",
+  "neural": "clicks 2000/35 + harmonic moan 400/11",
+  "mel": "clicks 230/47 + short chirps 700/39",
+  "direct": "375 594 1688 31 -2 38 45 32"
+ },
+ {
+  "id": "beans_next_1dcd540b94867c6c9cb2fba01ce40e0c",
+  "neural": "varied notes 5400/26 + falling whistle 2000/22",
+  "mel": "falling whistle 2000/30 + raspy noise 230/29",
+  "direct": "406 2094 2188 43 0 6 7 48"
+ },
+ {
+  "id": "beans_next_a87bdaab4d11db00c1c18ae12b545fb1",
+  "neural": "raspy noise 230/41 + steady tone 3300/34",
+  "mel": "raspy noise 230/45 + steady tone 230/44",
+  "direct": "3000 3469 3647 51 -20 1 2 56"
+ },
+ {
+  "id": "beans_next_9330a86042d5cc7385b4cd2f8ac3f469",
+  "neural": "short chirps 3300/36 + pulsed trill 3300/35",
+  "mel": "steady tone 700/45 + rising whistle 3300/42",
+  "direct": "844 2719 3091 37 7 12 30 24"
+ },
+ {
+  "id": "beans_next_a00a0e562cb2fa0c593413eb1ee04169",
+  "neural": "clicks 3300/44 + harmonic moan 2000/32",
+  "mel": "clicks 1200/65 + short chirps 2000/55",
+  "direct": "1506 1844 2000 78 -2 11 24 60"
+ },
+ {
+  "id": "beans_next_d0845b4bc0874664cf6fa8750cc93689",
+  "neural": "varied notes 5400/48 + rising whistle 5400/35",
+  "mel": "clicks 1200/55 + falling whistle 5400/32",
+  "direct": "3531 4625 6375 35 19 3 7 64"
+ },
+ {
+  "id": "beans_next_c09d3b6d2b97f8773d75ae4f38a5e9f6",
+  "neural": "pulsed trill 2000/32 + short chirps 2000/25",
+  "mel": "steady tone 230/56 + pulsed trill 2000/41",
+  "direct": "906 1812 4500 18 9 6 20 32"
+ },
+ {
+  "id": "beans_next_65113d45004b39440c7aeefbac8660b5",
+  "neural": "pulsed trill 3300/42 + steady tone 3300/36",
+  "mel": "steady tone 230/36 + raspy noise 230/28",
+  "direct": "256 2719 3375 20 0 85 12 28"
+ },
+ {
+  "id": "beans_next_914873428f2f60088dcf49220f284c86",
+  "neural": "wavy trill 230/41 + varied notes 230/39",
+  "mel": "varied notes 230/63 + short chirps 230/62",
+  "direct": "188 188 2581 89 1 15 11 40"
+ },
+ {
+  "id": "beans_next_d7980e61cf98f64af5590cefc86f7678",
+  "neural": "varied notes 2000/41 + falling whistle 2000/29",
+  "mel": "steady tone 230/40 + varied notes 2000/37",
+  "direct": "2156 2406 2625 34 0 23 10 128"
+ },
+ {
+  "id": "beans_next_62130f65a12d6f2660e013b8a5d40c39",
+  "neural": "varied notes 5400/44 + rising whistle 5400/32",
+  "mel": "varied notes 5400/52 + falling whistle 5400/44",
+  "direct": "2219 7062 7500 23 -3 11 12 92"
+ },
+ {
+  "id": "beans_next_145c70122763e54a09678ffd9aa801da",
+  "neural": "harmonic moan 400/28 + varied notes 1200/21",
+  "mel": "clicks 700/46 + harmonic moan 230/40",
+  "direct": "438 750 1062 64 -2 12 15 40"
+ },
+ {
+  "id": "beans_next_7f0f19cc42b989f76eaf2151205247d4",
+  "neural": "harmonic moan 2000/44 + varied notes 3300/41",
+  "mel": "clicks 400/41 + rough buzz 230/26",
+  "direct": "1906 2500 4469 69 11 16 12 40"
+ },
+ {
+  "id": "beans_next_7cdafacd9fb6955eb36fc939621ecb0d",
+  "neural": "raspy noise 230/52 + clicks 230/44",
+  "mel": "clicks 400/69 + raspy noise 230/65",
+  "direct": "188 281 406 54 -3 22 24 60"
+ },
+ {
+  "id": "beans_next_b3816f0ba7842fec2b76e6094c1416d5",
+  "neural": "varied notes 5400/49 + rising whistle 5400/41",
+  "mel": "varied notes 5400/49 + clicks 5400/43",
+  "direct": "1562 4531 6775 34 0 16 9 160"
+ },
+ {
+  "id": "beans_next_ebcecaa0b09701c9c19f57ef15d04b25",
+  "neural": "raspy noise 3300/45 + rough buzz 5400/42",
+  "mel": "falling whistle 3300/52 + rising whistle 3300/51",
+  "direct": "3000 3156 3500 27 0 24 2 592"
+ },
+ {
+  "id": "beans_next_6f66802a7e3c9ef000feebacd60be4d5",
+  "neural": "varied notes 5400/54 + rising whistle 5400/45",
+  "mel": "rising whistle 5400/63 + falling whistle 5400/62",
+  "direct": "4219 5688 7028 25 -13 9 10 84"
+ },
+ {
+  "id": "beans_next_eaf1774806494940b1a80f33688d0fa0",
+  "neural": "raspy noise 230/17 + varied notes 5400/15",
+  "mel": "rising whistle 230/37 + raspy noise 230/36",
+  "direct": "281 2750 3000 42 2 14 12 68"
+ },
+ {
+  "id": "beans_next_8e9ee60c9f408d254b40d0592ceb9949",
+  "neural": "steady tone 3300/31 + pulsed trill 3300/27",
+  "mel": "falling whistle 3300/40 + rising whistle 3300/39",
+  "direct": "2453 2750 3969 22 -3 13 3 456"
+ },
+ {
+  "id": "beans_next_7fac7e44c71b1a888e69339c3e2228cf",
+  "neural": "raspy noise 230/37 + varied notes 230/31",
+  "mel": "clicks 230/70 + raspy noise 230/59",
+  "direct": "188 219 281 74 3 20 10 84"
+ },
+ {
+  "id": "beans_next_b6ea1cb2c3c1fcd98158f8541e27eeb4",
+  "neural": "varied notes 5400/45 + falling whistle 3300/40",
+  "mel": "falling whistle 3300/47 + rising whistle 3300/45",
+  "direct": "2994 3500 4219 48 -1 28 10 232"
+ },
+ {
+  "id": "beans_next_544853d28818bd1c27813fe305e4bd27",
+  "neural": "steady tone 2000/56 + pulsed trill 2000/36",
+  "mel": "steady tone 2000/68 + pulsed trill 2000/48",
+  "direct": "1875 1906 1938 66 0 71 1 7136"
+ },
+ {
+  "id": "beans_next_f80a1987af0b7b16066086607e418e02",
+  "neural": "varied notes 5400/36 + clicks 3300/36",
+  "mel": "clicks 230/35 + falling whistle 3300/33",
+  "direct": "594 3484 3844 41 3 33 14 44"
+ },
+ {
+  "id": "beans_next_64874294605bafee6030b763a3a174d9",
+  "neural": "varied notes 5400/33 + steady tone 3300/25",
+  "mel": "varied notes 5400/38 + falling whistle 3300/34",
+  "direct": "238 4344 6469 15 -1 25 17 72"
+ },
+ {
+  "id": "beans_next_daa144f1c2e8e5cdf34c2919acd7be38",
+  "neural": "varied notes 3300/42 + falling whistle 3300/37",
+  "mel": "short chirps 3300/44 + rising whistle 3300/42",
+  "direct": "2581 2781 3200 64 0 9 6 164"
+ },
+ {
+  "id": "beans_next_66dd0569335b53eb0a1112de08f2ef2d",
+  "neural": "steady tone 2000/50 + pulsed trill 2000/48",
+  "mel": "steady tone 2000/64 + rising whistle 2000/49",
+  "direct": "1594 1938 2062 41 0 64 11 120"
+ },
+ {
+  "id": "beans_next_d10f8a11f312d53de049a29b47742922",
+  "neural": "varied notes 5400/43 + steady tone 3300/30",
+  "mel": "varied notes 5400/53 + falling whistle 5400/40",
+  "direct": "4138 7312 7594 35 -1 15 6 68"
+ },
+ {
+  "id": "beans_next_71bf009f764068e429dc3b7905e992bd",
+  "neural": "varied notes 5400/42 + wavy trill 3300/37",
+  "mel": "rising whistle 5400/34 + falling whistle 5400/34",
+  "direct": "3406 3656 3969 53 1 39 21 64"
+ },
+ {
+  "id": "beans_next_654598ec0eeada89c693f965cf263ad6",
+  "neural": "harmonic moan 1200/31 + varied notes 2000/29",
+  "mel": "varied notes 1200/38 + clicks 230/38",
+  "direct": "1219 1297 1531 86 -4 20 16 120"
+ },
+ {
+  "id": "beans_next_0e5597e8c50017f46e6448563e0f50f5",
+  "neural": "raspy noise 230/33 + steady tone 400/27",
+  "mel": "varied notes 230/52 + rising whistle 230/50",
+  "direct": "188 844 1309 19 50 1 1 64"
+ },
+ {
+  "id": "beans_next_ba286bd35902b8f92e7e8774c642ef78",
+  "neural": "varied notes 5400/46 + short chirps 5400/36",
+  "mel": "falling whistle 5400/39 + steady tone 230/39",
+  "direct": "3875 4500 5309 58 -11 9 17 56"
+ },
+ {
+  "id": "beans_next_c982343010bd3eb6470aebe67abd9abc",
+  "neural": "clicks 1200/42 + raspy noise 1200/25",
+  "mel": "clicks 1200/62 + varied notes 1200/38",
+  "direct": "938 1875 2094 32 4 22 24 24"
+ },
+ {
+  "id": "beans_next_55b2949ef7caf776559f17cb8601359c",
+  "neural": "varied notes 5400/47 + steady tone 3300/44",
+  "mel": "harmonic moan 3300/59 + varied notes 5400/54",
+  "direct": "3538 6062 6531 31 -4 11 9 96"
+ },
+ {
+  "id": "beans_next_2588f0980e0b79a1c5b01b4201170021",
+  "neural": "harmonic moan 2000/25 + varied notes 5400/24",
+  "mel": "clicks 230/70 + short chirps 230/42",
+  "direct": "188 1594 2550 94 6 44 4 188"
+ },
+ {
+  "id": "beans_next_dc483a0c99265a966dfc2740c7a78d3c",
+  "neural": "varied notes 3300/39 + short chirps 5400/36",
+  "mel": "raspy noise 230/32 + rough buzz 230/30",
+  "direct": "2219 2234 2559 63 5 3 2 48"
+ },
+ {
+  "id": "beans_next_cdcdb8220f64262d70e805a5e9f15847",
+  "neural": "steady tone 2000/46 + pulsed trill 2000/39",
+  "mel": "steady tone 2000/45 + raspy noise 2000/44",
+  "direct": "1781 2188 4531 27 1 73 30 148"
+ },
+ {
+  "id": "beans_next_3cfdeafa74ae3f4f94143a86588ca9eb",
+  "neural": "steady tone 2000/40 + pulsed trill 2000/31",
+  "mel": "varied notes 1200/37 + falling whistle 1200/35",
+  "direct": "1344 1406 1438 96 0 42 1 4176"
+ },
+ {
+  "id": "beans_next_00b71df8440e7365f24498fb786049f9",
+  "neural": "varied notes 5400/35 + wavy trill 230/28",
+  "mel": "clicks 230/43 + varied notes 230/40",
+  "direct": "188 4875 6509 40 -16 9 11 80"
+ },
+ {
+  "id": "beans_next_e650e8eabe9fc9c4ca01736c343057de",
+  "neural": "varied notes 3300/32 + harmonic moan 5400/31",
+  "mel": "rising whistle 5400/52 + falling whistle 5400/51",
+  "direct": "3447 4469 4719 34 3 11 4 272"
+ },
+ {
+  "id": "beans_next_1a74dfa016cd39aeebe66c1ba09a6299",
+  "neural": "clicks 2000/27 + varied notes 3300/23",
+  "mel": "falling whistle 5400/42 + varied notes 1200/41",
+  "direct": "1025 2625 4688 32 -5 9 20 36"
+ },
+ {
+  "id": "beans_next_923cf23b5b4cae970b9b15ce28e9eb83",
+  "neural": "clicks 5400/31 + varied notes 5400/29",
+  "mel": "varied notes 5400/45 + clicks 230/38",
+  "direct": "738 6281 7238 12 1 4 4 48"
+ },
+ {
+  "id": "beans_next_d4d5f5e74acca4de1b340a49cc3d0b16",
+  "neural": "falling whistle 2000/25 + rising whistle 2000/23",
+  "mel": "falling whistle 2000/61 + rising whistle 2000/59",
+  "direct": "1781 1938 1969 79 0 27 19 144"
+ },
+ {
+  "id": "beans_next_c7f07d8bd7ebd8059a85db56c55e6217",
+  "neural": "varied notes 5400/41 + pulsed trill 3300/29",
+  "mel": "varied notes 230/46 + raspy noise 230/46",
+  "direct": "188 3281 3438 47 0 7 6 112"
+ },
+ {
+  "id": "beans_next_d88f4fb6b5834ddb2c9841f1ad61d8b5",
+  "neural": "raspy noise 230/30 + varied notes 5400/27",
+  "mel": "clicks 230/58 + raspy noise 230/54",
+  "direct": "188 188 1719 78 1 10 11 80"
+ },
+ {
+  "id": "beans_next_7386fe977d3f959422cfaf081c48ab35",
+  "neural": "short chirps 5400/54 + wavy trill 3300/51",
+  "mel": "falling whistle 3300/64 + rising whistle 3300/61",
+  "direct": "3062 4094 4250 46 0 35 6 132"
+ },
+ {
+  "id": "beans_next_11ae334d62636a2f10b987f4a6e7599f",
+  "neural": "steady tone 3300/49 + pulsed trill 3300/42",
+  "mel": "steady tone 230/59 + raspy noise 230/45",
+  "direct": "312 2688 2875 20 2 18 3 792"
+ },
+ {
+  "id": "beans_next_9589fea33de171ed43e48336995574a8",
+  "neural": "steady tone 3300/41 + pulsed trill 3300/36",
+  "mel": "steady tone 230/44 + varied notes 5400/36",
+  "direct": "1506 3406 6794 9 2 10 8 36"
+ },
+ {
+  "id": "beans_next_d2de24e47517ccc8f7ac985cf544d637",
+  "neural": "varied notes 5400/44 + harmonic moan 3300/35",
+  "mel": "varied notes 5400/45 + falling whistle 5400/36",
+  "direct": "2097 3359 4250 58 -4 3 8 48"
+ },
+ {
+  "id": "beans_next_f5641e9c66366b3185a3d407c758cdd2",
+  "neural": "pulsed trill 2000/34 + steady tone 2000/28",
+  "mel": "rising whistle 2000/31 + falling whistle 2000/31",
+  "direct": "1875 1875 1906 71 0 75 1 7504"
+ },
+ {
+  "id": "beans_next_0365a72790d5ccc281f01a81390aeabd",
+  "neural": "clicks 3300/50 + harmonic moan 1200/34",
+  "mel": "clicks 1200/75 + short chirps 2000/49",
+  "direct": "1250 1344 1719 67 -1 22 21 80"
+ },
+ {
+  "id": "beans_next_6eaa54219b8ab577041f26759cc2383f",
+  "neural": "pulsed trill 3300/25 + raspy noise 230/24",
+  "mel": "varied notes 230/52 + rising whistle 230/45",
+  "direct": "188 969 2188 44 -3 16 6 240"
+ },
+ {
+  "id": "beans_next_647149c51cef67d6eccb4adb32fc96f3",
+  "neural": "steady tone 3300/51 + pulsed trill 3300/44",
+  "mel": "falling whistle 3300/48 + rising whistle 3300/47",
+  "direct": "2719 2938 3156 36 0 53 50 60"
+ },
+ {
+  "id": "beans_next_250f8b40c4728bb5920b123f38632ecb",
+  "neural": "clicks 3300/32 + wavy trill 5400/32",
+  "mel": "clicks 5400/58 + falling whistle 3300/50",
+  "direct": "3562 3969 4094 58 1 46 40 48"
+ },
+ {
+  "id": "beans_next_87b5adfa3660b622215c650f82df0fa3",
+  "neural": "varied notes 2000/29 + falling whistle 2000/20",
+  "mel": "rising whistle 3300/35 + falling whistle 3300/34",
+  "direct": "438 2500 4631 39 0 4 7 48"
+ },
+ {
+  "id": "beans_next_597f77203066a3398264710c09dba9e6",
+  "neural": "varied notes 5400/53 + rising whistle 5400/42",
+  "mel": "varied notes 5400/56 + harmonic moan 3300/49",
+  "direct": "3125 6031 7438 41 -2 32 28 76"
+ },
+ {
+  "id": "beans_next_b0543b8207d97ee038e315432435c7b4",
+  "neural": "pulsed trill 3300/23 + varied notes 5400/22",
+  "mel": "rising whistle 3300/39 + falling whistle 3300/37",
+  "direct": "2128 2312 2469 42 3 11 20 40"
+ },
+ {
+  "id": "beans_next_85325e481b2e0432c66848dcb55a2b24",
+  "neural": "varied notes 3300/40 + falling whistle 3300/33",
+  "mel": "rising whistle 3300/59 + falling whistle 3300/58",
+  "direct": "2312 3219 3906 33 -3 21 18 64"
+ },
+ {
+  "id": "beans_next_833818bcea4149dc6bbe8b11d3acdd3f",
+  "neural": "clicks 2000/32 + raspy noise 2000/29",
+  "mel": "clicks 1200/55 + falling whistle 2000/46",
+  "direct": "1381 2109 2625 29 3 39 21 128"
+ },
+ {
+  "id": "beans_next_d94c47caa09dc0f28532b42845529062",
+  "neural": "raspy noise 230/28 + clicks 230/23",
+  "mel": "clicks 230/38 + varied notes 230/34",
+  "direct": "188 2062 2525 75 -10 5 6 64"
+ },
+ {
+  "id": "beans_next_9cc46b9025b781649ca269a03ff21672",
+  "neural": "varied notes 5400/17 + clicks 230/13",
+  "mel": "steady tone 230/38 + falling whistle 2000/31",
+  "direct": "1275 1625 7288 19 -10 6 8 24"
+ },
+ {
+  "id": "beans_next_656ee7f08d97b20bf42448391b1ef5ea",
+  "neural": "clicks 2000/36 + varied notes 2000/24",
+  "mel": "harmonic moan 1200/59 + varied notes 2000/56",
+  "direct": "1097 5422 6094 26 7 28 54 40"
+ },
+ {
+  "id": "beans_next_7ff5203afb15ae644058e96d1d058f09",
+  "neural": "clicks 1200/39 + harmonic moan 400/28",
+  "mel": "clicks 1200/71 + varied notes 1200/37",
+  "direct": "1047 1094 1797 54 -4 8 2 144"
+ },
+ {
+  "id": "beans_next_2ed78db7d4a79eade4d6eefbaf6a9480",
+  "neural": "varied notes 5400/20 + rising whistle 3300/19",
+  "mel": "clicks 230/54 + short chirps 230/38",
+  "direct": "188 219 2984 65 -2 6 14 16"
+ },
+ {
+  "id": "beans_next_48055246d7bb7e6db4fc694f02f28f84",
+  "neural": "varied notes 3300/30 + harmonic moan 2000/28",
+  "mel": "clicks 1200/40 + falling whistle 2000/36",
+  "direct": "1781 1969 2500 45 1 33 12 284"
+ },
+ {
+  "id": "beans_next_88af49da721bb226f64597dbfbb3ab1f",
+  "neural": "raspy noise 230/38 + wavy trill 230/29",
+  "mel": "raspy noise 230/44 + rough buzz 230/39",
+  "direct": "809 2484 3750 39 -1 2 4 52"
+ },
+ {
+  "id": "beans_next_811e88fbf51f34b062613bcb9bcaa906",
+  "neural": "varied notes 5400/74 + rising whistle 5400/67",
+  "mel": "falling whistle 5400/85 + rising whistle 5400/84",
+  "direct": "4134 5500 7438 40 -2 39 26 72"
+ },
+ {
+  "id": "beans_next_019391b512055e9ceed5405316270b99",
+  "neural": "steady tone 3300/53 + pulsed trill 3300/47",
+  "mel": "steady tone 230/61 + pulsed trill 5400/41",
+  "direct": "188 3031 4719 21 3 26 27 96"
+ },
+ {
+  "id": "beans_next_a50102b7e60fe91a3611decbf5b46525",
+  "neural": "varied notes 5400/44 + harmonic moan 2000/39",
+  "mel": "rising whistle 3300/66 + falling whistle 3300/65",
+  "direct": "2094 2562 3228 49 3 22 13 104"
+ },
+ {
+  "id": "beans_next_0513720db7084b9fcbf5f2911776bf83",
+  "neural": "pulsed trill 3300/38 + varied notes 5400/38",
+  "mel": "rough buzz 230/42 + raspy noise 230/37",
+  "direct": "4528 6812 6969 86 -1 1 2 56"
+ },
+ {
+  "id": "beans_next_9ece7bb96bfc3274ec525f82f4ab96ca",
+  "neural": "clicks 2000/42 + short chirps 3300/31",
+  "mel": "clicks 5400/55 + falling whistle 3300/49",
+  "direct": "281 3438 3688 39 -2 30 29 96"
+ },
+ {
+  "id": "beans_next_ff832313b5ff6ad5232cd070b2546772",
+  "neural": "pulsed trill 1200/39 + clicks 230/30",
+  "mel": "varied notes 1200/38 + short chirps 230/36",
+  "direct": "219 1281 1469 20 -2 93 11 232"
+ },
+ {
+  "id": "beans_next_7340e65887009052f2e896a8abf91cd2",
+  "neural": "pulsed trill 700/57 + short chirps 700/47",
+  "mel": "rising whistle 700/51 + falling whistle 700/51",
+  "direct": "688 719 750 82 0 29 42 48"
+ },
+ {
+  "id": "beans_next_09823e8db14a7abd96d954f52ae779c3",
+  "neural": "varied notes 5400/26 + pulsed trill 3300/22",
+  "mel": "clicks 230/39 + raspy noise 230/38",
+  "direct": "188 7344 7594 24 -7 1 2 60"
+ },
+ {
+  "id": "beans_next_e63a713169bcc12913391a4a867017e2",
+  "neural": "varied notes 3300/29 + short chirps 3300/20",
+  "mel": "varied notes 3300/43 + rising whistle 3300/42",
+  "direct": "303 2141 5769 12 20 2 2 112"
+ },
+ {
+  "id": "beans_next_7e61a8ee50b38ef74742963c3ff05700",
+  "neural": "varied notes 3300/37 + harmonic moan 2000/30",
+  "mel": "falling whistle 3300/56 + rising whistle 3300/55",
+  "direct": "2031 2812 3844 42 -5 26 14 80"
+ },
+ {
+  "id": "beans_next_3a43cd343deede168cdb2afe31c9d5c7",
+  "neural": "varied notes 5400/34 + rising whistle 3300/30",
+  "mel": "falling whistle 3300/52 + rising whistle 3300/52",
+  "direct": "688 2844 4031 39 2 27 21 64"
+ },
+ {
+  "id": "beans_next_3acfddbc73a96fd8642d0a07761ee286",
+  "neural": "short chirps 3300/48 + pulsed trill 3300/45",
+  "mel": "rising whistle 3300/70 + falling whistle 3300/70",
+  "direct": "2875 3344 4062 68 2 13 17 56"
+ },
+ {
+  "id": "beans_next_0ef638e4b030f11622732abea7f38de5",
+  "neural": "varied notes 3300/40 + harmonic moan 5400/38",
+  "mel": "harmonic moan 5400/57 + pulsed trill 5400/55",
+  "direct": "4909 5188 5312 67 5 11 12 96"
+ },
+ {
+  "id": "beans_next_8cdc575e0fd8ad01a3629f2adbb7adbd",
+  "neural": "raspy noise 230/57 + wavy trill 230/52",
+  "mel": "clicks 230/81 + raspy noise 230/66",
+  "direct": "188 219 281 76 0 20 18 44"
+ }
+]

@@ -1,0 +1,1922 @@
+{
+ "0000": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 3358.1394
+ },
+ "0001": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 678.1057
+ },
+ "0002": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 6493.7969
+ },
+ "0003": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 461.8391
+ },
+ "0004": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 619.886
+ },
+ "0005": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 509.0683
+ },
+ "0006": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 9785.6604
+ },
+ "0007": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 384.3786
+ },
+ "0008": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 2558.3183
+ },
+ "0009": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 901.0683
+ },
+ "0010": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 9772.4919
+ },
+ "0011": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1199.5562
+ },
+ "0012": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 9432.7887
+ },
+ "0013": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 5839.3039
+ },
+ "0014": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 10359.4514
+ },
+ "0015": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 855.2167
+ },
+ "0016": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 518.8247
+ },
+ "0017": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 2344.6318
+ },
+ "0018": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 6806.9931
+ },
+ "0019": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 709.9427
+ },
+ "0020": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 3889.7129
+ },
+ "0021": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 7099.0328
+ },
+ "0022": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 6085.5404
+ },
+ "0023": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1129.4396
+ },
+ "0024": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 2809.4729
+ },
+ "0025": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 2407.1096
+ },
+ "0026": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 4936.2528
+ },
+ "0027": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1045.9854
+ },
+ "0028": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 2291.4454
+ },
+ "0029": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 8729.6795
+ },
+ "0030": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 4305.032
+ },
+ "0031": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 755.7224
+ },
+ "0032": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 448.4498
+ },
+ "0033": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 7800.8157
+ },
+ "0034": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 5519.607
+ },
+ "0035": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 742.8211
+ },
+ "0036": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 2414.6826
+ },
+ "0037": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 2805.0709
+ },
+ "0038": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 6847.5495
+ },
+ "0039": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1133.5848
+ },
+ "0040": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 6024.07
+ },
+ "0041": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 5615.2575
+ },
+ "0042": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 6745.6408
+ },
+ "0043": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 561.4734
+ },
+ "0044": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 2465.9544
+ },
+ "0045": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 1375.8418
+ },
+ "0046": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 7304.5772
+ },
+ "0047": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 521.8311
+ },
+ "0048": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 8407.0603
+ },
+ "0049": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1137.7044
+ },
+ "0050": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 3996.9096
+ },
+ "0051": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 430.6964
+ },
+ "0052": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 4214.3587
+ },
+ "0053": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 5005.9521
+ },
+ "0054": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 4192.2451
+ },
+ "0055": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 443.0813
+ },
+ "0056": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 433.6988
+ },
+ "0057": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 3351.0285
+ },
+ "0058": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 8781.3745
+ },
+ "0059": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 862.4465
+ },
+ "0060": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 1675.9995
+ },
+ "0061": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 271.0682
+ },
+ "0062": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 4691.2388
+ },
+ "0063": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1127.1992
+ },
+ "0064": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 9050.2974
+ },
+ "0065": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 7357.1161
+ },
+ "0066": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 10341.7843
+ },
+ "0067": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 1051.371
+ },
+ "0068": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 7054.9671
+ },
+ "0069": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 521.8842
+ },
+ "0070": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 7311.6515
+ },
+ "0071": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 472.6748
+ },
+ "0072": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 328.8854
+ },
+ "0073": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 918.1978
+ },
+ "0074": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 3899.7492
+ },
+ "0075": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 434.2897
+ },
+ "0076": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1024.2232
+ },
+ "0077": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 1016.314
+ },
+ "0078": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 10503.0763
+ },
+ "0079": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 890.8613
+ },
+ "0080": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 1429.1413
+ },
+ "0081": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 2971.9508
+ },
+ "0082": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 4105.8197
+ },
+ "0083": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 853.3543
+ },
+ "0084": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 273.6439
+ },
+ "0085": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 7960.2756
+ },
+ "0086": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 5509.5431
+ },
+ "0087": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 640.2075
+ },
+ "0088": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1970.7995
+ },
+ "0089": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 530.6303
+ },
+ "0090": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 10497.6734
+ },
+ "0091": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 983.0025
+ },
+ "0092": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 1513.1851
+ },
+ "0093": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 311.4607
+ },
+ "0094": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 10741.0342
+ },
+ "0095": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1133.5308
+ },
+ "0096": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 1903.603
+ },
+ "0097": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 5178.6679
+ },
+ "0098": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 10267.7192
+ },
+ "0099": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 732.4301
+ },
+ "0100": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 10430.0463
+ },
+ "0101": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 1908.4778
+ },
+ "0102": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 7870.1961
+ },
+ "0103": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 985.2888
+ },
+ "0104": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 376.8473
+ },
+ "0105": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 1048.9756
+ },
+ "0106": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 8809.8097
+ },
+ "0107": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1068.0717
+ },
+ "0108": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 4006.2747
+ },
+ "0109": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1992.4107
+ },
+ "0110": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 10975.2288
+ },
+ "0111": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 925.9747
+ },
+ "0112": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 2998.7302
+ },
+ "0113": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 366.8702
+ },
+ "0114": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 4231.1663
+ },
+ "0115": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 724.3065
+ },
+ "0116": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 5004.8247
+ },
+ "0117": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 1097.5009
+ },
+ "0118": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 7771.059
+ },
+ "0119": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 507.7298
+ },
+ "0120": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 482.7448
+ },
+ "0121": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 658.3202
+ },
+ "0122": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 4119.7073
+ },
+ "0123": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 210.5431
+ },
+ "0124": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 552.456
+ },
+ "0125": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 806.5944
+ },
+ "0126": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 6406.287
+ },
+ "0127": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 194.4785
+ },
+ "0128": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 534.3417
+ },
+ "0129": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 258.5934
+ },
+ "0130": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 5661.9951
+ },
+ "0131": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 654.9057
+ },
+ "0132": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 5013.7693
+ },
+ "0133": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1221.7702
+ },
+ "0134": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 2846.4215
+ },
+ "0135": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 706.9027
+ },
+ "0136": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1090.7357
+ },
+ "0137": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 380.7254
+ },
+ "0138": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 9632.0756
+ },
+ "0139": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 745.6334
+ },
+ "0140": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 4233.5506
+ },
+ "0141": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 3448.5363
+ },
+ "0142": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 9704.5743
+ },
+ "0143": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 800.4576
+ },
+ "0144": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 7371.7957
+ },
+ "0145": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 2405.1669
+ },
+ "0146": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 9340.7152
+ },
+ "0147": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 335.2722
+ },
+ "0148": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 508.6027
+ },
+ "0149": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 903.0549
+ },
+ "0150": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 9898.5489
+ },
+ "0151": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 1069.0645
+ },
+ "0152": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 433.2096
+ },
+ "0153": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 1625.4964
+ },
+ "0154": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 10478.3667
+ },
+ "0155": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 906.4276
+ },
+ "0156": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 285.7936
+ },
+ "0157": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1674.6881
+ },
+ "0158": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 3375.5783
+ },
+ "0159": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 361.5632
+ },
+ "0160": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 340.6119
+ },
+ "0161": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 5546.5144
+ },
+ "0162": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 10942.2083
+ },
+ "0163": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 679.8865
+ },
+ "0164": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 238.1078
+ },
+ "0165": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 2682.1351
+ },
+ "0166": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 2602.6833
+ },
+ "0167": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 524.6212
+ },
+ "0168": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 3754.446
+ },
+ "0169": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1395.9796
+ },
+ "0170": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 4792.047
+ },
+ "0171": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 822.2479
+ },
+ "0172": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 842.5126
+ },
+ "0173": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 389.5865
+ },
+ "0174": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 9739.8589
+ },
+ "0175": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 1127.8146
+ },
+ "0176": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 2290.5453
+ },
+ "0177": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 7342.1652
+ },
+ "0178": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 3775.6593
+ },
+ "0179": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 212.6717
+ },
+ "0180": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 1316.8155
+ },
+ "0181": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 7167.5565
+ },
+ "0182": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 7998.1803
+ },
+ "0183": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1087.4101
+ },
+ "0184": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1760.3913
+ },
+ "0185": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 7875.2135
+ },
+ "0186": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 10715.2925
+ },
+ "0187": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 647.2528
+ },
+ "0188": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 2763.4103
+ },
+ "0189": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 502.5076
+ },
+ "0190": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 10723.7259
+ },
+ "0191": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1040.3852
+ },
+ "0192": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 2762.9539
+ },
+ "0193": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 10356.7209
+ },
+ "0194": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 8937.1814
+ },
+ "0195": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 665.3364
+ },
+ "0196": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 9747.0028
+ },
+ "0197": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 859.0943
+ },
+ "0198": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 10444.9746
+ },
+ "0199": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 867.1841
+ },
+ "0200": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 9556.7661
+ },
+ "0201": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 2928.5857
+ },
+ "0202": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 8024.2227
+ },
+ "0203": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1042.4628
+ },
+ "0204": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 318.7084
+ },
+ "0205": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 259.8168
+ },
+ "0206": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 6325.7888
+ },
+ "0207": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 955.2872
+ },
+ "0208": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 2293.2458
+ },
+ "0209": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 1813.3346
+ },
+ "0210": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 5794.6864
+ },
+ "0211": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 390.4592
+ },
+ "0212": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 4258.0229
+ },
+ "0213": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 1537.6932
+ },
+ "0214": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 7314.8926
+ },
+ "0215": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 829.4466
+ },
+ "0216": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 5208.4987
+ },
+ "0217": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 2253.3859
+ },
+ "0218": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 3108.5563
+ },
+ "0219": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 427.3587
+ },
+ "0220": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1663.6799
+ },
+ "0221": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 9634.0232
+ },
+ "0222": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 7097.4764
+ },
+ "0223": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 978.344
+ },
+ "0224": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 248.3109
+ },
+ "0225": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 2286.5411
+ },
+ "0226": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 8184.1469
+ },
+ "0227": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 912.9916
+ },
+ "0228": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 7694.7761
+ },
+ "0229": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 411.673
+ },
+ "0230": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 9995.8527
+ },
+ "0231": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 751.3118
+ },
+ "0232": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 2239.5735
+ },
+ "0233": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 8735.2081
+ },
+ "0234": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 7040.7713
+ },
+ "0235": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 976.3468
+ },
+ "0236": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 2641.4552
+ },
+ "0237": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 1479.7507
+ },
+ "0238": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 10971.4232
+ },
+ "0239": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 592.3143
+ },
+ "0240": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 7114.1011
+ },
+ "0241": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 641.8917
+ },
+ "0242": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 3253.4601
+ },
+ "0243": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1019.015
+ },
+ "0244": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 407.1809
+ },
+ "0245": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 412.243
+ },
+ "0246": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 7255.5446
+ },
+ "0247": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 1048.0522
+ },
+ "0248": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 1865.4457
+ },
+ "0249": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 3708.378
+ },
+ "0250": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 8072.3132
+ },
+ "0251": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1069.8599
+ },
+ "0252": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 469.927
+ },
+ "0253": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1685.0187
+ },
+ "0254": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 8734.8343
+ },
+ "0255": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 438.3498
+ },
+ "0256": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 4538.783
+ },
+ "0257": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 1842.8437
+ },
+ "0258": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 4257.0245
+ },
+ "0259": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 1053.6695
+ },
+ "0260": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 1959.5609
+ },
+ "0261": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 3864.4808
+ },
+ "0262": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 3802.2938
+ },
+ "0263": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 970.5473
+ },
+ "0264": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 237.3758
+ },
+ "0265": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1958.4515
+ },
+ "0266": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 9960.4373
+ },
+ "0267": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1112.6598
+ },
+ "0268": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 583.1433
+ },
+ "0269": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 492.1596
+ },
+ "0270": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 7966.7887
+ },
+ "0271": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 1029.6906
+ },
+ "0272": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 1351.7695
+ },
+ "0273": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 458.8313
+ },
+ "0274": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 6090.2728
+ },
+ "0275": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1135.2728
+ },
+ "0276": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 4557.4503
+ },
+ "0277": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 2031.9524
+ },
+ "0278": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 6373.4561
+ },
+ "0279": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 280.3371
+ },
+ "0280": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1959.5236
+ },
+ "0281": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 9370.2108
+ },
+ "0282": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 8019.0397
+ },
+ "0283": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 684.7032
+ },
+ "0284": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 793.693
+ },
+ "0285": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 689.7928
+ },
+ "0286": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 4414.3463
+ },
+ "0287": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1042.4342
+ },
+ "0288": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 313.4612
+ },
+ "0289": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 511.8615
+ },
+ "0290": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 7333.7274
+ },
+ "0291": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 839.0295
+ },
+ "0292": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1183.1894
+ },
+ "0293": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 269.4234
+ },
+ "0294": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 8709.6825
+ },
+ "0295": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 872.5325
+ },
+ "0296": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 519.3497
+ },
+ "0297": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 2455.6469
+ },
+ "0298": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 10289.0307
+ },
+ "0299": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 663.3701
+ },
+ "0300": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 1400.6385
+ },
+ "0301": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1797.9606
+ },
+ "0302": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 6207.2694
+ },
+ "0303": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 780.9945
+ },
+ "0304": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1706.9991
+ },
+ "0305": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 335.4095
+ },
+ "0306": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 6600.0519
+ },
+ "0307": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 938.4485
+ },
+ "0308": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 6384.5104
+ },
+ "0309": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 2638.9487
+ },
+ "0310": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 8666.1971
+ },
+ "0311": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1093.9089
+ },
+ "0312": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 3687.9189
+ },
+ "0313": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 10124.9905
+ },
+ "0314": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 9814.4308
+ },
+ "0315": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 907.0416
+ },
+ "0316": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1101.4997
+ },
+ "0317": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 1146.4265
+ },
+ "0318": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 4466.2673
+ },
+ "0319": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 650.0138
+ },
+ "0320": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 6046.161
+ },
+ "0321": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 262.281
+ },
+ "0322": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 3728.7224
+ },
+ "0323": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 700.0678
+ },
+ "0324": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 885.487
+ },
+ "0325": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 5571.4864
+ },
+ "0326": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 4259.8181
+ },
+ "0327": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 895.5121
+ },
+ "0328": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 5569.1936
+ },
+ "0329": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 1650.8235
+ },
+ "0330": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 8989.9232
+ },
+ "0331": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 681.14
+ },
+ "0332": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 259.7885
+ },
+ "0333": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 301.934
+ },
+ "0334": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 8492.5703
+ },
+ "0335": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 252.9852
+ },
+ "0336": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 4542.7275
+ },
+ "0337": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1077.0562
+ },
+ "0338": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 2938.6061
+ },
+ "0339": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1140.388
+ },
+ "0340": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1110.0545
+ },
+ "0341": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 3824.2965
+ },
+ "0342": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 6533.7578
+ },
+ "0343": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 276.2339
+ },
+ "0344": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 5586.476
+ },
+ "0345": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 8102.6233
+ },
+ "0346": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 3681.438
+ },
+ "0347": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 529.3701
+ },
+ "0348": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 258.2673
+ },
+ "0349": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 454.2322
+ },
+ "0350": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 5504.6006
+ },
+ "0351": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 1121.7168
+ },
+ "0352": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 4388.2606
+ },
+ "0353": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 417.6335
+ },
+ "0354": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 3780.0967
+ },
+ "0355": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 964.0486
+ },
+ "0356": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 4088.1378
+ },
+ "0357": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 524.393
+ },
+ "0358": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 6482.372
+ },
+ "0359": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 580.9484
+ },
+ "0360": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 511.2024
+ },
+ "0361": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 1500.6401
+ },
+ "0362": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 9980.3071
+ },
+ "0363": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 334.6564
+ },
+ "0364": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 1746.7485
+ },
+ "0365": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 946.0382
+ },
+ "0366": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 3961.72
+ },
+ "0367": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 809.4669
+ },
+ "0368": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 1876.7363
+ },
+ "0369": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 270.702
+ },
+ "0370": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 3458.1721
+ },
+ "0371": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 1161.2267
+ },
+ "0372": {
+  "mode": "tone",
+  "snr": -6,
+  "answer": 1467.2501
+ },
+ "0373": {
+  "mode": "slide",
+  "snr": -6,
+  "answer": 6800.6438
+ },
+ "0374": {
+  "mode": "whistle",
+  "snr": -6,
+  "answer": 5520.9971
+ },
+ "0375": {
+  "mode": "chord",
+  "snr": -6,
+  "answer": 722.6414
+ },
+ "0376": {
+  "mode": "tone",
+  "snr": 6,
+  "answer": 400.6313
+ },
+ "0377": {
+  "mode": "slide",
+  "snr": 6,
+  "answer": 5384.8701
+ },
+ "0378": {
+  "mode": "whistle",
+  "snr": 6,
+  "answer": 4969.5705
+ },
+ "0379": {
+  "mode": "chord",
+  "snr": 6,
+  "answer": 1154.8861
+ },
+ "0380": {
+  "mode": "tone",
+  "snr": 18,
+  "answer": 633.4231
+ },
+ "0381": {
+  "mode": "slide",
+  "snr": 18,
+  "answer": 7172.4605
+ },
+ "0382": {
+  "mode": "whistle",
+  "snr": 18,
+  "answer": 6918.0038
+ },
+ "0383": {
+  "mode": "chord",
+  "snr": 18,
+  "answer": 455.9886
+ }
+}

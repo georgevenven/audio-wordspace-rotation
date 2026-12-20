@@ -1,0 +1,190 @@
+{
+ "pilot": {
+  "bird-presence": {
+   "clap": {
+    "correct": 167,
+    "tp": 86,
+    "tn": 81,
+    "auc": 0.9002,
+    "recoveries": 30
+   },
+   "median_split": {
+    "correct": 164,
+    "tp": 82,
+    "tn": 82
+   },
+   "neural": {
+    "correct": 130,
+    "tp": 64,
+    "tn": 66
+   },
+   "direct": {
+    "correct": 122,
+    "tp": 72,
+    "tn": 50
+   },
+   "mel": {
+    "correct": 109,
+    "tp": 62,
+    "tn": 47
+   },
+   "combined": {
+    "correct": 123,
+    "tp": 69,
+    "tn": 54
+   },
+   "vote": {
+    "correct": 123,
+    "tp": 67,
+    "tn": 56
+   },
+   "vote_clap": {
+    "correct": 144,
+    "tp": 78,
+    "tn": 66
+   },
+   "either": {
+    "correct": 158,
+    "tp": 84,
+    "tn": 74
+   },
+   "any_astra": {
+    "correct": 160,
+    "tp": 86,
+    "tn": 74
+   }
+  },
+  "amphibian-presence": {
+   "clap": {
+    "correct": 161,
+    "tp": 67,
+    "tn": 94,
+    "auc": 0.9316,
+    "recoveries": 23
+   },
+   "median_split": {
+    "correct": 170,
+    "tp": 85,
+    "tn": 85
+   },
+   "neural": {
+    "correct": 125,
+    "tp": 69,
+    "tn": 56
+   },
+   "direct": {
+    "correct": 138,
+    "tp": 70,
+    "tn": 68
+   },
+   "mel": {
+    "correct": 135,
+    "tp": 67,
+    "tn": 68
+   },
+   "combined": {
+    "correct": 142,
+    "tp": 78,
+    "tn": 64
+   },
+   "vote": {
+    "correct": 139,
+    "tp": 73,
+    "tn": 66
+   },
+   "vote_clap": {
+    "correct": 150,
+    "tp": 71,
+    "tn": 79
+   },
+   "either": {
+    "correct": 162,
+    "tp": 83,
+    "tn": 79
+   },
+   "any_astra": {
+    "correct": 179,
+    "tp": 93,
+    "tn": 86
+   }
+  }
+ },
+ "transfer": {
+  "bird-presence": {
+   "clap": {
+    "correct": 157,
+    "tp": 80,
+    "tn": 77,
+    "auc": 0.8798
+   },
+   "median_split": {
+    "correct": 156,
+    "tp": 78,
+    "tn": 78
+   },
+   "knn_astra": {
+    "correct": 116,
+    "tp": 31,
+    "tn": 85
+   },
+   "knn_agreement": {
+    "correct": 114,
+    "tp": 33,
+    "tn": 81
+   },
+   "knn_clap": {
+    "correct": 122,
+    "tp": 63,
+    "tn": 59
+   },
+   "knn_clap_space": {
+    "correct": 146,
+    "tp": 85,
+    "tn": 61
+   },
+   "neighbor_concordance": {
+    "correct": 119,
+    "tp": 55,
+    "tn": 64
+   }
+  },
+  "amphibian-presence": {
+   "clap": {
+    "correct": 140,
+    "tp": 42,
+    "tn": 98,
+    "auc": 0.912
+   },
+   "median_split": {
+    "correct": 164,
+    "tp": 82,
+    "tn": 82
+   },
+   "knn_astra": {
+    "correct": 125,
+    "tp": 82,
+    "tn": 43
+   },
+   "knn_agreement": {
+    "correct": 123,
+    "tp": 78,
+    "tn": 45
+   },
+   "knn_clap": {
+    "correct": 129,
+    "tp": 40,
+    "tn": 89
+   },
+   "knn_clap_space": {
+    "correct": 144,
+    "tp": 50,
+    "tn": 94
+   },
+   "neighbor_concordance": {
+    "correct": 139,
+    "tp": 62,
+    "tn": 77
+   }
+  }
+ }
+}

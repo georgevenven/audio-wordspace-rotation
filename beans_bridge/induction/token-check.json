@@ -1,0 +1,314 @@
+[
+ {
+  "key": [
+   0,
+   0,
+   0
+  ],
+  "style": "copy",
+  "top": "A",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   15.470423698425293,
+   14.844501495361328,
+   13.380231857299805,
+   13.876557350158691
+  ],
+  "input_sha": "2081a9447c1990ca3c4b936b5dfebcf11733995b3ca2e2dc2625f535035b2aa4",
+  "vector_sha": "a7d32b97b6361e8fbe7f94efc04df51484d7581abc2215136db5fe3fe36a3563",
+  "signal_sha": "89f93b69dadc87a9272db0185657989a3df45da18a7aeb9ee4ca2dbd3c52a0ce",
+  "tokens": 194,
+  "logmass": -1.8156341222961618
+ },
+ {
+  "key": [
+   0,
+   0,
+   1
+  ],
+  "style": "copy",
+  "top": "B",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   14.07555103302002,
+   16.378881454467773,
+   13.996249198913574,
+   14.11271858215332
+  ],
+  "input_sha": "2081a9447c1990ca3c4b936b5dfebcf11733995b3ca2e2dc2625f535035b2aa4",
+  "vector_sha": "0ade780374e1f08db5e2da86b7e95a5cd685745757302de35475e9f2ca9b62b4",
+  "signal_sha": "74da8b3dc38050c25adc9995736877566afb1f7140301460426fb0371bb48fe6",
+  "tokens": 194,
+  "logmass": -1.5147163803324943
+ },
+ {
+  "key": [
+   0,
+   0,
+   2
+  ],
+  "style": "copy",
+  "top": "C",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   13.592877388000488,
+   14.137435913085938,
+   16.183347702026367,
+   14.755556106567383
+  ],
+  "input_sha": "2081a9447c1990ca3c4b936b5dfebcf11733995b3ca2e2dc2625f535035b2aa4",
+  "vector_sha": "748292b615a3eec99fda1843898951036d78dd16a06d6ff691739be3633580b2",
+  "signal_sha": "68f0dda396e8ca7165830afbcc007832f0852b9954631085483ad97e8117c6c3",
+  "tokens": 194,
+  "logmass": -1.374359752486221
+ },
+ {
+  "key": [
+   0,
+   0,
+   3
+  ],
+  "style": "copy",
+  "top": "D",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   13.44879150390625,
+   13.802738189697266,
+   13.515061378479004,
+   16.079631805419922
+  ],
+  "input_sha": "2081a9447c1990ca3c4b936b5dfebcf11733995b3ca2e2dc2625f535035b2aa4",
+  "vector_sha": "e8e3b0bd981af785889dbc4998f3398c3061cabb6075afa1dd1a12ffddc7b517",
+  "signal_sha": "63ddc957288321771581e1aebe7989458ae1a52e30c767e8ec3811f474774c0f",
+  "tokens": 194,
+  "logmass": -1.5780695379088812
+ },
+ {
+  "key": [
+   0,
+   0,
+   0
+  ],
+  "style": "table",
+  "top": "A",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   18.37959098815918,
+   14.961721420288086,
+   13.971251487731934,
+   14.23266315460205
+  ],
+  "input_sha": "1555dda7cebe91ac522b700d996f32c89056001b574244c6a29cba9a6e0e30c0",
+  "vector_sha": "ea260d03c1b3a86269ca2222ff00f14298d430a7eed6c692889d17d4eae9cdae",
+  "signal_sha": "89f93b69dadc87a9272db0185657989a3df45da18a7aeb9ee4ca2dbd3c52a0ce",
+  "tokens": 194,
+  "logmass": -0.4815938732107128
+ },
+ {
+  "key": [
+   0,
+   0,
+   1
+  ],
+  "style": "table",
+  "top": "B",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   14.994462966918945,
+   18.03641700744629,
+   14.68801498413086,
+   14.357257843017578
+  ],
+  "input_sha": "1555dda7cebe91ac522b700d996f32c89056001b574244c6a29cba9a6e0e30c0",
+  "vector_sha": "521f08ff06b4da5d21deba9ba1352929743594d00c83b2052e01b3ecfbdc5252",
+  "signal_sha": "74da8b3dc38050c25adc9995736877566afb1f7140301460426fb0371bb48fe6",
+  "tokens": 194,
+  "logmass": -0.7101195097349553
+ },
+ {
+  "key": [
+   0,
+   0,
+   2
+  ],
+  "style": "table",
+  "top": "C",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   14.841389656066895,
+   14.747753143310547,
+   17.913253784179688,
+   15.156306266784668
+  ],
+  "input_sha": "1555dda7cebe91ac522b700d996f32c89056001b574244c6a29cba9a6e0e30c0",
+  "vector_sha": "a9f033c41e121309b917cedecc589b8aca4f1478b7359059cce6bc9c968bcd9f",
+  "signal_sha": "68f0dda396e8ca7165830afbcc007832f0852b9954631085483ad97e8117c6c3",
+  "tokens": 194,
+  "logmass": -0.8544595713300076
+ },
+ {
+  "key": [
+   0,
+   0,
+   3
+  ],
+  "style": "table",
+  "top": "D",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   15.389472961425781,
+   15.124802589416504,
+   14.766422271728516,
+   17.77591323852539
+  ],
+  "input_sha": "1555dda7cebe91ac522b700d996f32c89056001b574244c6a29cba9a6e0e30c0",
+  "vector_sha": "fae8e6a0bf57a4fabf19a1908a9c2610ee1291577875e468be839fa337622418",
+  "signal_sha": "63ddc957288321771581e1aebe7989458ae1a52e30c767e8ec3811f474774c0f",
+  "tokens": 194,
+  "logmass": -1.0262741379831652
+ },
+ {
+  "key": [
+   0,
+   0,
+   0
+  ],
+  "style": "instruction",
+  "top": "A",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   18.587581634521484,
+   14.431958198547363,
+   12.791997909545898,
+   14.89156723022461
+  ],
+  "input_sha": "1d83061ba66f53cebe2bf6655f44928f08331ef9e05a32554b1b885fc9e3554d",
+  "vector_sha": "4ebbee9bbfc5117f022227d58367ccfa4bd50219e0109b3dd8bba9e1e06aa750",
+  "signal_sha": "89f93b69dadc87a9272db0185657989a3df45da18a7aeb9ee4ca2dbd3c52a0ce",
+  "tokens": 197,
+  "logmass": -0.013666116942911088
+ },
+ {
+  "key": [
+   0,
+   0,
+   1
+  ],
+  "style": "instruction",
+  "top": "B",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   14.31331729888916,
+   18.77869415283203,
+   13.668458938598633,
+   14.452153205871582
+  ],
+  "input_sha": "1d83061ba66f53cebe2bf6655f44928f08331ef9e05a32554b1b885fc9e3554d",
+  "vector_sha": "e0bba9ab0d9a1a83b4b7974d85c9801e5969cb8d3ae2cf45bb7c6fb44b2c9517",
+  "signal_sha": "74da8b3dc38050c25adc9995736877566afb1f7140301460426fb0371bb48fe6",
+  "tokens": 197,
+  "logmass": -0.01956666154654485
+ },
+ {
+  "key": [
+   0,
+   0,
+   2
+  ],
+  "style": "instruction",
+  "top": "C",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   13.340348243713379,
+   14.331661224365234,
+   18.70151710510254,
+   15.185506820678711
+  ],
+  "input_sha": "1d83061ba66f53cebe2bf6655f44928f08331ef9e05a32554b1b885fc9e3554d",
+  "vector_sha": "03121cd5dcf75ab35e08017fa481be3c8f002bf0353a746e066b3386a01854b0",
+  "signal_sha": "68f0dda396e8ca7165830afbcc007832f0852b9954631085483ad97e8117c6c3",
+  "tokens": 197,
+  "logmass": -0.017128214734945857
+ },
+ {
+  "key": [
+   0,
+   0,
+   3
+  ],
+  "style": "instruction",
+  "top": "D",
+  "symbols": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "logits": [
+   13.736413955688477,
+   14.525434494018555,
+   12.977006912231445,
+   18.805410385131836
+  ],
+  "input_sha": "1d83061ba66f53cebe2bf6655f44928f08331ef9e05a32554b1b885fc9e3554d",
+  "vector_sha": "ee6f092855459c0f2a7db4872166a54ed3c9e08cd271807aa4db6ca70b982e5a",
+  "signal_sha": "63ddc957288321771581e1aebe7989458ae1a52e30c767e8ec3811f474774c0f",
+  "tokens": 197,
+  "logmass": -0.014521766234761202
+ }
+]

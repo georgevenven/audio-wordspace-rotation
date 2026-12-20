@@ -1,0 +1,28 @@
+{
+ "j47": {
+  "rejected_lines": [],
+  "invalid_rows": [],
+  "valid": 96,
+  "invisible": 0
+ },
+ "r12": {
+  "rejected_lines": [],
+  "invalid_rows": [],
+  "valid": 96,
+  "invisible": 0
+ },
+ "h68": {
+  "rejected_lines": [],
+  "invalid_rows": [
+   "02"
+  ],
+  "valid": 95,
+  "invisible": 0
+ },
+ "p31": {
+  "rejected_lines": [],
+  "invalid_rows": [],
+  "valid": 96,
+  "invisible": 0
+ }
+}

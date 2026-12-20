@@ -1,0 +1,233 @@
+{
+ "n": 1000,
+ "files": 999,
+ "metric": "macro_f1",
+ "scores": {
+  "full": {
+   "n": 1000,
+   "score": 0.08298323894606159,
+   "per_class": {
+    "alarm call": {
+     "f1": 0.03731343283582089,
+     "positive": 258,
+     "predicted": 10,
+     "tp": 5
+    },
+    "flight call": {
+     "f1": 0.04013377926421405,
+     "positive": 289,
+     "predicted": 10,
+     "tp": 6
+    },
+    "begging call": {
+     "f1": 0.0,
+     "positive": 196,
+     "predicted": 0,
+     "tp": 0
+    },
+    "song": {
+     "f1": 0.337468982630273,
+     "positive": 276,
+     "predicted": 127,
+     "tp": 68
+    },
+    "call": {
+     "f1": 0.0,
+     "positive": 526,
+     "predicted": 0,
+     "tp": 0
+    }
+   },
+   "exact_set_accuracy": 0.047,
+   "ci95": [
+    0.06769426518931021,
+    0.09733638499094784
+   ],
+   "diff_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "acoustic": {
+   "n": 1000,
+   "score": 0.0,
+   "per_class": {
+    "alarm call": {
+     "f1": 0.0,
+     "positive": 258,
+     "predicted": 0,
+     "tp": 0
+    },
+    "flight call": {
+     "f1": 0.0,
+     "positive": 289,
+     "predicted": 1,
+     "tp": 0
+    },
+    "begging call": {
+     "f1": 0.0,
+     "positive": 196,
+     "predicted": 0,
+     "tp": 0
+    },
+    "song": {
+     "f1": 0.0,
+     "positive": 276,
+     "predicted": 3,
+     "tp": 0
+    },
+    "call": {
+     "f1": 0.0,
+     "positive": 526,
+     "predicted": 0,
+     "tp": 0
+    }
+   },
+   "exact_set_accuracy": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "diff_ci95": [
+    0.06769426518931021,
+    0.09733638499094784
+   ]
+  },
+  "names": {
+   "n": 1000,
+   "score": 0.1912493630276461,
+   "per_class": {
+    "alarm call": {
+     "f1": 0.22994652406417113,
+     "positive": 258,
+     "predicted": 116,
+     "tp": 43
+    },
+    "flight call": {
+     "f1": 0.1875,
+     "positive": 289,
+     "predicted": 63,
+     "tp": 33
+    },
+    "begging call": {
+     "f1": 0.0,
+     "positive": 196,
+     "predicted": 0,
+     "tp": 0
+    },
+    "song": {
+     "f1": 0.5350052246603971,
+     "positive": 276,
+     "predicted": 681,
+     "tp": 256
+    },
+    "call": {
+     "f1": 0.003795066413662239,
+     "positive": 526,
+     "predicted": 1,
+     "tp": 1
+    }
+   },
+   "exact_set_accuracy": 0.127,
+   "ci95": [
+    0.1734617590755344,
+    0.20934556781186978
+   ],
+   "diff_ci95": [
+    -0.1282501737018108,
+    -0.08927124137483486
+   ]
+  },
+  "always_all": {
+   "n": 1000,
+   "score": 0.46166591786211175,
+   "per_class": {
+    "alarm call": {
+     "f1": 0.41017488076311603,
+     "positive": 258,
+     "predicted": 1000,
+     "tp": 258
+    },
+    "flight call": {
+     "f1": 0.4484096198603569,
+     "positive": 289,
+     "predicted": 1000,
+     "tp": 289
+    },
+    "begging call": {
+     "f1": 0.3277591973244147,
+     "positive": 196,
+     "predicted": 1000,
+     "tp": 196
+    },
+    "song": {
+     "f1": 0.43260188087774293,
+     "positive": 276,
+     "predicted": 1000,
+     "tp": 276
+    },
+    "call": {
+     "f1": 0.6893840104849279,
+     "positive": 526,
+     "predicted": 1000,
+     "tp": 526
+    }
+   },
+   "exact_set_accuracy": 0.0,
+   "ci95": [
+    0.4534292825710167,
+    0.4697133295623183
+   ],
+   "diff_ci95": [
+    -0.3962619575841104,
+    -0.3615498337882102
+   ]
+  },
+  "always_none": {
+   "n": 1000,
+   "score": 0.0,
+   "per_class": {
+    "alarm call": {
+     "f1": 0.0,
+     "positive": 258,
+     "predicted": 0,
+     "tp": 0
+    },
+    "flight call": {
+     "f1": 0.0,
+     "positive": 289,
+     "predicted": 0,
+     "tp": 0
+    },
+    "begging call": {
+     "f1": 0.0,
+     "positive": 196,
+     "predicted": 0,
+     "tp": 0
+    },
+    "song": {
+     "f1": 0.0,
+     "positive": 276,
+     "predicted": 0,
+     "tp": 0
+    },
+    "call": {
+     "f1": 0.0,
+     "positive": 526,
+     "predicted": 0,
+     "tp": 0
+    }
+   },
+   "exact_set_accuracy": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "diff_ci95": [
+    0.06769426518931021,
+    0.09733638499094784
+   ]
+  }
+ },
+ "primary": "full"
+}

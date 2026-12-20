@@ -1,0 +1,129 @@
+{
+ "high": {
+  "n": 782,
+  "right": {
+   "median": 520,
+   "peak": 505,
+   "band_edge": 543,
+   "mean_log": 535,
+   "median_log": 514,
+   "reliable": 514,
+   "glimmer": 548,
+   "anonymous": 526,
+   "confidence": 447,
+   "text": 417,
+   "rotated_bands": 152,
+   "rotated_names": 533
+  },
+  "glimmer_minus_reliable": {
+   "difference": 0.043478260869565216,
+   "interval": [
+    0.021739130434782608,
+    0.06521739130434782
+   ],
+   "wins": 56,
+   "losses": 22
+  }
+ },
+ "low": {
+  "n": 594,
+  "right": {
+   "median": 470,
+   "peak": 454,
+   "band_edge": 467,
+   "mean_log": 467,
+   "median_log": 464,
+   "reliable": 454,
+   "glimmer": 464,
+   "anonymous": 461,
+   "confidence": 269,
+   "text": 287,
+   "rotated_bands": 71,
+   "rotated_names": 460
+  },
+  "glimmer_minus_reliable": {
+   "difference": 0.016835016835016835,
+   "interval": [
+    -0.003367003367003367,
+    0.037037037037037035
+   ],
+   "wins": 25,
+   "losses": 15
+  }
+ },
+ "both": {
+  "n": 293,
+  "right": {
+   "median": 151,
+   "peak": 138,
+   "band_edge": 152,
+   "mean_log": 152,
+   "median_log": 145,
+   "reliable": 143,
+   "glimmer": 161,
+   "anonymous": 159,
+   "confidence": 78,
+   "text": 82,
+   "rotated_bands": 9,
+   "rotated_names": 153
+  },
+  "glimmer_minus_reliable": {
+   "difference": 0.06143344709897611,
+   "interval": [
+    0.020477815699658702,
+    0.10238907849829351
+   ],
+   "wins": 28,
+   "losses": 10
+  },
+  "same_species": {
+   "n": 35,
+   "predicted": {
+    "median": 0,
+    "peak": 10,
+    "band_edge": 22,
+    "mean_log": 0,
+    "median_log": 0,
+    "reliable": 39,
+    "glimmer": 23,
+    "anonymous": 25,
+    "confidence": 105,
+    "text": 44,
+    "rotated_bands": 84,
+    "rotated_names": 23
+   },
+   "right": {
+    "median": 0,
+    "peak": 2,
+    "band_edge": 2,
+    "mean_log": 0,
+    "median_log": 0,
+    "reliable": 6,
+    "glimmer": 6,
+    "anonymous": 6,
+    "confidence": 12,
+    "text": 2,
+    "rotated_bands": 6,
+    "rotated_names": 6
+   }
+  },
+  "different_species": {
+   "n": 258,
+   "right": {
+    "median": 151,
+    "peak": 136,
+    "band_edge": 150,
+    "mean_log": 152,
+    "median_log": 145,
+    "reliable": 137,
+    "glimmer": 155,
+    "anonymous": 153,
+    "confidence": 66,
+    "text": 80,
+    "rotated_bands": 3,
+    "rotated_names": 147
+   }
+  },
+  "reordered": 213
+ }
+}

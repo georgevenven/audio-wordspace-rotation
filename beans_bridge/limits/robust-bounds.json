@@ -1,0 +1,142 @@
+{
+ "pooled": {
+  "nearest": {
+   "bias_with_slack": {
+    "n": 598,
+    "count": 164,
+    "ceiling": 434,
+    "word": 538,
+    "above": 104,
+    "min_slack": 0.0001071929931640625
+   },
+   "logit": {
+    "n": 598,
+    "count": 150,
+    "ceiling": 448,
+    "word": 538,
+    "above": 90,
+    "min_slack": 0.0003261566162109375
+   },
+   "centered_logit": {
+    "n": 598,
+    "count": 146,
+    "ceiling": 452,
+    "word": 538,
+    "above": 86,
+    "min_slack": 0.00014781951904296875
+   },
+   "log_probability": {
+    "n": 598,
+    "count": 153,
+    "ceiling": 445,
+    "word": 538,
+    "above": 93,
+    "min_slack": 0.0004030079281704957
+   }
+  },
+  "truth": {
+   "bias_with_slack": {
+    "n": 598,
+    "count": 224,
+    "ceiling": 374,
+    "word": 404,
+    "above": 30,
+    "min_slack": 0.000162506103515625
+   },
+   "logit": {
+    "n": 598,
+    "count": 196,
+    "ceiling": 402,
+    "word": 404,
+    "above": 2,
+    "min_slack": 0.00017547607421875
+   },
+   "centered_logit": {
+    "n": 598,
+    "count": 198,
+    "ceiling": 400,
+    "word": 404,
+    "above": 4,
+    "min_slack": 0.0006422996520996094
+   },
+   "log_probability": {
+    "n": 598,
+    "count": 201,
+    "ceiling": 397,
+    "word": 404,
+    "above": 7,
+    "min_slack": 0.0016388346585678448
+   }
+  }
+ },
+ "timbre": {
+  "nearest": {
+   "bias_with_slack": {
+    "n": 598,
+    "count": 174,
+    "ceiling": 424,
+    "word": 539,
+    "above": 115,
+    "min_slack": 0.002081298828125
+   },
+   "logit": {
+    "n": 598,
+    "count": 144,
+    "ceiling": 454,
+    "word": 539,
+    "above": 85,
+    "min_slack": 0.0011386871337890625
+   },
+   "centered_logit": {
+    "n": 598,
+    "count": 144,
+    "ceiling": 454,
+    "word": 539,
+    "above": 85,
+    "min_slack": 0.0038628578186035156
+   },
+   "log_probability": {
+    "n": 598,
+    "count": 148,
+    "ceiling": 450,
+    "word": 539,
+    "above": 89,
+    "min_slack": 0.001440636216951674
+   }
+  },
+  "truth": {
+   "bias_with_slack": {
+    "n": 598,
+    "count": 229,
+    "ceiling": 369,
+    "word": 401,
+    "above": 32,
+    "min_slack": 0.001619720458984375
+   },
+   "logit": {
+    "n": 598,
+    "count": 197,
+    "ceiling": 401,
+    "word": 401,
+    "above": 0,
+    "min_slack": 0.000423431396484375
+   },
+   "centered_logit": {
+    "n": 598,
+    "count": 202,
+    "ceiling": 396,
+    "word": 401,
+    "above": 5,
+    "min_slack": 0.0014133453369140625
+   },
+   "log_probability": {
+    "n": 598,
+    "count": 203,
+    "ceiling": 395,
+    "word": 401,
+    "above": 6,
+    "min_slack": 0.0007433383964894347
+   }
+  }
+ }
+}

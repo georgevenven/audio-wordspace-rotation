@@ -1,0 +1,34 @@
+{
+ "h47": {
+  "model": "gpt-6.3-astra",
+  "reasoning": "low",
+  "tier": "default",
+  "status": "completed",
+  "runs": 1,
+  "commands": 1,
+  "other_tools": 0,
+  "completed": "2026-12-19T05:35:41.603Z",
+  "command": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_energy/inputs/h47.txt'",
+  "intact": true,
+  "request_matches": true,
+  "reply_matches": true,
+  "chars": 15067,
+  "groups": 72
+ },
+ "a82": {
+  "model": "gpt-6.3-astra",
+  "reasoning": "low",
+  "tier": "default",
+  "status": "completed",
+  "runs": 1,
+  "commands": 1,
+  "other_tools": 0,
+  "completed": "2026-12-19T05:36:08.687Z",
+  "command": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_energy/inputs/a82.txt'",
+  "intact": true,
+  "request_matches": true,
+  "reply_matches": true,
+  "chars": 12784,
+  "groups": 72
+ }
+}

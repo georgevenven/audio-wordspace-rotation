@@ -1,0 +1,3436 @@
+{
+ "readable_slots": [
+  201,
+  202,
+  203,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210
+ ],
+ "unusable_slots": [
+  204
+ ],
+ "panels": {
+  "new": {
+   "n": 180,
+   "per_class": {
+    "A": {
+     "correct": [
+      27,
+      28
+     ],
+     "species": {
+      "Lankanectes corrugatus": [
+       1,
+       0,
+       0
+      ],
+      "Cacosternum parvum": [
+       1,
+       0,
+       0
+      ],
+      "Hyla arborea": [
+       1,
+       1,
+       0
+      ],
+      "Rhinella marina": [
+       1,
+       0,
+       1
+      ],
+      "Lithobates clamitans": [
+       1,
+       0,
+       0
+      ],
+      "Acris blanchardi": [
+       1,
+       0,
+       0
+      ],
+      "Ophryophryne microstoma": [
+       1,
+       1,
+       0
+      ],
+      "Pseudophilautus microtympanum": [
+       2,
+       2,
+       1
+      ],
+      "Dryophytes andersonii": [
+       1,
+       1,
+       1
+      ],
+      "Polypedates leucomystax": [
+       1,
+       1,
+       0
+      ],
+      "Pseudophilautus popularis": [
+       1,
+       0,
+       0
+      ],
+      "Spea multiplicata": [
+       1,
+       1,
+       1
+      ],
+      "Ptychadena anchietae": [
+       1,
+       1,
+       1
+      ],
+      "Leptodactylus fuscus": [
+       1,
+       0,
+       0
+      ],
+      "Fritziana fissilis": [
+       1,
+       0,
+       0
+      ],
+      "Physalaemus nanus": [
+       1,
+       0,
+       0
+      ],
+      "Leptodactylus stenodema": [
+       1,
+       0,
+       1
+      ],
+      "Strongylopus fasciatus": [
+       1,
+       0,
+       0
+      ],
+      "Polypedates megacephalus": [
+       1,
+       1,
+       0
+      ],
+      "Bombina bombina": [
+       3,
+       0,
+       1
+      ],
+      "Rana arvalis": [
+       1,
+       0,
+       0
+      ],
+      "Adenomera hylaedactyla": [
+       1,
+       1,
+       1
+      ],
+      "Epidalea calamita": [
+       2,
+       2,
+       2
+      ],
+      "Pelophylax lessonae": [
+       3,
+       2,
+       3
+      ],
+      "Pelophylax ridibundus": [
+       4,
+       3,
+       3
+      ],
+      "Rana aurora": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates pipiens": [
+       1,
+       0,
+       0
+      ],
+      "Pseudacris clarkii": [
+       1,
+       0,
+       0
+      ],
+      "Vandijkophrynus gariepensis": [
+       1,
+       1,
+       0
+      ],
+      "Kurixalus idiootocus": [
+       1,
+       0,
+       0
+      ],
+      "Scaphiopus couchii": [
+       1,
+       1,
+       1
+      ],
+      "Melanophryniscus atroluteus": [
+       1,
+       0,
+       0
+      ],
+      "Litoria peronii": [
+       1,
+       1,
+       1
+      ],
+      "Leptodactylus petersii": [
+       1,
+       1,
+       0
+      ],
+      "Lithobates blairi": [
+       1,
+       0,
+       0
+      ],
+      "Alytes obstetricans": [
+       2,
+       1,
+       0
+      ],
+      "Bufotes viridis": [
+       3,
+       1,
+       3
+      ],
+      "Colostethus ruthveni": [
+       1,
+       0,
+       1
+      ],
+      "Hoplobatrachus crassus": [
+       1,
+       0,
+       1
+      ],
+      "Eleutherodactylus coqui": [
+       1,
+       1,
+       1
+      ],
+      "Dendropsophus microcephalus": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates septentrionalis": [
+       1,
+       0,
+       1
+      ],
+      "Crinia parinsignifera": [
+       1,
+       1,
+       1
+      ],
+      "Platyplectrum ornatum": [
+       1,
+       0,
+       1
+      ],
+      "Pseudacris fouquettei": [
+       1,
+       1,
+       0
+      ],
+      "Gastrophryne carolinensis": [
+       1,
+       0,
+       0
+      ],
+      "Limnodynastes tasmaniensis": [
+       1,
+       0,
+       0
+      ],
+      "Proceratophrys brauni": [
+       1,
+       1,
+       1
+      ]
+     }
+    },
+    "I": {
+     "correct": [
+      36,
+      36
+     ],
+     "species": {
+      "Gryllus saxatilis": [
+       1,
+       1,
+       1
+      ],
+      "Eunemobius carolinus": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada cassini": [
+       1,
+       1,
+       1
+      ],
+      "Tettigonia jungi": [
+       1,
+       1,
+       1
+      ],
+      "Ruspolia nitidula": [
+       1,
+       0,
+       0
+      ],
+      "Hyalessa maculaticollis": [
+       1,
+       0,
+       1
+      ],
+      "Omocestus rufipes": [
+       1,
+       1,
+       1
+      ],
+      "Gryllotalpa vineae": [
+       2,
+       1,
+       1
+      ],
+      "Cicadatra atra": [
+       1,
+       1,
+       0
+      ],
+      "Pseudophyllus titan": [
+       1,
+       1,
+       1
+      ],
+      "Neotibicen tibicen": [
+       1,
+       0,
+       1
+      ],
+      "Pyrochroa serraticornis": [
+       1,
+       1,
+       0
+      ],
+      "Aleeta curvicosta": [
+       1,
+       1,
+       0
+      ],
+      "Pauropsalta extensa": [
+       1,
+       1,
+       0
+      ],
+      "Pteronemobius heydenii": [
+       1,
+       1,
+       1
+      ],
+      "Eupholidoptera schmidti": [
+       1,
+       1,
+       1
+      ],
+      "Gryllotalpa fulvipes": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada tredecassini": [
+       1,
+       1,
+       0
+      ],
+      "Yoyetta repetens": [
+       1,
+       1,
+       1
+      ],
+      "Euchorthippus elegantulus": [
+       1,
+       1,
+       1
+      ],
+      "Roeseliana roeselii": [
+       1,
+       0,
+       1
+      ],
+      "Pseudochorthippus parallelus": [
+       2,
+       2,
+       1
+      ],
+      "Ligurotettix coquilletti": [
+       1,
+       0,
+       0
+      ],
+      "Locusta migratoria": [
+       1,
+       0,
+       1
+      ],
+      "Popplepsalta rubristrigata": [
+       1,
+       1,
+       1
+      ],
+      "Platycleis falx": [
+       1,
+       1,
+       1
+      ],
+      "Diceroprocta apache": [
+       1,
+       0,
+       1
+      ],
+      "Barbitistes serricauda": [
+       1,
+       0,
+       0
+      ],
+      "Anapsaltoda pulchra": [
+       1,
+       0,
+       0
+      ],
+      "Platycleis affinis": [
+       1,
+       0,
+       0
+      ],
+      "Eumodicogryllus bordigalensis": [
+       2,
+       1,
+       0
+      ],
+      "Phaneroptera sparsa": [
+       1,
+       0,
+       0
+      ],
+      "Okanagana canescens": [
+       1,
+       0,
+       1
+      ],
+      "Gryllotalpa pluvialis": [
+       1,
+       1,
+       0
+      ],
+      "Mecopoda confracta": [
+       1,
+       1,
+       1
+      ],
+      "Formotosena seebohmi": [
+       1,
+       0,
+       1
+      ],
+      "Chorthippus biguttulus": [
+       1,
+       1,
+       0
+      ],
+      "Chorthippus vagans": [
+       1,
+       1,
+       1
+      ],
+      "Oecanthus quadripunctatus": [
+       1,
+       1,
+       1
+      ],
+      "Acanthogryllus acus": [
+       1,
+       0,
+       1
+      ],
+      "Euchorthippus declivus": [
+       1,
+       1,
+       1
+      ],
+      "Galanga labeculata": [
+       1,
+       1,
+       0
+      ],
+      "Conocephalus conocephalus": [
+       1,
+       1,
+       1
+      ],
+      "Oecanthus californicus": [
+       1,
+       0,
+       0
+      ],
+      "Yersinella raymondii": [
+       1,
+       0,
+       1
+      ],
+      "Chrysochraon dispar": [
+       1,
+       1,
+       1
+      ],
+      "Gryllus veletis": [
+       1,
+       0,
+       0
+      ],
+      "Gryllus campestris": [
+       1,
+       0,
+       0
+      ],
+      "Henicopsaltria rufivelum": [
+       1,
+       1,
+       1
+      ],
+      "Platycleis albopunctata": [
+       1,
+       0,
+       1
+      ],
+      "Chorthippus binotatus": [
+       1,
+       1,
+       1
+      ],
+      "Oecanthus dulcisonans": [
+       1,
+       1,
+       1
+      ],
+      "Nisitrus malaya": [
+       1,
+       1,
+       1
+      ],
+      "Mecopoda minor": [
+       1,
+       1,
+       1
+      ],
+      "Limenitis bredowii": [
+       1,
+       1,
+       1
+      ],
+      "Gryllotalpa orientalis": [
+       1,
+       0,
+       0
+      ],
+      "Conocephalus fuscus": [
+       1,
+       1,
+       1
+      ]
+     }
+    },
+    "M": {
+     "correct": [
+      36,
+      19
+     ],
+     "species": {
+      "Myotis daubentonii": [
+       3,
+       2,
+       1
+      ],
+      "Pipistrellus pipistrellus": [
+       8,
+       6,
+       2
+      ],
+      "Pipistrellus pygmaeus": [
+       2,
+       2,
+       0
+      ],
+      "Canis latrans": [
+       18,
+       13,
+       7
+      ],
+      "Sciurus carolinensis": [
+       6,
+       4,
+       5
+      ],
+      "Plecotus auritus": [
+       1,
+       0,
+       1
+      ],
+      "Pipistrellus kuhlii": [
+       2,
+       2,
+       1
+      ],
+      "Vulpes vulpes": [
+       6,
+       2,
+       1
+      ],
+      "Eptesicus serotinus": [
+       8,
+       3,
+       1
+      ],
+      "Eptesicus nilssonii": [
+       2,
+       0,
+       0
+      ],
+      "Tamiasciurus hudsonicus": [
+       3,
+       1,
+       0
+      ],
+      "Tamias striatus": [
+       1,
+       1,
+       0
+      ]
+     }
+    }
+   },
+   "block": {
+    "correct": [
+     99,
+     83
+    ],
+    "difference": 0.0888888888888889,
+    "ci95": [
+     0.0024676627337349537,
+     0.1717800067388095
+    ]
+   },
+   "slot": {
+    "correct": [
+     99,
+     84
+    ],
+    "difference": 0.08333333333333337,
+    "ci95": [
+     -0.002124306895812283,
+     0.16555630325563825
+    ]
+   }
+  },
+  "previous": {
+   "n": 270,
+   "per_class": {
+    "A": {
+     "correct": [
+      44,
+      41
+     ],
+     "species": {
+      "Pseudophryne raveni": [
+       1,
+       1,
+       1
+      ],
+      "Epidalea calamita": [
+       1,
+       1,
+       1
+      ],
+      "Acris crepitans": [
+       1,
+       1,
+       1
+      ],
+      "Zhangixalus schlegelii": [
+       1,
+       1,
+       0
+      ],
+      "Osteopilus septentrionalis": [
+       1,
+       0,
+       0
+      ],
+      "Mixophyes fasciolatus": [
+       1,
+       0,
+       0
+      ],
+      "Zhangixalus taipeianus": [
+       1,
+       1,
+       1
+      ],
+      "Scinax tymbamirim": [
+       1,
+       0,
+       0
+      ],
+      "Limnodynastes dumerilii": [
+       1,
+       0,
+       0
+      ],
+      "Eleutherodactylus cochranae": [
+       1,
+       0,
+       0
+      ],
+      "Vitreorana parvula": [
+       1,
+       0,
+       0
+      ],
+      "Pseudis paradoxa": [
+       1,
+       1,
+       0
+      ],
+      "Scaphiopus couchii": [
+       1,
+       1,
+       1
+      ],
+      "Boana platanera": [
+       1,
+       0,
+       1
+      ],
+      "Hyla meridionalis": [
+       1,
+       1,
+       1
+      ],
+      "Rhinella granulosa": [
+       1,
+       1,
+       1
+      ],
+      "Hyperolius marmoratus": [
+       1,
+       0,
+       0
+      ],
+      "Ranoidea aurea": [
+       1,
+       1,
+       1
+      ],
+      "Anaxyrus quercicus": [
+       1,
+       0,
+       0
+      ],
+      "Cacosternum boettgeri": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates sphenocephalus": [
+       1,
+       0,
+       0
+      ],
+      "Boana cinerascens": [
+       1,
+       1,
+       1
+      ],
+      "Lithobates palustris": [
+       1,
+       0,
+       1
+      ],
+      "Litoria peronii": [
+       1,
+       0,
+       0
+      ],
+      "Leptodactylus fragilis": [
+       1,
+       1,
+       0
+      ],
+      "Hyla arborea": [
+       1,
+       1,
+       1
+      ],
+      "Eleutherodactylus johnstonei": [
+       1,
+       1,
+       1
+      ],
+      "Hyloxalus subpunctatus": [
+       1,
+       1,
+       1
+      ],
+      "Hyla molleri": [
+       1,
+       1,
+       0
+      ],
+      "Limnodynastes peronii": [
+       1,
+       1,
+       0
+      ],
+      "Lithobates pipiens": [
+       1,
+       1,
+       0
+      ],
+      "Pseudacris crucifer": [
+       1,
+       0,
+       0
+      ],
+      "Litoria ewingii": [
+       1,
+       1,
+       0
+      ],
+      "Limnodynastes dorsalis": [
+       1,
+       0,
+       0
+      ],
+      "Crinia signifera": [
+       1,
+       1,
+       1
+      ],
+      "Litoria verreauxii": [
+       1,
+       1,
+       1
+      ],
+      "Pelophylax ridibundus": [
+       1,
+       1,
+       1
+      ],
+      "Leptodactylus albilabris": [
+       1,
+       0,
+       1
+      ],
+      "Phrynobatrachus natalensis": [
+       1,
+       1,
+       1
+      ],
+      "Lithobates septentrionalis": [
+       1,
+       0,
+       0
+      ],
+      "Amietia delalandii": [
+       1,
+       1,
+       1
+      ],
+      "Fejervarya limnocharis": [
+       1,
+       1,
+       1
+      ],
+      "Pseudophryne coriacea": [
+       1,
+       1,
+       1
+      ],
+      "Acris blanchardi": [
+       1,
+       0,
+       0
+      ],
+      "Pseudacris ornata": [
+       1,
+       0,
+       0
+      ],
+      "Adelotus brevis": [
+       1,
+       1,
+       0
+      ],
+      "Alytes obstetricans": [
+       1,
+       0,
+       0
+      ],
+      "Trachycephalus macrotis": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates grylio": [
+       1,
+       0,
+       0
+      ],
+      "Eleutherodactylus coqui": [
+       1,
+       0,
+       1
+      ],
+      "Pseudacris regilla": [
+       1,
+       1,
+       0
+      ],
+      "Microhyla beilunensis": [
+       1,
+       0,
+       1
+      ],
+      "Eupsophus emiliopugini": [
+       1,
+       0,
+       0
+      ],
+      "Leptodactylus troglodytes": [
+       1,
+       0,
+       0
+      ],
+      "Strongylopus grayii": [
+       1,
+       1,
+       0
+      ],
+      "Pulchrana glandulosa": [
+       1,
+       1,
+       1
+      ],
+      "Gastrophryne olivacea": [
+       1,
+       0,
+       0
+      ],
+      "Sylvirana guentheri": [
+       1,
+       0,
+       1
+      ],
+      "Dryophytes versicolor": [
+       1,
+       1,
+       0
+      ],
+      "Dryophytes cinereus": [
+       1,
+       1,
+       1
+      ],
+      "Pseudacris feriarum": [
+       1,
+       0,
+       0
+      ],
+      "Pseudacris maculata": [
+       1,
+       1,
+       0
+      ],
+      "Pseudacris triseriata": [
+       1,
+       1,
+       0
+      ],
+      "Eleutherodactylus campi": [
+       1,
+       1,
+       1
+      ],
+      "Acris gryllus": [
+       1,
+       0,
+       0
+      ],
+      "Sclerophrys pantherina": [
+       1,
+       0,
+       1
+      ],
+      "Metaphrynella pollicaris": [
+       1,
+       1,
+       1
+      ],
+      "Bombina bombina": [
+       1,
+       0,
+       1
+      ],
+      "Lithobates clamitans": [
+       1,
+       0,
+       0
+      ],
+      "Incilius nebulifer": [
+       1,
+       0,
+       1
+      ],
+      "Hyla orientalis": [
+       1,
+       1,
+       0
+      ],
+      "Adenomera andreae": [
+       1,
+       1,
+       0
+      ],
+      "Bufotes viridis": [
+       1,
+       1,
+       0
+      ],
+      "Dryophytes chrysoscelis": [
+       1,
+       0,
+       1
+      ],
+      "Bufo bufo": [
+       1,
+       0,
+       0
+      ],
+      "Cacosternum nanum": [
+       1,
+       0,
+       0
+      ],
+      "Rana temporaria": [
+       1,
+       0,
+       0
+      ],
+      "Geocrinia victoriana": [
+       1,
+       0,
+       0
+      ],
+      "Nidirana adenopleura": [
+       1,
+       0,
+       1
+      ],
+      "Anaxyrus americanus": [
+       1,
+       1,
+       1
+      ],
+      "Gastrophryne carolinensis": [
+       1,
+       0,
+       0
+      ],
+      "Bokermannohyla hylax": [
+       1,
+       0,
+       1
+      ],
+      "Lithobates sylvaticus": [
+       1,
+       0,
+       1
+      ],
+      "Pseudacris clarkii": [
+       1,
+       0,
+       0
+      ],
+      "Zhangixalus moltrechti": [
+       1,
+       1,
+       1
+      ],
+      "Hypopachus variolosus": [
+       1,
+       1,
+       1
+      ],
+      "Craugastor fitzingeri": [
+       1,
+       0,
+       1
+      ],
+      "Pelophylax perezi": [
+       1,
+       1,
+       1
+      ],
+      "Buergeria otai": [
+       1,
+       1,
+       0
+      ],
+      "Anaxyrus terrestris": [
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    "I": {
+     "correct": [
+      35,
+      41
+     ],
+     "species": {
+      "Oecanthus quadripunctatus": [
+       1,
+       1,
+       1
+      ],
+      "Macrotristria angularis": [
+       1,
+       1,
+       1
+      ],
+      "Okanagana canescens": [
+       1,
+       0,
+       0
+      ],
+      "Gryllus campestris": [
+       3,
+       1,
+       1
+      ],
+      "Pterophylla camellifolia": [
+       3,
+       1,
+       2
+      ],
+      "Psaltoda harrisii": [
+       1,
+       1,
+       1
+      ],
+      "Gryllotalpa pluvialis": [
+       1,
+       0,
+       0
+      ],
+      "Hapithus saltator": [
+       1,
+       1,
+       1
+      ],
+      "Yoyetta hunterorum": [
+       1,
+       1,
+       0
+      ],
+      "Galanga labeculata": [
+       1,
+       1,
+       0
+      ],
+      "Henicopsaltria eydouxii": [
+       1,
+       1,
+       1
+      ],
+      "Psaltoda brachypennis": [
+       1,
+       0,
+       0
+      ],
+      "Tettigonia viridissima": [
+       3,
+       0,
+       1
+      ],
+      "Thyreonotus corsicus": [
+       1,
+       0,
+       0
+      ],
+      "Yoyetta celis": [
+       1,
+       1,
+       0
+      ],
+      "Oecanthus capensis": [
+       1,
+       0,
+       0
+      ],
+      "Dimissalna dimissa": [
+       1,
+       0,
+       0
+      ],
+      "Tettigonia cantans": [
+       2,
+       2,
+       2
+      ],
+      "Lea floridensis": [
+       1,
+       0,
+       1
+      ],
+      "Chorthippus eisentrauti": [
+       1,
+       0,
+       0
+      ],
+      "Yoyetta regalis": [
+       1,
+       0,
+       0
+      ],
+      "Anurogryllus arboreus": [
+       1,
+       1,
+       1
+      ],
+      "Arunta interclusa": [
+       1,
+       0,
+       1
+      ],
+      "Physeema labyrinthica": [
+       1,
+       1,
+       0
+      ],
+      "Teleogryllus commodus": [
+       1,
+       1,
+       1
+      ],
+      "Amphipsalta strepitans": [
+       1,
+       1,
+       1
+      ],
+      "Haemopsalta aktites": [
+       1,
+       0,
+       0
+      ],
+      "Cicada orni": [
+       1,
+       0,
+       0
+      ],
+      "Oecanthus argentinus": [
+       1,
+       0,
+       1
+      ],
+      "Ornebius aperta": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada tredecim": [
+       1,
+       0,
+       0
+      ],
+      "Lyristes plebejus": [
+       1,
+       1,
+       1
+      ],
+      "Neotibicen pruinosus": [
+       1,
+       1,
+       1
+      ],
+      "Hyalessa maculaticollis": [
+       1,
+       1,
+       0
+      ],
+      "Arunta perulata": [
+       1,
+       0,
+       0
+      ],
+      "Ruspolia nitidula": [
+       2,
+       0,
+       0
+      ],
+      "Oecanthus rileyi": [
+       1,
+       1,
+       0
+      ],
+      "Oecanthus pellucens": [
+       1,
+       1,
+       0
+      ],
+      "Serica brunnea": [
+       1,
+       1,
+       1
+      ],
+      "Leptosemia sakaii": [
+       1,
+       0,
+       1
+      ],
+      "Apis mellifera": [
+       1,
+       0,
+       0
+      ],
+      "Psaltoda plaga": [
+       3,
+       0,
+       1
+      ],
+      "Gryllus veletis": [
+       1,
+       0,
+       0
+      ],
+      "Chorthippus mollis": [
+       1,
+       0,
+       0
+      ],
+      "Nemobius sylvestris": [
+       1,
+       0,
+       0
+      ],
+      "Pholidoptera griseoaptera": [
+       1,
+       0,
+       0
+      ],
+      "Cyclochila australasiae": [
+       1,
+       0,
+       1
+      ],
+      "Cyrtoxipha gundlachi": [
+       1,
+       1,
+       1
+      ],
+      "Oecanthus fultoni": [
+       1,
+       0,
+       0
+      ],
+      "Orchelimum erythrocephalum": [
+       1,
+       1,
+       0
+      ],
+      "Cacama moorei": [
+       1,
+       1,
+       1
+      ],
+      "Caedicia simplex": [
+       1,
+       0,
+       0
+      ],
+      "Omocestus viridulus": [
+       1,
+       1,
+       1
+      ],
+      "Eumodicogryllus bordigalensis": [
+       1,
+       1,
+       1
+      ],
+      "Barbitistes serricauda": [
+       1,
+       0,
+       0
+      ],
+      "Bombus pratorum": [
+       1,
+       0,
+       0
+      ],
+      "Aleeta curvicosta": [
+       1,
+       0,
+       0
+      ],
+      "Euterpnosia alpina": [
+       1,
+       0,
+       0
+      ],
+      "Gryllotalpa gryllotalpa": [
+       1,
+       0,
+       0
+      ],
+      "Dundubia terpsichore": [
+       1,
+       1,
+       1
+      ],
+      "Amphipsalta zelandica": [
+       1,
+       1,
+       1
+      ],
+      "Neocurtilla hexadactyla": [
+       1,
+       0,
+       1
+      ],
+      "Megatibicen dealbatus": [
+       1,
+       0,
+       1
+      ],
+      "Roeseliana roeselii": [
+       1,
+       1,
+       1
+      ],
+      "Neoconocephalus retusus": [
+       1,
+       0,
+       0
+      ],
+      "Tibicina haematodes": [
+       1,
+       0,
+       1
+      ],
+      "Osmia cornuta": [
+       1,
+       0,
+       0
+      ],
+      "Diceroprocta apache": [
+       1,
+       1,
+       1
+      ],
+      "Phaneroptera nana": [
+       1,
+       1,
+       1
+      ],
+      "Kobonga oxleyi": [
+       1,
+       0,
+       1
+      ],
+      "Arenopsaltria nubivena": [
+       1,
+       1,
+       1
+      ],
+      "Gelidea torrida": [
+       1,
+       1,
+       0
+      ],
+      "Pauropsalta extensa": [
+       1,
+       0,
+       0
+      ],
+      "Cicada barbara": [
+       1,
+       0,
+       1
+      ],
+      "Haemopsalta rubea": [
+       1,
+       0,
+       0
+      ],
+      "Psaltoda mossi": [
+       1,
+       0,
+       1
+      ],
+      "Stenobothrus lineatus": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada septendecula": [
+       1,
+       1,
+       1
+      ],
+      "Omocestus rufipes": [
+       1,
+       0,
+       0
+      ],
+      "Zammara smaragdina": [
+       1,
+       0,
+       1
+      ]
+     }
+    },
+    "M": {
+     "correct": [
+      46,
+      32
+     ],
+     "species": {
+      "Vulpes vulpes": [
+       4,
+       2,
+       2
+      ],
+      "Myotis macropus": [
+       1,
+       0,
+       1
+      ],
+      "Rusa timorensis": [
+       1,
+       0,
+       0
+      ],
+      "Sciurus vulgaris": [
+       1,
+       0,
+       0
+      ],
+      "Muntiacus reevesi": [
+       3,
+       2,
+       0
+      ],
+      "Ateles geoffroyi": [
+       1,
+       0,
+       0
+      ],
+      "Petaurus breviceps": [
+       3,
+       3,
+       2
+      ],
+      "Myotis nattereri": [
+       2,
+       2,
+       1
+      ],
+      "Canis latrans": [
+       4,
+       2,
+       2
+      ],
+      "Eptesicus fuscus": [
+       1,
+       1,
+       1
+      ],
+      "Myotis dasycneme": [
+       2,
+       2,
+       2
+      ],
+      "Pipistrellus pipistrellus": [
+       1,
+       1,
+       0
+      ],
+      "Rhinolophus ferrumequinum": [
+       1,
+       1,
+       0
+      ],
+      "Aepyceros melampus": [
+       1,
+       1,
+       0
+      ],
+      "Orcinus orca": [
+       1,
+       0,
+       0
+      ],
+      "Tamias merriami": [
+       1,
+       0,
+       0
+      ],
+      "Canis lupus": [
+       2,
+       2,
+       0
+      ],
+      "Sciurus carolinensis": [
+       4,
+       1,
+       0
+      ],
+      "Mirounga angustirostris": [
+       1,
+       1,
+       1
+      ],
+      "Cervus elaphus": [
+       3,
+       3,
+       3
+      ],
+      "Mirounga leonina": [
+       1,
+       1,
+       1
+      ],
+      "Rattus norvegicus": [
+       1,
+       1,
+       1
+      ],
+      "Nyctalus leisleri": [
+       2,
+       1,
+       0
+      ],
+      "Canis aureus": [
+       2,
+       1,
+       0
+      ],
+      "Alouatta macconnelli": [
+       1,
+       1,
+       0
+      ],
+      "Phascolarctos cinereus": [
+       4,
+       1,
+       1
+      ],
+      "Microtus pennsylvanicus": [
+       1,
+       0,
+       0
+      ],
+      "Capreolus capreolus": [
+       2,
+       1,
+       1
+      ],
+      "Nyctalus noctula": [
+       2,
+       1,
+       1
+      ],
+      "Tamiasciurus douglasii": [
+       2,
+       0,
+       0
+      ],
+      "Lagothrix lagothricha": [
+       1,
+       0,
+       0
+      ],
+      "Octodon degus": [
+       1,
+       0,
+       1
+      ],
+      "Odocoileus virginianus": [
+       1,
+       0,
+       0
+      ],
+      "Nyctophilus nebulosus": [
+       1,
+       0,
+       0
+      ],
+      "Erethizon dorsatus": [
+       1,
+       1,
+       0
+      ],
+      "Tamiasciurus hudsonicus": [
+       2,
+       0,
+       1
+      ],
+      "Dama dama": [
+       1,
+       1,
+       1
+      ],
+      "Crocuta crocuta": [
+       1,
+       0,
+       0
+      ],
+      "Barbastella barbastellus": [
+       1,
+       0,
+       0
+      ],
+      "Hydrochoerus hydrochaeris": [
+       1,
+       1,
+       0
+      ],
+      "Pteropus poliocephalus": [
+       1,
+       0,
+       0
+      ],
+      "Glaucomys sabrinus": [
+       1,
+       1,
+       1
+      ],
+      "Sus scrofa": [
+       2,
+       2,
+       1
+      ],
+      "Pipistrellus pygmaeus": [
+       1,
+       0,
+       0
+      ],
+      "Otospermophilus beecheyi": [
+       2,
+       0,
+       0
+      ],
+      "Nasua narica": [
+       1,
+       1,
+       1
+      ],
+      "Alouatta pigra": [
+       1,
+       1,
+       0
+      ],
+      "Glaucomys volans": [
+       1,
+       0,
+       1
+      ],
+      "Tamias striatus": [
+       3,
+       0,
+       0
+      ],
+      "Sciurus niger": [
+       1,
+       1,
+       1
+      ],
+      "Urocyon cinereoargenteus": [
+       2,
+       2,
+       2
+      ],
+      "Chalinolobus dwyeri": [
+       1,
+       0,
+       0
+      ],
+      "Zalophus californianus": [
+       1,
+       1,
+       0
+      ],
+      "Bassariscus sumichrasti": [
+       1,
+       0,
+       0
+      ],
+      "Tadarida teniotis": [
+       1,
+       1,
+       1
+      ],
+      "Papio ursinus": [
+       1,
+       1,
+       0
+      ],
+      "Rhinolophus hipposideros": [
+       1,
+       0,
+       1
+      ],
+      "Lontra canadensis": [
+       1,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "block": {
+    "correct": [
+     125,
+     114
+    ],
+    "difference": 0.040740740740740744,
+    "ci95": [
+     -0.022715242975025897,
+     0.10434264893696935
+    ]
+   },
+   "slot": {
+    "correct": [
+     126,
+     114
+    ],
+    "difference": 0.04444444444444445,
+    "ci95": [
+     -0.018760250487484097,
+     0.10794862445046
+    ]
+   }
+  },
+  "all": {
+   "n": 450,
+   "per_class": {
+    "A": {
+     "correct": [
+      71,
+      69
+     ],
+     "species": {
+      "Pseudophryne raveni": [
+       1,
+       1,
+       1
+      ],
+      "Lankanectes corrugatus": [
+       1,
+       0,
+       0
+      ],
+      "Epidalea calamita": [
+       3,
+       3,
+       3
+      ],
+      "Cacosternum parvum": [
+       1,
+       0,
+       0
+      ],
+      "Acris crepitans": [
+       1,
+       1,
+       1
+      ],
+      "Zhangixalus schlegelii": [
+       1,
+       1,
+       0
+      ],
+      "Hyla arborea": [
+       2,
+       2,
+       1
+      ],
+      "Rhinella marina": [
+       1,
+       0,
+       1
+      ],
+      "Osteopilus septentrionalis": [
+       1,
+       0,
+       0
+      ],
+      "Mixophyes fasciolatus": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates clamitans": [
+       2,
+       0,
+       0
+      ],
+      "Acris blanchardi": [
+       2,
+       0,
+       0
+      ],
+      "Zhangixalus taipeianus": [
+       1,
+       1,
+       1
+      ],
+      "Scinax tymbamirim": [
+       1,
+       0,
+       0
+      ],
+      "Ophryophryne microstoma": [
+       1,
+       1,
+       0
+      ],
+      "Limnodynastes dumerilii": [
+       1,
+       0,
+       0
+      ],
+      "Eleutherodactylus cochranae": [
+       1,
+       0,
+       0
+      ],
+      "Vitreorana parvula": [
+       1,
+       0,
+       0
+      ],
+      "Pseudis paradoxa": [
+       1,
+       1,
+       0
+      ],
+      "Pseudophilautus microtympanum": [
+       2,
+       2,
+       1
+      ],
+      "Dryophytes andersonii": [
+       1,
+       1,
+       1
+      ],
+      "Scaphiopus couchii": [
+       2,
+       2,
+       2
+      ],
+      "Boana platanera": [
+       1,
+       0,
+       1
+      ],
+      "Polypedates leucomystax": [
+       1,
+       1,
+       0
+      ],
+      "Hyla meridionalis": [
+       1,
+       1,
+       1
+      ],
+      "Rhinella granulosa": [
+       1,
+       1,
+       1
+      ],
+      "Hyperolius marmoratus": [
+       1,
+       0,
+       0
+      ],
+      "Ranoidea aurea": [
+       1,
+       1,
+       1
+      ],
+      "Anaxyrus quercicus": [
+       1,
+       0,
+       0
+      ],
+      "Pseudophilautus popularis": [
+       1,
+       0,
+       0
+      ],
+      "Cacosternum boettgeri": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates sphenocephalus": [
+       1,
+       0,
+       0
+      ],
+      "Boana cinerascens": [
+       1,
+       1,
+       1
+      ],
+      "Lithobates palustris": [
+       1,
+       0,
+       1
+      ],
+      "Litoria peronii": [
+       2,
+       1,
+       1
+      ],
+      "Leptodactylus fragilis": [
+       1,
+       1,
+       0
+      ],
+      "Spea multiplicata": [
+       1,
+       1,
+       1
+      ],
+      "Ptychadena anchietae": [
+       1,
+       1,
+       1
+      ],
+      "Leptodactylus fuscus": [
+       1,
+       0,
+       0
+      ],
+      "Eleutherodactylus johnstonei": [
+       1,
+       1,
+       1
+      ],
+      "Hyloxalus subpunctatus": [
+       1,
+       1,
+       1
+      ],
+      "Hyla molleri": [
+       1,
+       1,
+       0
+      ],
+      "Limnodynastes peronii": [
+       1,
+       1,
+       0
+      ],
+      "Fritziana fissilis": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates pipiens": [
+       2,
+       1,
+       0
+      ],
+      "Pseudacris crucifer": [
+       1,
+       0,
+       0
+      ],
+      "Litoria ewingii": [
+       1,
+       1,
+       0
+      ],
+      "Limnodynastes dorsalis": [
+       1,
+       0,
+       0
+      ],
+      "Crinia signifera": [
+       1,
+       1,
+       1
+      ],
+      "Physalaemus nanus": [
+       1,
+       0,
+       0
+      ],
+      "Litoria verreauxii": [
+       1,
+       1,
+       1
+      ],
+      "Pelophylax ridibundus": [
+       5,
+       4,
+       4
+      ],
+      "Leptodactylus albilabris": [
+       1,
+       0,
+       1
+      ],
+      "Phrynobatrachus natalensis": [
+       1,
+       1,
+       1
+      ],
+      "Leptodactylus stenodema": [
+       1,
+       0,
+       1
+      ],
+      "Lithobates septentrionalis": [
+       2,
+       0,
+       1
+      ],
+      "Strongylopus fasciatus": [
+       1,
+       0,
+       0
+      ],
+      "Polypedates megacephalus": [
+       1,
+       1,
+       0
+      ],
+      "Bombina bombina": [
+       4,
+       0,
+       2
+      ],
+      "Rana arvalis": [
+       1,
+       0,
+       0
+      ],
+      "Amietia delalandii": [
+       1,
+       1,
+       1
+      ],
+      "Fejervarya limnocharis": [
+       1,
+       1,
+       1
+      ],
+      "Pseudophryne coriacea": [
+       1,
+       1,
+       1
+      ],
+      "Adenomera hylaedactyla": [
+       1,
+       1,
+       1
+      ],
+      "Pseudacris ornata": [
+       1,
+       0,
+       0
+      ],
+      "Pelophylax lessonae": [
+       3,
+       2,
+       3
+      ],
+      "Adelotus brevis": [
+       1,
+       1,
+       0
+      ],
+      "Alytes obstetricans": [
+       3,
+       1,
+       0
+      ],
+      "Trachycephalus macrotis": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates grylio": [
+       1,
+       0,
+       0
+      ],
+      "Eleutherodactylus coqui": [
+       2,
+       1,
+       2
+      ],
+      "Rana aurora": [
+       1,
+       0,
+       0
+      ],
+      "Pseudacris regilla": [
+       1,
+       1,
+       0
+      ],
+      "Microhyla beilunensis": [
+       1,
+       0,
+       1
+      ],
+      "Pseudacris clarkii": [
+       2,
+       0,
+       0
+      ],
+      "Vandijkophrynus gariepensis": [
+       1,
+       1,
+       0
+      ],
+      "Kurixalus idiootocus": [
+       1,
+       0,
+       0
+      ],
+      "Eupsophus emiliopugini": [
+       1,
+       0,
+       0
+      ],
+      "Leptodactylus troglodytes": [
+       1,
+       0,
+       0
+      ],
+      "Strongylopus grayii": [
+       1,
+       1,
+       0
+      ],
+      "Melanophryniscus atroluteus": [
+       1,
+       0,
+       0
+      ],
+      "Leptodactylus petersii": [
+       1,
+       1,
+       0
+      ],
+      "Pulchrana glandulosa": [
+       1,
+       1,
+       1
+      ],
+      "Gastrophryne olivacea": [
+       1,
+       0,
+       0
+      ],
+      "Lithobates blairi": [
+       1,
+       0,
+       0
+      ],
+      "Sylvirana guentheri": [
+       1,
+       0,
+       1
+      ],
+      "Dryophytes versicolor": [
+       1,
+       1,
+       0
+      ],
+      "Bufotes viridis": [
+       4,
+       2,
+       3
+      ],
+      "Dryophytes cinereus": [
+       1,
+       1,
+       1
+      ],
+      "Pseudacris feriarum": [
+       1,
+       0,
+       0
+      ],
+      "Colostethus ruthveni": [
+       1,
+       0,
+       1
+      ],
+      "Pseudacris maculata": [
+       1,
+       1,
+       0
+      ],
+      "Pseudacris triseriata": [
+       1,
+       1,
+       0
+      ],
+      "Hoplobatrachus crassus": [
+       1,
+       0,
+       1
+      ],
+      "Eleutherodactylus campi": [
+       1,
+       1,
+       1
+      ],
+      "Acris gryllus": [
+       1,
+       0,
+       0
+      ],
+      "Sclerophrys pantherina": [
+       1,
+       0,
+       1
+      ],
+      "Metaphrynella pollicaris": [
+       1,
+       1,
+       1
+      ],
+      "Dendropsophus microcephalus": [
+       1,
+       0,
+       0
+      ],
+      "Incilius nebulifer": [
+       1,
+       0,
+       1
+      ],
+      "Hyla orientalis": [
+       1,
+       1,
+       0
+      ],
+      "Adenomera andreae": [
+       1,
+       1,
+       0
+      ],
+      "Dryophytes chrysoscelis": [
+       1,
+       0,
+       1
+      ],
+      "Bufo bufo": [
+       1,
+       0,
+       0
+      ],
+      "Cacosternum nanum": [
+       1,
+       0,
+       0
+      ],
+      "Rana temporaria": [
+       1,
+       0,
+       0
+      ],
+      "Crinia parinsignifera": [
+       1,
+       1,
+       1
+      ],
+      "Platyplectrum ornatum": [
+       1,
+       0,
+       1
+      ],
+      "Geocrinia victoriana": [
+       1,
+       0,
+       0
+      ],
+      "Pseudacris fouquettei": [
+       1,
+       1,
+       0
+      ],
+      "Nidirana adenopleura": [
+       1,
+       0,
+       1
+      ],
+      "Anaxyrus americanus": [
+       1,
+       1,
+       1
+      ],
+      "Gastrophryne carolinensis": [
+       2,
+       0,
+       0
+      ],
+      "Bokermannohyla hylax": [
+       1,
+       0,
+       1
+      ],
+      "Lithobates sylvaticus": [
+       1,
+       0,
+       1
+      ],
+      "Zhangixalus moltrechti": [
+       1,
+       1,
+       1
+      ],
+      "Hypopachus variolosus": [
+       1,
+       1,
+       1
+      ],
+      "Craugastor fitzingeri": [
+       1,
+       0,
+       1
+      ],
+      "Limnodynastes tasmaniensis": [
+       1,
+       0,
+       0
+      ],
+      "Pelophylax perezi": [
+       1,
+       1,
+       1
+      ],
+      "Buergeria otai": [
+       1,
+       1,
+       0
+      ],
+      "Anaxyrus terrestris": [
+       1,
+       0,
+       0
+      ],
+      "Proceratophrys brauni": [
+       1,
+       1,
+       1
+      ]
+     }
+    },
+    "I": {
+     "correct": [
+      71,
+      77
+     ],
+     "species": {
+      "Oecanthus quadripunctatus": [
+       2,
+       2,
+       2
+      ],
+      "Macrotristria angularis": [
+       1,
+       1,
+       1
+      ],
+      "Gryllus saxatilis": [
+       1,
+       1,
+       1
+      ],
+      "Okanagana canescens": [
+       2,
+       0,
+       1
+      ],
+      "Eunemobius carolinus": [
+       1,
+       0,
+       0
+      ],
+      "Gryllus campestris": [
+       4,
+       1,
+       1
+      ],
+      "Pterophylla camellifolia": [
+       3,
+       1,
+       2
+      ],
+      "Psaltoda harrisii": [
+       1,
+       1,
+       1
+      ],
+      "Gryllotalpa pluvialis": [
+       2,
+       1,
+       0
+      ],
+      "Hapithus saltator": [
+       1,
+       1,
+       1
+      ],
+      "Yoyetta hunterorum": [
+       1,
+       1,
+       0
+      ],
+      "Galanga labeculata": [
+       2,
+       2,
+       0
+      ],
+      "Henicopsaltria eydouxii": [
+       1,
+       1,
+       1
+      ],
+      "Psaltoda brachypennis": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada cassini": [
+       1,
+       1,
+       1
+      ],
+      "Tettigonia viridissima": [
+       3,
+       0,
+       1
+      ],
+      "Thyreonotus corsicus": [
+       1,
+       0,
+       0
+      ],
+      "Yoyetta celis": [
+       1,
+       1,
+       0
+      ],
+      "Oecanthus capensis": [
+       1,
+       0,
+       0
+      ],
+      "Dimissalna dimissa": [
+       1,
+       0,
+       0
+      ],
+      "Tettigonia jungi": [
+       1,
+       1,
+       1
+      ],
+      "Ruspolia nitidula": [
+       3,
+       0,
+       0
+      ],
+      "Tettigonia cantans": [
+       2,
+       2,
+       2
+      ],
+      "Lea floridensis": [
+       1,
+       0,
+       1
+      ],
+      "Hyalessa maculaticollis": [
+       2,
+       1,
+       1
+      ],
+      "Omocestus rufipes": [
+       2,
+       1,
+       1
+      ],
+      "Chorthippus eisentrauti": [
+       1,
+       0,
+       0
+      ],
+      "Yoyetta regalis": [
+       1,
+       0,
+       0
+      ],
+      "Gryllotalpa vineae": [
+       2,
+       1,
+       1
+      ],
+      "Anurogryllus arboreus": [
+       1,
+       1,
+       1
+      ],
+      "Arunta interclusa": [
+       1,
+       0,
+       1
+      ],
+      "Cicadatra atra": [
+       1,
+       1,
+       0
+      ],
+      "Pseudophyllus titan": [
+       1,
+       1,
+       1
+      ],
+      "Neotibicen tibicen": [
+       1,
+       0,
+       1
+      ],
+      "Pyrochroa serraticornis": [
+       1,
+       1,
+       0
+      ],
+      "Aleeta curvicosta": [
+       2,
+       1,
+       0
+      ],
+      "Pauropsalta extensa": [
+       2,
+       1,
+       0
+      ],
+      "Pteronemobius heydenii": [
+       1,
+       1,
+       1
+      ],
+      "Physeema labyrinthica": [
+       1,
+       1,
+       0
+      ],
+      "Eupholidoptera schmidti": [
+       1,
+       1,
+       1
+      ],
+      "Teleogryllus commodus": [
+       1,
+       1,
+       1
+      ],
+      "Gryllotalpa fulvipes": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada tredecassini": [
+       1,
+       1,
+       0
+      ],
+      "Yoyetta repetens": [
+       1,
+       1,
+       1
+      ],
+      "Amphipsalta strepitans": [
+       1,
+       1,
+       1
+      ],
+      "Haemopsalta aktites": [
+       1,
+       0,
+       0
+      ],
+      "Euchorthippus elegantulus": [
+       1,
+       1,
+       1
+      ],
+      "Cicada orni": [
+       1,
+       0,
+       0
+      ],
+      "Oecanthus argentinus": [
+       1,
+       0,
+       1
+      ],
+      "Roeseliana roeselii": [
+       2,
+       1,
+       2
+      ],
+      "Ornebius aperta": [
+       1,
+       0,
+       0
+      ],
+      "Pseudochorthippus parallelus": [
+       2,
+       2,
+       1
+      ],
+      "Ligurotettix coquilletti": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada tredecim": [
+       1,
+       0,
+       0
+      ],
+      "Lyristes plebejus": [
+       1,
+       1,
+       1
+      ],
+      "Neotibicen pruinosus": [
+       1,
+       1,
+       1
+      ],
+      "Locusta migratoria": [
+       1,
+       0,
+       1
+      ],
+      "Popplepsalta rubristrigata": [
+       1,
+       1,
+       1
+      ],
+      "Platycleis falx": [
+       1,
+       1,
+       1
+      ],
+      "Arunta perulata": [
+       1,
+       0,
+       0
+      ],
+      "Oecanthus rileyi": [
+       1,
+       1,
+       0
+      ],
+      "Diceroprocta apache": [
+       2,
+       1,
+       2
+      ],
+      "Oecanthus pellucens": [
+       1,
+       1,
+       0
+      ],
+      "Barbitistes serricauda": [
+       2,
+       0,
+       0
+      ],
+      "Serica brunnea": [
+       1,
+       1,
+       1
+      ],
+      "Anapsaltoda pulchra": [
+       1,
+       0,
+       0
+      ],
+      "Platycleis affinis": [
+       1,
+       0,
+       0
+      ],
+      "Eumodicogryllus bordigalensis": [
+       3,
+       2,
+       1
+      ],
+      "Leptosemia sakaii": [
+       1,
+       0,
+       1
+      ],
+      "Phaneroptera sparsa": [
+       1,
+       0,
+       0
+      ],
+      "Apis mellifera": [
+       1,
+       0,
+       0
+      ],
+      "Psaltoda plaga": [
+       3,
+       0,
+       1
+      ],
+      "Gryllus veletis": [
+       2,
+       0,
+       0
+      ],
+      "Chorthippus mollis": [
+       1,
+       0,
+       0
+      ],
+      "Nemobius sylvestris": [
+       1,
+       0,
+       0
+      ],
+      "Pholidoptera griseoaptera": [
+       1,
+       0,
+       0
+      ],
+      "Cyclochila australasiae": [
+       1,
+       0,
+       1
+      ],
+      "Cyrtoxipha gundlachi": [
+       1,
+       1,
+       1
+      ],
+      "Mecopoda confracta": [
+       1,
+       1,
+       1
+      ],
+      "Formotosena seebohmi": [
+       1,
+       0,
+       1
+      ],
+      "Oecanthus fultoni": [
+       1,
+       0,
+       0
+      ],
+      "Chorthippus biguttulus": [
+       1,
+       1,
+       0
+      ],
+      "Chorthippus vagans": [
+       1,
+       1,
+       1
+      ],
+      "Orchelimum erythrocephalum": [
+       1,
+       1,
+       0
+      ],
+      "Acanthogryllus acus": [
+       1,
+       0,
+       1
+      ],
+      "Euchorthippus declivus": [
+       1,
+       1,
+       1
+      ],
+      "Conocephalus conocephalus": [
+       1,
+       1,
+       1
+      ],
+      "Cacama moorei": [
+       1,
+       1,
+       1
+      ],
+      "Oecanthus californicus": [
+       1,
+       0,
+       0
+      ],
+      "Caedicia simplex": [
+       1,
+       0,
+       0
+      ],
+      "Omocestus viridulus": [
+       1,
+       1,
+       1
+      ],
+      "Yersinella raymondii": [
+       1,
+       0,
+       1
+      ],
+      "Chrysochraon dispar": [
+       1,
+       1,
+       1
+      ],
+      "Bombus pratorum": [
+       1,
+       0,
+       0
+      ],
+      "Euterpnosia alpina": [
+       1,
+       0,
+       0
+      ],
+      "Gryllotalpa gryllotalpa": [
+       1,
+       0,
+       0
+      ],
+      "Dundubia terpsichore": [
+       1,
+       1,
+       1
+      ],
+      "Henicopsaltria rufivelum": [
+       1,
+       1,
+       1
+      ],
+      "Platycleis albopunctata": [
+       1,
+       0,
+       1
+      ],
+      "Amphipsalta zelandica": [
+       1,
+       1,
+       1
+      ],
+      "Neocurtilla hexadactyla": [
+       1,
+       0,
+       1
+      ],
+      "Megatibicen dealbatus": [
+       1,
+       0,
+       1
+      ],
+      "Chorthippus binotatus": [
+       1,
+       1,
+       1
+      ],
+      "Neoconocephalus retusus": [
+       1,
+       0,
+       0
+      ],
+      "Oecanthus dulcisonans": [
+       1,
+       1,
+       1
+      ],
+      "Nisitrus malaya": [
+       1,
+       1,
+       1
+      ],
+      "Tibicina haematodes": [
+       1,
+       0,
+       1
+      ],
+      "Osmia cornuta": [
+       1,
+       0,
+       0
+      ],
+      "Mecopoda minor": [
+       1,
+       1,
+       1
+      ],
+      "Phaneroptera nana": [
+       1,
+       1,
+       1
+      ],
+      "Limenitis bredowii": [
+       1,
+       1,
+       1
+      ],
+      "Gryllotalpa orientalis": [
+       1,
+       0,
+       0
+      ],
+      "Kobonga oxleyi": [
+       1,
+       0,
+       1
+      ],
+      "Arenopsaltria nubivena": [
+       1,
+       1,
+       1
+      ],
+      "Gelidea torrida": [
+       1,
+       1,
+       0
+      ],
+      "Cicada barbara": [
+       1,
+       0,
+       1
+      ],
+      "Conocephalus fuscus": [
+       1,
+       1,
+       1
+      ],
+      "Haemopsalta rubea": [
+       1,
+       0,
+       0
+      ],
+      "Psaltoda mossi": [
+       1,
+       0,
+       1
+      ],
+      "Stenobothrus lineatus": [
+       1,
+       0,
+       0
+      ],
+      "Magicicada septendecula": [
+       1,
+       1,
+       1
+      ],
+      "Zammara smaragdina": [
+       1,
+       0,
+       1
+      ]
+     }
+    },
+    "M": {
+     "correct": [
+      82,
+      51
+     ],
+     "species": {
+      "Vulpes vulpes": [
+       10,
+       4,
+       3
+      ],
+      "Myotis macropus": [
+       1,
+       0,
+       1
+      ],
+      "Rusa timorensis": [
+       1,
+       0,
+       0
+      ],
+      "Sciurus vulgaris": [
+       1,
+       0,
+       0
+      ],
+      "Muntiacus reevesi": [
+       3,
+       2,
+       0
+      ],
+      "Ateles geoffroyi": [
+       1,
+       0,
+       0
+      ],
+      "Petaurus breviceps": [
+       3,
+       3,
+       2
+      ],
+      "Myotis daubentonii": [
+       3,
+       2,
+       1
+      ],
+      "Pipistrellus pipistrellus": [
+       9,
+       7,
+       2
+      ],
+      "Pipistrellus pygmaeus": [
+       3,
+       2,
+       0
+      ],
+      "Canis latrans": [
+       22,
+       15,
+       9
+      ],
+      "Myotis nattereri": [
+       2,
+       2,
+       1
+      ],
+      "Eptesicus fuscus": [
+       1,
+       1,
+       1
+      ],
+      "Myotis dasycneme": [
+       2,
+       2,
+       2
+      ],
+      "Rhinolophus ferrumequinum": [
+       1,
+       1,
+       0
+      ],
+      "Sciurus carolinensis": [
+       10,
+       5,
+       5
+      ],
+      "Aepyceros melampus": [
+       1,
+       1,
+       0
+      ],
+      "Orcinus orca": [
+       1,
+       0,
+       0
+      ],
+      "Tamias merriami": [
+       1,
+       0,
+       0
+      ],
+      "Plecotus auritus": [
+       1,
+       0,
+       1
+      ],
+      "Canis lupus": [
+       2,
+       2,
+       0
+      ],
+      "Mirounga angustirostris": [
+       1,
+       1,
+       1
+      ],
+      "Cervus elaphus": [
+       3,
+       3,
+       3
+      ],
+      "Pipistrellus kuhlii": [
+       2,
+       2,
+       1
+      ],
+      "Mirounga leonina": [
+       1,
+       1,
+       1
+      ],
+      "Rattus norvegicus": [
+       1,
+       1,
+       1
+      ],
+      "Nyctalus leisleri": [
+       2,
+       1,
+       0
+      ],
+      "Canis aureus": [
+       2,
+       1,
+       0
+      ],
+      "Alouatta macconnelli": [
+       1,
+       1,
+       0
+      ],
+      "Phascolarctos cinereus": [
+       4,
+       1,
+       1
+      ],
+      "Microtus pennsylvanicus": [
+       1,
+       0,
+       0
+      ],
+      "Eptesicus serotinus": [
+       8,
+       3,
+       1
+      ],
+      "Capreolus capreolus": [
+       2,
+       1,
+       1
+      ],
+      "Nyctalus noctula": [
+       2,
+       1,
+       1
+      ],
+      "Tamiasciurus douglasii": [
+       2,
+       0,
+       0
+      ],
+      "Lagothrix lagothricha": [
+       1,
+       0,
+       0
+      ],
+      "Octodon degus": [
+       1,
+       0,
+       1
+      ],
+      "Odocoileus virginianus": [
+       1,
+       0,
+       0
+      ],
+      "Nyctophilus nebulosus": [
+       1,
+       0,
+       0
+      ],
+      "Erethizon dorsatus": [
+       1,
+       1,
+       0
+      ],
+      "Tamiasciurus hudsonicus": [
+       5,
+       1,
+       1
+      ],
+      "Dama dama": [
+       1,
+       1,
+       1
+      ],
+      "Eptesicus nilssonii": [
+       2,
+       0,
+       0
+      ],
+      "Crocuta crocuta": [
+       1,
+       0,
+       0
+      ],
+      "Barbastella barbastellus": [
+       1,
+       0,
+       0
+      ],
+      "Hydrochoerus hydrochaeris": [
+       1,
+       1,
+       0
+      ],
+      "Pteropus poliocephalus": [
+       1,
+       0,
+       0
+      ],
+      "Glaucomys sabrinus": [
+       1,
+       1,
+       1
+      ],
+      "Sus scrofa": [
+       2,
+       2,
+       1
+      ],
+      "Otospermophilus beecheyi": [
+       2,
+       0,
+       0
+      ],
+      "Nasua narica": [
+       1,
+       1,
+       1
+      ],
+      "Alouatta pigra": [
+       1,
+       1,
+       0
+      ],
+      "Glaucomys volans": [
+       1,
+       0,
+       1
+      ],
+      "Tamias striatus": [
+       4,
+       1,
+       0
+      ],
+      "Sciurus niger": [
+       1,
+       1,
+       1
+      ],
+      "Urocyon cinereoargenteus": [
+       2,
+       2,
+       2
+      ],
+      "Chalinolobus dwyeri": [
+       1,
+       0,
+       0
+      ],
+      "Zalophus californianus": [
+       1,
+       1,
+       0
+      ],
+      "Bassariscus sumichrasti": [
+       1,
+       0,
+       0
+      ],
+      "Tadarida teniotis": [
+       1,
+       1,
+       1
+      ],
+      "Papio ursinus": [
+       1,
+       1,
+       0
+      ],
+      "Rhinolophus hipposideros": [
+       1,
+       0,
+       1
+      ],
+      "Lontra canadensis": [
+       1,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "block": {
+    "correct": [
+     224,
+     197
+    ],
+    "difference": 0.06,
+    "ci95": [
+     0.007869571238994092,
+     0.11248653889909047
+    ]
+   },
+   "slot": {
+    "correct": [
+     225,
+     198
+    ],
+    "difference": 0.06,
+    "ci95": [
+     0.008596974137926525,
+     0.11167525011686738
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1418 @@
+{
+ "Z1": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 684,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 357,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 573,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 635,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 334,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 749,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 859,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8225012225012226,
+    "swap": 0.8963448563448565,
+    "control": -0.1116725796725797,
+    "native": 0.8758618918618918,
+    "semantic": 0.8452843612843614,
+    "rule": -0.08134311334311335,
+    "reverse": 0.23970045570045573,
+    "contrast": 0.905860781860782,
+    "instruction": 0.2695315255315256
+   },
+   "changed": 0.17
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 686,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 356,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 577,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 627,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 345,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 732,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 861,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8274050514050514,
+    "swap": 0.9005299205299206,
+    "control": -0.12130893730893731,
+    "native": 0.8782969702969704,
+    "semantic": 0.8534285174285174,
+    "rule": -0.051902139902139904,
+    "reverse": 0.29736046536046534,
+    "contrast": 0.9105641865641866,
+    "instruction": 0.32263106263106267
+   },
+   "changed": 0.187
+  }
+ },
+ "Z2": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 362,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 639,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 422,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 359,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 158,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 887,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 887,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.7458867978867979,
+    "swap": 0.6861106701106702,
+    "control": -0.1674178434178434,
+    "native": 0.8659522065500632,
+    "semantic": 0.7162847842847844,
+    "rule": -0.07571870771870771,
+    "reverse": 0.2850408450408451,
+    "contrast": 0.8164621684621686,
+    "instruction": 0.3588204588204588
+   },
+   "changed": 0.104
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 421,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 604,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 430,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 488,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 129,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 846,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 880,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8084062604062606,
+    "swap": 0.6832218592218593,
+    "control": -0.2288895608895609,
+    "native": 0.8898231738231739,
+    "semantic": 0.7777818577818578,
+    "rule": 0.13170610770610772,
+    "reverse": 0.2910872310872311,
+    "contrast": 0.8287580887580888,
+    "instruction": 0.5089243849243851
+   },
+   "changed": 0.128
+  }
+ },
+ "Z3": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 408,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 611,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 465,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 355,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 257,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 730,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 864,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8915734355734357,
+    "swap": 0.8976481176481178,
+    "control": 0.8331713691713691,
+    "native": 0.8198021918021918,
+    "semantic": 0.8502376782376783,
+    "rule": 0.06692458292458293,
+    "reverse": 0.20648540648540648,
+    "contrast": 0.9225125265125265,
+    "instruction": 0.40589097389097395
+   },
+   "changed": 0.194
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 399,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 612,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 460,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 353,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 247,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 702,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 873,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.900788232788233,
+    "swap": 0.8990375030375032,
+    "control": 0.8222494862494862,
+    "native": 0.8138183738183739,
+    "semantic": 0.8577764697764698,
+    "rule": 0.17187063987063989,
+    "reverse": 0.19154053154053155,
+    "contrast": 0.9247934167934169,
+    "instruction": 0.5124358644358644
+   },
+   "changed": 0.219
+  }
+ },
+ "Z4": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 529,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 538,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 357,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 503,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 209,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 704,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 835,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.899118347118347,
+    "swap": 0.8851436011436012,
+    "control": 0.5322241602241602,
+    "native": 0.9023028503028504,
+    "semantic": 0.8914138954138956,
+    "rule": -0.33912911112911115,
+    "reverse": 0.5544793104793105,
+    "contrast": 0.921891021891022,
+    "instruction": 0.46395487995488
+   },
+   "changed": 0.177
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 524,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 540,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 338,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 499,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 218,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 625,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 853,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.9063774783774784,
+    "swap": 0.8903826503826505,
+    "control": 0.5022072822072823,
+    "native": 0.890825858825859,
+    "semantic": 0.8892515292515293,
+    "rule": -0.17164713964713968,
+    "reverse": 0.5579721779721779,
+    "contrast": 0.925055353055353,
+    "instruction": 0.524933348933349
+   },
+   "changed": 0.254
+  }
+ },
+ "B1": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 447,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 655,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 516,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 540,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 197,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 775,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 723,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.793805701805702,
+    "swap": 0.8149177789177791,
+    "control": 0.19992376392376396,
+    "native": 0.8436047916047917,
+    "semantic": 0.7303549543549543,
+    "rule": 0.20527106527106528,
+    "reverse": 0.2473005793005793,
+    "contrast": 0.8669806229806231,
+    "instruction": 0.4908253908253909
+   },
+   "changed": 0.248
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 454,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 641,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 532,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 539,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 213,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 808,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 746,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.7981986421986422,
+    "swap": 0.8141692781692782,
+    "control": 0.17627561627561628,
+    "native": 0.842883794883795,
+    "semantic": 0.7082516762516763,
+    "rule": 0.1996876636876637,
+    "reverse": 0.2271601191601192,
+    "contrast": 0.8626006906006907,
+    "instruction": 0.44695907095907106
+   },
+   "changed": 0.222
+  }
+ },
+ "B2": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 460,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 638,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 527,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 448,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 288,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 886,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 914,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8854958614958616,
+    "swap": 0.898940062940063,
+    "control": -0.3057650457650458,
+    "native": 0.7474554874554875,
+    "semantic": 0.8859061659061659,
+    "rule": 0.4082967842967843,
+    "reverse": 0.07995357195357196,
+    "contrast": 0.9142114822114822,
+    "instruction": 0.6284203604203604
+   },
+   "changed": 0.132
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 454,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 632,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 517,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 444,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 278,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 835,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 942,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8872911712911714,
+    "swap": 0.8982556422556421,
+    "control": -0.2309099189099189,
+    "native": 0.7455232815232816,
+    "semantic": 0.8773856773856775,
+    "rule": 0.35705680505680504,
+    "reverse": 0.00653927453927454,
+    "contrast": 0.9162577122577122,
+    "instruction": 0.5027821907821908
+   },
+   "changed": 0.151
+  }
+ },
+ "B3": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 304,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 730,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 715,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 438,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 173,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 798,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 861,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8680815760815761,
+    "swap": 0.8667905667905669,
+    "control": -0.6412180972180972,
+    "native": 0.8734381174381175,
+    "semantic": 0.816983856983857,
+    "rule": -0.03366146166146167,
+    "reverse": 0.2603137043137043,
+    "contrast": 0.9072106272106273,
+    "instruction": 0.34707632307632313
+   },
+   "changed": 0.141
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 313,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 736,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 710,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 436,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 184,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 785,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 843,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8655517815517816,
+    "swap": 0.8710868350868352,
+    "control": -0.632931404931405,
+    "native": 0.8771419571419572,
+    "semantic": 0.8122698442698443,
+    "rule": 0.1452941412941413,
+    "reverse": 0.2505467865467865,
+    "contrast": 0.9070331950331951,
+    "instruction": 0.4682761456809742
+   },
+   "changed": 0.168
+  }
+ },
+ "B4": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 357,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 619,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 648,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 487,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 200,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 948,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 874,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8484671844671845,
+    "swap": 0.8592986232986234,
+    "control": -0.7026230706230706,
+    "native": 0.877072729072729,
+    "semantic": 0.7874357834357835,
+    "rule": 0.10355286755286756,
+    "reverse": 0.3883882003882004,
+    "contrast": 0.8822471342471343,
+    "instruction": 0.46796500796500795
+   },
+   "changed": 0.13
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 357,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 605,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 641,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 490,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 214,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 931,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 876,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8513851913851915,
+    "swap": 0.8583954063954065,
+    "control": -0.7008887928887929,
+    "native": 0.882974190974191,
+    "semantic": 0.7896159696159696,
+    "rule": 0.17180636780636782,
+    "reverse": 0.3858119178119178,
+    "contrast": 0.8851626811626812,
+    "instruction": 0.522988962988963
+   },
+   "changed": 0.139
+  }
+ },
+ "C1": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 443,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 505,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 303,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 420,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 334,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 880,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 918,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.69806069006069,
+    "swap": 0.7153864633864634,
+    "control": 0.2870979950979951,
+    "native": 0.7196486756486757,
+    "semantic": 0.7646790806790807,
+    "rule": 0.09058309858309858,
+    "reverse": 0.14913632913632915,
+    "contrast": 0.7715547035547036,
+    "instruction": 0.3272070272070272
+   },
+   "changed": 0.076
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 387,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 470,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 376,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 409,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 260,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 843,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 838,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.7777907977907978,
+    "swap": 0.8092636132636133,
+    "control": -0.11928429564214854,
+    "native": 0.8204790164790167,
+    "semantic": 0.778885078885079,
+    "rule": 0.030819234819234823,
+    "reverse": 0.28660605460605465,
+    "contrast": 0.8437643197643198,
+    "instruction": 0.363928695928696
+   },
+   "changed": 0.171
+  }
+ },
+ "C2": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 507,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 562,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 292,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 479,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 205,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 842,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 878,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8477215757215757,
+    "swap": 0.8971130011130011,
+    "control": 0.5602716922716923,
+    "native": 0.8751144951144951,
+    "semantic": 0.8811497451497453,
+    "rule": -0.28219683019683023,
+    "reverse": 0.4316531756531757,
+    "contrast": 0.8943804183804184,
+    "instruction": 0.3298822138822139
+   },
+   "changed": 0.112
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 509,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 564,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 282,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 493,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 218,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 831,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 873,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8543369063369064,
+    "swap": 0.9058800778800778,
+    "control": 0.523002055002055,
+    "native": 0.8726200286200286,
+    "semantic": 0.8906830466830468,
+    "rule": -0.40944483744483745,
+    "reverse": 0.49658387258387265,
+    "contrast": 0.9033503313503313,
+    "instruction": 0.33178938878475694
+   },
+   "changed": 0.084
+  }
+ },
+ "C3": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 756,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 291,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 424,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 723,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 497,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 748,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 837,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8324018084018084,
+    "swap": 0.8521635481635482,
+    "control": -0.25235472035472034,
+    "native": 0.8931862251862253,
+    "semantic": 0.8950003510003511,
+    "rule": -0.07664527664527666,
+    "reverse": 0.11089215889215889,
+    "contrast": 0.8822547302547303,
+    "instruction": 0.03468850668850669
+   },
+   "changed": 0.187
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 346,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 622,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 315,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 317,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 170,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 807,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 828,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.7974355614355615,
+    "swap": 0.8006480246480246,
+    "control": -0.14750759150759152,
+    "native": 0.7362585402585403,
+    "semantic": 0.8062657582657583,
+    "rule": -0.2643656043656044,
+    "reverse": 0.39501091101091107,
+    "contrast": 0.8518371958371959,
+    "instruction": 0.3213578973578973
+   },
+   "changed": 0.123
+  }
+ },
+ "C4": {
+  "frequent": {
+   "reads": {
+    "copy": {
+     "by_choice": 328,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 702,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 649,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 349,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 227,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 849,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 891,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8473852753852754,
+    "swap": 0.8977129537129537,
+    "control": -0.14783673983673984,
+    "native": 0.8159105879105881,
+    "semantic": 0.8269947229947231,
+    "rule": 0.19525977925977928,
+    "reverse": 0.2590909990909991,
+    "contrast": 0.907882711882712,
+    "instruction": 0.6384858144858145
+   },
+   "changed": 0.136
+  },
+  "null": {
+   "reads": {
+    "copy": {
+     "by_choice": 339,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "swap": {
+     "by_choice": 704,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "control": {
+     "by_choice": 656,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "native": {
+     "by_choice": 343,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "semantic": {
+     "by_choice": 217,
+     "winners": 1,
+     "winner_a": 1,
+     "winner_b": 0
+    },
+    "rule": {
+     "by_choice": 837,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    },
+    "reverse": {
+     "by_choice": 864,
+     "winners": 0,
+     "winner_a": 0,
+     "winner_b": 0
+    }
+   },
+   "rho": {
+    "copy": 0.8387736827736829,
+    "swap": 0.8927866967866968,
+    "control": -0.18304938304938306,
+    "native": 0.8091186891186891,
+    "semantic": 0.854814122814123,
+    "rule": 0.13839328239328239,
+    "reverse": 0.19357998157998157,
+    "contrast": 0.8965338925338927,
+    "instruction": 0.6002399282399282
+   },
+   "changed": 0.141
+  }
+ }
+}

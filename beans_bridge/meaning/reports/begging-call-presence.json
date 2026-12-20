@@ -1,0 +1,109 @@
+{
+ "n": 586,
+ "files": 586,
+ "metric": "accuracy",
+ "scores": {
+  "full": {
+   "n": 586,
+   "right": 293,
+   "score": 0.5,
+   "ci95": [
+    0.4590443686006826,
+    0.5409556313993175
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "predicted_yes": 0,
+   "true_yes": 293
+  },
+  "acoustic": {
+   "n": 586,
+   "right": 293,
+   "score": 0.5,
+   "ci95": [
+    0.4590443686006826,
+    0.5409556313993175
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "predicted_yes": 0,
+   "true_yes": 293
+  },
+  "names": {
+   "n": 586,
+   "right": 293,
+   "score": 0.5,
+   "ci95": [
+    0.4590443686006826,
+    0.5409556313993175
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "predicted_yes": 0,
+   "true_yes": 293
+  },
+  "always_yes": {
+   "n": 586,
+   "right": 293,
+   "score": 0.5,
+   "ci95": [
+    0.4590443686006826,
+    0.5409556313993175
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    -0.08191126279863487,
+    0.08191126279863487
+   ],
+   "wins": 293,
+   "losses": 293,
+   "paired_exact_two_sided": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 0.0,
+   "predicted_yes": 586,
+   "true_yes": 293
+  },
+  "always_no": {
+   "n": 586,
+   "right": 293,
+   "score": 0.5,
+   "ci95": [
+    0.4590443686006826,
+    0.5409556313993175
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "predicted_yes": 0,
+   "true_yes": 293
+  }
+ },
+ "primary": "full"
+}

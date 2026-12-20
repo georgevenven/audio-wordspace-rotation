@@ -1,0 +1,677 @@
+[
+ {
+  "group": 1,
+  "n": 177,
+  "reps": [
+   "audio/e2/e26bdb4d7dff2de15efbbfaf04d88021e3ec8240059522e1c652dbc40ec2c2f8.wav",
+   "audio/58/58d6e7cb446b168df44d141838bc26093d7052daec19dfabe05aaf4fa88bae05.wav",
+   "audio/1e/1e43444d2d87c2f5a477c6157da96441688e810f1636c9517a4311857c0f3d5a.wav"
+  ],
+  "cos": [
+   0.307,
+   0.525,
+   0.173
+  ],
+  "within": 70.0,
+  "linked": [
+   [
+    3,
+    7.3
+   ],
+   [
+    18,
+    4.3
+   ]
+  ]
+ },
+ {
+  "group": 2,
+  "n": 159,
+  "reps": [
+   "audio/94/9495e48cb279c86d88cc2e6f8a852330dda741005ae72a8f89c88923da32116f.wav",
+   "audio/89/897872e341b6c9b91a88c8814198c7807f66a155c3279072628bd6fc6bd3aab2.wav",
+   "audio/95/95eba0d56dcc20a1e6c23b0293b144e42af6338a6e2d86ff6ad9864255aef290.wav"
+  ],
+  "cos": [
+   0.372,
+   0.432,
+   0.298
+  ],
+  "within": 53.4,
+  "linked": [
+   [
+    10,
+    13.4
+   ],
+   [
+    18,
+    5.8
+   ]
+  ]
+ },
+ {
+  "group": 3,
+  "n": 181,
+  "reps": [
+   "audio/c8/c86c7aa93c2ec51f4905c4ba8218e30bea1df43551cf2797cea59bfbbb9feefd.wav",
+   "audio/a0/a0a769de92e6a0f6e1f01510f665ddf838c92ccb25a0335e3732552b87e1dd2b.wav",
+   "audio/1d/1d1304dc664e6754b6bf7d3b9e2250c75f82612a302f2e2a381643029ebe20bb.wav"
+  ],
+  "cos": [
+   0.62,
+   0.194,
+   0.209
+  ],
+  "within": 55.0,
+  "linked": [
+   [
+    1,
+    7.8
+   ],
+   [
+    5,
+    3.7
+   ]
+  ]
+ },
+ {
+  "group": 4,
+  "n": 89,
+  "reps": [
+   "audio/25/2538ccf0acb727224967ff98482b40d5aed55a24b9dd391e8696755d43e0d24c.wav",
+   "audio/21/21e41e3ecd739f97f8d7082251d99d3e4a8966ca4be92699c3c81eed82278297.wav",
+   "audio/dd/dde823bb8dd8f14629ab1be442796e2e9cfeafd5625733f0ebb3318ac08ec801.wav"
+  ],
+  "cos": [
+   0.199,
+   0.257,
+   0.001
+  ],
+  "within": 42.8,
+  "linked": [
+   [
+    3,
+    13.9
+   ],
+   [
+    10,
+    8.5
+   ]
+  ]
+ },
+ {
+  "group": 5,
+  "n": 283,
+  "reps": [
+   "audio/27/2708be46ef718a9b08e2afa31f154f1c254142a5289923b719f8e17064a78009.wav",
+   "audio/9a/9a15fdec4558a6ba04d461d6df7fb00978aa5a26a976a063685251a03929e60d.wav",
+   "audio/8e/8ec17ae9851ba3fefcb894cd2d6a94459d7ecc74c8557e2cd0624ca5a7603691.wav"
+  ],
+  "cos": [
+   0.282,
+   0.434,
+   0.38
+  ],
+  "within": 61.0,
+  "linked": [
+   [
+    18,
+    10.9
+   ],
+   [
+    3,
+    5.3
+   ]
+  ]
+ },
+ {
+  "group": 6,
+  "n": 44,
+  "reps": [
+   "audio/63/63fb7c4eaccc48a9815b85a462c1e819ccff5b7f91c16ab18b0b88bcae937667.wav",
+   "audio/4d/4d274edd98e7c9963966e98f547b49ab8b017f9d1f5bc71abfa9c738c8de1972.wav",
+   "audio/21/213588dc8fa36bd658174d4ea3b696c57115111ac896ea4d6b5927d67ade4271.wav"
+  ],
+  "cos": [
+   0.116,
+   0.126,
+   0.04
+  ],
+  "within": 31.0,
+  "linked": [
+   [
+    1,
+    7.5
+   ],
+   [
+    18,
+    7.2
+   ]
+  ]
+ },
+ {
+  "group": 7,
+  "n": 211,
+  "reps": [
+   "audio/4d/4d9129f5ac5800c978e7c6ddbef7711a321f45a32d7fbb465f9234e30fd2554c.wav",
+   "audio/88/880b511573ef4a91f6501301e09042f0032f68fa350ea3849b5da2c1806acbcd.wav",
+   "audio/4e/4e9d660347d00b27b69efc48be61aa0a6015e9a54b870794e56534d0076c8948.wav"
+  ],
+  "cos": [
+   0.653,
+   0.745,
+   0.688
+  ],
+  "within": 93.7,
+  "linked": [
+   [
+    20,
+    1.8
+   ],
+   [
+    3,
+    0.6
+   ]
+  ]
+ },
+ {
+  "group": 8,
+  "n": 66,
+  "reps": [
+   "audio/c0/c0ebf50168b2ee51a571d4e277ffd684b4c8f91952ef4efca8251987e6ffee8b.wav",
+   "audio/c8/c8f7f0019ea21b2e903fb49d19db4466479e61c45b9a243b8f05bd1194ed4df0.wav",
+   "audio/cb/cb6a671814db1b56d46def1666806311a9715009047090c943406908b99b169e.wav"
+  ],
+  "cos": [
+   0.273,
+   0.513,
+   0.06
+  ],
+  "within": 35.8,
+  "linked": [
+   [
+    3,
+    9.0
+   ],
+   [
+    11,
+    7.8
+   ]
+  ]
+ },
+ {
+  "group": 9,
+  "n": 116,
+  "reps": [
+   "audio/39/39b6d8ba022daca2e601581080f4227baa9871d7bc88e97881d5be2b11d38202.wav",
+   "audio/36/36163b4b1786ce4bb1f2e935a5ed8f94b2040e56da33bf79ed4fd8189a7948f1.wav",
+   "audio/4c/4ce2b5151179d3bff89b3a702700338b16ff8c160855ad273cbc0a9ac1d0046c.wav"
+  ],
+  "cos": [
+   0.332,
+   0.458,
+   0.163
+  ],
+  "within": 70.3,
+  "linked": [
+   [
+    22,
+    3.2
+   ],
+   [
+    20,
+    3.1
+   ]
+  ]
+ },
+ {
+  "group": 10,
+  "n": 426,
+  "reps": [
+   "audio/33/33e7ca5a09b1e1469a635b32e742a66f133cf4e1e0b91c2b0e04901c4bfefe63.wav",
+   "audio/17/17032e8e4619706b05e1cc7de657f6d12cb5fa386c63498c924448b9d543f8c7.wav",
+   "audio/dd/ddc569ea84a13160c42c58c0e5d80c90744ea8949f077b240d7ce0672638a0db.wav"
+  ],
+  "cos": [
+   0.581,
+   0.589,
+   0.581
+  ],
+  "within": 84.1,
+  "linked": [
+   [
+    14,
+    2.6
+   ],
+   [
+    3,
+    1.7
+   ]
+  ]
+ },
+ {
+  "group": 11,
+  "n": 227,
+  "reps": [
+   "audio/5b/5b93866b03ecb8b45e3a2edf15af93ca8003dece3546f9b594f2246ac8489051.wav",
+   "audio/ff/fff58998efcee11e7851cb209b0110385ae226d7f55d97ced4e33e3315eced4d.wav",
+   "audio/21/2114018fd92f85a387666370197409143d51c300ac2d899ea04f7da75f9dfeaa.wav"
+  ],
+  "cos": [
+   0.369,
+   0.247,
+   0.05
+  ],
+  "within": 64.2,
+  "linked": [
+   [
+    3,
+    7.0
+   ],
+   [
+    1,
+    6.6
+   ]
+  ]
+ },
+ {
+  "group": 12,
+  "n": 90,
+  "reps": [
+   "audio/f5/f5a691d03cd00745ec94d0c7b5e379db5c13aed7e4366f14a27432bb1278c6ff.wav",
+   "audio/04/04146ba0eecd864a7689e75629d5039441127ee8a289cecba48daaf04b3c0671.wav",
+   "audio/27/27dabcd446474e5598626c865add1d86b4353cbafae1d5a85183b8359ec07aef.wav"
+  ],
+  "cos": [
+   0.302,
+   0.39,
+   0.114
+  ],
+  "within": 29.4,
+  "linked": [
+   [
+    3,
+    13.8
+   ],
+   [
+    24,
+    6.3
+   ]
+  ]
+ },
+ {
+  "group": 13,
+  "n": 163,
+  "reps": [
+   "audio/0a/0a481df2e4fcd03682ad3256ba078a8d6a97b469b03638662f77c52b0b1813fe.wav",
+   "audio/97/9779e407c84626418518f446bc9cfbc2d2eb72a2d00931f8a92e6afd4336e4c1.wav",
+   "audio/c8/c87ec5dc7bf22a632868a8e38bfb6bdbf80a0fa979b644acc5592311b5345a9e.wav"
+  ],
+  "cos": [
+   0.34,
+   0.109,
+   0.152
+  ],
+  "within": 48.0,
+  "linked": [
+   [
+    3,
+    10.2
+   ],
+   [
+    1,
+    9.7
+   ]
+  ]
+ },
+ {
+  "group": 14,
+  "n": 71,
+  "reps": [
+   "audio/f5/f538440f8e8a372d377ea502f6da0de5d8c7030920bdc9fc4996599c8fb8ee7f.wav",
+   "audio/1f/1fd77f7074e902379ebe128953966457bb837f64fff67aff1aa06e57afcccb1f.wav",
+   "audio/7b/7bd092d7669e8d904115244dcc9033515e8dbc81d96cce0711b05f35fb8df5ce.wav"
+  ],
+  "cos": [
+   0.363,
+   0.305,
+   0.264
+  ],
+  "within": 69.5,
+  "linked": [
+   [
+    10,
+    13.7
+   ],
+   [
+    18,
+    7.5
+   ]
+  ]
+ },
+ {
+  "group": 15,
+  "n": 35,
+  "reps": [
+   "audio/30/307c74b6602395ce2e9fe1b74041356341941b8ac9841373dafa27e3ce56252f.wav",
+   "audio/4e/4efc73970eaaba50536eeb3b715f8b3f241f39ed2d9664415708851310fe5b47.wav",
+   "audio/8e/8e130adccc71ba19f347fe3848d2b08a190f2b3f0e2c998840e48599a24a6568.wav"
+  ],
+  "cos": [
+   0.181,
+   0.051,
+   0.278
+  ],
+  "within": 26.4,
+  "linked": [
+   [
+    5,
+    11.8
+   ],
+   [
+    18,
+    9.6
+   ]
+  ]
+ },
+ {
+  "group": 16,
+  "n": 53,
+  "reps": [
+   "audio/7d/7daa931128fe997c05d869c6c5b97998c7142e33be6c7ee9088c61013605e3a8.wav",
+   "audio/47/47d48c43fc740156113585134681163921a755420d6521e8d2e2fad68f9dc853.wav",
+   "audio/8a/8a4aec68e2c98c33441b8024c28fd7ded0e0870026897fbf9ae328041cf61875.wav"
+  ],
+  "cos": [
+   0.512,
+   0.565,
+   0.373
+  ],
+  "within": 74.9,
+  "linked": [
+   [
+    9,
+    5.8
+   ],
+   [
+    5,
+    2.6
+   ]
+  ]
+ },
+ {
+  "group": 17,
+  "n": 76,
+  "reps": [
+   "audio/8b/8bf95b3c2bb6b98bb18f51410d00fbc8df920256910546a86753c779410250ee.wav",
+   "audio/05/0532cf0ca17af211b35c95cb72223ee690655366d0d9cdddcd8286158023da1e.wav",
+   "audio/90/900e736bed7ab5ea5ef92c2c59cbfa76d8305ccebe0cc7b47051895d3b2249a2.wav"
+  ],
+  "cos": [
+   0.399,
+   0.512,
+   0.197
+  ],
+  "within": 49.2,
+  "linked": [
+   [
+    3,
+    9.4
+   ],
+   [
+    10,
+    8.8
+   ]
+  ]
+ },
+ {
+  "group": 18,
+  "n": 356,
+  "reps": [
+   "audio/7b/7b447dc007b591ec18aa75aae42e97ea764a2f8edf807b27c0611bc66a7db3b9.wav",
+   "audio/0b/0bd8220f5ae29060de843578de40fdc7a1d6bd79b962ff3f1ca74cf5cca7490e.wav",
+   "audio/b8/b80e6b7e06f279053dd07f720c11f1f34606688f936f112b3981b835dbe5090a.wav"
+  ],
+  "cos": [
+   0.48,
+   0.293,
+   0.264
+  ],
+  "within": 51.7,
+  "linked": [
+   [
+    5,
+    11.5
+   ],
+   [
+    10,
+    6.3
+   ]
+  ]
+ },
+ {
+  "group": 19,
+  "n": 145,
+  "reps": [
+   "audio/bf/bf115786fd5359d8ccf8f7f2163f6e88052b4246eaa9902f3b966562511542f7.wav",
+   "audio/23/2338b96566f12af2840fcf9149d5b7e6ac6adeb910086b89e57f0a21e13c0591.wav",
+   "audio/ff/ffd16e2043a365a4066188fc29df70283771a02f84be084593da900b0c6dac78.wav"
+  ],
+  "cos": [
+   0.317,
+   0.342,
+   0.408
+  ],
+  "within": 68.3,
+  "linked": [
+   [
+    3,
+    2.9
+   ],
+   [
+    22,
+    2.6
+   ]
+  ]
+ },
+ {
+  "group": 20,
+  "n": 116,
+  "reps": [
+   "audio/4b/4b96b8d61c6f36e1adf1acba13b1bea313b5177ad826d068b5e24f06e807b9bc.wav",
+   "audio/c9/c9961de1254ca197a0e1c99606b6a55705974e1090fc696fea430dd297e6e306.wav",
+   "audio/80/802e7cb8441042f05bc917b71dd9b69d9bcc4ccca064ad5bba509fd762a7213e.wav"
+  ],
+  "cos": [
+   0.588,
+   0.57,
+   0.535
+  ],
+  "within": 85.9,
+  "linked": [
+   [
+    7,
+    6.2
+   ],
+   [
+    9,
+    2.4
+   ]
+  ]
+ },
+ {
+  "group": 21,
+  "n": 105,
+  "reps": [
+   "audio/66/6648e962f2757fc924c9fb6033d10de4c002bfdc4b87f7ff3feba2f6c027532f.wav",
+   "audio/b9/b928b0e30e073adc5edb190faf07ff5d84029d4f0f98b0daeb4ce73e100f02a7.wav",
+   "audio/af/afd2ba37466c771a3fd937498e17ced60194da9f5496e0e4cdf65ca9002a5ed8.wav"
+  ],
+  "cos": [
+   0.469,
+   0.204,
+   0.171
+  ],
+  "within": 56.9,
+  "linked": [
+   [
+    1,
+    11.0
+   ],
+   [
+    11,
+    4.9
+   ]
+  ]
+ },
+ {
+  "group": 22,
+  "n": 104,
+  "reps": [
+   "audio/86/86a01361ab4a791dacd41979062e932bcaec660f86a2e4932c30d553d9506922.wav",
+   "audio/76/769f2b0610f411adc110f74e4a500de46c064d528b6712d1f471e625d7adf5ec.wav",
+   "audio/c1/c17064c9899cf95aa770a02b2b9fee6d3f760652da08d502fa299a4772abff8e.wav"
+  ],
+  "cos": [
+   0.347,
+   0.375,
+   0.161
+  ],
+  "within": 63.2,
+  "linked": [
+   [
+    3,
+    4.9
+   ],
+   [
+    9,
+    4.5
+   ]
+  ]
+ },
+ {
+  "group": 23,
+  "n": 32,
+  "reps": [
+   "audio/9f/9fdc12a90431b7812f588936a7ac7677c7d96829c20d6085f22fe67d141617ea.wav",
+   "audio/90/90840787844e5020dae916aba765bd5c83b0a8b41a7dbd949688785401102489.wav",
+   "audio/5a/5aa4c4df087e998abd23af632562860edf7d3ca602d5fbb6c7dfb1629b6c5208.wav"
+  ],
+  "cos": [
+   0.342,
+   0.466,
+   0.141
+  ],
+  "within": 37.0,
+  "linked": [
+   [
+    10,
+    21.8
+   ],
+   [
+    3,
+    6.4
+   ]
+  ]
+ },
+ {
+  "group": 24,
+  "n": 187,
+  "reps": [
+   "audio/01/01b8283e0a13ff78091fb32e379faf54d4774f76b0f6d52a81548f5d6a77f5a4.wav",
+   "audio/d0/d01498e7da30000958f30794a68b502c9cee8965109fe0b9e3f357fc4569b651.wav",
+   "audio/a6/a6348abe3e3a3d97d9220b6209bf6deba0958235e75157122aa86b6d90a4d700.wav"
+  ],
+  "cos": [
+   0.114,
+   0.152,
+   0.03
+  ],
+  "within": 40.1,
+  "linked": [
+   [
+    10,
+    8.4
+   ],
+   [
+    2,
+    7.0
+   ]
+  ]
+ },
+ {
+  "group": 25,
+  "n": 87,
+  "reps": [
+   "audio/ec/ec71d4880d0f05f82358e4ab77a9bfd8e27efa9485a01042bfc3c26ea8fee652.wav",
+   "audio/da/da808d13ce41c5dcdee65e172e46bf1e0cd59f38dc56e4ca099458e9d18834f9.wav",
+   "audio/98/9821419a2184b72365b28c56e8763b0ff55cfa644c217d4860def14798e1b151.wav"
+  ],
+  "cos": [
+   0.347,
+   0.28,
+   0.129
+  ],
+  "within": 59.5,
+  "linked": [
+   [
+    20,
+    4.7
+   ],
+   [
+    9,
+    4.5
+   ]
+  ]
+ },
+ {
+  "group": 26,
+  "n": 76,
+  "reps": [
+   "audio/d7/d77a048bd345cd112079b33d40436745283da6f152c3dbc748d6ba79648ef836.wav",
+   "audio/9c/9cff92c79eba216a39677519b18f760db797fb33f519e45ef22a547576fbfda2.wav",
+   "audio/ca/ca2eea2e042215f5123ae2baafad794ac2833baa136bb13a2ae11a0ed50ae249.wav"
+  ],
+  "cos": [
+   0.373,
+   0.165,
+   0.044
+  ],
+  "within": 48.6,
+  "linked": [
+   [
+    18,
+    11.7
+   ],
+   [
+    5,
+    10.2
+   ]
+  ]
+ },
+ {
+  "group": 27,
+  "n": 56,
+  "reps": [
+   "audio/6f/6f38f4c6294fa175bc06637dd672895024874fa76582681f6027d5756e6a3f84.wav",
+   "audio/4f/4f324dacb0521d57fa98ba252509b6a8339d8cb20df1ce1cdd97c5c817229a9c.wav",
+   "audio/8a/8a97d609319be13413f7643f88a780d8a7aa35d844d9cafea648a07e225ceab3.wav"
+  ],
+  "cos": [
+   0.583,
+   0.398,
+   0.429
+  ],
+  "within": 48.3,
+  "linked": [
+   [
+    10,
+    14.1
+   ],
+   [
+    3,
+    7.6
+   ]
+  ]
+ }
+]

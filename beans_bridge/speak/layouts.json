@@ -1,0 +1,218 @@
+{
+ "copy": {
+  "kind": "pattern",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Look up the last key in this list. Keys may have slight noise. Complete the pattern with its value, one letter only.<|eot|><|start|>assistant to=user<|message|> @ A\n @ B\n @ C\n @ D\n @",
+  "tokens": 194,
+  "positions": [
+   181,
+   184,
+   187,
+   190,
+   193
+  ],
+  "labels": [
+   352,
+   410,
+   354,
+   401
+  ]
+ },
+ "reuse": {
+  "kind": "pattern",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>The final key repeats one of the previous four keys with a little noise. Copy its existing label. The answer must be one of A, B, C or D. Write only that letter.<|eot|><|start|>assistant to=user<|message|> @ A\n @ B\n @ C\n @ D\n @",
+  "tokens": 207,
+  "positions": [
+   194,
+   197,
+   200,
+   203,
+   206
+  ],
+  "labels": [
+   352,
+   410,
+   354,
+   401
+  ]
+ },
+ "exact": {
+  "kind": "pattern",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Each key has a fixed label. When you see a key again, copy exactly the letter that followed it before, even if the key looks slightly different. Fill the last entry.<|eot|><|start|>assistant to=user<|message|> @ A\n @ B\n @ C\n @ D\n @",
+  "tokens": 204,
+  "positions": [
+   191,
+   194,
+   197,
+   200,
+   203
+  ],
+  "labels": [
+   352,
+   410,
+   354,
+   401
+  ]
+ },
+ "nearest": {
+  "kind": "pattern",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>In the last row of the table give the label of the closest matching earlier key. Reuse one of the four given labels. Answer with one letter only.<|eot|><|start|>assistant to=user<|message|> @ A\n @ B\n @ C\n @ D\n @",
+  "tokens": 200,
+  "positions": [
+   187,
+   190,
+   193,
+   196,
+   199
+  ],
+  "labels": [
+   352,
+   410,
+   354,
+   401
+  ]
+ },
+ "same": {
+  "kind": "pattern",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Which of A, B, C or D came immediately after the last key earlier in the list? Copy that letter.<|eot|><|start|>assistant to=user<|message|> @ A\n @ B\n @ C\n @ D\n @",
+  "tokens": 192,
+  "positions": [
+   179,
+   182,
+   185,
+   188,
+   191
+  ],
+  "labels": [
+   352,
+   410,
+   354,
+   401
+  ]
+ },
+ "memory": {
+  "kind": "pattern",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Remember the four key-value pairs. Then recognize the repeated key and write its value. There are only four different keys. Ignore small differences.<|eot|><|start|>assistant to=user<|message|> @ A\n @ B\n @ C\n @ D\n @",
+  "tokens": 196,
+  "positions": [
+   183,
+   186,
+   189,
+   192,
+   195
+  ],
+  "labels": [
+   352,
+   410,
+   354,
+   401
+  ]
+ },
+ "find": {
+  "kind": "user",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Look up the last key in this list. Keys may have slight noise.\n @ A\n @ B\n @ C\n @ D\n @\nWhich label goes with the last key? Answer with one letter only.<|eot|><|start|>assistant to=user<|message|>",
+  "tokens": 198,
+  "positions": [
+   164,
+   167,
+   170,
+   173,
+   176
+  ],
+  "labels": [
+   45,
+   46,
+   47,
+   48
+  ]
+ },
+ "choose": {
+  "kind": "user",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Each example pairs a key with a label. The last key repeats one of them.\n @ A\n @ B\n @ C\n @ D\n @\nWhich label belongs to the last key? Reply with A, B, C or D only.<|eot|><|start|>assistant to=user<|message|>",
+  "tokens": 205,
+  "positions": [
+   166,
+   169,
+   172,
+   175,
+   178
+  ],
+  "labels": [
+   45,
+   46,
+   47,
+   48
+  ]
+ },
+ "recall": {
+  "kind": "user",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Recall the value associated with a noisy key.\n @ A\n @ B\n @ C\n @ D\n @\nWhich letter followed the closest match to the last key? Output only that letter.<|eot|><|start|>assistant to=user<|message|>",
+  "tokens": 194,
+  "positions": [
+   158,
+   161,
+   164,
+   167,
+   170
+  ],
+  "labels": [
+   45,
+   46,
+   47,
+   48
+  ]
+ },
+ "knn": {
+  "kind": "user",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Classify the last item by matching it to one of the four examples.\n @ A\n @ B\n @ C\n @ D\n @\nGive the label of the most similar example. Output exactly one of A, B, C, D.<|eot|><|start|>assistant to=user<|message|>",
+  "tokens": 204,
+  "positions": [
+   163,
+   166,
+   169,
+   172,
+   175
+  ],
+  "labels": [
+   45,
+   46,
+   47,
+   48
+  ]
+ },
+ "finish": {
+  "kind": "user",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>Complete the last line by repeating its earlier label.\n @ A\n @ B\n @ C\n @ D\n @\nReply with only the missing letter.<|eot|><|start|>assistant to=user<|message|>",
+  "tokens": 186,
+  "positions": [
+   159,
+   162,
+   165,
+   168,
+   171
+  ],
+  "labels": [
+   45,
+   46,
+   47,
+   48
+  ]
+ },
+ "direct": {
+  "kind": "user",
+  "example": "<|begin_of_text|><|start|>system<|message|>You are an open source large language model trained by Meta Superintelligence Labs\n\nKnowledge cutoff: 2026-02-28.\n\nCurrent date: 2026-12-19.\n\nReasoning strength: 8.\n\nUse the appropriate recipient for each message:\n\n- \"self\": private reasoning and tool planning.\n- \"commentary\": user-visible intermediate updates while the assistant will continue working, including messages sent to the user before or between tool calls.\n- \"user\": messages that end the assistant turn, such as a completed response or clarification question that waits for the user's reply; do not use for pre-tool updates or partial responses.\n\n# Valid recipients: \"self\", \"commentary\", \"user\".<|eot|><|start|>user<|message|>There are four different symbols. Each is paired with one letter. The last symbol has appeared before. Reply with just its letter.\n @ A\n @ B\n @ C\n @ D\n @<|eot|><|start|>assistant to=user<|message|>",
+  "tokens": 194,
+  "positions": [
+   175,
+   178,
+   181,
+   184,
+   187
+  ],
+  "labels": [
+   45,
+   46,
+   47,
+   48
+  ]
+ }
+}

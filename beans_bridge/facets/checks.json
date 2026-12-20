@@ -1,0 +1,41 @@
+{
+ "trials": {
+  "song/0": 640,
+  "song/1": 640,
+  "song/2": 640,
+  "song/3": 640,
+  "aves/0": 1920,
+  "aves/1": 1920,
+  "aves/2": 1920,
+  "aves/3": 1920,
+  "bird/0": 1920,
+  "bird/1": 1920,
+  "bird/2": 1920,
+  "bird/3": 1920,
+  "dasheng/0": 640,
+  "dasheng/1": 640,
+  "dasheng/2": 640,
+  "dasheng/3": 640,
+  "perch/0": 640,
+  "perch/1": 640,
+  "perch/2": 640,
+  "perch/3": 640,
+  "eat/0": 1280,
+  "eat/1": 1280,
+  "eat/2": 1280,
+  "eat/3": 1280
+ },
+ "dropped": {
+  "perch/2": 187,
+  "perch/3": 187,
+  "eat/2": 58,
+  "eat/3": 58
+ },
+ "missing": {
+  "perch/2": 5,
+  "perch/3": 5,
+  "eat/2": 2,
+  "eat/3": 2
+ },
+ "error": 2.7755575615628914e-15
+}

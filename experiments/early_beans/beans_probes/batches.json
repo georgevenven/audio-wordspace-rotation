@@ -1,0 +1,50 @@
+{
+ "v41": {
+  "encoder": "song",
+  "mode": "A",
+  "tokens": 10112,
+  "characters": 17552
+ },
+ "f62": {
+  "encoder": "song",
+  "mode": "B",
+  "tokens": 10131,
+  "characters": 17549
+ },
+ "r19": {
+  "encoder": "song",
+  "mode": "AB",
+  "tokens": 18395,
+  "characters": 30564
+ },
+ "n54": {
+  "encoder": "perch",
+  "mode": "A",
+  "tokens": 10112,
+  "characters": 17552
+ },
+ "p37": {
+  "encoder": "perch",
+  "mode": "B",
+  "tokens": 10131,
+  "characters": 17549
+ },
+ "k83": {
+  "encoder": "perch",
+  "mode": "AB",
+  "tokens": 18395,
+  "characters": 30564
+ },
+ "b26": {
+  "encoder": "mel",
+  "mode": "AB",
+  "tokens": 18395,
+  "characters": 30564
+ },
+ "x75": {
+  "encoder": "direct",
+  "mode": "raw",
+  "tokens": 11044,
+  "characters": 19206
+ }
+}

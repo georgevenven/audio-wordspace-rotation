@@ -1,0 +1,77 @@
+{
+ "template": "You are the model under test for a blind acoustic classification experiment. Your only permitted tool action is to read your assigned text once. Use one functions.exec invocation with its first line exactly // @exec: {\"max_output_tokens\": 30000} and the next line exactly text((await tools.exec_command({cmd:'cat <assigned-path>',max_output_tokens:30000})).output) . Use only that prompt and your general knowledge. Do not use any other files, commands, tools, agents, context or outside resources. Follow the prompt to answer every row. Return just the requested numeric lines, no explanation. If prompt content was truncated, report that instead of guessing the missing rows.",
+ "settings": [
+  {
+   "tag": "v41",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  },
+  {
+   "tag": "f62",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  },
+  {
+   "tag": "n54",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  },
+  {
+   "tag": "p37",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  },
+  {
+   "tag": "b26",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  },
+  {
+   "tag": "x75",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  },
+  {
+   "tag": "r19",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  },
+  {
+   "tag": "k83",
+   "model": "gpt-6.3-astra",
+   "reasoning": "low",
+   "tier": "default",
+   "status": "completed",
+   "sameReply": true,
+   "taskMatches": true
+  }
+ ]
+}

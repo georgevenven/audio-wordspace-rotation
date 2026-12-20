@@ -1,0 +1,22 @@
+# Can the language model tell where a sound occurred?
+
+Ask about one 250 ms sound at a time. Give Glimmer all 1,000 original continuous 5 ms vectors in four 1.25-second parts and a query. A part gets an arbitrary address letter. Nothing names a sound, a species or a syllable class. Supplying four addresses is a weaker demand than inferring the recording's clock unaided. It is a search task with a known answer, distinct from acoustic type discovery.
+
+## Data and geometry
+
+Use the original twelve and the same 90 fresh recordings. Every clip supplies exactly four questions with the same text, part labels and underlying context. The only change between those four inputs is the last 50 vectors. Take one query from each quarter at a shared, hash-selected start 25 to 175 frames inside the quarter. This avoids either boundary. Use no judgement about the presence of song, no reference labels and no energy trace. Include quiet segments. A policy that ignores the query can get at most one of four. Choose the four letters A–D in a fixed hash-permuted order for each song.
+
+Keep the shared original 24-anchor rotation, its scale, origin, all acoustic coordinates and all time points. The main question uses the exact corresponding 50 vectors as its query. A lookup system using positions could solve this if the original encoder represents position. To separate positional information from the sound, circularly shift the **spectrogram** forward by half the recording, recompute SongMAE, and locate the original excerpt at its new position. This moves its encoder time stamp to the opposite quarter. Use the original unshifted recording's transform for everything, including this new query. Check every selected 50-frame spectrogram excerpt for exact equality with the corresponding region of the shifted source. The original context stays unchanged. Include the scores for the correct acoustic quarter and the competing position of the re-encoded excerpt. This is still recognition within one recording. The shifted query is not an independent performance.
+
+## Comparisons
+
+Use unrestricted chat replies, asking for one letter and taking only a single uppercase letter with outer whitespace ignored, with an end token. No assistant example, output mask or retry. A maximum of 12 generated tokens prevents excessively long responses. Give a secondary four-way grade to the largest first logit on the bare letters. Give both reply compliance and grade. In each condition present all four queries with no change in order of the four named slots.
+
+* **Exact** uses ordinary word orientation. The primary comparison is exact accuracy against the 25% position-only limit on the 90 recordings. Its main test of robustness is the shifted re-encoding. Compare acoustic accuracy under the latter with the competing time index.
+* **Random** changes the isometry with no change in distances or cosines. Repeat this for both kinds of query. **Broken** moves only the exact query into the alternate frame.
+* **Moved** shifts the four acoustic parts by one whole part in the prompt with their labels left in place. **Relabeled** keeps all acoustics fixed and changes every address to the next letter. Test whether the answer follows the correct new address, as well as whether it follows the change from its own earlier choice when that choice was wrong.
+* **Reverse** reverses only the 50 query vectors. This destroys some trajectory evidence while preserving the multiset. **Before** puts the address before the acoustic block in all cases. The other questions place it after the block. No particular strategy for matching adjacent times is dictated.
+
+An acoustic comparison scans all possible contiguous 50-frame regions inside each quarter, keeping the best average of the time-aligned frame cosines. Another compares the four complete 250-frame averages to the 50-frame average. For this comparison only, separately compute the four acoustic scores and the score margins. These never enter the language prompt. Compare the two distinct centering and orientation conditions at the level of their original float32 input vectors. Every waveform and its four queries stay together in estimation. Average by bird and species as in the 90-recording test. The 12 development results remain descriptive.
+
+A positive result would demonstrate addressing of continuous acoustic evidence through in-context reference and text. It would not show autonomous discovery of a syllable, a motif or a genuine event boundary.

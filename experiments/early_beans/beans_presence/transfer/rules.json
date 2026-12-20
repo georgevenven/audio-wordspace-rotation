@@ -1,0 +1,90 @@
+{
+  "bird-presence": {
+    "rule": {
+      "n": 200,
+      "hits": 136,
+      "accuracy": 0.68,
+      "positive": 100,
+      "negative": 100,
+      "TP": 55,
+      "TN": 81,
+      "FN": 45,
+      "FP": 19,
+      "sensitivity": 0.55,
+      "specificity": 0.81,
+      "valid": 200
+    },
+    "family_majority": {
+      "n": 200,
+      "hits": 137,
+      "accuracy": 0.685,
+      "positive": 100,
+      "negative": 100,
+      "TP": 63,
+      "TN": 74,
+      "FN": 37,
+      "FP": 26,
+      "sensitivity": 0.63,
+      "specificity": 0.74,
+      "valid": 200
+    },
+    "frequency_majority": {
+      "n": 200,
+      "hits": 122,
+      "accuracy": 0.61,
+      "positive": 100,
+      "negative": 100,
+      "TP": 59,
+      "TN": 63,
+      "FN": 41,
+      "FP": 37,
+      "sensitivity": 0.59,
+      "specificity": 0.63,
+      "valid": 200
+    }
+  },
+  "amphibian-presence": {
+    "rule": {
+      "n": 200,
+      "hits": 117,
+      "accuracy": 0.585,
+      "positive": 100,
+      "negative": 100,
+      "TP": 80,
+      "TN": 37,
+      "FN": 20,
+      "FP": 63,
+      "sensitivity": 0.8,
+      "specificity": 0.37,
+      "valid": 200
+    },
+    "family_majority": {
+      "n": 200,
+      "hits": 116,
+      "accuracy": 0.58,
+      "positive": 100,
+      "negative": 100,
+      "TP": 56,
+      "TN": 60,
+      "FN": 44,
+      "FP": 40,
+      "sensitivity": 0.56,
+      "specificity": 0.6,
+      "valid": 200
+    },
+    "frequency_majority": {
+      "n": 200,
+      "hits": 117,
+      "accuracy": 0.585,
+      "positive": 100,
+      "negative": 100,
+      "TP": 76,
+      "TN": 41,
+      "FN": 24,
+      "FP": 59,
+      "sensitivity": 0.76,
+      "specificity": 0.41,
+      "valid": 200
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+ "song": {
+  "max_distance_error": 4.440892098500626e-16,
+  "matched_synthetic_correct": [
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16
+  ],
+  "unmatched_synthetic_auc": [
+   1.0,
+   0.9916666666666667,
+   1.0,
+   1.0,
+   0.9791666666666666,
+   1.0,
+   0.8,
+   1.0
+  ],
+  "real_pitch_up": 192,
+  "real_pitch_n": 480,
+  "up_where_direct_agrees": 175,
+  "raw_pitch_corr": 0.6674324398871667
+ },
+ "perch": {
+  "max_distance_error": 3.625572064791527e-16,
+  "matched_synthetic_correct": [
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16
+  ],
+  "unmatched_synthetic_auc": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "real_pitch_up": 346,
+  "real_pitch_n": 480,
+  "up_where_direct_agrees": 279,
+  "raw_pitch_corr": 0.26539949415293146
+ },
+ "mel": {
+  "max_distance_error": 4.440892098500626e-16,
+  "matched_synthetic_correct": [
+   16,
+   16,
+   16,
+   6,
+   16,
+   16,
+   6,
+   16
+  ],
+  "unmatched_synthetic_auc": [
+   1.0,
+   0.9958333333333333,
+   0.9583333333333334,
+   0.49583333333333335,
+   0.9041666666666667,
+   0.9916666666666667,
+   0.6125,
+   0.9916666666666667
+  ],
+  "real_pitch_up": 230,
+  "real_pitch_n": 480,
+  "up_where_direct_agrees": 208,
+  "raw_pitch_corr": 0.6258937552961378
+ },
+ "direct": {
+  "real_pitch_up": 390,
+  "real_pitch_n": 480,
+  "median_ratio": 1.181582276178529
+ }
+}

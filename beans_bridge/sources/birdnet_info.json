@@ -1,0 +1,137 @@
+{
+ "_id": "6a3cddf14f7477d7ac7687df",
+ "id": "tphakala/BirdNET-v2.4",
+ "private": false,
+ "pipeline_tag": "audio-classification",
+ "library_name": "onnx",
+ "tags": [
+  "onnx",
+  "audio",
+  "audio-classification",
+  "bioacoustics",
+  "birds",
+  "birdnet",
+  "license:cc-by-nc-sa-4.0",
+  "region:us"
+ ],
+ "downloads": 0,
+ "likes": 0,
+ "modelId": "tphakala/BirdNET-v2.4",
+ "author": "tphakala",
+ "sha": "c1c306dce2171b67c87b6442dd6f5f973da00c08",
+ "lastModified": "2026-11-16T07:30:50.000Z",
+ "gated": false,
+ "disabled": false,
+ "model-index": null,
+ "config": {},
+ "cardData": {
+  "license": "cc-by-nc-sa-4.0",
+  "tags": [
+   "audio",
+   "audio-classification",
+   "bioacoustics",
+   "birds",
+   "birdnet",
+   "onnx"
+  ],
+  "library_name": "onnx",
+  "pipeline_tag": "audio-classification"
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes",
+   "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+   "size": 1519
+  },
+  {
+   "rfilename": "BirdNET_v2.4_fp32.onnx",
+   "blobId": "a43493657b95dad33824d202b9946093ed14a50a",
+   "size": 62269581,
+   "lfs": {
+    "sha256": "f49b686838f62fc8c5bcb4364cd514c64882f6fd666c204aa5d4eb80a7795264",
+    "size": 62269581,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "BirdNET_v2.4_fp32_dfttrunc.onnx",
+   "blobId": "a320e61d6140a8d00470377c2eb078cbe47e41ea",
+   "size": 54068648,
+   "lfs": {
+    "sha256": "3b72e88b3ad0c310a41adabccf8cf75b1a05daeeb40884ebd38038c91d0e423d",
+    "size": 54068648,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "BirdNET_v2.4_fp32_foldconv.onnx",
+   "blobId": "66f0fa8d57a33374f5b2fb9981ce54d153b5ab20",
+   "size": 52282093,
+   "lfs": {
+    "sha256": "c11781f738119f610dca8297206cc539566262eb6a2db5824ac7f143df090b49",
+    "size": 52282093,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "BirdNET_v2.4_int8_arm.onnx",
+   "blobId": "fc8abdb124985ca57e5a627557637f3314013d38",
+   "size": 46886045,
+   "lfs": {
+    "sha256": "6a2323fe8f99c2af4bb325cf8f11b52748a86aa1f2c9e706c1ae7f907289521a",
+    "size": 46886045,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "BirdNET_v2.4_int8_arm_dfttrunc.onnx",
+   "blobId": "1109eca477d65d0b1e721c005fca13c9c0715646",
+   "size": 38727042,
+   "lfs": {
+    "sha256": "7550498ba996064feca12005ff4133eb1d35741c4061376e7a987d8227518893",
+    "size": 38727042,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "BirdNET_v2.4_int8_arm_foldconv.onnx",
+   "blobId": "c99593a557314fe3c0e9671edaad4c42ef79702a",
+   "size": 32269307,
+   "lfs": {
+    "sha256": "c2c63de39ff01e6e153ef28f94af56f13eb5617d09b456c054ea986fa335629b",
+    "size": 32269307,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "LICENSE",
+   "blobId": "f4a5a1de3626463888e7d0d043c15a88422f1b6e",
+   "size": 1161
+  },
+  {
+   "rfilename": "README.md",
+   "blobId": "9eb1184e8cd2e7bfedf706f0adb0541f57978678",
+   "size": 8220
+  },
+  {
+   "rfilename": "SHA256SUMS",
+   "blobId": "5aae106cc9f1761247db574419fd2c9b7b3e0b07",
+   "size": 659
+  },
+  {
+   "rfilename": "labels.txt",
+   "blobId": "e6c7e67c0f39f4f8d7e4c0cbbe897a999dd389e2",
+   "size": 259894
+  },
+  {
+   "rfilename": "models.json",
+   "blobId": "6d5398fb507f9877c687a9c1a65d5bd2c69b19a8",
+   "size": 12000
+  }
+ ],
+ "spaces": [],
+ "createdAt": "2026-06-25T07:51:13.000Z",
+ "usedStorage": 286502716,
+ "hashAlgorithm": "sha1",
+ "storageVersion": 1
+}

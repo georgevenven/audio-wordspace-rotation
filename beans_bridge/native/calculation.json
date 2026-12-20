@@ -1,0 +1,26 @@
+{
+ "dictionary": [
+  "up",
+  "right",
+  "down",
+  "left"
+ ],
+ "cardinal": [
+  "north",
+  "east",
+  "south",
+  "west"
+ ],
+ "objects": [
+  "apple",
+  "bell",
+  "hat",
+  "key"
+ ],
+ "n": 1639,
+ "average_word_length": 5.24654483795166,
+ "typical_slot_length": 5.243362903594971,
+ "paired_mean": 0.99633923123856,
+ "median_retention": 0.3480235903408285,
+ "agreement_broken": 0.24161073825503357
+}

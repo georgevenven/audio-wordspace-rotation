@@ -1,0 +1,222 @@
+{
+ "text": {
+  "n": 200,
+  "right": 64,
+  "score": 0.32,
+  "ci95": [
+   0.255,
+   0.385
+  ],
+  "diff": 0.21,
+  "diff_ci95": [
+   0.13,
+   0.28500000000000003
+  ],
+  "wins": 57,
+  "losses": 15,
+  "paired_exact_two_sided": 6.539968221733264e-07,
+  "answer_distribution": {
+   "B": 53,
+   "C": 54,
+   "A": 52,
+   "D": 41
+  },
+  "mean_legal_probability": 0.9920218416573343,
+  "input_tokens": 90623
+ },
+ "duration": {
+  "n": 200,
+  "right": 89,
+  "score": 0.445,
+  "ci95": [
+   0.375,
+   0.515
+  ],
+  "diff": 0.085,
+  "diff_ci95": [
+   0.024999999999999967,
+   0.14500000000000002
+  ],
+  "wins": 29,
+  "losses": 12,
+  "paired_exact_two_sided": 0.011507789735333063,
+  "answer_distribution": {
+   "A": 58,
+   "C": 43,
+   "D": 46,
+   "B": 53
+  },
+  "mean_legal_probability": 0.998498438310861,
+  "input_tokens": 93629
+ },
+ "mel": {
+  "n": 200,
+  "right": 106,
+  "score": 0.53,
+  "ci95": [
+   0.46,
+   0.6
+  ],
+  "diff": 0.0,
+  "diff_ci95": [
+   -0.034999999999999976,
+   0.03500000000000003
+  ],
+  "wins": 6,
+  "losses": 6,
+  "paired_exact_two_sided": 1.0,
+  "answer_distribution": {
+   "A": 60,
+   "C": 42,
+   "D": 48,
+   "B": 50
+  },
+  "mean_legal_probability": 0.9992670362685603,
+  "input_tokens": 125700
+ },
+ "decoder": {
+  "n": 200,
+  "right": 111,
+  "score": 0.555,
+  "ci95": [
+   0.485,
+   0.625
+  ],
+  "diff": -0.025,
+  "diff_ci95": [
+   -0.08500000000000008,
+   0.03500000000000003
+  ],
+  "wins": 17,
+  "losses": 22,
+  "paired_exact_two_sided": 0.5223973804968411,
+  "answer_distribution": {
+   "A": 57,
+   "B": 51,
+   "D": 43,
+   "C": 49
+  },
+  "mean_legal_probability": 0.9992359108535734,
+  "input_tokens": 124965
+ },
+ "render": {
+  "n": 200,
+  "right": 105,
+  "score": 0.525,
+  "ci95": [
+   0.455,
+   0.595
+  ],
+  "diff": 0.005,
+  "diff_ci95": [
+   -0.015000000000000013,
+   0.025000000000000022
+  ],
+  "wins": 3,
+  "losses": 2,
+  "paired_exact_two_sided": 1.0,
+  "answer_distribution": {
+   "A": 55,
+   "C": 49,
+   "D": 47,
+   "B": 49
+  },
+  "mean_legal_probability": 0.9993029019234703,
+  "input_tokens": 126632
+ },
+ "neural": {
+  "n": 200,
+  "right": 106,
+  "score": 0.53,
+  "ci95": [
+   0.46,
+   0.6
+  ],
+  "diff": 0.0,
+  "diff_ci95": [
+   0.0,
+   0.0
+  ],
+  "wins": 0,
+  "losses": 0,
+  "answer_distribution": {
+   "A": 53,
+   "C": 51,
+   "D": 46,
+   "B": 50
+  },
+  "mean_legal_probability": 0.9993074704174566,
+  "input_tokens": 128286
+ },
+ "swapped": {
+  "n": 200,
+  "right": 66,
+  "score": 0.33,
+  "ci95": [
+   0.265,
+   0.395
+  ],
+  "diff": 0.2,
+  "diff_ci95": [
+   0.12,
+   0.27999999999999997
+  ],
+  "wins": 57,
+  "losses": 17,
+  "paired_exact_two_sided": 3.3971668169915183e-06,
+  "answer_distribution": {
+   "A": 57,
+   "D": 57,
+   "B": 46,
+   "C": 40
+  },
+  "mean_legal_probability": 0.9991533700458342,
+  "input_tokens": 128286
+ },
+ "rule_time": {
+  "n": 200,
+  "right": 89,
+  "score": 0.445,
+  "ci95": [
+   0.38,
+   0.515
+  ],
+  "diff": 0.085,
+  "diff_ci95": [
+   0.0,
+   0.16999999999999993
+  ],
+  "wins": 45,
+  "losses": 28,
+  "paired_exact_two_sided": 0.060370037339928545,
+  "answer_distribution": {
+   "A": 50,
+   "C": 49,
+   "B": 53,
+   "D": 48
+  }
+ },
+ "rule": {
+  "n": 200,
+  "right": 71,
+  "score": 0.355,
+  "ci95": [
+   0.29,
+   0.42
+  ],
+  "diff": 0.175,
+  "diff_ci95": [
+   0.09499999999999997,
+   0.25499999999999995
+  ],
+  "wins": 53,
+  "losses": 18,
+  "paired_exact_two_sided": 3.884758279363993e-05,
+  "answer_distribution": {
+   "A": 48,
+   "B": 54,
+   "D": 45,
+   "C": 53
+  }
+ }
+}

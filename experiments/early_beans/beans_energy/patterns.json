@@ -1,0 +1,3758 @@
+{
+ "results": {
+  "recurrence": {
+   "song_letters": {
+    "denominator": 199,
+    "groups": 59,
+    "credit": 126.0,
+    "fraction": 0.6331658291457286,
+    "ci": [
+     0.5502642179149717,
+     0.7115384615384616
+    ],
+    "gold_credit": 104.5,
+    "gold_fraction": 0.5251256281407035,
+    "gold_ci": [
+     0.44554455445544555,
+     0.6041666666666666
+    ],
+    "ties": 28,
+    "gold_ties": 39,
+    "diff": 0.10804020100502512,
+    "diff_ci": [
+     0.0049261083743842365,
+     0.20718232044198895
+    ]
+   },
+   "mixed_time": {
+    "denominator": 199,
+    "groups": 59,
+    "credit": 117.0,
+    "fraction": 0.5879396984924623,
+    "ci": [
+     0.5,
+     0.671875
+    ],
+    "gold_credit": 101.5,
+    "gold_fraction": 0.5100502512562815,
+    "gold_ci": [
+     0.41625615763546797,
+     0.6042679910734825
+    ],
+    "ties": 28,
+    "gold_ties": 25,
+    "diff": 0.07788944723618091,
+    "diff_ci": [
+     -0.06281475684433094,
+     0.21921182266009853
+    ]
+   },
+   "mel_letters": {
+    "denominator": 199,
+    "groups": 59,
+    "credit": 141.5,
+    "fraction": 0.7110552763819096,
+    "ci": [
+     0.6263151112316874,
+     0.7904786836200446
+    ],
+    "gold_credit": 105.5,
+    "gold_fraction": 0.5301507537688442,
+    "gold_ci": [
+     0.4371584699453552,
+     0.6231536017705431
+    ],
+    "ties": 11,
+    "gold_ties": 13,
+    "diff": 0.18090452261306533,
+    "diff_ci": [
+     0.06965174129353234,
+     0.2894736842105263
+    ]
+   }
+  },
+  "shorter": {
+   "song_letters": {
+    "denominator": 59,
+    "groups": 30,
+    "credit": 35.0,
+    "fraction": 0.5932203389830508,
+    "ci": [
+     0.4482758620689655,
+     0.7279444014447881
+    ],
+    "gold_credit": 30.5,
+    "gold_fraction": 0.5169491525423728,
+    "gold_ci": [
+     0.3939393939393939,
+     0.6428571428571429
+    ],
+    "ties": 8,
+    "gold_ties": 11,
+    "diff": 0.07627118644067797,
+    "diff_ci": [
+     -0.09615384615384616,
+     0.24
+    ]
+   },
+   "mixed_time": {
+    "denominator": 59,
+    "groups": 30,
+    "credit": 36.5,
+    "fraction": 0.6186440677966102,
+    "ci": [
+     0.4811320754716981,
+     0.75
+    ],
+    "gold_credit": 24.0,
+    "gold_fraction": 0.4067796610169492,
+    "gold_ci": [
+     0.25,
+     0.5592133140053521
+    ],
+    "ties": 9,
+    "gold_ties": 8,
+    "diff": 0.211864406779661,
+    "diff_ci": [
+     0.0,
+     0.4152542372881356
+    ]
+   },
+   "mel_letters": {
+    "denominator": 59,
+    "groups": 30,
+    "credit": 35.5,
+    "fraction": 0.6016949152542372,
+    "ci": [
+     0.4479166666666667,
+     0.75
+    ],
+    "gold_credit": 31.5,
+    "gold_fraction": 0.5338983050847458,
+    "gold_ci": [
+     0.375,
+     0.6847826086956522
+    ],
+    "ties": 5,
+    "gold_ties": 5,
+    "diff": 0.06779661016949153,
+    "diff_ci": [
+     -0.13725490196078433,
+     0.2786885245901639
+    ]
+   }
+  },
+  "no_series": {
+   "song_letters": {
+    "denominator": 145,
+    "groups": 44,
+    "credit": 91.5,
+    "fraction": 0.6310344827586207,
+    "ci": [
+     0.5274390243902439,
+     0.7317880794701986
+    ],
+    "gold_credit": 77.0,
+    "gold_fraction": 0.5310344827586206,
+    "gold_ci": [
+     0.4371063976008997,
+     0.625
+    ],
+    "ties": 21,
+    "gold_ties": 32,
+    "diff": 0.1,
+    "diff_ci": [
+     -0.03191830332787779,
+     0.22847682119205298
+    ]
+   },
+   "mixed_time": {
+    "denominator": 145,
+    "groups": 44,
+    "credit": 78.0,
+    "fraction": 0.5379310344827586,
+    "ci": [
+     0.4483843159065628,
+     0.6306340956340953
+    ],
+    "gold_credit": 76.5,
+    "gold_fraction": 0.5275862068965518,
+    "gold_ci": [
+     0.413790002480774,
+     0.6413062218890553
+    ],
+    "ties": 22,
+    "gold_ties": 17,
+    "diff": 0.010344827586206896,
+    "diff_ci": [
+     -0.14285714285714285,
+     0.16541422490048643
+    ]
+   },
+   "mel_letters": {
+    "denominator": 145,
+    "groups": 44,
+    "credit": 103.5,
+    "fraction": 0.7137931034482758,
+    "ci": [
+     0.617423418972332,
+     0.8069620253164557
+    ],
+    "gold_credit": 72.5,
+    "gold_fraction": 0.5,
+    "gold_ci": [
+     0.40234375,
+     0.5992647058823529
+    ],
+    "ties": 7,
+    "gold_ties": 9,
+    "diff": 0.21379310344827587,
+    "diff_ci": [
+     0.0884101506456241,
+     0.33802916933418686
+    ]
+   }
+  },
+  "length": {
+   "song_letters": {
+    "denominator": 423,
+    "groups": 72,
+    "credit": 246.0,
+    "fraction": 0.5815602836879432,
+    "ci": [
+     0.5341981132075472,
+     0.6285377358490566
+    ],
+    "gold_credit": 216.0,
+    "gold_fraction": 0.5106382978723404,
+    "gold_ci": [
+     0.4635272613762486,
+     0.5581982383214565
+    ],
+    "ties": 76,
+    "gold_ties": 76,
+    "diff": 0.07092198581560284,
+    "diff_ci": [
+     0.0023752969121140144,
+     0.13732394366197184
+    ]
+   },
+   "mixed_time": {
+    "denominator": 423,
+    "groups": 72,
+    "credit": 214.5,
+    "fraction": 0.5070921985815603,
+    "ci": [
+     0.45070167995927374,
+     0.5625
+    ],
+    "gold_credit": 230.5,
+    "gold_fraction": 0.5449172576832151,
+    "gold_ci": [
+     0.4904076738609113,
+     0.5981087470449172
+    ],
+    "ties": 53,
+    "gold_ties": 55,
+    "diff": -0.037825059101654845,
+    "diff_ci": [
+     -0.11674528301886793,
+     0.04225352112676056
+    ]
+   },
+   "mel_letters": {
+    "denominator": 423,
+    "groups": 72,
+    "credit": 245.0,
+    "fraction": 0.5791962174940898,
+    "ci": [
+     0.5294117647058824,
+     0.6282352941176471
+    ],
+    "gold_credit": 211.0,
+    "gold_fraction": 0.4988179669030733,
+    "gold_ci": [
+     0.4471830985915493,
+     0.5503624565136621
+    ],
+    "ties": 26,
+    "gold_ties": 26,
+    "diff": 0.08037825059101655,
+    "diff_ci": [
+     0.007025350740878549,
+     0.1543942992874109
+    ]
+   }
+  },
+  "moves": {
+   "denominator": 78,
+   "groups": 52,
+   "credit": 47.0,
+   "fraction": 0.6025641025641025,
+   "ci": [
+    0.5166666666666667,
+    0.6940320456540824
+   ],
+   "ties": 6,
+   "marked": 109
+  }
+ },
+ "cases": [
+  {
+   "n": 1,
+   "source": "inaturalist",
+   "words": [
+    "a repetitive, high-pitched, brassy whistle",
+    "a repetitive, descending series of notes",
+    "a series of notes ending with several very high-pitched sounds",
+    "constant harsh sounds interspersed with warbling"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     11,
+     1,
+     0,
+     0
+    ],
+    "mixed_time": [
+     22,
+     18,
+     18,
+     21
+    ],
+    "mel_letters": [
+     14,
+     3,
+     2,
+     9
+    ]
+   },
+   "keys": {
+    "song_letters": "ADCB",
+    "mixed_time": "ABCD",
+    "mel_letters": "ACBD",
+    "gold": "DACB"
+   }
+  },
+  {
+   "n": 2,
+   "source": "xeno-canto",
+   "words": [
+    "a series of high-pitched, squeaky, and chatty sounds",
+    "a squaky and less emphatic sound",
+    "a three-note trill",
+    "a soft, croaking sound"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "mixed_time": [
+     17,
+     21,
+     20,
+     20
+    ],
+    "mel_letters": [
+     2,
+     4,
+     2,
+     2
+    ]
+   },
+   "keys": {
+    "song_letters": "ACBD",
+    "mixed_time": "ABCD",
+    "mel_letters": "CBDA",
+    "gold": "BADC"
+   }
+  },
+  {
+   "n": 3,
+   "source": "inaturalist",
+   "words": [
+    "a low, clucking-like noise",
+    "a deep, infrequent growl and repeated, higher-pitched chips",
+    "a short, clear whistle",
+    "a repeated soft trilling vocalization"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     2,
+     1,
+     0
+    ],
+    "mixed_time": [
+     24,
+     20,
+     22,
+     19
+    ],
+    "mel_letters": [
+     4,
+     7,
+     7,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "CBDA",
+    "mixed_time": "DABC",
+    "mel_letters": "ADBC",
+    "gold": "DCBA"
+   }
+  },
+  {
+   "n": 4,
+   "source": "xeno-canto",
+   "words": [
+    "a high, short, descending sound",
+    "A repetitive, grating series of notes",
+    "an undulating series of sounds with abrupt up and down pitch movements",
+    "a series of clear, whistled notes"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     9,
+     13,
+     11,
+     2
+    ],
+    "mixed_time": [
+     18,
+     20,
+     21,
+     22
+    ],
+    "mel_letters": [
+     14,
+     21,
+     19,
+     11
+    ]
+   },
+   "keys": {
+    "song_letters": "DBCA",
+    "mixed_time": "ABCD",
+    "mel_letters": "DBCA",
+    "gold": "BDCA"
+   }
+  },
+  {
+   "n": 5,
+   "source": "inaturalist",
+   "words": [
+    "a series of sharp, repetitive ticking sounds",
+    "A high-pitched sound starting with a low note followed by a higher-pitched repeated note",
+    "a single, spaced out, cheeping sound",
+    "Distinct pulses"
+   ],
+   "marked": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     0,
+     5,
+     2
+    ],
+    "mixed_time": [
+     20,
+     20,
+     18,
+     17
+    ],
+    "mel_letters": [
+     3,
+     10,
+     16,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "CBAD",
+    "mixed_time": "CADB",
+    "mel_letters": "CBAD",
+    "gold": "ACBD"
+   }
+  },
+  {
+   "n": 6,
+   "source": "inaturalist",
+   "words": [
+    "A prolonged, descending, drawn-out sound",
+    "a series of descending notes",
+    "Deep, two-parted stridulations",
+    "A single note clicking"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     0,
+     0,
+     2
+    ],
+    "mixed_time": [
+     21,
+     21,
+     18,
+     19
+    ],
+    "mel_letters": [
+     6,
+     1,
+     3,
+     8
+    ]
+   },
+   "keys": {
+    "song_letters": "BADC",
+    "mixed_time": "DBAC",
+    "mel_letters": "CBAD",
+    "gold": "DBCA"
+   }
+  },
+  {
+   "n": 7,
+   "source": "xeno-canto",
+   "words": [
+    "a rapid, rattling sound",
+    "occasional clicking sounds",
+    "A buzzy, repetitive sound",
+    "a faint, buzzing sound"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "mixed_time": [
+     15,
+     20,
+     17,
+     17
+    ],
+    "mel_letters": [
+     3,
+     9,
+     8,
+     6
+    ]
+   },
+   "keys": {
+    "song_letters": "BDAC",
+    "mixed_time": "BACD",
+    "mel_letters": "DBCA",
+    "gold": "ACDB"
+   }
+  },
+  {
+   "n": 8,
+   "source": "xeno-canto",
+   "words": [
+    "A series of low-pitched, bubbly calls followed by alternating fast, modulated low-pitched hoots and higher-pitched, mechanical-sounding, rising and falling trills, interspersed with raspy sounds",
+    "a series of notes with an undulating pitch",
+    "a series of high-pitched, whistle-like sounds",
+    "a high-pitched, clear whistle"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     5,
+     2,
+     0,
+     8
+    ],
+    "mixed_time": [
+     19,
+     8,
+     21,
+     15
+    ],
+    "mel_letters": [
+     8,
+     3,
+     8,
+     10
+    ]
+   },
+   "keys": {
+    "song_letters": "BDCA",
+    "mixed_time": "ADCB",
+    "mel_letters": "ADCB",
+    "gold": "BCAD"
+   }
+  },
+  {
+   "n": 9,
+   "source": "xeno-canto",
+   "words": [
+    "Brief, high-pitched notes interspersed with dry, harsh, and clattering sounds",
+    "A buzzy sound",
+    "A series of modulated notes",
+    "bright, clear sounds transitioning into a slightly harsher texture"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     6,
+     9,
+     7
+    ],
+    "mixed_time": [
+     10,
+     21,
+     21,
+     13
+    ],
+    "mel_letters": [
+     1,
+     9,
+     9,
+     5
+    ]
+   },
+   "keys": {
+    "song_letters": "BADC",
+    "mixed_time": "BACD",
+    "mel_letters": "BACD",
+    "gold": "CBDA"
+   }
+  },
+  {
+   "n": 10,
+   "source": "xeno-canto",
+   "words": [
+    "a sharp, short chip",
+    "a soft, repetitive rattle-type sound",
+    "a rapid, rhythmic trill",
+    "a hoarse trill"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     2,
+     0,
+     0
+    ],
+    "mixed_time": [
+     20,
+     14,
+     21,
+     20
+    ],
+    "mel_letters": [
+     2,
+     5,
+     3,
+     8
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "CBAD",
+    "mel_letters": "ABCD",
+    "gold": "ACBD"
+   }
+  },
+  {
+   "n": 11,
+   "source": "xeno-canto",
+   "words": [
+    "a loud, raucous and deafening racket",
+    "A full-sounding, lower-pitched sequence with characteristic rattles at the end",
+    "a series of short, sharp, high-pitched pips",
+    "a down-slurred, burry sound with a plastic start"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     4,
+     6,
+     3,
+     0
+    ],
+    "mixed_time": [
+     22,
+     20,
+     20,
+     18
+    ],
+    "mel_letters": [
+     9,
+     9,
+     7,
+     3
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "ACBD",
+    "mel_letters": "ABDC",
+    "gold": "ACDB"
+   }
+  },
+  {
+   "n": 12,
+   "source": "inaturalist",
+   "words": [
+    "a loud, boisterous groan",
+    "a low, buzzy growling noise",
+    "a high-pitched, rapid crackle",
+    "a buzzing trill"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     0,
+     3,
+     1
+    ],
+    "mixed_time": [
+     24,
+     19,
+     18,
+     20
+    ],
+    "mel_letters": [
+     2,
+     4,
+     8,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "BADC",
+    "mixed_time": "DCAB",
+    "mel_letters": "ABCD",
+    "gold": "CDBA"
+   }
+  },
+  {
+   "n": 13,
+   "source": "inaturalist",
+   "words": [
+    "A loud descending scream",
+    "a subtle, repeated chip",
+    "a rapid, rhythmic rat-a-tatting",
+    "a rapid, loud trill with a repetition at the end"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "mixed_time": [
+     13,
+     17,
+     19,
+     19
+    ],
+    "mel_letters": [
+     2,
+     5,
+     6,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "BDAC",
+    "mixed_time": "BCDA",
+    "mel_letters": "BADC",
+    "gold": "CDAB"
+   }
+  },
+  {
+   "n": 14,
+   "source": "xeno-canto",
+   "words": [
+    "a rapid, rhythmic rattle",
+    "a rapid, rhythmic trill",
+    "a series of sharp, staccato notes interspersed with high-pitched, thin sounds",
+    "a soft, continuous churr"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     7,
+     5,
+     7,
+     0
+    ],
+    "mixed_time": [
+     21,
+     19,
+     20,
+     19
+    ],
+    "mel_letters": [
+     15,
+     7,
+     11,
+     5
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "CADB",
+    "mel_letters": "CABD",
+    "gold": "ACDB"
+   }
+  },
+  {
+   "n": 15,
+   "source": "inaturalist",
+   "words": [
+    "a piercing, repeatedly sounded, and harsh vocalization",
+    "a repetitive trill",
+    "A repetitive, ringing sound similar to a telephone",
+    "two short, repetitive chirps"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "narrow": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     3,
+     2,
+     5,
+     4
+    ],
+    "mixed_time": [
+     21,
+     21,
+     21,
+     18
+    ],
+    "mel_letters": [
+     2,
+     8,
+     8,
+     12
+    ]
+   },
+   "keys": {
+    "song_letters": "BDCA",
+    "mixed_time": "DCAB",
+    "mel_letters": "DACB",
+    "gold": "CDAB"
+   }
+  },
+  {
+   "n": 16,
+   "source": "xeno-canto",
+   "words": [
+    "a high-pitched constant sound",
+    "a series of soft, chuckling sounds",
+    "high-pitched intermittent notes and buzzing sounds",
+    "a short, low-pitched quack"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     8,
+     4,
+     0,
+     7
+    ],
+    "mixed_time": [
+     15,
+     22,
+     18,
+     21
+    ],
+    "mel_letters": [
+     8,
+     5,
+     1,
+     11
+    ]
+   },
+   "keys": {
+    "song_letters": "CBAD",
+    "mixed_time": "ACDB",
+    "mel_letters": "CBAD",
+    "gold": "DABC"
+   }
+  },
+  {
+   "n": 17,
+   "source": "xeno-canto",
+   "words": [
+    "a whistle that undulates in pitch",
+    "A monotone, brief vocalization",
+    "a series of rhythmic, liquid notes that accelerates in pace",
+    "a rapid, mechanical rattle"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     0,
+     4,
+     6
+    ],
+    "mixed_time": [
+     18,
+     12,
+     17,
+     19
+    ],
+    "mel_letters": [
+     3,
+     0,
+     6,
+     15
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "CBAD",
+    "mel_letters": "ABCD",
+    "gold": "BDCA"
+   }
+  },
+  {
+   "n": 18,
+   "source": "inaturalist",
+   "words": [
+    "a repeated, trilling sound",
+    "A faint and quiet sound",
+    "a continuous hiss followed by sudden clicks",
+    "repetitive, rhythmic clicking"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     4,
+     7,
+     0,
+     1
+    ],
+    "mixed_time": [
+     18,
+     18,
+     23,
+     24
+    ],
+    "mel_letters": [
+     11,
+     13,
+     2,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "DCBA",
+    "mixed_time": "DCBA",
+    "mel_letters": "ADBC",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 19,
+   "source": "xeno-canto",
+   "words": [
+    "a buzzy, repetitive sequence",
+    "a soft, rhythmic rattle",
+    "a soft, rattling sound",
+    "A series of low-frequency, soft hoots"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     8,
+     2,
+     0,
+     1
+    ],
+    "mixed_time": [
+     21,
+     19,
+     17,
+     22
+    ],
+    "mel_letters": [
+     11,
+     3,
+     5,
+     12
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "ACDB",
+    "mel_letters": "BCDA",
+    "gold": "ACBD"
+   }
+  },
+  {
+   "n": 20,
+   "source": "xeno-canto",
+   "words": [
+    "a series of three to four notes",
+    "a slow series of scratchy notes",
+    "repetitive, doubled notes with a lower pitch",
+    "A high-pitched, clear, and tonal sound"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     6,
+     3,
+     2,
+     0
+    ],
+    "mixed_time": [
+     19,
+     15,
+     21,
+     16
+    ],
+    "mel_letters": [
+     6,
+     7,
+     5,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "DCAB",
+    "mixed_time": "CADB",
+    "mel_letters": "DACB",
+    "gold": "BCAD"
+   }
+  },
+  {
+   "n": 21,
+   "source": "xeno-canto",
+   "words": [
+    "A high-pitched, brief, and sharp tink",
+    "a sound with a descending pitch sweep and a low-frequency start",
+    "a low-pitched, gargling sound",
+    "high-pitched, brief sounds"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     8,
+     4,
+     3,
+     13
+    ],
+    "mixed_time": [
+     20,
+     17,
+     15,
+     20
+    ],
+    "mel_letters": [
+     11,
+     5,
+     3,
+     15
+    ]
+   },
+   "keys": {
+    "song_letters": "CABD",
+    "mixed_time": "CDAB",
+    "mel_letters": "CBAD",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 22,
+   "source": "xeno-canto",
+   "words": [
+    "A series of rhythmic, rapid rattles",
+    "a rhythmic, trilled sound with a brief, repetitive quality",
+    "a series of two to four notes with a varying pitch at the beginning",
+    "a rapid, rattling sound"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "mixed_time": [
+     21,
+     17,
+     21,
+     18
+    ],
+    "mel_letters": [
+     8,
+     0,
+     5,
+     2
+    ]
+   },
+   "keys": {
+    "song_letters": "CDBA",
+    "mixed_time": "ABCD",
+    "mel_letters": "ABCD",
+    "gold": "CABD"
+   }
+  },
+  {
+   "n": 23,
+   "source": "xeno-canto",
+   "words": [
+    "a low, moaning sound",
+    "a repetitive two-parted sound with a high terminal tone",
+    "a rhythmic, repetitive sound resembling a galloping motion",
+    "a low, liquid gargle"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     4,
+     3,
+     3,
+     4
+    ],
+    "mixed_time": [
+     22,
+     22,
+     16,
+     22
+    ],
+    "mel_letters": [
+     7,
+     8,
+     12,
+     6
+    ]
+   },
+   "keys": {
+    "song_letters": "DCBA",
+    "mixed_time": "CDBA",
+    "mel_letters": "DBCA",
+    "gold": "CBAD"
+   }
+  },
+  {
+   "n": 24,
+   "source": "inaturalist",
+   "words": [
+    "A series of short, two-parted, repetitive bursts",
+    "a sharp, short chip",
+    "High-pitched notes",
+    "a soft, repetitive cackling"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "mixed_time": [
+     23,
+     19,
+     19,
+     23
+    ],
+    "mel_letters": [
+     14,
+     11,
+     14,
+     6
+    ]
+   },
+   "keys": {
+    "song_letters": "DCAB",
+    "mixed_time": "DCBA",
+    "mel_letters": "CADB",
+    "gold": "ABCD"
+   }
+  },
+  {
+   "n": 25,
+   "source": "xeno-canto",
+   "words": [
+    "Sporadic chirps and gurgles",
+    "a sharp, single chip",
+    "a sharp, rapid rattle",
+    "a series of long, thin, whistle-like notes"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     4,
+     1,
+     2,
+     1
+    ],
+    "mixed_time": [
+     17,
+     20,
+     18,
+     16
+    ],
+    "mel_letters": [
+     4,
+     6,
+     7,
+     3
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "BADC",
+    "mel_letters": "BACD",
+    "gold": "ADBC"
+   }
+  },
+  {
+   "n": 26,
+   "source": "xeno-canto",
+   "words": [
+    "a high-pitched, buzzy sound",
+    "a whinny followed by sharp, staccato chips",
+    "a series of three distinct, repetitive notes",
+    "a complex, modulated vocalization"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     8,
+     3,
+     1,
+     5
+    ],
+    "mixed_time": [
+     22,
+     17,
+     20,
+     22
+    ],
+    "mel_letters": [
+     7,
+     15,
+     4,
+     8
+    ]
+   },
+   "keys": {
+    "song_letters": "BDAC",
+    "mixed_time": "CBDA",
+    "mel_letters": "BDAC",
+    "gold": "DABC"
+   }
+  },
+  {
+   "n": 27,
+   "source": "inaturalist",
+   "words": [
+    "a wavering whistle",
+    "a series of sharp, repetitive clicking sounds",
+    "A series of low-pitched, repeated notes",
+    "a quiet, low-frequency buzz"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mixed_time": [
+     22,
+     19,
+     19,
+     18
+    ],
+    "mel_letters": [
+     7,
+     4,
+     0,
+     7
+    ]
+   },
+   "keys": {
+    "song_letters": "BCDA",
+    "mixed_time": "ABCD",
+    "mel_letters": "BADC",
+    "gold": "BCDA"
+   }
+  },
+  {
+   "n": 28,
+   "source": "inaturalist",
+   "words": [
+    "a vocalization with a modulated ending",
+    "a complex sequence featuring both whistles and crackling textures",
+    "a series of three distinct, whistle-like sounds",
+    "a series of three notes followed by a trill"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     3,
+     5,
+     5,
+     1
+    ],
+    "mixed_time": [
+     19,
+     23,
+     17,
+     19
+    ],
+    "mel_letters": [
+     8,
+     13,
+     10,
+     3
+    ]
+   },
+   "keys": {
+    "song_letters": "BDCA",
+    "mixed_time": "BDAC",
+    "mel_letters": "BDAC",
+    "gold": "CBDA"
+   }
+  },
+  {
+   "n": 29,
+   "source": "inaturalist",
+   "words": [
+    "a loud, cyclical whistling sound",
+    "a strong and continuous sound",
+    "a sequence of short, whistle-like notes with rising and falling pitch",
+    "A deep, droning noise"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     8,
+     1,
+     2,
+     3
+    ],
+    "mixed_time": [
+     19,
+     21,
+     21,
+     20
+    ],
+    "mel_letters": [
+     9,
+     4,
+     5,
+     15
+    ]
+   },
+   "keys": {
+    "song_letters": "CBAD",
+    "mixed_time": "CDAB",
+    "mel_letters": "ABDC",
+    "gold": "ACDB"
+   }
+  },
+  {
+   "n": 30,
+   "source": "xeno-canto",
+   "words": [
+    "A short, raspy sound",
+    "A pleasant, rolling, reeling sound",
+    "A high-pitched, thin and wheezy sound",
+    "a quaky, textured sound"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     5,
+     0,
+     17,
+     4
+    ],
+    "mixed_time": [
+     13,
+     19,
+     21,
+     22
+    ],
+    "mel_letters": [
+     5,
+     11,
+     22,
+     15
+    ]
+   },
+   "keys": {
+    "song_letters": "CABD",
+    "mixed_time": "CBAD",
+    "mel_letters": "CADB",
+    "gold": "DACB"
+   }
+  },
+  {
+   "n": 31,
+   "source": "inaturalist",
+   "words": [
+    "a high-pitched, clear note",
+    "a loud, high-pitched screech",
+    "a low-pitched, clear whistle",
+    "A very high-pitched, thin sound"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     3,
+     2,
+     2,
+     6
+    ],
+    "mixed_time": [
+     20,
+     21,
+     17,
+     17
+    ],
+    "mel_letters": [
+     9,
+     2,
+     5,
+     6
+    ]
+   },
+   "keys": {
+    "song_letters": "BACD",
+    "mixed_time": "BACD",
+    "mel_letters": "DBCA",
+    "gold": "BCDA"
+   }
+  },
+  {
+   "n": 32,
+   "source": "inaturalist",
+   "words": [
+    "a hollow-sounding call",
+    "a continuous, low-pitched whirring",
+    "a high-pitched, whistled trill",
+    "a harsh, loud squawk"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     1,
+     2,
+     8,
+     14
+    ],
+    "mixed_time": [
+     19,
+     18,
+     20,
+     18
+    ],
+    "mel_letters": [
+     8,
+     8,
+     9,
+     22
+    ]
+   },
+   "keys": {
+    "song_letters": "ABDC",
+    "mixed_time": "BACD",
+    "mel_letters": "DABC",
+    "gold": "ABDC"
+   }
+  },
+  {
+   "n": 33,
+   "source": "inaturalist",
+   "words": [
+    "A series of low, rhythmic chuckles",
+    "a fast, heavy sweep of a thick paper fan",
+    "A rapid trill preceded by a few high-pitched notes",
+    "a harsh, repetitive caw-like sound"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     7,
+     3,
+     2,
+     1
+    ],
+    "mixed_time": [
+     20,
+     20,
+     19,
+     22
+    ],
+    "mel_letters": [
+     7,
+     7,
+     7,
+     2
+    ]
+   },
+   "keys": {
+    "song_letters": "ACDB",
+    "mixed_time": "ACBD",
+    "mel_letters": "CADB",
+    "gold": "BADC"
+   }
+  },
+  {
+   "n": 34,
+   "source": "inaturalist",
+   "words": [
+    "a sharp, rapid series of quick ticks",
+    "a series of rhythmic, pulsed sounds",
+    "a high-pitched, monotone, and repetitive sound",
+    "a deep, rhythmic series of repeated notes"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     9,
+     4,
+     6
+    ],
+    "mixed_time": [
+     21,
+     21,
+     19,
+     19
+    ],
+    "mel_letters": [
+     12,
+     9,
+     8,
+     7
+    ]
+   },
+   "keys": {
+    "song_letters": "CADB",
+    "mixed_time": "ACBD",
+    "mel_letters": "ABDC",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 35,
+   "source": "inaturalist",
+   "words": [
+    "a low, creaking sound",
+    "a low-pitched, repetitive series of sounds",
+    "A series of clear, rapidly repeated chirps with a repetitive rhythmic pattern",
+    "a series of short, high-pitched repetitive notes"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "narrow": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     14,
+     1,
+     2,
+     0
+    ],
+    "mixed_time": [
+     14,
+     17,
+     18,
+     18
+    ],
+    "mel_letters": [
+     14,
+     9,
+     3,
+     3
+    ]
+   },
+   "keys": {
+    "song_letters": "CDAB",
+    "mixed_time": "BCDA",
+    "mel_letters": "CDAB",
+    "gold": "CABD"
+   }
+  },
+  {
+   "n": 36,
+   "source": "inaturalist",
+   "words": [
+    "a sound with a swelling buildup that drops to a low level at the end",
+    "A high-pitched, repetitive, two-parted sound",
+    "A thin and quiet tonal sound",
+    "a high-pitched sound"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     5,
+     0,
+     3
+    ],
+    "mixed_time": [
+     20,
+     18,
+     22,
+     21
+    ],
+    "mel_letters": [
+     7,
+     14,
+     1,
+     3
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "ADBC",
+    "mel_letters": "ABCD",
+    "gold": "CDAB"
+   }
+  },
+  {
+   "n": 37,
+   "source": "inaturalist",
+   "words": [
+    "a rapid trill followed by a warbling quality",
+    "a rhythmic and continuous sound dominated by low-frequency components",
+    "a quiet, rapid series of short chatters",
+    "a vocalization that rises in pitch and then falls"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     1,
+     1,
+     0,
+     2
+    ],
+    "mixed_time": [
+     21,
+     21,
+     21,
+     18
+    ],
+    "mel_letters": [
+     6,
+     6,
+     0,
+     3
+    ]
+   },
+   "keys": {
+    "song_letters": "DACB",
+    "mixed_time": "BCAD",
+    "mel_letters": "ACBD",
+    "gold": "DCAB"
+   }
+  },
+  {
+   "n": 38,
+   "source": "xeno-canto",
+   "words": [
+    "a series of rapid trills followed by whistle-like sounds",
+    "A sequence of notes that are relatively slow and slurred",
+    "A soft, repeated rattle-type sound",
+    "an infrequent nasal call"
+   ],
+   "marked": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     1,
+     0,
+     4,
+     3
+    ],
+    "mixed_time": [
+     19,
+     20,
+     21,
+     22
+    ],
+    "mel_letters": [
+     4,
+     3,
+     6,
+     7
+    ]
+   },
+   "keys": {
+    "song_letters": "CBAD",
+    "mixed_time": "CABD",
+    "mel_letters": "DBAC",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 39,
+   "source": "xeno-canto",
+   "words": [
+    "a series of repeated, harsh, staccato notes",
+    "A sequence of clear, fluty phrases followed by harsh, rattling notes",
+    "Two rapid, buzzy, staccato bursts",
+    "a high-pitched, thin, and sharp sound"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     1,
+     2,
+     0,
+     6
+    ],
+    "mixed_time": [
+     19,
+     12,
+     23,
+     18
+    ],
+    "mel_letters": [
+     5,
+     3,
+     7,
+     15
+    ]
+   },
+   "keys": {
+    "song_letters": "CDAB",
+    "mixed_time": "CDAB",
+    "mel_letters": "BCDA",
+    "gold": "DACB"
+   }
+  },
+  {
+   "n": 40,
+   "source": "xeno-canto",
+   "words": [
+    "A high-pitched, multi-syllabic, and variable sound",
+    "A series of metallic, sharp chips",
+    "a sharp, short chip",
+    "a series of three repetitive, low-pitched sounds followed by a single, loud, sharp sound"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     5,
+     2,
+     0,
+     6
+    ],
+    "mixed_time": [
+     17,
+     21,
+     22,
+     20
+    ],
+    "mel_letters": [
+     11,
+     4,
+     6,
+     16
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "DACB",
+    "mel_letters": "BDCA",
+    "gold": "CBDA"
+   }
+  },
+  {
+   "n": 41,
+   "source": "inaturalist",
+   "words": [
+    "a loud, high-pitched sound lasting several seconds",
+    "A high-pitched, sharp ping",
+    "A wheezy and drawn out vocalization",
+    "a single, non-repetitive bark"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     7,
+     4,
+     0,
+     0
+    ],
+    "mixed_time": [
+     21,
+     21,
+     17,
+     22
+    ],
+    "mel_letters": [
+     8,
+     12,
+     11,
+     5
+    ]
+   },
+   "keys": {
+    "song_letters": "DACB",
+    "mixed_time": "DACB",
+    "mel_letters": "BDAC",
+    "gold": "ADBC"
+   }
+  },
+  {
+   "n": 42,
+   "source": "xeno-canto",
+   "words": [
+    "A low, scratchy, pulsed sound",
+    "a clear, whistle-like sound",
+    "a series of short, sharp, peeping squeaks",
+    "A series of repeated notes that occasionally drop in pitch"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     2,
+     7,
+     3
+    ],
+    "mixed_time": [
+     20,
+     17,
+     21,
+     16
+    ],
+    "mel_letters": [
+     3,
+     8,
+     12,
+     9
+    ]
+   },
+   "keys": {
+    "song_letters": "BDCA",
+    "mixed_time": "BDAC",
+    "mel_letters": "BDAC",
+    "gold": "DCBA"
+   }
+  },
+  {
+   "n": 43,
+   "source": "xeno-canto",
+   "words": [
+    "A high-pitched, less staccato vocalization",
+    "a single, rhythmic rattle",
+    "a rapid sequence of sounds at the end of the recording",
+    "a raspy sound"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     1,
+     6,
+     0,
+     1
+    ],
+    "mixed_time": [
+     20,
+     16,
+     17,
+     21
+    ],
+    "mel_letters": [
+     0,
+     6,
+     5,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "BACD",
+    "mel_letters": "ABCD",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 44,
+   "source": "inaturalist",
+   "words": [
+    "A harsh, single-syllable call",
+    "a repetitive, low-pitched trill with pauses",
+    "a rough vocalization",
+    "a slow and low-pitched sound"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     10,
+     0,
+     2,
+     3
+    ],
+    "mixed_time": [
+     16,
+     19,
+     22,
+     23
+    ],
+    "mel_letters": [
+     16,
+     1,
+     7,
+     6
+    ]
+   },
+   "keys": {
+    "song_letters": "BDCA",
+    "mixed_time": "ABCD",
+    "mel_letters": "BDCA",
+    "gold": "BADC"
+   }
+  },
+  {
+   "n": 45,
+   "source": "xeno-canto",
+   "words": [
+    "a quiet, modulated sequence of trilling and turning notes",
+    "a high-pitched sound that becomes more typical in pitch toward the end",
+    "a buzzy sound",
+    "A single, prolonged, tonal sound"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     11,
+     5,
+     5
+    ],
+    "mixed_time": [
+     17,
+     14,
+     20,
+     24
+    ],
+    "mel_letters": [
+     5,
+     14,
+     6,
+     7
+    ]
+   },
+   "keys": {
+    "song_letters": "DABC",
+    "mixed_time": "BDAC",
+    "mel_letters": "DACB",
+    "gold": "DABC"
+   }
+  },
+  {
+   "n": 46,
+   "source": "inaturalist",
+   "words": [
+    "a rhythmic, chuckling sound",
+    "a series of short, repetitive, rhythmic pulses followed by a vibration",
+    "a repetitive barking sound followed by a shrill call",
+    "a rhythmic, low-pitched quacking"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     3,
+     8,
+     7
+    ],
+    "mixed_time": [
+     19,
+     21,
+     18,
+     19
+    ],
+    "mel_letters": [
+     3,
+     13,
+     12,
+     2
+    ]
+   },
+   "keys": {
+    "song_letters": "DABC",
+    "mixed_time": "ACDB",
+    "mel_letters": "DCBA",
+    "gold": "ADBC"
+   }
+  },
+  {
+   "n": 47,
+   "source": "inaturalist",
+   "words": [
+    "a faint, swirling upward inflection",
+    "a clear, ethereal, downward-spiraling whistle",
+    "A series of repetitive, steady-pitched notes",
+    "a descending, harsh sound"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     4,
+     14,
+     2,
+     0
+    ],
+    "mixed_time": [
+     17,
+     23,
+     18,
+     20
+    ],
+    "mel_letters": [
+     8,
+     18,
+     2,
+     1
+    ]
+   },
+   "keys": {
+    "song_letters": "BDAC",
+    "mixed_time": "DBCA",
+    "mel_letters": "DACB",
+    "gold": "ADBC"
+   }
+  },
+  {
+   "n": 48,
+   "source": "inaturalist",
+   "words": [
+    "a loud, low-pitched croak",
+    "A rapid, repetitive trill",
+    "a series of rapid, repetitive bursts",
+    "a continuous, harsh, and raspy sound"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     0,
+     0,
+     8
+    ],
+    "mixed_time": [
+     19,
+     22,
+     20,
+     22
+    ],
+    "mel_letters": [
+     10,
+     2,
+     8,
+     13
+    ]
+   },
+   "keys": {
+    "song_letters": "BADC",
+    "mixed_time": "DBCA",
+    "mel_letters": "BACD",
+    "gold": "CDAB"
+   }
+  },
+  {
+   "n": 49,
+   "source": "inaturalist",
+   "words": [
+    "A repetitive, barking-like sound",
+    "High-pitched notes occurring in pairs",
+    "quiet, soft peeps",
+    "A high-pitched, rapid staccato sequence"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mixed_time": [
+     20,
+     21,
+     22,
+     17
+    ],
+    "mel_letters": [
+     2,
+     6,
+     2,
+     7
+    ]
+   },
+   "keys": {
+    "song_letters": "ACBD",
+    "mixed_time": "BADC",
+    "mel_letters": "BACD",
+    "gold": "DCBA"
+   }
+  },
+  {
+   "n": 50,
+   "source": "inaturalist",
+   "words": [
+    "a low, distinctive cawing",
+    "A quiet, low-pitched grunt",
+    "A husky, rapidly trilled note",
+    "a series of three rapid, bright, repetitive bursts"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     5,
+     3,
+     0,
+     0
+    ],
+    "mixed_time": [
+     22,
+     20,
+     18,
+     22
+    ],
+    "mel_letters": [
+     8,
+     7,
+     3,
+     0
+    ]
+   },
+   "keys": {
+    "song_letters": "CDAB",
+    "mixed_time": "DABC",
+    "mel_letters": "DACB",
+    "gold": "ACBD"
+   }
+  },
+  {
+   "n": 51,
+   "source": "xeno-canto",
+   "words": [
+    "a nasal, drawn-out trilled squawk",
+    "a long, deep, and low-pitched sound",
+    "A loud and clear series of melodic notes",
+    "a series of soft, short peeping notes"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     5,
+     12,
+     0,
+     0
+    ],
+    "mixed_time": [
+     17,
+     18,
+     10,
+     22
+    ],
+    "mel_letters": [
+     9,
+     13,
+     0,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "ADBC",
+    "mixed_time": "ACBD",
+    "mel_letters": "CDBA",
+    "gold": "DCAB"
+   }
+  },
+  {
+   "n": 52,
+   "source": "inaturalist",
+   "words": [
+    "a series of rapid, sharp, and zipping sounds",
+    "A high-pitched, steady drone",
+    "a piercing, rapidly repeated chirp",
+    "a low-toned buzzing sound"
+   ],
+   "marked": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     8,
+     0,
+     7
+    ],
+    "mixed_time": [
+     17,
+     21,
+     19,
+     17
+    ],
+    "mel_letters": [
+     15,
+     21,
+     3,
+     12
+    ]
+   },
+   "keys": {
+    "song_letters": "BCDA",
+    "mixed_time": "CADB",
+    "mel_letters": "ACBD",
+    "gold": "ACBD"
+   }
+  },
+  {
+   "n": 53,
+   "source": "xeno-canto",
+   "words": [
+    "A series of rapid, two-parted notes",
+    "a series of short, high-pitched, repetitive staccato notes",
+    "a sequence of sharp, rapid ticking notes",
+    "a soft, regular churr with varying intensity"
+   ],
+   "marked": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     1,
+     5,
+     7,
+     0
+    ],
+    "mixed_time": [
+     20,
+     17,
+     22,
+     21
+    ],
+    "mel_letters": [
+     5,
+     6,
+     6,
+     1
+    ]
+   },
+   "keys": {
+    "song_letters": "DCBA",
+    "mixed_time": "BCAD",
+    "mel_letters": "CBAD",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 54,
+   "source": "inaturalist",
+   "words": [
+    "A high-pitched sound",
+    "Sharp, staccato snaps",
+    "high-pitched sounds",
+    "a sharp, scrape-like sound"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "mixed_time": [
+     20,
+     21,
+     21,
+     20
+    ],
+    "mel_letters": [
+     17,
+     13,
+     13,
+     5
+    ]
+   },
+   "keys": {
+    "song_letters": "ACBD",
+    "mixed_time": "ACBD",
+    "mel_letters": "BDCA",
+    "gold": "ACDB"
+   }
+  },
+  {
+   "n": 55,
+   "source": "xeno-canto",
+   "words": [
+    "A narrow-bandwidth, low-frequency sound",
+    "a murmuring trilling",
+    "a single, low-pitched, descending whinny",
+    "a series of sounds that dip in pitch"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     9,
+     3,
+     2,
+     1
+    ],
+    "mixed_time": [
+     15,
+     23,
+     24,
+     20
+    ],
+    "mel_letters": [
+     6,
+     9,
+     12,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "DABC",
+    "mixed_time": "ABDC",
+    "mel_letters": "DABC",
+    "gold": "DACB"
+   }
+  },
+  {
+   "n": 56,
+   "source": "xeno-canto",
+   "words": [
+    "a repetitive, high-pitched whistle and a two-parted call",
+    "a series of low-pitched, rhythmic barking sounds",
+    "a sharp, stone-clicking sound",
+    "a series of high-pitched, tinkly sounds and a throatier texture with occasional cuts"
+   ],
+   "marked": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     10,
+     3,
+     6
+    ],
+    "mixed_time": [
+     24,
+     18,
+     18,
+     21
+    ],
+    "mel_letters": [
+     7,
+     13,
+     5,
+     11
+    ]
+   },
+   "keys": {
+    "song_letters": "CBAD",
+    "mixed_time": "ABCD",
+    "mel_letters": "DACB",
+    "gold": "ABCD"
+   }
+  },
+  {
+   "n": 57,
+   "source": "inaturalist",
+   "words": [
+    "A high-pitched, short, and repetitive chip accompanied by warbling",
+    "A short, descending sequence that repeats",
+    "a series of high-pitched whistles",
+    "a low-pitched, repetitive clucking"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "narrow": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     0,
+     2,
+     0
+    ],
+    "mixed_time": [
+     21,
+     20,
+     18,
+     19
+    ],
+    "mel_letters": [
+     6,
+     7,
+     5,
+     1
+    ]
+   },
+   "keys": {
+    "song_letters": "ABCD",
+    "mixed_time": "ABDC",
+    "mel_letters": "BACD",
+    "gold": "ACBD"
+   }
+  },
+  {
+   "n": 58,
+   "source": "xeno-canto",
+   "words": [
+    "a metallic, single-note sound",
+    "various whistle-like sounds with varying rhythms and patterns",
+    "a loud two-part sound followed by softer, single notes",
+    "a high descending call"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     7,
+     0,
+     4
+    ],
+    "mixed_time": [
+     19,
+     21,
+     23,
+     19
+    ],
+    "mel_letters": [
+     19,
+     17,
+     2,
+     8
+    ]
+   },
+   "keys": {
+    "song_letters": "DCAB",
+    "mixed_time": "DCAB",
+    "mel_letters": "BCAD",
+    "gold": "DACB"
+   }
+  },
+  {
+   "n": 59,
+   "source": "inaturalist",
+   "words": [
+    "a fast, twittery series of sounds",
+    "a high-pitched, descending sound that trails off",
+    "a short, buzzy burst",
+    "a series of short, high-pitched whistles"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     1,
+     0,
+     2
+    ],
+    "mixed_time": [
+     20,
+     21,
+     20,
+     16
+    ],
+    "mel_letters": [
+     1,
+     5,
+     4,
+     5
+    ]
+   },
+   "keys": {
+    "song_letters": "BCAD",
+    "mixed_time": "DCAB",
+    "mel_letters": "CADB",
+    "gold": "CBDA"
+   }
+  },
+  {
+   "n": 60,
+   "source": "inaturalist",
+   "words": [
+    "a loud, repetitive trill",
+    "a low-pitched, steady sound",
+    "A clear, pure, and flute-like tone",
+    "a high-pitched, piercing scream"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     3,
+     0,
+     0
+    ],
+    "mixed_time": [
+     18,
+     21,
+     22,
+     23
+    ],
+    "mel_letters": [
+     3,
+     9,
+     6,
+     2
+    ]
+   },
+   "keys": {
+    "song_letters": "CADB",
+    "mixed_time": "BACD",
+    "mel_letters": "DACB",
+    "gold": "ABCD"
+   }
+  },
+  {
+   "n": 61,
+   "source": "inaturalist",
+   "words": [
+    "a persistent, raspy bark",
+    "a rapid, repetitive trill followed by a warbling sound",
+    "a loud, emphatic sound",
+    "intermittent, beep-like sounds"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     6,
+     0,
+     3,
+     2
+    ],
+    "mixed_time": [
+     20,
+     18,
+     18,
+     18
+    ],
+    "mel_letters": [
+     10,
+     6,
+     13,
+     7
+    ]
+   },
+   "keys": {
+    "song_letters": "ABDC",
+    "mixed_time": "ABCD",
+    "mel_letters": "DCAB",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 62,
+   "source": "xeno-canto",
+   "words": [
+    "a high, buzzy sound",
+    "a series of clear, fluty, and melodic notes",
+    "a weird gurgly sound",
+    "A buzzy sound"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     4,
+     18,
+     3,
+     3
+    ],
+    "mixed_time": [
+     20,
+     20,
+     18,
+     19
+    ],
+    "mel_letters": [
+     3,
+     19,
+     3,
+     14
+    ]
+   },
+   "keys": {
+    "song_letters": "ACDB",
+    "mixed_time": "BCAD",
+    "mel_letters": "DBAC",
+    "gold": "BCDA"
+   }
+  },
+  {
+   "n": 63,
+   "source": "xeno-canto",
+   "words": [
+    "a sequence of four or five notes that crescendo in volume",
+    "a series of occasional, sharp clicking sounds",
+    "a series of clear, whistled notes",
+    "a quiet, soft, and somewhat unclear vocalization"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     8,
+     3,
+     0
+    ],
+    "mixed_time": [
+     21,
+     16,
+     22,
+     19
+    ],
+    "mel_letters": [
+     9,
+     11,
+     14,
+     7
+    ]
+   },
+   "keys": {
+    "song_letters": "DACB",
+    "mixed_time": "BCAD",
+    "mel_letters": "CDAB",
+    "gold": "ADCB"
+   }
+  },
+  {
+   "n": 64,
+   "source": "xeno-canto",
+   "words": [
+    "a high rattle",
+    "A buzzy vocalization",
+    "high-pitched, thin, and weezy",
+    "a series of short, rhythmic, repetitive notes"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     2,
+     5,
+     0
+    ],
+    "mixed_time": [
+     17,
+     23,
+     21,
+     21
+    ],
+    "mel_letters": [
+     7,
+     12,
+     8,
+     10
+    ]
+   },
+   "keys": {
+    "song_letters": "BACD",
+    "mixed_time": "ADCB",
+    "mel_letters": "DACB",
+    "gold": "DCBA"
+   }
+  },
+  {
+   "n": 65,
+   "source": "inaturalist",
+   "words": [
+    "a high-pitched, repetitive beep-like sound",
+    "a purring whistle",
+    "A loud and clear sound in the final two seconds",
+    "A high-pitched, squeaky croak"
+   ],
+   "marked": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "narrow": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     6,
+     0,
+     0
+    ],
+    "mixed_time": [
+     13,
+     18,
+     18,
+     20
+    ],
+    "mel_letters": [
+     1,
+     11,
+     8,
+     6
+    ]
+   },
+   "keys": {
+    "song_letters": "CADB",
+    "mixed_time": "ACDB",
+    "mel_letters": "BADC",
+    "gold": "BADC"
+   }
+  },
+  {
+   "n": 66,
+   "source": "inaturalist",
+   "words": [
+    "A faint vocalization consisting of four notes with an undulating pitch",
+    "a short, repeated phrase with a buzzy, trilled quality",
+    "a low, repetitive series of hollow notes",
+    "a descending sound"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     5,
+     2,
+     9,
+     0
+    ],
+    "mixed_time": [
+     19,
+     22,
+     23,
+     23
+    ],
+    "mel_letters": [
+     8,
+     9,
+     9,
+     1
+    ]
+   },
+   "keys": {
+    "song_letters": "ACBD",
+    "mixed_time": "ABCD",
+    "mel_letters": "ABCD",
+    "gold": "DABC"
+   }
+  },
+  {
+   "n": 67,
+   "source": "xeno-canto",
+   "words": [
+    "A series of quiet, high-pitched, squeaky phrases",
+    "A harsh, repeated vocalization",
+    "a repetitive, high-pitched whistle and a two-parted vocalization",
+    "a clear and musical whistle"
+   ],
+   "marked": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     5,
+     4,
+     13,
+     4
+    ],
+    "mixed_time": [
+     20,
+     16,
+     19,
+     16
+    ],
+    "mel_letters": [
+     14,
+     5,
+     17,
+     6
+    ]
+   },
+   "keys": {
+    "song_letters": "ADBC",
+    "mixed_time": "ADCB",
+    "mel_letters": "BDAC",
+    "gold": "DBAC"
+   }
+  },
+  {
+   "n": 68,
+   "source": "xeno-canto",
+   "words": [
+    "A low, booming sound",
+    "a series of rapid, staccato chatters",
+    "rhythmically repeated calls that blend into a chatter",
+    "a short, sharp, and rapid \"zip\" sound"
+   ],
+   "marked": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     15,
+     0,
+     0,
+     5
+    ],
+    "mixed_time": [
+     21,
+     10,
+     21,
+     23
+    ],
+    "mel_letters": [
+     10,
+     5,
+     3,
+     4
+    ]
+   },
+   "keys": {
+    "song_letters": "BADC",
+    "mixed_time": "DACB",
+    "mel_letters": "BCDA",
+    "gold": "BCDA"
+   }
+  },
+  {
+   "n": 69,
+   "source": "inaturalist",
+   "words": [
+    "a rhythmic, staccato sound with a hiccup-like quality",
+    "a quiet, melodic, and flowing series of notes",
+    "a musical sound",
+    "a rapid, rhythmic ticking"
+   ],
+   "marked": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     9,
+     5,
+     0,
+     3
+    ],
+    "mixed_time": [
+     23,
+     21,
+     19,
+     22
+    ],
+    "mel_letters": [
+     13,
+     12,
+     1,
+     11
+    ]
+   },
+   "keys": {
+    "song_letters": "DBCA",
+    "mixed_time": "ABCD",
+    "mel_letters": "DBCA",
+    "gold": "DBCA"
+   }
+  },
+  {
+   "n": 70,
+   "source": "xeno-canto",
+   "words": [
+    "a raspy call",
+    "a sharp, whinnying sound",
+    "a rhythmic pattern consisting of repeated, modulated notes",
+    "A musical, on-target sound accompanied by raspy trills"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     0,
+     0,
+     3,
+     6
+    ],
+    "mixed_time": [
+     21,
+     17,
+     21,
+     19
+    ],
+    "mel_letters": [
+     18,
+     2,
+     14,
+     9
+    ]
+   },
+   "keys": {
+    "song_letters": "BACD",
+    "mixed_time": "DACB",
+    "mel_letters": "DABC",
+    "gold": "BCDA"
+   }
+  },
+  {
+   "n": 71,
+   "source": "xeno-canto",
+   "words": [
+    "a quiet, rattling sound and a loud, buzzy sound",
+    "a thin, under-slurred sequence of notes",
+    "a series of rhythmically repeated calls",
+    "a low-pitched, monotone sequence of four notes"
+   ],
+   "marked": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "narrow": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "counts": {
+    "song_letters": [
+     20,
+     2,
+     9,
+     0
+    ],
+    "mixed_time": [
+     23,
+     15,
+     19,
+     19
+    ],
+    "mel_letters": [
+     20,
+     2,
+     9,
+     5
+    ]
+   },
+   "keys": {
+    "song_letters": "CDAB",
+    "mixed_time": "CDBA",
+    "mel_letters": "CDAB",
+    "gold": "CBAD"
+   }
+  },
+  {
+   "n": 72,
+   "source": "inaturalist",
+   "words": [
+    "a trill that ascends slightly at the end",
+    "a shivering trill",
+    "a rapid, rhythmic, scratchy rattling",
+    "a series of low, rhythmic, pulsating thuds followed by harsh, repetitive caws"
+   ],
+   "marked": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "narrow": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "counts": {
+    "song_letters": [
+     2,
+     6,
+     2,
+     5
+    ],
+    "mixed_time": [
+     23,
+     15,
+     24,
+     20
+    ],
+    "mel_letters": [
+     4,
+     9,
+     9,
+     9
+    ]
+   },
+   "keys": {
+    "song_letters": "BDAC",
+    "mixed_time": "BACD",
+    "mel_letters": "ACDB",
+    "gold": "BCDA"
+   }
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "crow-description": {
+  "rows": 200,
+  "clips": 200
+ },
+ "f0-mean-heldout-taxa": {
+  "rows": 571,
+  "clips": 570
+ },
+ "f0-mean-seen-taxa": {
+  "rows": 2086,
+  "clips": 2086
+ },
+ "t1-caption": {
+  "rows": 213,
+  "clips": 212
+ },
+ "t1-description-mcq": {
+  "rows": 289,
+  "clips": 288
+ },
+ "t1-snr-mcq": {
+  "rows": 607,
+  "clips": 315
+ },
+ "t1-snr-regression": {
+  "rows": 397,
+  "clips": 397
+ },
+ "zebra-description": {
+  "rows": 40,
+  "clips": 40
+ },
+ "alarm-call-presence": {
+  "rows": 974,
+  "clips": 973
+ },
+ "amphibian-presence": {
+  "rows": 1856,
+  "clips": 1854
+ },
+ "begging-call-presence": {
+  "rows": 586,
+  "clips": 586
+ },
+ "bird-presence": {
+  "rows": 2000,
+  "clips": 1998
+ },
+ "call-type-fixed-vocab": {
+  "rows": 1000,
+  "clips": 999
+ },
+ "flight-call-presence": {
+  "rows": 2000,
+  "clips": 1998
+ },
+ "insect-presence": {
+  "rows": 636,
+  "clips": 636
+ },
+ "mammal-presence": {
+  "rows": 448,
+  "clips": 448
+ },
+ "t2-behavior": {
+  "rows": 1167,
+  "clips": 1164
+ },
+ "t2-captioning": {
+  "rows": 2999,
+  "clips": 2998
+ },
+ "t3-frequency-range-description": {
+  "rows": 855,
+  "clips": 801
+ },
+ "t3-ordered-species-summary": {
+  "rows": 1000,
+  "clips": 1000
+ },
+ "t3-species-by-highest-pitch-mcq": {
+  "rows": 782,
+  "clips": 782
+ },
+ "t3-species-by-highest-pitch-oe": {
+  "rows": 868,
+  "clips": 868
+ },
+ "t3-species-by-longest-vocalization-mcq": {
+  "rows": 863,
+  "clips": 863
+ },
+ "t3-species-by-longest-vocalization-oe": {
+  "rows": 829,
+  "clips": 829
+ },
+ "t3-species-by-lowest-pitch-mcq": {
+  "rows": 594,
+  "clips": 594
+ },
+ "t3-species-by-lowest-pitch-oe": {
+  "rows": 803,
+  "clips": 803
+ },
+ "t3-species-by-vocalization-frequency-mcq": {
+  "rows": 871,
+  "clips": 871
+ },
+ "t3-species-by-vocalization-frequency-oe": {
+  "rows": 844,
+  "clips": 844
+ },
+ "t3-species-by-vocalization-order-mcq": {
+  "rows": 830,
+  "clips": 830
+ },
+ "t3-species-by-vocalization-order-oe": {
+  "rows": 942,
+  "clips": 941
+ },
+ "t3-species-count-oe": {
+  "rows": 1000,
+  "clips": 1000
+ },
+ "t3-species-listing-open-list": {
+  "rows": 1000,
+  "clips": 907
+ },
+ "t3-structural-captioning": {
+  "rows": 964,
+  "clips": 964
+ },
+ "t3-vocalization-cooccurrence-binary": {
+  "rows": 883,
+  "clips": 883
+ },
+ "t3-vocalization-count-per-species-oe": {
+  "rows": 866,
+  "clips": 866
+ },
+ "t3-vocalization-count-total-mcq": {
+  "rows": 970,
+  "clips": 970
+ },
+ "t3-vocalization-count-total-oe": {
+  "rows": 993,
+  "clips": 993
+ },
+ "t3-vocalization-presence-binary": {
+  "rows": 962,
+  "clips": 962
+ },
+ "t3-vocalization-referring-mcq": {
+  "rows": 890,
+  "clips": 890
+ },
+ "crow-4way": {
+  "rows": 200,
+  "clips": 200
+ },
+ "dcase-fewshot-detection-balanced": {
+  "rows": 200,
+  "clips": 321
+ },
+ "giant-otter-4way": {
+  "rows": 200,
+  "clips": 363
+ },
+ "gibbon-fewshot-detection-balanced": {
+  "rows": 200,
+  "clips": 310
+ },
+ "unseen-species-4way": {
+  "rows": 200,
+  "clips": 343
+ },
+ "zebra-4way": {
+  "rows": 40,
+  "clips": 40
+ }
+}

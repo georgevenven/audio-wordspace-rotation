@@ -1,0 +1,7 @@
+task,n,metric,local,sol62,astra63,published_naturelm_t4,vote,forced_choice,exploratory_bg_as_option,notes
+otter,200,accuracy,0.695,0.69,0.69,0.645,0.71,,,
+unseen,200,accuracy,0.6,0.58,0.555,0.65,0.57,,,
+unseen_no_duplicates,198,accuracy,0.5959595959595959,0.5757575757575758,0.5505050505050505,,0.5656565656565656,,,Sensitivity check excluding two identical query/reference pairs
+zebra,40,accuracy,0.7,,,,0.7,,,Supplementary plains zebra. Model scores omitted due to species misdescription.
+gibbon,200,macro_f1,0.10847408511342937,0.08888888888888889,0.09494949494949495,0.243,0.11688311688311688,0.19289717583386198,0.1822194357366771,
+dcase,200,macro_f1,0.3715447406255583,0.3988095238095238,0.3997068732370032,0.452,0.38609986992339934,0.45791021227768214,0.47108504660555606,

@@ -1,0 +1,1580 @@
+{
+  "crow": {
+    "n": 200,
+    "queries": 200,
+    "files": 200,
+    "accuracy": {
+      "right": {
+        "cosine": 135,
+        "random": 113,
+        "broken": 53,
+        "broken_t": 57,
+        "cycle": 131,
+        "cycle_t": 139,
+        "native_gain": 136,
+        "radius": 137,
+        "random_gain": 117,
+        "rigid": 137,
+        "rigid_other": 125,
+        "shift": 126,
+        "subspace": 115,
+        "translated": 136,
+        "translated_other": 131
+      },
+      "rigid_minus_random": {
+        "points": 12.0,
+        "gained": 26,
+        "lost": 2,
+        "query_bootstrap_95_points": [
+          7.4750000000000085,
+          17.0
+        ],
+        "delete_one_recording_range_points": [
+          9.947643979057592,
+          13.020833333333334
+        ],
+        "disjoint_points": [
+          -5.88235294117647,
+          0.0,
+          10.526315789473683,
+          26.31578947368421,
+          33.33333333333333
+        ],
+        "positive_of_1000": 909
+      },
+      "rigid_minus_subspace": {
+        "points": 11.0,
+        "gained": 32,
+        "lost": 10,
+        "query_bootstrap_95_points": [
+          5.0,
+          17.0
+        ],
+        "delete_one_recording_range_points": [
+          9.473684210526317,
+          12.5
+        ],
+        "disjoint_points": [
+          -16.666666666666664,
+          -10.0,
+          10.0,
+          28.57142857142857,
+          36.84210526315789
+        ],
+        "positive_of_1000": 751
+      },
+      "rigid_minus_cosine": {
+        "points": 1.0,
+        "gained": 11,
+        "lost": 9,
+        "query_bootstrap_95_points": [
+          -3.5000000000000004,
+          5.5
+        ],
+        "delete_one_recording_range_points": [
+          0.0,
+          2.604166666666667
+        ],
+        "disjoint_points": [
+          -20.0,
+          -11.11111111111111,
+          0.0,
+          15.0,
+          25.0
+        ],
+        "positive_of_1000": 374
+      },
+      "translated_minus_rigid": {
+        "points": -0.5,
+        "gained": 7,
+        "lost": 8,
+        "query_bootstrap_95_points": [
+          -4.5,
+          3.5000000000000004
+        ],
+        "delete_one_recording_range_points": [
+          -1.5625,
+          0.5263157894736842
+        ],
+        "disjoint_points": [
+          -25.0,
+          -11.811497326203204,
+          0.0,
+          10.526315789473683,
+          17.647058823529413
+        ],
+        "positive_of_1000": 323
+      },
+      "translated_minus_random": {
+        "points": 11.5,
+        "gained": 23,
+        "lost": 0,
+        "query_bootstrap_95_points": [
+          7.5,
+          16.0
+        ],
+        "delete_one_recording_range_points": [
+          9.947643979057592,
+          12.105263157894736
+        ],
+        "disjoint_points": [
+          0.0,
+          0.0,
+          10.0,
+          23.809523809523807,
+          31.57894736842105
+        ],
+        "positive_of_1000": 940
+      },
+      "rigid_minus_broken": {
+        "points": 42.0,
+        "gained": 98,
+        "lost": 14,
+        "query_bootstrap_95_points": [
+          33.5,
+          50.5
+        ],
+        "delete_one_recording_range_points": [
+          40.0,
+          44.79166666666667
+        ],
+        "disjoint_points": [
+          4.545454545454546,
+          14.24107142857143,
+          40.0,
+          64.70588235294117,
+          80.0
+        ],
+        "positive_of_1000": 1000
+      }
+    },
+    "agreement": {
+      "right": {
+        "cosine": 200,
+        "random": 157,
+        "broken": 59,
+        "broken_t": 62,
+        "cycle": 172,
+        "cycle_t": 185,
+        "native_gain": 178,
+        "radius": 178,
+        "random_gain": 160,
+        "rigid": 177,
+        "rigid_other": 181,
+        "shift": 178,
+        "subspace": 152,
+        "translated": 186,
+        "translated_other": 186
+      },
+      "rigid_minus_random": {
+        "points": 10.0,
+        "gained": 28,
+        "lost": 8,
+        "query_bootstrap_95_points": [
+          4.5,
+          16.0
+        ],
+        "delete_one_recording_range_points": [
+          8.55614973262032,
+          11.34020618556701
+        ],
+        "disjoint_points": [
+          -15.789473684210526,
+          -9.523809523809524,
+          9.523809523809524,
+          27.77777777777778,
+          38.88888888888889
+        ],
+        "positive_of_1000": 760
+      },
+      "rigid_minus_subspace": {
+        "points": 12.5,
+        "gained": 35,
+        "lost": 10,
+        "query_bootstrap_95_points": [
+          6.0,
+          19.0
+        ],
+        "delete_one_recording_range_points": [
+          10.99476439790576,
+          14.659685863874344
+        ],
+        "disjoint_points": [
+          -15.0,
+          -5.555555555555555,
+          10.526315789473683,
+          31.57894736842105,
+          42.10526315789473
+        ],
+        "positive_of_1000": 834
+      },
+      "rigid_minus_cosine": {
+        "points": -11.5,
+        "gained": 0,
+        "lost": 23,
+        "query_bootstrap_95_points": [
+          -16.0,
+          -7.000000000000001
+        ],
+        "delete_one_recording_range_points": [
+          -12.299465240641712,
+          -9.947643979057592
+        ],
+        "disjoint_points": [
+          -35.294117647058826,
+          -27.285353535353533,
+          -11.11111111111111,
+          0.0,
+          0.0
+        ],
+        "positive_of_1000": 0
+      },
+      "translated_minus_rigid": {
+        "points": 4.5,
+        "gained": 11,
+        "lost": 2,
+        "query_bootstrap_95_points": [
+          1.0,
+          8.0
+        ],
+        "delete_one_recording_range_points": [
+          3.1413612565445024,
+          5.7591623036649215
+        ],
+        "disjoint_points": [
+          -5.88235294117647,
+          -5.0,
+          5.0,
+          16.666666666666664,
+          22.22222222222222
+        ],
+        "positive_of_1000": 671
+      },
+      "translated_minus_random": {
+        "points": 14.499999999999998,
+        "gained": 32,
+        "lost": 3,
+        "query_bootstrap_95_points": [
+          9.0,
+          20.0
+        ],
+        "delete_one_recording_range_points": [
+          13.089005235602095,
+          15.706806282722512
+        ],
+        "disjoint_points": [
+          -10.0,
+          0.0,
+          14.285714285714285,
+          31.57894736842105,
+          42.10526315789473
+        ],
+        "positive_of_1000": 924
+      },
+      "rigid_minus_broken": {
+        "points": 59.0,
+        "gained": 125,
+        "lost": 7,
+        "query_bootstrap_95_points": [
+          51.0,
+          66.5
+        ],
+        "delete_one_recording_range_points": [
+          57.36842105263158,
+          61.979166666666664
+        ],
+        "disjoint_points": [
+          20.0,
+          31.57894736842105,
+          57.14285714285714,
+          80.0,
+          94.73684210526315
+        ],
+        "positive_of_1000": 1000
+      }
+    }
+  },
+  "otter": {
+    "n": 200,
+    "queries": 144,
+    "files": 363,
+    "accuracy": {
+      "right": {
+        "cosine": 151,
+        "random": 130,
+        "broken": 55,
+        "broken_t": 55,
+        "cycle": 142,
+        "cycle_t": 146,
+        "native_gain": 141,
+        "radius": 141,
+        "random_gain": 131,
+        "rigid": 141,
+        "rigid_other": 144,
+        "shift": 148,
+        "subspace": 133,
+        "translated": 146,
+        "translated_other": 141
+      },
+      "rigid_minus_random": {
+        "points": 5.5,
+        "gained": 23,
+        "lost": 12,
+        "query_bootstrap_95_points": [
+          0.0,
+          11.459187158469932
+        ],
+        "delete_one_recording_range_points": [
+          4.166666666666666,
+          6.806282722513089
+        ],
+        "disjoint_points": [
+          -13.333333333333334,
+          -6.25,
+          6.0606060606060606,
+          18.75,
+          25.71428571428571
+        ],
+        "positive_of_1000": 767
+      },
+      "rigid_minus_subspace": {
+        "points": 4.0,
+        "gained": 27,
+        "lost": 19,
+        "query_bootstrap_95_points": [
+          -2.525893452289391,
+          11.05780308401276
+        ],
+        "delete_one_recording_range_points": [
+          2.5510204081632653,
+          5.699481865284974
+        ],
+        "disjoint_points": [
+          -17.647058823529413,
+          -9.67741935483871,
+          4.483430799220272,
+          19.35483870967742,
+          28.125
+        ],
+        "positive_of_1000": 653
+      },
+      "rigid_minus_cosine": {
+        "points": -5.0,
+        "gained": 2,
+        "lost": 12,
+        "query_bootstrap_95_points": [
+          -8.762886597938143,
+          -1.5151515151515151
+        ],
+        "delete_one_recording_range_points": [
+          -5.670103092783505,
+          -4.123711340206185
+        ],
+        "disjoint_points": [
+          -24.242424242424242,
+          -14.705882352941178,
+          -3.3333333333333335,
+          3.125,
+          6.451612903225806
+        ],
+        "positive_of_1000": 58
+      },
+      "translated_minus_rigid": {
+        "points": 2.5,
+        "gained": 7,
+        "lost": 2,
+        "query_bootstrap_95_points": [
+          0.0,
+          5.527638190954774
+        ],
+        "delete_one_recording_range_points": [
+          2.0100502512562812,
+          3.1578947368421053
+        ],
+        "disjoint_points": [
+          -6.451612903225806,
+          -3.125,
+          3.0303030303030303,
+          10.344827586206897,
+          18.181818181818183
+        ],
+        "positive_of_1000": 648
+      },
+      "translated_minus_random": {
+        "points": 8.0,
+        "gained": 23,
+        "lost": 7,
+        "query_bootstrap_95_points": [
+          2.9268292682926833,
+          13.471502590673575
+        ],
+        "delete_one_recording_range_points": [
+          6.770833333333333,
+          9.473684210526317
+        ],
+        "disjoint_points": [
+          -6.451612903225806,
+          -2.857142857142857,
+          9.375,
+          21.21212121212121,
+          31.25
+        ],
+        "positive_of_1000": 922
+      },
+      "rigid_minus_broken": {
+        "points": 43.0,
+        "gained": 103,
+        "lost": 17,
+        "query_bootstrap_95_points": [
+          32.98942084525287,
+          52.5
+        ],
+        "delete_one_recording_range_points": [
+          40.74074074074074,
+          45.07772020725388
+        ],
+        "disjoint_points": [
+          12.121212121212121,
+          22.58064516129032,
+          42.42424242424242,
+          59.375,
+          70.58823529411765
+        ],
+        "positive_of_1000": 1000
+      }
+    },
+    "agreement": {
+      "right": {
+        "cosine": 200,
+        "random": 158,
+        "broken": 50,
+        "broken_t": 50,
+        "cycle": 185,
+        "cycle_t": 187,
+        "native_gain": 184,
+        "radius": 184,
+        "random_gain": 159,
+        "rigid": 184,
+        "rigid_other": 182,
+        "shift": 188,
+        "subspace": 157,
+        "translated": 188,
+        "translated_other": 183
+      },
+      "rigid_minus_random": {
+        "points": 13.0,
+        "gained": 34,
+        "lost": 8,
+        "query_bootstrap_95_points": [
+          7.042253521126761,
+          19.073330570377646
+        ],
+        "delete_one_recording_range_points": [
+          11.458333333333332,
+          14.659685863874344
+        ],
+        "disjoint_points": [
+          -6.451612903225806,
+          0.0,
+          13.333333333333334,
+          27.280564263322873,
+          38.70967741935484
+        ],
+        "positive_of_1000": 964
+      },
+      "rigid_minus_subspace": {
+        "points": 13.5,
+        "gained": 39,
+        "lost": 12,
+        "query_bootstrap_95_points": [
+          6.829268292682928,
+          20.48780487804878
+        ],
+        "delete_one_recording_range_points": [
+          12.18274111675127,
+          15.18324607329843
+        ],
+        "disjoint_points": [
+          -14.705882352941178,
+          0.0,
+          15.625,
+          30.303030303030305,
+          37.142857142857146
+        ],
+        "positive_of_1000": 957
+      },
+      "rigid_minus_cosine": {
+        "points": -8.0,
+        "gained": 0,
+        "lost": 16,
+        "query_bootstrap_95_points": [
+          -11.917098445595855,
+          -4.5
+        ],
+        "delete_one_recording_range_points": [
+          -8.465608465608465,
+          -7.07070707070707
+        ],
+        "disjoint_points": [
+          -27.27272727272727,
+          -17.251521298174442,
+          -6.451612903225806,
+          0.0,
+          0.0
+        ],
+        "positive_of_1000": 0
+      },
+      "translated_minus_rigid": {
+        "points": 2.0,
+        "gained": 6,
+        "lost": 2,
+        "query_bootstrap_95_points": [
+          -0.5154639175257731,
+          4.854368932038835
+        ],
+        "delete_one_recording_range_points": [
+          1.507537688442211,
+          2.631578947368421
+        ],
+        "disjoint_points": [
+          -6.451612903225806,
+          -3.125,
+          2.941176470588235,
+          9.67741935483871,
+          15.151515151515152
+        ],
+        "positive_of_1000": 606
+      },
+      "translated_minus_random": {
+        "points": 15.0,
+        "gained": 34,
+        "lost": 4,
+        "query_bootstrap_95_points": [
+          9.569377990430622,
+          20.72598553043145
+        ],
+        "delete_one_recording_range_points": [
+          13.541666666666666,
+          16.75392670157068
+        ],
+        "disjoint_points": [
+          -2.941176470588235,
+          3.3333333333333335,
+          16.129032258064516,
+          28.136160714285705,
+          38.70967741935484
+        ],
+        "positive_of_1000": 994
+      },
+      "rigid_minus_broken": {
+        "points": 67.0,
+        "gained": 138,
+        "lost": 4,
+        "query_bootstrap_95_points": [
+          59.154929577464785,
+          74.37247815431839
+        ],
+        "delete_one_recording_range_points": [
+          65.97938144329896,
+          68.75
+        ],
+        "disjoint_points": [
+          35.483870967741936,
+          52.94117647058824,
+          68.57142857142857,
+          84.375,
+          91.42857142857143
+        ],
+        "positive_of_1000": 1000
+      }
+    }
+  },
+  "unseen": {
+    "n": 200,
+    "queries": 199,
+    "files": 343,
+    "accuracy": {
+      "right": {
+        "cosine": 131,
+        "random": 121,
+        "broken": 55,
+        "broken_t": 56,
+        "cycle": 128,
+        "cycle_t": 129,
+        "native_gain": 132,
+        "radius": 131,
+        "random_gain": 121,
+        "rigid": 132,
+        "rigid_other": 131,
+        "shift": 132,
+        "subspace": 124,
+        "translated": 132,
+        "translated_other": 128
+      },
+      "rigid_minus_random": {
+        "points": 5.5,
+        "gained": 24,
+        "lost": 13,
+        "query_bootstrap_95_points": [
+          -0.4975124378109453,
+          11.5
+        ],
+        "delete_one_recording_range_points": [
+          4.232804232804233,
+          6.7357512953367875
+        ],
+        "disjoint_points": [
+          -16.666666666666664,
+          -8.0,
+          7.142857142857142,
+          19.230769230769234,
+          29.166666666666668
+        ],
+        "positive_of_1000": 734
+      },
+      "rigid_minus_subspace": {
+        "points": 4.0,
+        "gained": 22,
+        "lost": 14,
+        "query_bootstrap_95_points": [
+          -1.9801980198019802,
+          9.547738693467336
+        ],
+        "delete_one_recording_range_points": [
+          3.061224489795918,
+          5.181347150259067
+        ],
+        "disjoint_points": [
+          -20.0,
+          -9.101731601731602,
+          4.166666666666666,
+          20.0,
+          34.61538461538461
+        ],
+        "positive_of_1000": 655
+      },
+      "rigid_minus_cosine": {
+        "points": 0.5,
+        "gained": 7,
+        "lost": 6,
+        "query_bootstrap_95_points": [
+          -3.0,
+          4.0201005025125625
+        ],
+        "delete_one_recording_range_points": [
+          -0.5291005291005291,
+          2.0618556701030926
+        ],
+        "disjoint_points": [
+          -12.0,
+          -7.7,
+          0.0,
+          8.695652173913043,
+          13.636363636363635
+        ],
+        "positive_of_1000": 377
+      },
+      "translated_minus_rigid": {
+        "points": 0.0,
+        "gained": 4,
+        "lost": 4,
+        "query_bootstrap_95_points": [
+          -2.9702970297029703,
+          2.512562814070352
+        ],
+        "delete_one_recording_range_points": [
+          -1.0309278350515463,
+          1.0416666666666665
+        ],
+        "disjoint_points": [
+          -11.538461538461538,
+          -7.6923076923076925,
+          0.0,
+          4.545454545454546,
+          10.0
+        ],
+        "positive_of_1000": 202
+      },
+      "translated_minus_random": {
+        "points": 5.5,
+        "gained": 25,
+        "lost": 14,
+        "query_bootstrap_95_points": [
+          -0.5025125628140703,
+          11.5
+        ],
+        "delete_one_recording_range_points": [
+          4.232804232804233,
+          7.142857142857142
+        ],
+        "disjoint_points": [
+          -13.043478260869565,
+          -8.333333333333332,
+          4.166666666666666,
+          20.85597826086955,
+          33.33333333333333
+        ],
+        "positive_of_1000": 702
+      },
+      "rigid_minus_broken": {
+        "points": 38.5,
+        "gained": 98,
+        "lost": 21,
+        "query_bootstrap_95_points": [
+          29.145728643216078,
+          47.524752475247524
+        ],
+        "delete_one_recording_range_points": [
+          36.45833333333333,
+          40.65934065934066
+        ],
+        "disjoint_points": [
+          -3.8461538461538463,
+          16.0,
+          40.0,
+          62.979797979797965,
+          73.91304347826086
+        ],
+        "positive_of_1000": 997
+      }
+    },
+    "agreement": {
+      "right": {
+        "cosine": 200,
+        "random": 153,
+        "broken": 49,
+        "broken_t": 53,
+        "cycle": 173,
+        "cycle_t": 183,
+        "native_gain": 178,
+        "radius": 179,
+        "random_gain": 153,
+        "rigid": 178,
+        "rigid_other": 183,
+        "shift": 182,
+        "subspace": 156,
+        "translated": 189,
+        "translated_other": 185
+      },
+      "rigid_minus_random": {
+        "points": 12.5,
+        "gained": 34,
+        "lost": 9,
+        "query_bootstrap_95_points": [
+          6.5,
+          18.592964824120603
+        ],
+        "delete_one_recording_range_points": [
+          10.9375,
+          13.612565445026178
+        ],
+        "disjoint_points": [
+          -12.5,
+          -4.004166666666666,
+          12.0,
+          25.925925925925924,
+          37.5
+        ],
+        "positive_of_1000": 907
+      },
+      "rigid_minus_subspace": {
+        "points": 11.0,
+        "gained": 33,
+        "lost": 11,
+        "query_bootstrap_95_points": [
+          4.522613065326634,
+          17.5
+        ],
+        "delete_one_recording_range_points": [
+          9.793814432989691,
+          12.371134020618557
+        ],
+        "disjoint_points": [
+          -13.043478260869565,
+          -4.004166666666666,
+          12.0,
+          29.166666666666668,
+          37.03703703703704
+        ],
+        "positive_of_1000": 889
+      },
+      "rigid_minus_cosine": {
+        "points": -11.0,
+        "gained": 0,
+        "lost": 22,
+        "query_bootstrap_95_points": [
+          -15.5,
+          -6.965174129353234
+        ],
+        "delete_one_recording_range_points": [
+          -11.827956989247312,
+          -9.743589743589745
+        ],
+        "disjoint_points": [
+          -28.000000000000004,
+          -20.833333333333336,
+          -8.333333333333332,
+          0.0,
+          0.0
+        ],
+        "positive_of_1000": 0
+      },
+      "translated_minus_rigid": {
+        "points": 5.5,
+        "gained": 13,
+        "lost": 2,
+        "query_bootstrap_95_points": [
+          2.0,
+          9.405940594059405
+        ],
+        "delete_one_recording_range_points": [
+          4.545454545454546,
+          6.25
+        ],
+        "disjoint_points": [
+          -8.333333333333332,
+          -4.166666666666666,
+          4.0,
+          12.5,
+          20.0
+        ],
+        "positive_of_1000": 658
+      },
+      "translated_minus_random": {
+        "points": 18.0,
+        "gained": 40,
+        "lost": 4,
+        "query_bootstrap_95_points": [
+          12.060301507537687,
+          24.0
+        ],
+        "delete_one_recording_range_points": [
+          16.666666666666664,
+          19.170984455958546
+        ],
+        "disjoint_points": [
+          -4.761904761904762,
+          0.0,
+          15.384615384615385,
+          31.818181818181817,
+          45.83333333333333
+        ],
+        "positive_of_1000": 968
+      },
+      "rigid_minus_broken": {
+        "points": 64.5,
+        "gained": 135,
+        "lost": 6,
+        "query_bootstrap_95_points": [
+          56.99999999999999,
+          71.85929648241206
+        ],
+        "delete_one_recording_range_points": [
+          62.903225806451616,
+          66.49484536082474
+        ],
+        "disjoint_points": [
+          31.818181818181817,
+          48.0,
+          66.66666666666666,
+          86.36363636363636,
+          95.65217391304348
+        ],
+        "positive_of_1000": 1000
+      }
+    }
+  },
+  "zebra": {
+    "n": 40,
+    "queries": 40,
+    "files": 40,
+    "accuracy": {
+      "right": {
+        "cosine": 30,
+        "random": 29,
+        "broken": 9,
+        "broken_t": 10,
+        "cycle": 30,
+        "cycle_t": 30,
+        "native_gain": 29,
+        "radius": 29,
+        "random_gain": 29,
+        "rigid": 29,
+        "rigid_other": 30,
+        "shift": 31,
+        "subspace": 28,
+        "translated": 31,
+        "translated_other": 29
+      },
+      "rigid_minus_random": {
+        "points": 0.0,
+        "gained": 3,
+        "lost": 3,
+        "query_bootstrap_95_points": [
+          -12.5,
+          12.5
+        ],
+        "delete_one_recording_range_points": [
+          -6.0606060606060606,
+          5.88235294117647
+        ]
+      },
+      "rigid_minus_subspace": {
+        "points": 2.5,
+        "gained": 4,
+        "lost": 3,
+        "query_bootstrap_95_points": [
+          -10.0,
+          15.0
+        ],
+        "delete_one_recording_range_points": [
+          -3.0303030303030303,
+          9.375
+        ]
+      },
+      "rigid_minus_cosine": {
+        "points": -2.5,
+        "gained": 0,
+        "lost": 1,
+        "query_bootstrap_95_points": [
+          -7.5,
+          0.0
+        ],
+        "delete_one_recording_range_points": [
+          -3.125,
+          0.0
+        ]
+      },
+      "translated_minus_rigid": {
+        "points": 5.0,
+        "gained": 2,
+        "lost": 0,
+        "query_bootstrap_95_points": [
+          0.0,
+          12.5
+        ],
+        "delete_one_recording_range_points": [
+          0.0,
+          6.25
+        ]
+      },
+      "translated_minus_random": {
+        "points": 5.0,
+        "gained": 4,
+        "lost": 2,
+        "query_bootstrap_95_points": [
+          -7.5,
+          17.5
+        ],
+        "delete_one_recording_range_points": [
+          0.0,
+          11.76470588235294
+        ]
+      },
+      "rigid_minus_broken": {
+        "points": 50.0,
+        "gained": 21,
+        "lost": 1,
+        "query_bootstrap_95_points": [
+          32.5,
+          67.5
+        ],
+        "delete_one_recording_range_points": [
+          44.44444444444444,
+          57.57575757575758
+        ]
+      }
+    },
+    "agreement": {
+      "right": {
+        "cosine": 40,
+        "random": 32,
+        "broken": 9,
+        "broken_t": 10,
+        "cycle": 38,
+        "cycle_t": 39,
+        "native_gain": 37,
+        "radius": 37,
+        "random_gain": 32,
+        "rigid": 37,
+        "rigid_other": 40,
+        "shift": 39,
+        "subspace": 33,
+        "translated": 37,
+        "translated_other": 39
+      },
+      "rigid_minus_random": {
+        "points": 12.5,
+        "gained": 6,
+        "lost": 1,
+        "query_bootstrap_95_points": [
+          0.0,
+          25.0
+        ],
+        "delete_one_recording_range_points": [
+          6.0606060606060606,
+          18.75
+        ]
+      },
+      "rigid_minus_subspace": {
+        "points": 10.0,
+        "gained": 7,
+        "lost": 3,
+        "query_bootstrap_95_points": [
+          -5.0,
+          25.0
+        ],
+        "delete_one_recording_range_points": [
+          3.0303030303030303,
+          19.444444444444446
+        ]
+      },
+      "rigid_minus_cosine": {
+        "points": -7.5,
+        "gained": 0,
+        "lost": 3,
+        "query_bootstrap_95_points": [
+          -17.5,
+          0.0
+        ],
+        "delete_one_recording_range_points": [
+          -9.375,
+          0.0
+        ]
+      },
+      "translated_minus_rigid": {
+        "points": 0.0,
+        "gained": 2,
+        "lost": 2,
+        "query_bootstrap_95_points": [
+          -10.0,
+          10.0
+        ],
+        "delete_one_recording_range_points": [
+          -5.555555555555555,
+          3.0303030303030303
+        ]
+      },
+      "translated_minus_random": {
+        "points": 12.5,
+        "gained": 6,
+        "lost": 1,
+        "query_bootstrap_95_points": [
+          0.0,
+          25.0
+        ],
+        "delete_one_recording_range_points": [
+          6.0606060606060606,
+          18.75
+        ]
+      },
+      "rigid_minus_broken": {
+        "points": 70.0,
+        "gained": 28,
+        "lost": 0,
+        "query_bootstrap_95_points": [
+          55.00000000000001,
+          82.5
+        ],
+        "delete_one_recording_range_points": [
+          62.5,
+          75.75757575757575
+        ]
+      }
+    }
+  },
+  "combined": {
+    "n": 600,
+    "queries": 543,
+    "files": 906,
+    "accuracy": {
+      "right": {
+        "cosine": 417,
+        "random": 364,
+        "broken": 163,
+        "broken_t": 168,
+        "cycle": 401,
+        "cycle_t": 414,
+        "native_gain": 409,
+        "radius": 409,
+        "random_gain": 369,
+        "rigid": 410,
+        "rigid_other": 400,
+        "shift": 406,
+        "subspace": 372,
+        "translated": 414,
+        "translated_other": 400
+      },
+      "rigid_minus_random": {
+        "points": 7.666666666666666,
+        "gained": 73,
+        "lost": 27,
+        "query_bootstrap_95_points": [
+          4.426229508196721,
+          10.96345514950166
+        ],
+        "delete_one_recording_range_points": [
+          6.937394247038917,
+          8.121827411167512
+        ],
+        "disjoint_points": [
+          -6.578947368421052,
+          0.0,
+          7.6923076923076925,
+          15.789473684210526,
+          20.51282051282051
+        ],
+        "positive_of_1000": 964
+      },
+      "rigid_minus_subspace": {
+        "points": 6.333333333333334,
+        "gained": 81,
+        "lost": 43,
+        "query_bootstrap_95_points": [
+          2.72572402044293,
+          9.949409780775717
+        ],
+        "delete_one_recording_range_points": [
+          5.762711864406779,
+          6.913996627318718
+        ],
+        "disjoint_points": [
+          -6.8493150684931505,
+          -2.666666666666667,
+          6.329113924050633,
+          15.068493150684931,
+          21.052631578947366
+        ],
+        "positive_of_1000": 884
+      },
+      "rigid_minus_cosine": {
+        "points": -1.1666666666666667,
+        "gained": 20,
+        "lost": 27,
+        "query_bootstrap_95_points": [
+          -3.3783783783783785,
+          1.147635198794044
+        ],
+        "delete_one_recording_range_points": [
+          -1.5280135823429541,
+          -0.6734006734006733
+        ],
+        "disjoint_points": [
+          -12.162162162162163,
+          -7.414529914529913,
+          -1.3513513513513513,
+          3.79746835443038,
+          6.25
+        ],
+        "positive_of_1000": 189
+      },
+      "translated_minus_rigid": {
+        "points": 0.6666666666666667,
+        "gained": 18,
+        "lost": 14,
+        "query_bootstrap_95_points": [
+          -1.174496644295302,
+          2.508361204013378
+        ],
+        "delete_one_recording_range_points": [
+          0.33670033670033667,
+          1.0169491525423728
+        ],
+        "disjoint_points": [
+          -8.75,
+          -2.7997967479674783,
+          1.2658227848101267,
+          5.407256571640131,
+          8.108108108108109
+        ],
+        "positive_of_1000": 582
+      },
+      "translated_minus_random": {
+        "points": 8.333333333333332,
+        "gained": 71,
+        "lost": 21,
+        "query_bootstrap_95_points": [
+          5.218855218855219,
+          11.538461538461538
+        ],
+        "delete_one_recording_range_points": [
+          7.7834179357022,
+          8.934707903780069
+        ],
+        "disjoint_points": [
+          -1.3888888888888888,
+          1.36986301369863,
+          8.75,
+          16.05355355355355,
+          21.25
+        ],
+        "positive_of_1000": 992
+      },
+      "rigid_minus_broken": {
+        "points": 41.16666666666667,
+        "gained": 299,
+        "lost": 52,
+        "query_bootstrap_95_points": [
+          35.833333333333336,
+          46.308724832214764
+        ],
+        "delete_one_recording_range_points": [
+          40.407470288624786,
+          42.060810810810814
+        ],
+        "disjoint_points": [
+          18.29268292682927,
+          29.16118421052632,
+          41.55844155844156,
+          53.95003556187766,
+          60.256410256410255
+        ],
+        "positive_of_1000": 1000
+      }
+    },
+    "agreement": {
+      "right": {
+        "cosine": 600,
+        "random": 468,
+        "broken": 158,
+        "broken_t": 165,
+        "cycle": 530,
+        "cycle_t": 555,
+        "native_gain": 540,
+        "radius": 541,
+        "random_gain": 472,
+        "rigid": 539,
+        "rigid_other": 546,
+        "shift": 548,
+        "subspace": 465,
+        "translated": 563,
+        "translated_other": 554
+      },
+      "rigid_minus_random": {
+        "points": 11.833333333333334,
+        "gained": 96,
+        "lost": 25,
+        "query_bootstrap_95_points": [
+          8.361204013377927,
+          15.307820299500833
+        ],
+        "delete_one_recording_range_points": [
+          11.317567567567567,
+          12.351945854483926
+        ],
+        "disjoint_points": [
+          0.0,
+          3.894855144855145,
+          11.688311688311687,
+          20.006329113924046,
+          26.82926829268293
+        ],
+        "positive_of_1000": 999
+      },
+      "rigid_minus_subspace": {
+        "points": 12.333333333333334,
+        "gained": 107,
+        "lost": 33,
+        "query_bootstrap_95_points": [
+          8.552631578947368,
+          16.150081566068515
+        ],
+        "delete_one_recording_range_points": [
+          11.844331641285956,
+          13.028764805414554
+        ],
+        "disjoint_points": [
+          -2.5974025974025974,
+          3.894855144855145,
+          13.333333333333334,
+          23.175878999049726,
+          28.947368421052634
+        ],
+        "positive_of_1000": 996
+      },
+      "rigid_minus_cosine": {
+        "points": -10.166666666666666,
+        "gained": 0,
+        "lost": 61,
+        "query_bootstrap_95_points": [
+          -12.605042016806722,
+          -7.859353874617523
+        ],
+        "delete_one_recording_range_points": [
+          -10.409556313993173,
+          -9.644670050761421
+        ],
+        "disjoint_points": [
+          -21.91780821917808,
+          -15.584415584415584,
+          -9.45945945945946,
+          -3.9473684210526314,
+          -1.36986301369863
+        ],
+        "positive_of_1000": 0
+      },
+      "translated_minus_rigid": {
+        "points": 4.0,
+        "gained": 30,
+        "lost": 6,
+        "query_bootstrap_95_points": [
+          2.083333333333333,
+          5.970149253731343
+        ],
+        "delete_one_recording_range_points": [
+          3.5532994923857872,
+          4.39932318104907
+        ],
+        "disjoint_points": [
+          -2.666666666666667,
+          0.0,
+          3.79746835443038,
+          8.644675925925922,
+          11.842105263157894
+        ],
+        "positive_of_1000": 919
+      },
+      "translated_minus_random": {
+        "points": 15.833333333333332,
+        "gained": 106,
+        "lost": 11,
+        "query_bootstrap_95_points": [
+          12.580755082602556,
+          19.063545150501675
+        ],
+        "delete_one_recording_range_points": [
+          15.3713298791019,
+          16.412859560067684
+        ],
+        "disjoint_points": [
+          2.5974025974025974,
+          8.213698630136985,
+          15.384615384615385,
+          23.084415584415577,
+          31.70731707317073
+        ],
+        "positive_of_1000": 1000
+      },
+      "rigid_minus_broken": {
+        "points": 63.5,
+        "gained": 398,
+        "lost": 17,
+        "query_bootstrap_95_points": [
+          59.06034422280944,
+          67.779632721202
+        ],
+        "delete_one_recording_range_points": [
+          62.96928327645052,
+          64.52702702702703
+        ],
+        "disjoint_points": [
+          43.83561643835616,
+          54.054054054054056,
+          64.55696202531645,
+          75.34992975061468,
+          84.61538461538461
+        ],
+        "positive_of_1000": 1000
+      }
+    }
+  },
+  "without_repeats": {
+    "n": 598,
+    "queries": 542,
+    "files": 906,
+    "accuracy": {
+      "right": {
+        "cosine": 415,
+        "random": 362,
+        "broken": 163,
+        "broken_t": 167,
+        "cycle": 399,
+        "cycle_t": 412,
+        "native_gain": 407,
+        "radius": 407,
+        "random_gain": 367,
+        "rigid": 408,
+        "rigid_other": 398,
+        "shift": 404,
+        "subspace": 370,
+        "translated": 412,
+        "translated_other": 398
+      },
+      "rigid_minus_random": {
+        "points": 7.6923076923076925,
+        "gained": 73,
+        "lost": 27,
+        "query_bootstrap_95_points": [
+          4.529821928434117,
+          10.945273631840797
+        ],
+        "delete_one_recording_range_points": [
+          6.960950764006792,
+          8.149405772495756
+        ]
+      },
+      "rigid_minus_subspace": {
+        "points": 6.354515050167224,
+        "gained": 81,
+        "lost": 43,
+        "query_bootstrap_95_points": [
+          2.707275803722504,
+          9.966216216216216
+        ],
+        "delete_one_recording_range_points": [
+          5.782312925170068,
+          6.937394247038917
+        ]
+      },
+      "rigid_minus_cosine": {
+        "points": -1.1705685618729096,
+        "gained": 20,
+        "lost": 27,
+        "query_bootstrap_95_points": [
+          -3.4246575342465753,
+          1.0222337215319393
+        ],
+        "delete_one_recording_range_points": [
+          -1.5332197614991483,
+          -0.6756756756756757
+        ]
+      },
+      "translated_minus_rigid": {
+        "points": 0.6688963210702341,
+        "gained": 18,
+        "lost": 14,
+        "query_bootstrap_95_points": [
+          -1.1784511784511784,
+          2.5210084033613445
+        ],
+        "delete_one_recording_range_points": [
+          0.33783783783783783,
+          1.0204081632653061
+        ]
+      },
+      "translated_minus_random": {
+        "points": 8.361204013377927,
+        "gained": 71,
+        "lost": 21,
+        "query_bootstrap_95_points": [
+          5.351170568561873,
+          11.443037338559723
+        ],
+        "delete_one_recording_range_points": [
+          7.809847198641766,
+          8.96551724137931
+        ]
+      },
+      "rigid_minus_broken": {
+        "points": 40.96989966555184,
+        "gained": 297,
+        "lost": 52,
+        "query_bootstrap_95_points": [
+          35.630150855522935,
+          46.19205298013245
+        ],
+        "delete_one_recording_range_points": [
+          40.20442930153322,
+          41.86440677966102
+        ]
+      }
+    },
+    "agreement": {
+      "right": {
+        "cosine": 598,
+        "random": 466,
+        "broken": 158,
+        "broken_t": 164,
+        "cycle": 528,
+        "cycle_t": 553,
+        "native_gain": 538,
+        "radius": 539,
+        "random_gain": 470,
+        "rigid": 537,
+        "rigid_other": 544,
+        "shift": 546,
+        "subspace": 463,
+        "translated": 561,
+        "translated_other": 552
+      },
+      "rigid_minus_random": {
+        "points": 11.872909698996656,
+        "gained": 96,
+        "lost": 25,
+        "query_bootstrap_95_points": [
+          8.346549805230941,
+          15.307820299500833
+        ],
+        "delete_one_recording_range_points": [
+          11.35593220338983,
+          12.39388794567063
+        ]
+      },
+      "rigid_minus_subspace": {
+        "points": 12.37458193979933,
+        "gained": 107,
+        "lost": 33,
+        "query_bootstrap_95_points": [
+          8.59504132231405,
+          16.161616161616163
+        ],
+        "delete_one_recording_range_points": [
+          11.884550084889643,
+          13.073005093378608
+        ]
+      },
+      "rigid_minus_cosine": {
+        "points": -10.200668896321071,
+        "gained": 0,
+        "lost": 61,
+        "query_bootstrap_95_points": [
+          -12.706270627062707,
+          -7.7834179357022
+        ],
+        "delete_one_recording_range_points": [
+          -10.427350427350428,
+          -9.67741935483871
+        ]
+      },
+      "translated_minus_rigid": {
+        "points": 4.013377926421405,
+        "gained": 30,
+        "lost": 6,
+        "query_bootstrap_95_points": [
+          2.145214521452145,
+          6.065836397312909
+        ],
+        "delete_one_recording_range_points": [
+          3.5653650254668934,
+          4.4142614601018675
+        ]
+      },
+      "translated_minus_random": {
+        "points": 15.88628762541806,
+        "gained": 106,
+        "lost": 11,
+        "query_bootstrap_95_points": [
+          12.624584717607974,
+          19.15603514132926
+        ],
+        "delete_one_recording_range_points": [
+          15.423728813559324,
+          16.468590831918505
+        ]
+      },
+      "rigid_minus_broken": {
+        "points": 63.37792642140469,
+        "gained": 396,
+        "lost": 17,
+        "query_bootstrap_95_points": [
+          58.96128307116473,
+          67.79661016949152
+        ],
+        "delete_one_recording_range_points": [
+          62.925170068027214,
+          64.40677966101694
+        ]
+      }
+    }
+  }
+}

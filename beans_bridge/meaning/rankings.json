@@ -1,0 +1,266 @@
+{
+ "full": {
+  "alarm-call-presence": {
+   "Yes": {
+    "roc_auc": 0.5718706913635424,
+    "n": 974,
+    "positives": 487,
+    "median_present": -0.3872241973876953,
+    "median_absent": -0.6247291564941406,
+    "mean_unassigned": 0.0010585593642410455,
+    "assigned_yes": 311
+   }
+  },
+  "flight-call-presence": {
+   "Yes": {
+    "roc_auc": 0.6506035,
+    "n": 2000,
+    "positives": 1000,
+    "median_present": -0.6500940322875977,
+    "median_absent": -1.1250734329223633,
+    "mean_unassigned": 0.001059496824120188,
+    "assigned_yes": 393
+   }
+  },
+  "begging-call-presence": {
+   "Yes": {
+    "roc_auc": 0.5695232326526809,
+    "n": 586,
+    "positives": 293,
+    "median_present": -2.865603446960449,
+    "median_absent": -3.020216941833496,
+    "mean_unassigned": 0.0009299837398701849,
+    "assigned_yes": 0
+   }
+  },
+  "call-type-fixed-vocab": {
+   "alarm call": {
+    "roc_auc": 0.5584320608454,
+    "n": 1000,
+    "positives": 258,
+    "median_present": -1.5499629974365234,
+    "median_absent": -1.6447858810424805,
+    "mean_unassigned": 0.003993898399071268,
+    "assigned_yes": 10
+   },
+   "flight call": {
+    "roc_auc": 0.5770857362552865,
+    "n": 1000,
+    "positives": 289,
+    "median_present": -2.0801315307617188,
+    "median_absent": -2.1890459060668945,
+    "mean_unassigned": 0.005126805709827154,
+    "assigned_yes": 10
+   },
+   "begging call": {
+    "roc_auc": 0.5782757132703827,
+    "n": 1000,
+    "positives": 196,
+    "median_present": -3.074273109436035,
+    "median_absent": -3.1937222480773926,
+    "mean_unassigned": 0.005154079403729452,
+    "assigned_yes": 0
+   },
+   "song": {
+    "roc_auc": 0.7313686043718473,
+    "n": 1000,
+    "positives": 276,
+    "median_present": -1.0903663635253906,
+    "median_absent": -2.4954586029052734,
+    "mean_unassigned": 0.0037843586198622356,
+    "assigned_yes": 127
+   },
+   "call": {
+    "roc_auc": 0.4960653607354286,
+    "n": 1000,
+    "positives": 526,
+    "median_present": -2.105429172515869,
+    "median_absent": -2.087155818939209,
+    "mean_unassigned": 0.003299093588792398,
+    "assigned_yes": 0
+   },
+   "macro_f1": {
+    "zero": 0.08298323894606159,
+    "one": 0.24958528215846032,
+    "two": 0.34552449595417944,
+    "all": 0.46166591786211175
+   }
+  }
+ },
+ "acoustic": {
+  "alarm-call-presence": {
+   "Yes": {
+    "roc_auc": 0.4587572574830606,
+    "n": 974,
+    "positives": 487,
+    "median_present": -1.8142833709716797,
+    "median_absent": -1.6783027648925781,
+    "mean_unassigned": 0.0010563043690868046,
+    "assigned_yes": 11
+   }
+  },
+  "flight-call-presence": {
+   "Yes": {
+    "roc_auc": 0.3939225,
+    "n": 2000,
+    "positives": 1000,
+    "median_present": -1.3129968643188477,
+    "median_absent": -1.010671615600586,
+    "mean_unassigned": 0.0010580217733161922,
+    "assigned_yes": 86
+   }
+  },
+  "begging-call-presence": {
+   "Yes": {
+    "roc_auc": 0.48796142063390374,
+    "n": 586,
+    "positives": 293,
+    "median_present": -2.596564292907715,
+    "median_absent": -2.5151987075805664,
+    "mean_unassigned": 0.000956014569244023,
+    "assigned_yes": 0
+   }
+  },
+  "call-type-fixed-vocab": {
+   "alarm call": {
+    "roc_auc": 0.5302398712885769,
+    "n": 1000,
+    "positives": 258,
+    "median_present": -1.842686653137207,
+    "median_absent": -1.9317255020141602,
+    "mean_unassigned": 0.004516005856637472,
+    "assigned_yes": 0
+   },
+   "flight call": {
+    "roc_auc": 0.40623129370884614,
+    "n": 1000,
+    "positives": 289,
+    "median_present": -1.9194049835205078,
+    "median_absent": -1.8014545440673828,
+    "mean_unassigned": 0.00691598146468403,
+    "assigned_yes": 1
+   },
+   "begging call": {
+    "roc_auc": 0.5313991268149051,
+    "n": 1000,
+    "positives": 196,
+    "median_present": -3.097437858581543,
+    "median_absent": -3.1268725395202637,
+    "mean_unassigned": 0.007122376243765139,
+    "assigned_yes": 0
+   },
+   "song": {
+    "roc_auc": 0.5560142925774681,
+    "n": 1000,
+    "positives": 276,
+    "median_present": -2.615835189819336,
+    "median_absent": -2.770540714263916,
+    "mean_unassigned": 0.003978948287900637,
+    "assigned_yes": 3
+   },
+   "call": {
+    "roc_auc": 0.5088198488713481,
+    "n": 1000,
+    "positives": 526,
+    "median_present": -1.8306541442871094,
+    "median_absent": -1.8282079696655273,
+    "mean_unassigned": 0.004197168705900697,
+    "assigned_yes": 0
+   },
+   "macro_f1": {
+    "zero": 0.0,
+    "one": 0.22139742966974313,
+    "two": 0.2966112016100922,
+    "all": 0.46166591786211175
+   }
+  }
+ },
+ "names": {
+  "alarm-call-presence": {
+   "Yes": {
+    "roc_auc": 0.5956765007231131,
+    "n": 974,
+    "positives": 487,
+    "median_present": 0.40057373046875,
+    "median_absent": 0.2346630096435547,
+    "mean_unassigned": 0.002875206103289197,
+    "assigned_yes": 728
+   }
+  },
+  "flight-call-presence": {
+   "Yes": {
+    "roc_auc": 0.7693345,
+    "n": 2000,
+    "positives": 1000,
+    "median_present": 0.35416507720947266,
+    "median_absent": -0.23695945739746094,
+    "mean_unassigned": 0.0029214951448092163,
+    "assigned_yes": 1026
+   }
+  },
+  "begging-call-presence": {
+   "Yes": {
+    "roc_auc": 0.5325396917844122,
+    "n": 586,
+    "positives": 293,
+    "median_present": -1.6622428894042969,
+    "median_absent": -1.7279682159423828,
+    "mean_unassigned": 0.0028746999164605963,
+    "assigned_yes": 0
+   }
+  },
+  "call-type-fixed-vocab": {
+   "alarm call": {
+    "roc_auc": 0.5933575711987296,
+    "n": 1000,
+    "positives": 258,
+    "median_present": -0.4932594299316406,
+    "median_absent": -0.6097116470336914,
+    "mean_unassigned": 0.009303763010188362,
+    "assigned_yes": 116
+   },
+   "flight call": {
+    "roc_auc": 0.6930635247397544,
+    "n": 1000,
+    "positives": 289,
+    "median_present": -0.5711460113525391,
+    "median_absent": -0.9134922027587891,
+    "mean_unassigned": 0.010488503370459838,
+    "assigned_yes": 63
+   },
+   "begging call": {
+    "roc_auc": 0.6180957457609909,
+    "n": 1000,
+    "positives": 196,
+    "median_present": -2.0119986534118652,
+    "median_absent": -2.1479225158691406,
+    "mean_unassigned": 0.009899135484405746,
+    "assigned_yes": 0
+   },
+   "song": {
+    "roc_auc": 0.7416976939706942,
+    "n": 1000,
+    "positives": 276,
+    "median_present": 1.1616640090942383,
+    "median_absent": 0.29535961151123047,
+    "mean_unassigned": 0.00872862297705752,
+    "assigned_yes": 681
+   },
+   "call": {
+    "roc_auc": 0.49788227366799825,
+    "n": 1000,
+    "positives": 526,
+    "median_present": -0.797795295715332,
+    "median_absent": -0.7803096771240234,
+    "mean_unassigned": 0.006260182815030559,
+    "assigned_yes": 1
+   },
+   "macro_f1": {
+    "zero": 0.1912493630276461,
+    "one": 0.218782507495696,
+    "two": 0.3509010744124317,
+    "all": 0.46166591786211175
+   }
+  }
+ }
+}

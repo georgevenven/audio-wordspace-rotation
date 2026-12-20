@@ -1,0 +1,22 @@
+{
+ "n": 2999,
+ "files": 2998,
+ "metric": "cider_x100",
+ "scores": {
+  "glimmer": {
+   "n": 2999,
+   "nonempty": 2999,
+   "distinct": 2974,
+   "score": 2.2639447471285887,
+   "capped": 0,
+   "empty_generation": 0
+  },
+  "raw": {
+   "n": 2999,
+   "nonempty": 2999,
+   "distinct": 2998,
+   "score": 8.369456608808605e-05
+  }
+ },
+ "primary": "glimmer"
+}

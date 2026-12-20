@@ -1,0 +1,56 @@
+[
+ {
+  "taxon": "Amphibia",
+  "absent_from_608": 1,
+  "eligible": 191,
+  "n": 50,
+  "earlier": 33,
+  "species": 50,
+  "max_files": 1
+ },
+ {
+  "taxon": "Amphibia",
+  "absent_from_608": 0,
+  "eligible": 545,
+  "n": 40,
+  "earlier": 13,
+  "species": 40,
+  "max_files": 1
+ },
+ {
+  "taxon": "Insecta",
+  "absent_from_608": 1,
+  "eligible": 115,
+  "n": 50,
+  "earlier": 33,
+  "species": 50,
+  "max_files": 1
+ },
+ {
+  "taxon": "Insecta",
+  "absent_from_608": 0,
+  "eligible": 75,
+  "n": 40,
+  "earlier": 13,
+  "species": 30,
+  "max_files": 3
+ },
+ {
+  "taxon": "Mammalia",
+  "absent_from_608": 1,
+  "eligible": 50,
+  "n": 50,
+  "earlier": 33,
+  "species": 40,
+  "max_files": 3
+ },
+ {
+  "taxon": "Mammalia",
+  "absent_from_608": 0,
+  "eligible": 75,
+  "n": 40,
+  "earlier": 13,
+  "species": 18,
+  "max_files": 4
+ }
+]

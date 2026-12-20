@@ -1,0 +1,230 @@
+{
+  "crow": {
+    "n": 29,
+    "hits": {
+      "local": 9,
+      "lcs": 15,
+      "equal_z": 15,
+      "scores": 17,
+      "strings": 18,
+      "sequences": 17
+    },
+    "full_n": 200,
+    "full_hits": {
+      "local": 140,
+      "lcs": 146,
+      "equal_z": 146,
+      "scores": 148,
+      "strings": 149,
+      "sequences": 148
+    },
+    "sequences_vs": {
+      "local": {
+        "changed": 23,
+        "wins": 14,
+        "losses": 6,
+        "both_wrong": 3,
+        "exact_p": 0.11531829833984375
+      },
+      "lcs": {
+        "changed": 7,
+        "wins": 4,
+        "losses": 2,
+        "both_wrong": 1,
+        "exact_p": 0.6875
+      },
+      "equal_z": {
+        "changed": 3,
+        "wins": 2,
+        "losses": 0,
+        "both_wrong": 1,
+        "exact_p": 0.5
+      },
+      "scores": {
+        "changed": 3,
+        "wins": 1,
+        "losses": 1,
+        "both_wrong": 1,
+        "exact_p": 1.0
+      },
+      "strings": {
+        "changed": 2,
+        "wins": 0,
+        "losses": 1,
+        "both_wrong": 1,
+        "exact_p": 1.0
+      }
+    }
+  },
+  "otter": {
+    "n": 28,
+    "hits": {
+      "local": 11,
+      "lcs": 12,
+      "equal_z": 14,
+      "scores": 11,
+      "strings": 9,
+      "sequences": 10
+    },
+    "full_n": 200,
+    "full_hits": {
+      "local": 139,
+      "lcs": 140,
+      "equal_z": 142,
+      "scores": 139,
+      "strings": 137,
+      "sequences": 138
+    },
+    "sequences_vs": {
+      "local": {
+        "changed": 24,
+        "wins": 9,
+        "losses": 10,
+        "both_wrong": 5,
+        "exact_p": 1.0
+      },
+      "lcs": {
+        "changed": 5,
+        "wins": 1,
+        "losses": 3,
+        "both_wrong": 1,
+        "exact_p": 0.625
+      },
+      "equal_z": {
+        "changed": 10,
+        "wins": 2,
+        "losses": 6,
+        "both_wrong": 2,
+        "exact_p": 0.2890625
+      },
+      "scores": {
+        "changed": 11,
+        "wins": 4,
+        "losses": 5,
+        "both_wrong": 2,
+        "exact_p": 1.0
+      },
+      "strings": {
+        "changed": 7,
+        "wins": 3,
+        "losses": 2,
+        "both_wrong": 2,
+        "exact_p": 1.0
+      }
+    }
+  },
+  "unseen": {
+    "n": 15,
+    "hits": {
+      "local": 6,
+      "lcs": 6,
+      "equal_z": 7,
+      "scores": 6,
+      "strings": 6,
+      "sequences": 5
+    },
+    "full_n": 200,
+    "full_hits": {
+      "local": 120,
+      "lcs": 120,
+      "equal_z": 121,
+      "scores": 120,
+      "strings": 120,
+      "sequences": 119
+    },
+    "sequences_vs": {
+      "local": {
+        "changed": 10,
+        "wins": 3,
+        "losses": 4,
+        "both_wrong": 3,
+        "exact_p": 1.0
+      },
+      "lcs": {
+        "changed": 5,
+        "wins": 2,
+        "losses": 3,
+        "both_wrong": 0,
+        "exact_p": 1.0
+      },
+      "equal_z": {
+        "changed": 7,
+        "wins": 2,
+        "losses": 4,
+        "both_wrong": 1,
+        "exact_p": 0.6875
+      },
+      "scores": {
+        "changed": 6,
+        "wins": 2,
+        "losses": 3,
+        "both_wrong": 1,
+        "exact_p": 1.0
+      },
+      "strings": {
+        "changed": 3,
+        "wins": 1,
+        "losses": 2,
+        "both_wrong": 0,
+        "exact_p": 1.0
+      }
+    }
+  },
+  "total": {
+    "n": 72,
+    "hits": {
+      "local": 26,
+      "lcs": 33,
+      "equal_z": 36,
+      "scores": 34,
+      "strings": 33,
+      "sequences": 32
+    },
+    "full_n": 600,
+    "full_hits": {
+      "local": 399,
+      "lcs": 406,
+      "equal_z": 409,
+      "scores": 407,
+      "strings": 406,
+      "sequences": 405
+    },
+    "sequences_vs": {
+      "local": {
+        "changed": 57,
+        "wins": 26,
+        "losses": 20,
+        "both_wrong": 11,
+        "exact_p": 0.4613911821367651
+      },
+      "lcs": {
+        "changed": 17,
+        "wins": 7,
+        "losses": 8,
+        "both_wrong": 2,
+        "exact_p": 1.0
+      },
+      "equal_z": {
+        "changed": 20,
+        "wins": 6,
+        "losses": 10,
+        "both_wrong": 4,
+        "exact_p": 0.454498291015625
+      },
+      "scores": {
+        "changed": 20,
+        "wins": 7,
+        "losses": 9,
+        "both_wrong": 4,
+        "exact_p": 0.803619384765625
+      },
+      "strings": {
+        "changed": 12,
+        "wins": 4,
+        "losses": 5,
+        "both_wrong": 3,
+        "exact_p": 1.0
+      }
+    }
+  }
+}

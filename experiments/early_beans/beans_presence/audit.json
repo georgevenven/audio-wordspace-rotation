@@ -1,0 +1,52 @@
+{
+ "m47": {
+  "model": "gpt-6.3-astra",
+  "reasoningEffort": "low",
+  "serviceTier": "default",
+  "runCount": 1,
+  "completed": "2026-12-18T22:02:23.960Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_presence/inputs/m47.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "r16": {
+  "model": "gpt-6.3-astra",
+  "reasoningEffort": "low",
+  "serviceTier": "default",
+  "runCount": 1,
+  "completed": "2026-12-18T22:02:41.453Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_presence/inputs/r16.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "h54": {
+  "model": "gpt-6.3-astra",
+  "reasoningEffort": "low",
+  "serviceTier": "default",
+  "runCount": 1,
+  "completed": "2026-12-18T22:02:59.633Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_presence/inputs/h54.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "c29": {
+  "model": "gpt-6.3-astra",
+  "reasoningEffort": "low",
+  "serviceTier": "default",
+  "runCount": 1,
+  "completed": "2026-12-18T22:03:29.239Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_presence/inputs/c29.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ },
+ "w83": {
+  "model": "gpt-6.3-astra",
+  "reasoningEffort": "low",
+  "serviceTier": "default",
+  "runCount": 1,
+  "completed": "2026-12-18T22:03:48.325Z",
+  "soleCommand": "$ /bin/bash -lc 'cat /home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_presence/inputs/w83.txt'",
+  "entire_prompt_verified": true,
+  "status": "completed"
+ }
+}

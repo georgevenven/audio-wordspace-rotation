@@ -1,0 +1,1516 @@
+{
+  "bird-presence": {
+    "n_ref": 199,
+    "n_species": 200,
+    "scores": {
+      "neural": {
+        "n": 200,
+        "hits": 114,
+        "accuracy": 0.57,
+        "positive": 100,
+        "negative": 100,
+        "TP": 39,
+        "TN": 75,
+        "FN": 61,
+        "FP": 25,
+        "sensitivity": 0.39,
+        "specificity": 0.75,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 22,
+            "hits": 15,
+            "accuracy": 0.6818181818181818,
+            "positive": 0,
+            "negative": 22,
+            "TP": 0,
+            "TN": 15,
+            "FN": 0,
+            "FP": 7,
+            "sensitivity": null,
+            "specificity": 0.6818181818181818,
+            "valid": 22
+          },
+          "Aves": {
+            "n": 100,
+            "hits": 39,
+            "accuracy": 0.39,
+            "positive": 100,
+            "negative": 0,
+            "TP": 39,
+            "TN": 0,
+            "FN": 61,
+            "FP": 0,
+            "sensitivity": 0.39,
+            "specificity": null,
+            "valid": 100
+          },
+          "Insecta": {
+            "n": 53,
+            "hits": 40,
+            "accuracy": 0.7547169811320755,
+            "positive": 0,
+            "negative": 53,
+            "TP": 0,
+            "TN": 40,
+            "FN": 0,
+            "FP": 13,
+            "sensitivity": null,
+            "specificity": 0.7547169811320755,
+            "valid": 53
+          },
+          "Mammalia": {
+            "n": 23,
+            "hits": 18,
+            "accuracy": 0.782608695652174,
+            "positive": 0,
+            "negative": 23,
+            "TP": 0,
+            "TN": 18,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.782608695652174,
+            "valid": 23
+          },
+          "Squamata": {
+            "n": 2,
+            "hits": 2,
+            "accuracy": 1.0,
+            "positive": 0,
+            "negative": 2,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 0,
+            "sensitivity": null,
+            "specificity": 1.0,
+            "valid": 2
+          }
+        },
+        "auc": 0.6608,
+        "ci95": [
+          0.505,
+          0.635
+        ],
+        "excluding_short": {
+          "n": 200,
+          "hits": 114,
+          "accuracy": 0.57,
+          "positive": 100,
+          "negative": 100,
+          "TP": 39,
+          "TN": 75,
+          "FN": 61,
+          "FP": 25,
+          "sensitivity": 0.39,
+          "specificity": 0.75,
+          "valid": 200
+        }
+      },
+      "swapped": {
+        "n": 200,
+        "hits": 104,
+        "accuracy": 0.52,
+        "positive": 100,
+        "negative": 100,
+        "TP": 40,
+        "TN": 64,
+        "FN": 60,
+        "FP": 36,
+        "sensitivity": 0.4,
+        "specificity": 0.64,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 22,
+            "hits": 14,
+            "accuracy": 0.6363636363636364,
+            "positive": 0,
+            "negative": 22,
+            "TP": 0,
+            "TN": 14,
+            "FN": 0,
+            "FP": 8,
+            "sensitivity": null,
+            "specificity": 0.6363636363636364,
+            "valid": 22
+          },
+          "Aves": {
+            "n": 100,
+            "hits": 40,
+            "accuracy": 0.4,
+            "positive": 100,
+            "negative": 0,
+            "TP": 40,
+            "TN": 0,
+            "FN": 60,
+            "FP": 0,
+            "sensitivity": 0.4,
+            "specificity": null,
+            "valid": 100
+          },
+          "Insecta": {
+            "n": 53,
+            "hits": 34,
+            "accuracy": 0.6415094339622641,
+            "positive": 0,
+            "negative": 53,
+            "TP": 0,
+            "TN": 34,
+            "FN": 0,
+            "FP": 19,
+            "sensitivity": null,
+            "specificity": 0.6415094339622641,
+            "valid": 53
+          },
+          "Mammalia": {
+            "n": 23,
+            "hits": 15,
+            "accuracy": 0.6521739130434783,
+            "positive": 0,
+            "negative": 23,
+            "TP": 0,
+            "TN": 15,
+            "FN": 0,
+            "FP": 8,
+            "sensitivity": null,
+            "specificity": 0.6521739130434783,
+            "valid": 23
+          },
+          "Squamata": {
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "positive": 0,
+            "negative": 2,
+            "TP": 0,
+            "TN": 1,
+            "FN": 0,
+            "FP": 1,
+            "sensitivity": null,
+            "specificity": 0.5,
+            "valid": 2
+          }
+        },
+        "auc": 0.5259,
+        "ci95": [
+          0.455,
+          0.585
+        ],
+        "excluding_short": {
+          "n": 200,
+          "hits": 104,
+          "accuracy": 0.52,
+          "positive": 100,
+          "negative": 100,
+          "TP": 40,
+          "TN": 64,
+          "FN": 60,
+          "FP": 36,
+          "sensitivity": 0.4,
+          "specificity": 0.64,
+          "valid": 200
+        }
+      },
+      "mel": {
+        "n": 200,
+        "hits": 106,
+        "accuracy": 0.53,
+        "positive": 100,
+        "negative": 100,
+        "TP": 35,
+        "TN": 71,
+        "FN": 65,
+        "FP": 29,
+        "sensitivity": 0.35,
+        "specificity": 0.71,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 22,
+            "hits": 17,
+            "accuracy": 0.7727272727272727,
+            "positive": 0,
+            "negative": 22,
+            "TP": 0,
+            "TN": 17,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.7727272727272727,
+            "valid": 22
+          },
+          "Aves": {
+            "n": 100,
+            "hits": 35,
+            "accuracy": 0.35,
+            "positive": 100,
+            "negative": 0,
+            "TP": 35,
+            "TN": 0,
+            "FN": 65,
+            "FP": 0,
+            "sensitivity": 0.35,
+            "specificity": null,
+            "valid": 100
+          },
+          "Insecta": {
+            "n": 53,
+            "hits": 34,
+            "accuracy": 0.6415094339622641,
+            "positive": 0,
+            "negative": 53,
+            "TP": 0,
+            "TN": 34,
+            "FN": 0,
+            "FP": 19,
+            "sensitivity": null,
+            "specificity": 0.6415094339622641,
+            "valid": 53
+          },
+          "Mammalia": {
+            "n": 23,
+            "hits": 18,
+            "accuracy": 0.782608695652174,
+            "positive": 0,
+            "negative": 23,
+            "TP": 0,
+            "TN": 18,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.782608695652174,
+            "valid": 23
+          },
+          "Squamata": {
+            "n": 2,
+            "hits": 2,
+            "accuracy": 1.0,
+            "positive": 0,
+            "negative": 2,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 0,
+            "sensitivity": null,
+            "specificity": 1.0,
+            "valid": 2
+          }
+        },
+        "auc": 0.5884,
+        "ci95": [
+          0.465,
+          0.595
+        ],
+        "excluding_short": {
+          "n": 200,
+          "hits": 106,
+          "accuracy": 0.53,
+          "positive": 100,
+          "negative": 100,
+          "TP": 35,
+          "TN": 71,
+          "FN": 65,
+          "FP": 29,
+          "sensitivity": 0.35,
+          "specificity": 0.71,
+          "valid": 200
+        }
+      },
+      "hz_rule": {
+        "n": 200,
+        "hits": 106,
+        "accuracy": 0.53,
+        "positive": 100,
+        "negative": 100,
+        "TP": 61,
+        "TN": 45,
+        "FN": 39,
+        "FP": 55,
+        "sensitivity": 0.61,
+        "specificity": 0.45,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 22,
+            "hits": 9,
+            "accuracy": 0.4090909090909091,
+            "positive": 0,
+            "negative": 22,
+            "TP": 0,
+            "TN": 9,
+            "FN": 0,
+            "FP": 13,
+            "sensitivity": null,
+            "specificity": 0.4090909090909091,
+            "valid": 22
+          },
+          "Aves": {
+            "n": 100,
+            "hits": 61,
+            "accuracy": 0.61,
+            "positive": 100,
+            "negative": 0,
+            "TP": 61,
+            "TN": 0,
+            "FN": 39,
+            "FP": 0,
+            "sensitivity": 0.61,
+            "specificity": null,
+            "valid": 100
+          },
+          "Insecta": {
+            "n": 53,
+            "hits": 22,
+            "accuracy": 0.41509433962264153,
+            "positive": 0,
+            "negative": 53,
+            "TP": 0,
+            "TN": 22,
+            "FN": 0,
+            "FP": 31,
+            "sensitivity": null,
+            "specificity": 0.41509433962264153,
+            "valid": 53
+          },
+          "Mammalia": {
+            "n": 23,
+            "hits": 12,
+            "accuracy": 0.5217391304347826,
+            "positive": 0,
+            "negative": 23,
+            "TP": 0,
+            "TN": 12,
+            "FN": 0,
+            "FP": 11,
+            "sensitivity": null,
+            "specificity": 0.5217391304347826,
+            "valid": 23
+          },
+          "Squamata": {
+            "n": 2,
+            "hits": 2,
+            "accuracy": 1.0,
+            "positive": 0,
+            "negative": 2,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 0,
+            "sensitivity": null,
+            "specificity": 1.0,
+            "valid": 2
+          }
+        },
+        "auc": 0.53,
+        "ci95": [
+          0.46,
+          0.6
+        ],
+        "excluding_short": {
+          "n": 200,
+          "hits": 106,
+          "accuracy": 0.53,
+          "positive": 100,
+          "negative": 100,
+          "TP": 61,
+          "TN": 45,
+          "FN": 39,
+          "FP": 55,
+          "sensitivity": 0.61,
+          "specificity": 0.45,
+          "valid": 200
+        }
+      },
+      "knn": {
+        "n": 200,
+        "hits": 116,
+        "accuracy": 0.58,
+        "positive": 100,
+        "negative": 100,
+        "TP": 31,
+        "TN": 85,
+        "FN": 69,
+        "FP": 15,
+        "sensitivity": 0.31,
+        "specificity": 0.85,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 22,
+            "hits": 17,
+            "accuracy": 0.7727272727272727,
+            "positive": 0,
+            "negative": 22,
+            "TP": 0,
+            "TN": 17,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.7727272727272727,
+            "valid": 22
+          },
+          "Aves": {
+            "n": 100,
+            "hits": 31,
+            "accuracy": 0.31,
+            "positive": 100,
+            "negative": 0,
+            "TP": 31,
+            "TN": 0,
+            "FN": 69,
+            "FP": 0,
+            "sensitivity": 0.31,
+            "specificity": null,
+            "valid": 100
+          },
+          "Insecta": {
+            "n": 53,
+            "hits": 45,
+            "accuracy": 0.8490566037735849,
+            "positive": 0,
+            "negative": 53,
+            "TP": 0,
+            "TN": 45,
+            "FN": 0,
+            "FP": 8,
+            "sensitivity": null,
+            "specificity": 0.8490566037735849,
+            "valid": 53
+          },
+          "Mammalia": {
+            "n": 23,
+            "hits": 21,
+            "accuracy": 0.9130434782608695,
+            "positive": 0,
+            "negative": 23,
+            "TP": 0,
+            "TN": 21,
+            "FN": 0,
+            "FP": 2,
+            "sensitivity": null,
+            "specificity": 0.9130434782608695,
+            "valid": 23
+          },
+          "Squamata": {
+            "n": 2,
+            "hits": 2,
+            "accuracy": 1.0,
+            "positive": 0,
+            "negative": 2,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 0,
+            "sensitivity": null,
+            "specificity": 1.0,
+            "valid": 2
+          }
+        },
+        "auc": 0.6631,
+        "ci95": [
+          0.525,
+          0.635
+        ],
+        "excluding_short": {
+          "n": 200,
+          "hits": 116,
+          "accuracy": 0.58,
+          "positive": 100,
+          "negative": 100,
+          "TP": 31,
+          "TN": 85,
+          "FN": 69,
+          "FP": 15,
+          "sensitivity": 0.31,
+          "specificity": 0.85,
+          "valid": 200
+        }
+      },
+      "direct_labels": {
+        "n": 200,
+        "hits": 111,
+        "accuracy": 0.555,
+        "positive": 100,
+        "negative": 100,
+        "TP": 37,
+        "TN": 74,
+        "FN": 63,
+        "FP": 26,
+        "sensitivity": 0.37,
+        "specificity": 0.74,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 22,
+            "hits": 14,
+            "accuracy": 0.6363636363636364,
+            "positive": 0,
+            "negative": 22,
+            "TP": 0,
+            "TN": 14,
+            "FN": 0,
+            "FP": 8,
+            "sensitivity": null,
+            "specificity": 0.6363636363636364,
+            "valid": 22
+          },
+          "Aves": {
+            "n": 100,
+            "hits": 37,
+            "accuracy": 0.37,
+            "positive": 100,
+            "negative": 0,
+            "TP": 37,
+            "TN": 0,
+            "FN": 63,
+            "FP": 0,
+            "sensitivity": 0.37,
+            "specificity": null,
+            "valid": 100
+          },
+          "Insecta": {
+            "n": 53,
+            "hits": 41,
+            "accuracy": 0.7735849056603774,
+            "positive": 0,
+            "negative": 53,
+            "TP": 0,
+            "TN": 41,
+            "FN": 0,
+            "FP": 12,
+            "sensitivity": null,
+            "specificity": 0.7735849056603774,
+            "valid": 53
+          },
+          "Mammalia": {
+            "n": 23,
+            "hits": 18,
+            "accuracy": 0.782608695652174,
+            "positive": 0,
+            "negative": 23,
+            "TP": 0,
+            "TN": 18,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.782608695652174,
+            "valid": 23
+          },
+          "Squamata": {
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "positive": 0,
+            "negative": 2,
+            "TP": 0,
+            "TN": 1,
+            "FN": 0,
+            "FP": 1,
+            "sensitivity": null,
+            "specificity": 0.5,
+            "valid": 2
+          }
+        },
+        "auc": 0.5945,
+        "ci95": [
+          0.49,
+          0.62
+        ],
+        "excluding_short": {
+          "n": 200,
+          "hits": 111,
+          "accuracy": 0.555,
+          "positive": 100,
+          "negative": 100,
+          "TP": 37,
+          "TN": 74,
+          "FN": 63,
+          "FP": 26,
+          "sensitivity": 0.37,
+          "specificity": 0.74,
+          "valid": 200
+        }
+      },
+      "combined_labels": {
+        "n": 200,
+        "hits": 112,
+        "accuracy": 0.56,
+        "positive": 100,
+        "negative": 100,
+        "TP": 39,
+        "TN": 73,
+        "FN": 61,
+        "FP": 27,
+        "sensitivity": 0.39,
+        "specificity": 0.73,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 22,
+            "hits": 14,
+            "accuracy": 0.6363636363636364,
+            "positive": 0,
+            "negative": 22,
+            "TP": 0,
+            "TN": 14,
+            "FN": 0,
+            "FP": 8,
+            "sensitivity": null,
+            "specificity": 0.6363636363636364,
+            "valid": 22
+          },
+          "Aves": {
+            "n": 100,
+            "hits": 39,
+            "accuracy": 0.39,
+            "positive": 100,
+            "negative": 0,
+            "TP": 39,
+            "TN": 0,
+            "FN": 61,
+            "FP": 0,
+            "sensitivity": 0.39,
+            "specificity": null,
+            "valid": 100
+          },
+          "Insecta": {
+            "n": 53,
+            "hits": 40,
+            "accuracy": 0.7547169811320755,
+            "positive": 0,
+            "negative": 53,
+            "TP": 0,
+            "TN": 40,
+            "FN": 0,
+            "FP": 13,
+            "sensitivity": null,
+            "specificity": 0.7547169811320755,
+            "valid": 53
+          },
+          "Mammalia": {
+            "n": 23,
+            "hits": 18,
+            "accuracy": 0.782608695652174,
+            "positive": 0,
+            "negative": 23,
+            "TP": 0,
+            "TN": 18,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.782608695652174,
+            "valid": 23
+          },
+          "Squamata": {
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "positive": 0,
+            "negative": 2,
+            "TP": 0,
+            "TN": 1,
+            "FN": 0,
+            "FP": 1,
+            "sensitivity": null,
+            "specificity": 0.5,
+            "valid": 2
+          }
+        },
+        "auc": 0.6052,
+        "ci95": [
+          0.495,
+          0.625
+        ],
+        "excluding_short": {
+          "n": 200,
+          "hits": 112,
+          "accuracy": 0.56,
+          "positive": 100,
+          "negative": 100,
+          "TP": 39,
+          "TN": 73,
+          "FN": 61,
+          "FP": 27,
+          "sensitivity": 0.39,
+          "specificity": 0.73,
+          "valid": 200
+        }
+      }
+    },
+    "contrasts": {
+      "neural-swapped": {
+        "delta": 0.05,
+        "ci95": [
+          -0.015,
+          0.115
+        ],
+        "gains": 26,
+        "losses": 16
+      },
+      "neural-mel": {
+        "delta": 0.04,
+        "ci95": [
+          -0.015,
+          0.095
+        ],
+        "gains": 19,
+        "losses": 11
+      },
+      "neural-hz_rule": {
+        "delta": 0.04,
+        "ci95": [
+          -0.04,
+          0.12
+        ],
+        "gains": 45,
+        "losses": 37
+      },
+      "neural-knn": {
+        "delta": -0.01,
+        "ci95": [
+          -0.06,
+          0.04
+        ],
+        "gains": 14,
+        "losses": 16
+      },
+      "neural-direct_labels": {
+        "delta": 0.015,
+        "ci95": [
+          -0.025,
+          0.055
+        ],
+        "gains": 10,
+        "losses": 7
+      },
+      "neural-combined_labels": {
+        "delta": 0.01,
+        "ci95": [
+          -0.03,
+          0.05
+        ],
+        "gains": 9,
+        "losses": 7
+      }
+    },
+    "permutation": {
+      "n": 20000,
+      "mean": 0.500853,
+      "ci95": [
+        0.385,
+        0.62
+      ],
+      "p_ge_observed": 0.16379181040947952
+    }
+  },
+  "amphibian-presence": {
+    "n_ref": 200,
+    "n_species": 200,
+    "scores": {
+      "neural": {
+        "n": 200,
+        "hits": 116,
+        "accuracy": 0.58,
+        "positive": 100,
+        "negative": 100,
+        "TP": 71,
+        "TN": 45,
+        "FN": 29,
+        "FP": 55,
+        "sensitivity": 0.71,
+        "specificity": 0.45,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 100,
+            "hits": 71,
+            "accuracy": 0.71,
+            "positive": 100,
+            "negative": 0,
+            "TP": 71,
+            "TN": 0,
+            "FN": 29,
+            "FP": 0,
+            "sensitivity": 0.71,
+            "specificity": null,
+            "valid": 100
+          },
+          "Aves": {
+            "n": 89,
+            "hits": 42,
+            "accuracy": 0.47191011235955055,
+            "positive": 0,
+            "negative": 89,
+            "TP": 0,
+            "TN": 42,
+            "FN": 0,
+            "FP": 47,
+            "sensitivity": null,
+            "specificity": 0.47191011235955055,
+            "valid": 89
+          },
+          "Insecta": {
+            "n": 6,
+            "hits": 1,
+            "accuracy": 0.16666666666666666,
+            "positive": 0,
+            "negative": 6,
+            "TP": 0,
+            "TN": 1,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.16666666666666666,
+            "valid": 6
+          },
+          "Mammalia": {
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "positive": 0,
+            "negative": 5,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 3,
+            "sensitivity": null,
+            "specificity": 0.4,
+            "valid": 5
+          }
+        },
+        "auc": 0.6284,
+        "ci95": [
+          0.515,
+          0.645
+        ],
+        "excluding_short": {
+          "n": 199,
+          "hits": 116,
+          "accuracy": 0.5829145728643216,
+          "positive": 99,
+          "negative": 100,
+          "TP": 71,
+          "TN": 45,
+          "FN": 28,
+          "FP": 55,
+          "sensitivity": 0.7171717171717171,
+          "specificity": 0.45,
+          "valid": 199
+        }
+      },
+      "swapped": {
+        "n": 200,
+        "hits": 92,
+        "accuracy": 0.46,
+        "positive": 100,
+        "negative": 100,
+        "TP": 43,
+        "TN": 49,
+        "FN": 57,
+        "FP": 51,
+        "sensitivity": 0.43,
+        "specificity": 0.49,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 100,
+            "hits": 43,
+            "accuracy": 0.43,
+            "positive": 100,
+            "negative": 0,
+            "TP": 43,
+            "TN": 0,
+            "FN": 57,
+            "FP": 0,
+            "sensitivity": 0.43,
+            "specificity": null,
+            "valid": 100
+          },
+          "Aves": {
+            "n": 89,
+            "hits": 44,
+            "accuracy": 0.4943820224719101,
+            "positive": 0,
+            "negative": 89,
+            "TP": 0,
+            "TN": 44,
+            "FN": 0,
+            "FP": 45,
+            "sensitivity": null,
+            "specificity": 0.4943820224719101,
+            "valid": 89
+          },
+          "Insecta": {
+            "n": 6,
+            "hits": 0,
+            "accuracy": 0.0,
+            "positive": 0,
+            "negative": 6,
+            "TP": 0,
+            "TN": 0,
+            "FN": 0,
+            "FP": 6,
+            "sensitivity": null,
+            "specificity": 0.0,
+            "valid": 6
+          },
+          "Mammalia": {
+            "n": 5,
+            "hits": 5,
+            "accuracy": 1.0,
+            "positive": 0,
+            "negative": 5,
+            "TP": 0,
+            "TN": 5,
+            "FN": 0,
+            "FP": 0,
+            "sensitivity": null,
+            "specificity": 1.0,
+            "valid": 5
+          }
+        },
+        "auc": 0.439,
+        "ci95": [
+          0.39,
+          0.53
+        ],
+        "excluding_short": {
+          "n": 199,
+          "hits": 92,
+          "accuracy": 0.4623115577889447,
+          "positive": 99,
+          "negative": 100,
+          "TP": 43,
+          "TN": 49,
+          "FN": 56,
+          "FP": 51,
+          "sensitivity": 0.43434343434343436,
+          "specificity": 0.49,
+          "valid": 199
+        }
+      },
+      "mel": {
+        "n": 200,
+        "hits": 103,
+        "accuracy": 0.515,
+        "positive": 100,
+        "negative": 100,
+        "TP": 67,
+        "TN": 36,
+        "FN": 33,
+        "FP": 64,
+        "sensitivity": 0.67,
+        "specificity": 0.36,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 100,
+            "hits": 67,
+            "accuracy": 0.67,
+            "positive": 100,
+            "negative": 0,
+            "TP": 67,
+            "TN": 0,
+            "FN": 33,
+            "FP": 0,
+            "sensitivity": 0.67,
+            "specificity": null,
+            "valid": 100
+          },
+          "Aves": {
+            "n": 89,
+            "hits": 33,
+            "accuracy": 0.3707865168539326,
+            "positive": 0,
+            "negative": 89,
+            "TP": 0,
+            "TN": 33,
+            "FN": 0,
+            "FP": 56,
+            "sensitivity": null,
+            "specificity": 0.3707865168539326,
+            "valid": 89
+          },
+          "Insecta": {
+            "n": 6,
+            "hits": 1,
+            "accuracy": 0.16666666666666666,
+            "positive": 0,
+            "negative": 6,
+            "TP": 0,
+            "TN": 1,
+            "FN": 0,
+            "FP": 5,
+            "sensitivity": null,
+            "specificity": 0.16666666666666666,
+            "valid": 6
+          },
+          "Mammalia": {
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "positive": 0,
+            "negative": 5,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 3,
+            "sensitivity": null,
+            "specificity": 0.4,
+            "valid": 5
+          }
+        },
+        "auc": 0.5748,
+        "ci95": [
+          0.45,
+          0.58
+        ],
+        "excluding_short": {
+          "n": 199,
+          "hits": 103,
+          "accuracy": 0.5175879396984925,
+          "positive": 99,
+          "negative": 100,
+          "TP": 67,
+          "TN": 36,
+          "FN": 32,
+          "FP": 64,
+          "sensitivity": 0.6767676767676768,
+          "specificity": 0.36,
+          "valid": 199
+        }
+      },
+      "hz_rule": {
+        "n": 200,
+        "hits": 115,
+        "accuracy": 0.575,
+        "positive": 100,
+        "negative": 100,
+        "TP": 49,
+        "TN": 66,
+        "FN": 51,
+        "FP": 34,
+        "sensitivity": 0.49,
+        "specificity": 0.66,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 100,
+            "hits": 49,
+            "accuracy": 0.49,
+            "positive": 100,
+            "negative": 0,
+            "TP": 49,
+            "TN": 0,
+            "FN": 51,
+            "FP": 0,
+            "sensitivity": 0.49,
+            "specificity": null,
+            "valid": 100
+          },
+          "Aves": {
+            "n": 89,
+            "hits": 60,
+            "accuracy": 0.6741573033707865,
+            "positive": 0,
+            "negative": 89,
+            "TP": 0,
+            "TN": 60,
+            "FN": 0,
+            "FP": 29,
+            "sensitivity": null,
+            "specificity": 0.6741573033707865,
+            "valid": 89
+          },
+          "Insecta": {
+            "n": 6,
+            "hits": 4,
+            "accuracy": 0.6666666666666666,
+            "positive": 0,
+            "negative": 6,
+            "TP": 0,
+            "TN": 4,
+            "FN": 0,
+            "FP": 2,
+            "sensitivity": null,
+            "specificity": 0.6666666666666666,
+            "valid": 6
+          },
+          "Mammalia": {
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "positive": 0,
+            "negative": 5,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 3,
+            "sensitivity": null,
+            "specificity": 0.4,
+            "valid": 5
+          }
+        },
+        "auc": 0.575,
+        "ci95": [
+          0.51,
+          0.64
+        ],
+        "excluding_short": {
+          "n": 199,
+          "hits": 114,
+          "accuracy": 0.5728643216080402,
+          "positive": 99,
+          "negative": 100,
+          "TP": 48,
+          "TN": 66,
+          "FN": 51,
+          "FP": 34,
+          "sensitivity": 0.48484848484848486,
+          "specificity": 0.66,
+          "valid": 199
+        }
+      },
+      "knn": {
+        "n": 200,
+        "hits": 125,
+        "accuracy": 0.625,
+        "positive": 100,
+        "negative": 100,
+        "TP": 82,
+        "TN": 43,
+        "FN": 18,
+        "FP": 57,
+        "sensitivity": 0.82,
+        "specificity": 0.43,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 100,
+            "hits": 82,
+            "accuracy": 0.82,
+            "positive": 100,
+            "negative": 0,
+            "TP": 82,
+            "TN": 0,
+            "FN": 18,
+            "FP": 0,
+            "sensitivity": 0.82,
+            "specificity": null,
+            "valid": 100
+          },
+          "Aves": {
+            "n": 89,
+            "hits": 38,
+            "accuracy": 0.42696629213483145,
+            "positive": 0,
+            "negative": 89,
+            "TP": 0,
+            "TN": 38,
+            "FN": 0,
+            "FP": 51,
+            "sensitivity": null,
+            "specificity": 0.42696629213483145,
+            "valid": 89
+          },
+          "Insecta": {
+            "n": 6,
+            "hits": 3,
+            "accuracy": 0.5,
+            "positive": 0,
+            "negative": 6,
+            "TP": 0,
+            "TN": 3,
+            "FN": 0,
+            "FP": 3,
+            "sensitivity": null,
+            "specificity": 0.5,
+            "valid": 6
+          },
+          "Mammalia": {
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "positive": 0,
+            "negative": 5,
+            "TP": 0,
+            "TN": 2,
+            "FN": 0,
+            "FP": 3,
+            "sensitivity": null,
+            "specificity": 0.4,
+            "valid": 5
+          }
+        },
+        "auc": 0.71245,
+        "ci95": [
+          0.565,
+          0.685
+        ],
+        "excluding_short": {
+          "n": 199,
+          "hits": 124,
+          "accuracy": 0.6231155778894473,
+          "positive": 99,
+          "negative": 100,
+          "TP": 81,
+          "TN": 43,
+          "FN": 18,
+          "FP": 57,
+          "sensitivity": 0.8181818181818182,
+          "specificity": 0.43,
+          "valid": 199
+        }
+      },
+      "direct_labels": {
+        "n": 200,
+        "hits": 120,
+        "accuracy": 0.6,
+        "positive": 100,
+        "negative": 100,
+        "TP": 69,
+        "TN": 51,
+        "FN": 31,
+        "FP": 49,
+        "sensitivity": 0.69,
+        "specificity": 0.51,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 100,
+            "hits": 69,
+            "accuracy": 0.69,
+            "positive": 100,
+            "negative": 0,
+            "TP": 69,
+            "TN": 0,
+            "FN": 31,
+            "FP": 0,
+            "sensitivity": 0.69,
+            "specificity": null,
+            "valid": 100
+          },
+          "Aves": {
+            "n": 89,
+            "hits": 50,
+            "accuracy": 0.5617977528089888,
+            "positive": 0,
+            "negative": 89,
+            "TP": 0,
+            "TN": 50,
+            "FN": 0,
+            "FP": 39,
+            "sensitivity": null,
+            "specificity": 0.5617977528089888,
+            "valid": 89
+          },
+          "Insecta": {
+            "n": 6,
+            "hits": 0,
+            "accuracy": 0.0,
+            "positive": 0,
+            "negative": 6,
+            "TP": 0,
+            "TN": 0,
+            "FN": 0,
+            "FP": 6,
+            "sensitivity": null,
+            "specificity": 0.0,
+            "valid": 6
+          },
+          "Mammalia": {
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "positive": 0,
+            "negative": 5,
+            "TP": 0,
+            "TN": 1,
+            "FN": 0,
+            "FP": 4,
+            "sensitivity": null,
+            "specificity": 0.2,
+            "valid": 5
+          }
+        },
+        "auc": 0.6759,
+        "ci95": [
+          0.535,
+          0.665
+        ],
+        "excluding_short": {
+          "n": 199,
+          "hits": 120,
+          "accuracy": 0.6030150753768844,
+          "positive": 99,
+          "negative": 100,
+          "TP": 69,
+          "TN": 51,
+          "FN": 30,
+          "FP": 49,
+          "sensitivity": 0.696969696969697,
+          "specificity": 0.51,
+          "valid": 199
+        }
+      },
+      "combined_labels": {
+        "n": 200,
+        "hits": 114,
+        "accuracy": 0.57,
+        "positive": 100,
+        "negative": 100,
+        "TP": 65,
+        "TN": 49,
+        "FN": 35,
+        "FP": 51,
+        "sensitivity": 0.65,
+        "specificity": 0.49,
+        "valid": 200,
+        "by_taxon": {
+          "Amphibia": {
+            "n": 100,
+            "hits": 65,
+            "accuracy": 0.65,
+            "positive": 100,
+            "negative": 0,
+            "TP": 65,
+            "TN": 0,
+            "FN": 35,
+            "FP": 0,
+            "sensitivity": 0.65,
+            "specificity": null,
+            "valid": 100
+          },
+          "Aves": {
+            "n": 89,
+            "hits": 46,
+            "accuracy": 0.5168539325842697,
+            "positive": 0,
+            "negative": 89,
+            "TP": 0,
+            "TN": 46,
+            "FN": 0,
+            "FP": 43,
+            "sensitivity": null,
+            "specificity": 0.5168539325842697,
+            "valid": 89
+          },
+          "Insecta": {
+            "n": 6,
+            "hits": 0,
+            "accuracy": 0.0,
+            "positive": 0,
+            "negative": 6,
+            "TP": 0,
+            "TN": 0,
+            "FN": 0,
+            "FP": 6,
+            "sensitivity": null,
+            "specificity": 0.0,
+            "valid": 6
+          },
+          "Mammalia": {
+            "n": 5,
+            "hits": 3,
+            "accuracy": 0.6,
+            "positive": 0,
+            "negative": 5,
+            "TP": 0,
+            "TN": 3,
+            "FN": 0,
+            "FP": 2,
+            "sensitivity": null,
+            "specificity": 0.6,
+            "valid": 5
+          }
+        },
+        "auc": 0.6209,
+        "ci95": [
+          0.5,
+          0.635
+        ],
+        "excluding_short": {
+          "n": 199,
+          "hits": 114,
+          "accuracy": 0.5728643216080402,
+          "positive": 99,
+          "negative": 100,
+          "TP": 65,
+          "TN": 49,
+          "FN": 34,
+          "FP": 51,
+          "sensitivity": 0.6565656565656566,
+          "specificity": 0.49,
+          "valid": 199
+        }
+      }
+    },
+    "contrasts": {
+      "neural-swapped": {
+        "delta": 0.12,
+        "ci95": [
+          0.03,
+          0.21
+        ],
+        "gains": 57,
+        "losses": 33
+      },
+      "neural-mel": {
+        "delta": 0.065,
+        "ci95": [
+          0.01,
+          0.12
+        ],
+        "gains": 22,
+        "losses": 9
+      },
+      "neural-hz_rule": {
+        "delta": 0.005,
+        "ci95": [
+          -0.075,
+          0.085
+        ],
+        "gains": 37,
+        "losses": 36
+      },
+      "neural-knn": {
+        "delta": -0.045,
+        "ci95": [
+          -0.11,
+          0.02
+        ],
+        "gains": 17,
+        "losses": 26
+      },
+      "neural-direct_labels": {
+        "delta": -0.02,
+        "ci95": [
+          -0.085,
+          0.045
+        ],
+        "gains": 20,
+        "losses": 24
+      },
+      "neural-combined_labels": {
+        "delta": 0.01,
+        "ci95": [
+          -0.06,
+          0.08
+        ],
+        "gains": 27,
+        "losses": 25
+      }
+    },
+    "permutation": {
+      "n": 20000,
+      "mean": 0.49886,
+      "ci95": [
+        0.385,
+        0.62
+      ],
+      "p_ge_observed": 0.11179441027948603
+    }
+  }
+}

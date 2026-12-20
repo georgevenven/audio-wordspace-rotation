@@ -1,0 +1,18 @@
+# From descriptions to playable examples
+
+The inverse problem recovered an approximation of the spectrogram from final-layer SongMAE features and asked Glimmer to interpret acoustic measurements. Here the direction is reversed. Glimmer only sees an individual acoustic description and translates it into a small sound program. A conventional synthesizer renders possible examples. A frozen encoder hears these generated examples and the real recording. This creates a labeled acoustic reference set from expert descriptions at inference time. No real example or correct answer is used to generate any reference.
+
+## Scope
+
+Use the 200 carrion crow descriptions, 289 general acoustic description questions and 40 supplementary zebra questions in BEANS-Next. The first is the primary study. We previously scored questions in all three sets, so this new analysis is exploratory. This design concerns choices with explicit acoustic detail. It does not test recognition of an unfamiliar species name. Compare to the published tier specialist on the two headline tasks. All present methods use the same 10-second window limit. We know the central location of the queried call in a 3-second crow recording. No segmentation marks are supplied. The shorter zebra clips or longer general recordings may contain multiple calls.
+
+## Sound design
+
+Each unique option gets its own collection of seven independent requests to Glimmer. Use a common palette of duration, strongest frequency, harmonic spacing, texture, grouping, contour and modulation controls. Do not supply the question or competing answers. For the crow set only, tell Glimmer it is recreating a crow call. Do not expose sequence numbers or signals. Render twelve three-second, center-positioned sketches per option. Preserve the most likely program, sample variations from its component distributions and vary pitch, timing, spectral envelope, noise floor, and phase. Use the same random seeds across alternatives so a choice cannot be identified by the noise. Render broadband sounds, harmonics, whistles, amplitude modulation and glides with elementary signal processing. Keep every option, including ambiguous or physically awkward descriptions.
+
+## Readouts
+
+Use only the last SongMAE hidden sequence at 25 ms resolution for the primary real and fabricated representations. The inputs have no spectrogram, inverse, direct duration measurement, metadata, text, cosine-to-text signal or species head. Build features for texture and envelope timing with shared code. Use a fixed blend of both. Average the artificial feature vectors for a single option and select the nearest by cosine. This is a test of Glimmer as a generator of an acoustic reference system. It does not require it to read the real vector. Disclose any contribution from timing and compare to a no-network baseline with the same sound programs and log-mel frames. To break the association deliberately, permute artificial labels and swap the real recording for the next one. No across-question evidence except that an exactly repeated option has exactly the same program. Do not select a variant using the answers.
+
+A separate route supplies only the four generated dictionary vectors and the natural vector to the same Glimmer lookup procedure tested on artificial vectors. This makes a closed path from text through a synthesizer and frozen encoder to language. Use the mean of three fixed projections after subtracting the reference centroid. Report its raw and incorrect-coordinate controls at one seed. Neither task names nor the descriptions are present in this lookup. Use query-level intervals, prediction counts and separate task results. Retain the prior physical-rule interpretation in the first crow study.
+

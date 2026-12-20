@@ -1,0 +1,612 @@
+{
+ "sha256": "1ae8b0a890b71a0dcc8cb4b96806315aeaa50f5a9c04082ecdf21cfc53c1776f",
+ "tasks": {
+  "crow-description": {
+   "n": 200,
+   "headline": true,
+   "unique": 200,
+   "uses": 200,
+   "sample_rates": {
+    "16000": 200
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "f0-mean-heldout-taxa": {
+   "n": 571,
+   "headline": true,
+   "unique": 570,
+   "uses": 571,
+   "sample_rates": {
+    "32000": 570
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "f0-mean-seen-taxa": {
+   "n": 2086,
+   "headline": true,
+   "unique": 2086,
+   "uses": 2086,
+   "sample_rates": {
+    "44100": 1809,
+    "48000": 95,
+    "4000": 128,
+    "96000": 24,
+    "16000": 23,
+    "22050": 1,
+    "8000": 4,
+    "50000": 2
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t1-caption": {
+   "n": 213,
+   "headline": true,
+   "unique": 212,
+   "uses": 213,
+   "sample_rates": {
+    "44100": 133,
+    "48000": 74,
+    "96000": 3,
+    "384000": 2
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t1-description-mcq": {
+   "n": 289,
+   "headline": true,
+   "unique": 288,
+   "uses": 289,
+   "sample_rates": {
+    "48000": 114,
+    "44100": 169,
+    "22050": 1,
+    "192000": 1,
+    "384000": 2,
+    "96000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t1-snr-mcq": {
+   "n": 607,
+   "headline": true,
+   "unique": 315,
+   "uses": 607,
+   "sample_rates": {
+    "48000": 120,
+    "44100": 188,
+    "384000": 5,
+    "192000": 2
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t1-snr-regression": {
+   "n": 397,
+   "headline": true,
+   "unique": 397,
+   "uses": 397,
+   "sample_rates": {
+    "48000": 196,
+    "44100": 194,
+    "384000": 5,
+    "192000": 2
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "zebra-description": {
+   "n": 40,
+   "headline": false,
+   "unique": 40,
+   "uses": 40,
+   "sample_rates": {
+    "44100": 40
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "alarm-call-presence": {
+   "n": 974,
+   "headline": true,
+   "unique": 973,
+   "uses": 974,
+   "sample_rates": {
+    "32000": 973
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "amphibian-presence": {
+   "n": 1856,
+   "headline": true,
+   "unique": 1854,
+   "uses": 1856,
+   "sample_rates": {
+    "32000": 1854
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "begging-call-presence": {
+   "n": 586,
+   "headline": true,
+   "unique": 586,
+   "uses": 586,
+   "sample_rates": {
+    "32000": 586
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "bird-presence": {
+   "n": 2000,
+   "headline": true,
+   "unique": 1998,
+   "uses": 2000,
+   "sample_rates": {
+    "32000": 1998
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "call-type-fixed-vocab": {
+   "n": 1000,
+   "headline": true,
+   "unique": 999,
+   "uses": 1000,
+   "sample_rates": {
+    "32000": 999
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "flight-call-presence": {
+   "n": 2000,
+   "headline": true,
+   "unique": 1998,
+   "uses": 2000,
+   "sample_rates": {
+    "32000": 1998
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "insect-presence": {
+   "n": 636,
+   "headline": true,
+   "unique": 636,
+   "uses": 636,
+   "sample_rates": {
+    "32000": 636
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "mammal-presence": {
+   "n": 448,
+   "headline": true,
+   "unique": 448,
+   "uses": 448,
+   "sample_rates": {
+    "32000": 448
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t2-behavior": {
+   "n": 1167,
+   "headline": true,
+   "unique": 1164,
+   "uses": 1167,
+   "sample_rates": {
+    "48000": 394,
+    "44100": 681,
+    "192000": 33,
+    "500000": 2,
+    "32000": 7,
+    "384000": 23,
+    "16000": 1,
+    "22050": 7,
+    "256000": 1,
+    "24000": 9,
+    "176400": 1,
+    "96000": 4,
+    "8000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t2-captioning": {
+   "n": 2999,
+   "headline": true,
+   "unique": 2998,
+   "uses": 2999,
+   "sample_rates": {
+    "44100": 1663,
+    "48000": 1199,
+    "192000": 14,
+    "96000": 28,
+    "24000": 44,
+    "8000": 8,
+    "32000": 11,
+    "384000": 12,
+    "16000": 6,
+    "22050": 9,
+    "256000": 1,
+    "11025": 2,
+    "500000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-frequency-range-description": {
+   "n": 855,
+   "headline": true,
+   "unique": 801,
+   "uses": 855,
+   "sample_rates": {
+    "16000": 801
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-ordered-species-summary": {
+   "n": 1000,
+   "headline": true,
+   "unique": 1000,
+   "uses": 1000,
+   "sample_rates": {
+    "16000": 1000
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-highest-pitch-mcq": {
+   "n": 782,
+   "headline": true,
+   "unique": 782,
+   "uses": 782,
+   "sample_rates": {
+    "16000": 681,
+    "44100": 69,
+    "48000": 29,
+    "22050": 2,
+    "24000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-highest-pitch-oe": {
+   "n": 868,
+   "headline": true,
+   "unique": 868,
+   "uses": 868,
+   "sample_rates": {
+    "16000": 733,
+    "44100": 93,
+    "48000": 36,
+    "22050": 3,
+    "32000": 1,
+    "24000": 2
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-longest-vocalization-mcq": {
+   "n": 863,
+   "headline": true,
+   "unique": 863,
+   "uses": 863,
+   "sample_rates": {
+    "16000": 773,
+    "48000": 27,
+    "44100": 60,
+    "32000": 1,
+    "22050": 1,
+    "24000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-longest-vocalization-oe": {
+   "n": 829,
+   "headline": true,
+   "unique": 829,
+   "uses": 829,
+   "sample_rates": {
+    "16000": 722,
+    "44100": 78,
+    "48000": 26,
+    "22050": 2,
+    "32000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-lowest-pitch-mcq": {
+   "n": 594,
+   "headline": true,
+   "unique": 594,
+   "uses": 594,
+   "sample_rates": {
+    "16000": 516,
+    "44100": 59,
+    "22050": 2,
+    "48000": 15,
+    "32000": 1,
+    "24000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-lowest-pitch-oe": {
+   "n": 803,
+   "headline": true,
+   "unique": 803,
+   "uses": 803,
+   "sample_rates": {
+    "16000": 684,
+    "48000": 29,
+    "44100": 85,
+    "22050": 3,
+    "32000": 1,
+    "24000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-vocalization-frequency-mcq": {
+   "n": 871,
+   "headline": true,
+   "unique": 871,
+   "uses": 871,
+   "sample_rates": {
+    "16000": 754,
+    "48000": 36,
+    "44100": 77,
+    "22050": 2,
+    "32000": 1,
+    "24000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-vocalization-frequency-oe": {
+   "n": 844,
+   "headline": true,
+   "unique": 844,
+   "uses": 844,
+   "sample_rates": {
+    "16000": 731,
+    "48000": 31,
+    "44100": 78,
+    "22050": 2,
+    "32000": 1,
+    "24000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-vocalization-order-mcq": {
+   "n": 830,
+   "headline": true,
+   "unique": 830,
+   "uses": 830,
+   "sample_rates": {
+    "16000": 645,
+    "48000": 49,
+    "44100": 130,
+    "32000": 1,
+    "22050": 2,
+    "24000": 3
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-by-vocalization-order-oe": {
+   "n": 942,
+   "headline": true,
+   "unique": 941,
+   "uses": 942,
+   "sample_rates": {
+    "16000": 686,
+    "48000": 54,
+    "44100": 186,
+    "22050": 7,
+    "24000": 7,
+    "32000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-count-oe": {
+   "n": 1000,
+   "headline": true,
+   "unique": 1000,
+   "uses": 1000,
+   "sample_rates": {
+    "44100": 361,
+    "16000": 500,
+    "48000": 118,
+    "22050": 8,
+    "32000": 5,
+    "24000": 8
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-species-listing-open-list": {
+   "n": 1000,
+   "headline": false,
+   "unique": 907,
+   "uses": 1000,
+   "sample_rates": {
+    "16000": 907
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-structural-captioning": {
+   "n": 964,
+   "headline": true,
+   "unique": 964,
+   "uses": 964,
+   "sample_rates": {
+    "16000": 964
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-vocalization-cooccurrence-binary": {
+   "n": 883,
+   "headline": true,
+   "unique": 883,
+   "uses": 883,
+   "sample_rates": {
+    "16000": 795,
+    "48000": 26,
+    "44100": 59,
+    "22050": 2,
+    "24000": 1
+   },
+   "repeated_query_support": 0,
+   "question_review": [
+    "beans_next_7e0865255e8cb85a2a2d23e9ca435f19"
+   ]
+  },
+  "t3-vocalization-count-per-species-oe": {
+   "n": 866,
+   "headline": true,
+   "unique": 866,
+   "uses": 866,
+   "sample_rates": {
+    "16000": 866
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-vocalization-count-total-mcq": {
+   "n": 970,
+   "headline": false,
+   "unique": 970,
+   "uses": 970,
+   "sample_rates": {
+    "16000": 970
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-vocalization-count-total-oe": {
+   "n": 993,
+   "headline": true,
+   "unique": 993,
+   "uses": 993,
+   "sample_rates": {
+    "16000": 993
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-vocalization-presence-binary": {
+   "n": 962,
+   "headline": false,
+   "unique": 962,
+   "uses": 962,
+   "sample_rates": {
+    "16000": 962
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "t3-vocalization-referring-mcq": {
+   "n": 890,
+   "headline": true,
+   "unique": 890,
+   "uses": 890,
+   "sample_rates": {
+    "16000": 876,
+    "22050": 1,
+    "44100": 11,
+    "48000": 2
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "crow-4way": {
+   "n": 200,
+   "headline": true,
+   "unique": 200,
+   "uses": 1000,
+   "sample_rates": {
+    "16000": 200
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "dcase-fewshot-detection-balanced": {
+   "n": 200,
+   "headline": true,
+   "unique": 321,
+   "uses": 1089,
+   "sample_rates": {
+    "32000": 321
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "giant-otter-4way": {
+   "n": 200,
+   "headline": true,
+   "unique": 363,
+   "uses": 1000,
+   "sample_rates": {
+    "96000": 334,
+    "48000": 29
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "gibbon-fewshot-detection-balanced": {
+   "n": 200,
+   "headline": true,
+   "unique": 310,
+   "uses": 904,
+   "sample_rates": {
+    "32000": 310
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  },
+  "unseen-species-4way": {
+   "n": 200,
+   "headline": true,
+   "unique": 343,
+   "uses": 1000,
+   "sample_rates": {
+    "32000": 343
+   },
+   "repeated_query_support": 2,
+   "question_review": []
+  },
+  "zebra-4way": {
+   "n": 40,
+   "headline": false,
+   "unique": 40,
+   "uses": 200,
+   "sample_rates": {
+    "44100": 40
+   },
+   "repeated_query_support": 0,
+   "question_review": []
+  }
+ },
+ "unique_audio": 21645,
+ "total_bytes": 42049924647,
+ "rows": 37718,
+ "headline": 34706
+}

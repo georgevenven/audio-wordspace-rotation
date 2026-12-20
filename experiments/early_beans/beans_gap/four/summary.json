@@ -1,0 +1,626 @@
+{
+ "bird-presence": {
+  "t2_percent": 91.5,
+  "all": {
+   "n": 2000,
+   "positive": 1000,
+   "auroc": 0.971765,
+   "scores": {
+    "prior": {
+     "hits": 1845,
+     "accuracy": 0.9225,
+     "sensitivity": 0.916,
+     "specificity": 0.929,
+     "balanced": 0.9225000000000001,
+     "tp": 916,
+     "tn": 929
+    },
+    "rank": {
+     "hits": 1842,
+     "accuracy": 0.921,
+     "sensitivity": 0.921,
+     "specificity": 0.921,
+     "balanced": 0.921,
+     "tp": 921,
+     "tn": 921
+    },
+    "top": {
+     "hits": 1731,
+     "accuracy": 0.8655,
+     "sensitivity": 0.984,
+     "specificity": 0.747,
+     "balanced": 0.8654999999999999,
+     "tp": 984,
+     "tn": 747
+    }
+   }
+  },
+  "fresh": {
+   "n": 1434,
+   "positive": 786,
+   "auroc": 0.9754146640278956,
+   "scores": {
+    "prior": {
+     "hits": 1340,
+     "accuracy": 0.9344490934449093,
+     "sensitivity": 0.9312977099236641,
+     "specificity": 0.9382716049382716,
+     "balanced": 0.9347846574309678,
+     "tp": 732,
+     "tn": 608
+    },
+    "rank": {
+     "hits": 1337,
+     "accuracy": 0.9323570432357043,
+     "sensitivity": 0.9351145038167938,
+     "specificity": 0.9290123456790124,
+     "balanced": 0.9320634247479032,
+     "tp": 735,
+     "tn": 602
+    },
+    "top": {
+     "hits": 1267,
+     "accuracy": 0.8835425383542538,
+     "sensitivity": 0.9847328244274809,
+     "specificity": 0.7608024691358025,
+     "balanced": 0.8727676467816416,
+     "tp": 774,
+     "tn": 493
+    }
+   }
+  },
+  "post_snapshot": {
+   "n": 1229,
+   "positive": 453,
+   "auroc": 0.9739935367879656,
+   "scores": {
+    "prior": {
+     "hits": 1132,
+     "accuracy": 0.9210740439381611,
+     "sensitivity": 0.8874172185430463,
+     "specificity": 0.9407216494845361,
+     "balanced": 0.9140694340137911,
+     "tp": 402,
+     "tn": 730
+    },
+    "rank": {
+     "hits": 1131,
+     "accuracy": 0.9202603742880391,
+     "sensitivity": 0.8962472406181016,
+     "specificity": 0.9342783505154639,
+     "balanced": 0.9152627955667827,
+     "tp": 406,
+     "tn": 725
+    },
+    "top": {
+     "hits": 1056,
+     "accuracy": 0.8592351505288853,
+     "sensitivity": 0.9867549668874173,
+     "specificity": 0.7847938144329897,
+     "balanced": 0.8857743906602035,
+     "tp": 447,
+     "tn": 609
+    }
+   }
+  },
+  "inaturalist": {
+   "n": 1482,
+   "positive": 538,
+   "auroc": 0.9655858168987461,
+   "scores": {
+    "prior": {
+     "hits": 1350,
+     "accuracy": 0.9109311740890689,
+     "sensitivity": 0.8810408921933085,
+     "specificity": 0.9279661016949152,
+     "balanced": 0.9045034969441119,
+     "tp": 474,
+     "tn": 876
+    },
+    "rank": {
+     "hits": 1346,
+     "accuracy": 0.9082321187584346,
+     "sensitivity": 0.8884758364312267,
+     "specificity": 0.9194915254237288,
+     "balanced": 0.9039836809274777,
+     "tp": 478,
+     "tn": 868
+    },
+    "top": {
+     "hits": 1244,
+     "accuracy": 0.8394062078272605,
+     "sensitivity": 0.9776951672862454,
+     "specificity": 0.760593220338983,
+     "balanced": 0.8691441938126142,
+     "tp": 526,
+     "tn": 718
+    }
+   }
+  },
+  "xeno-canto": {
+   "n": 518,
+   "positive": 462,
+   "auroc": 0.9813311688311688,
+   "scores": {
+    "prior": {
+     "hits": 495,
+     "accuracy": 0.9555984555984556,
+     "sensitivity": 0.9567099567099567,
+     "specificity": 0.9464285714285714,
+     "balanced": 0.9515692640692641,
+     "tp": 442,
+     "tn": 53
+    },
+    "rank": {
+     "hits": 496,
+     "accuracy": 0.9575289575289575,
+     "sensitivity": 0.9588744588744589,
+     "specificity": 0.9464285714285714,
+     "balanced": 0.9526515151515151,
+     "tp": 443,
+     "tn": 53
+    },
+    "top": {
+     "hits": 487,
+     "accuracy": 0.9401544401544402,
+     "sensitivity": 0.9913419913419913,
+     "specificity": 0.5178571428571429,
+     "balanced": 0.7545995670995671,
+     "tp": 458,
+     "tn": 29
+    }
+   }
+  }
+ },
+ "amphibian-presence": {
+  "t2_percent": 96.4,
+  "all": {
+   "n": 1856,
+   "positive": 928,
+   "auroc": 0.9883706617865636,
+   "scores": {
+    "prior": {
+     "hits": 1767,
+     "accuracy": 0.9520474137931034,
+     "sensitivity": 0.9752155172413793,
+     "specificity": 0.9288793103448276,
+     "balanced": 0.9520474137931034,
+     "tp": 905,
+     "tn": 862
+    },
+    "rank": {
+     "hits": 1774,
+     "accuracy": 0.9558189655172413,
+     "sensitivity": 0.9558189655172413,
+     "specificity": 0.9558189655172413,
+     "balanced": 0.9558189655172413,
+     "tp": 887,
+     "tn": 887
+    },
+    "top": {
+     "hits": 1704,
+     "accuracy": 0.9181034482758621,
+     "sensitivity": 0.84375,
+     "specificity": 0.9924568965517241,
+     "balanced": 0.9181034482758621,
+     "tp": 783,
+     "tn": 921
+    }
+   }
+  },
+  "fresh": {
+   "n": 1370,
+   "positive": 660,
+   "auroc": 0.9897353819889031,
+   "scores": {
+    "prior": {
+     "hits": 1315,
+     "accuracy": 0.9598540145985401,
+     "sensitivity": 0.9818181818181818,
+     "specificity": 0.9394366197183098,
+     "balanced": 0.9606274007682458,
+     "tp": 648,
+     "tn": 667
+    },
+    "rank": {
+     "hits": 1321,
+     "accuracy": 0.9642335766423358,
+     "sensitivity": 0.9651515151515152,
+     "specificity": 0.9633802816901409,
+     "balanced": 0.9642658984208281,
+     "tp": 637,
+     "tn": 684
+    },
+    "top": {
+     "hits": 1276,
+     "accuracy": 0.9313868613138686,
+     "sensitivity": 0.8651515151515151,
+     "specificity": 0.9929577464788732,
+     "balanced": 0.9290546308151941,
+     "tp": 571,
+     "tn": 705
+    }
+   }
+  },
+  "post_snapshot": {
+   "n": 1201,
+   "positive": 766,
+   "auroc": 0.9902133789502116,
+   "scores": {
+    "prior": {
+     "hits": 1155,
+     "accuracy": 0.9616985845129059,
+     "sensitivity": 0.9778067885117493,
+     "specificity": 0.9333333333333333,
+     "balanced": 0.9555700609225413,
+     "tp": 749,
+     "tn": 406
+    },
+    "rank": {
+     "hits": 1153,
+     "accuracy": 0.9600333055786844,
+     "sensitivity": 0.9608355091383812,
+     "specificity": 0.9586206896551724,
+     "balanced": 0.9597280993967768,
+     "tp": 736,
+     "tn": 417
+    },
+    "top": {
+     "hits": 1081,
+     "accuracy": 0.9000832639467111,
+     "sensitivity": 0.8485639686684073,
+     "specificity": 0.9908045977011494,
+     "balanced": 0.9196842831847784,
+     "tp": 650,
+     "tn": 431
+    }
+   }
+  },
+  "inaturalist": {
+   "n": 1418,
+   "positive": 902,
+   "auroc": 0.9876953024287114,
+   "scores": {
+    "prior": {
+     "hits": 1350,
+     "accuracy": 0.9520451339915373,
+     "sensitivity": 0.975609756097561,
+     "specificity": 0.9108527131782945,
+     "balanced": 0.9432312346379277,
+     "tp": 880,
+     "tn": 470
+    },
+    "rank": {
+     "hits": 1352,
+     "accuracy": 0.9534555712270804,
+     "sensitivity": 0.9556541019955654,
+     "specificity": 0.9496124031007752,
+     "balanced": 0.9526332525481703,
+     "tp": 862,
+     "tn": 490
+    },
+    "top": {
+     "hits": 1277,
+     "accuracy": 0.9005641748942173,
+     "sensitivity": 0.8481152993348116,
+     "specificity": 0.9922480620155039,
+     "balanced": 0.9201816806751577,
+     "tp": 765,
+     "tn": 512
+    }
+   }
+  },
+  "xeno-canto": {
+   "n": 438,
+   "positive": 26,
+   "auroc": 0.987957430918596,
+   "scores": {
+    "prior": {
+     "hits": 417,
+     "accuracy": 0.952054794520548,
+     "sensitivity": 0.9615384615384616,
+     "specificity": 0.9514563106796117,
+     "balanced": 0.9564973861090367,
+     "tp": 25,
+     "tn": 392
+    },
+    "rank": {
+     "hits": 422,
+     "accuracy": 0.9634703196347032,
+     "sensitivity": 0.9615384615384616,
+     "specificity": 0.9635922330097088,
+     "balanced": 0.9625653472740852,
+     "tp": 25,
+     "tn": 397
+    },
+    "top": {
+     "hits": 427,
+     "accuracy": 0.9748858447488584,
+     "sensitivity": 0.6923076923076923,
+     "specificity": 0.9927184466019418,
+     "balanced": 0.8425130694548171,
+     "tp": 18,
+     "tn": 409
+    }
+   }
+  }
+ },
+ "insect-presence": {
+  "t2_percent": 93.4,
+  "all": {
+   "n": 636,
+   "positive": 318,
+   "auroc": 0.9688501245995016,
+   "scores": {
+    "prior": {
+     "hits": 578,
+     "accuracy": 0.9088050314465409,
+     "sensitivity": 0.89937106918239,
+     "specificity": 0.9182389937106918,
+     "balanced": 0.9088050314465409,
+     "tp": 286,
+     "tn": 292
+    },
+    "rank": {
+     "hits": 582,
+     "accuracy": 0.9150943396226415,
+     "sensitivity": 0.9150943396226415,
+     "specificity": 0.9150943396226415,
+     "balanced": 0.9150943396226415,
+     "tp": 291,
+     "tn": 291
+    },
+    "top": {
+     "hits": 478,
+     "accuracy": 0.7515723270440252,
+     "sensitivity": 0.5094339622641509,
+     "specificity": 0.9937106918238994,
+     "balanced": 0.7515723270440251,
+     "tp": 162,
+     "tn": 316
+    }
+   }
+  },
+  "additional": {
+   "n": 365,
+   "positive": 105,
+   "auroc": 0.9716117216117216,
+   "scores": {
+    "prior": {
+     "hits": 336,
+     "accuracy": 0.9205479452054794,
+     "sensitivity": 0.8857142857142857,
+     "specificity": 0.9346153846153846,
+     "balanced": 0.9101648351648352,
+     "tp": 93,
+     "tn": 243
+    },
+    "rank": {
+     "hits": 336,
+     "accuracy": 0.9205479452054794,
+     "sensitivity": 0.8952380952380953,
+     "specificity": 0.9307692307692308,
+     "balanced": 0.9130036630036631,
+     "tp": 94,
+     "tn": 242
+    },
+    "top": {
+     "hits": 310,
+     "accuracy": 0.8493150684931506,
+     "sensitivity": 0.4857142857142857,
+     "specificity": 0.9961538461538462,
+     "balanced": 0.740934065934066,
+     "tp": 51,
+     "tn": 259
+    }
+   }
+  },
+  "inaturalist": {
+   "n": 444,
+   "positive": 270,
+   "auroc": 0.9660068114091103,
+   "scores": {
+    "prior": {
+     "hits": 401,
+     "accuracy": 0.9031531531531531,
+     "sensitivity": 0.9,
+     "specificity": 0.9080459770114943,
+     "balanced": 0.9040229885057471,
+     "tp": 243,
+     "tn": 158
+    },
+    "rank": {
+     "hits": 403,
+     "accuracy": 0.9076576576576577,
+     "sensitivity": 0.9111111111111111,
+     "specificity": 0.9022988505747126,
+     "balanced": 0.9067049808429118,
+     "tp": 246,
+     "tn": 157
+    },
+    "top": {
+     "hits": 313,
+     "accuracy": 0.704954954954955,
+     "sensitivity": 0.5185185185185185,
+     "specificity": 0.9942528735632183,
+     "balanced": 0.7563856960408684,
+     "tp": 140,
+     "tn": 173
+    }
+   }
+  },
+  "xeno-canto": {
+   "n": 192,
+   "positive": 48,
+   "auroc": 0.9722222222222222,
+   "scores": {
+    "prior": {
+     "hits": 177,
+     "accuracy": 0.921875,
+     "sensitivity": 0.8958333333333334,
+     "specificity": 0.9305555555555556,
+     "balanced": 0.9131944444444444,
+     "tp": 43,
+     "tn": 134
+    },
+    "rank": {
+     "hits": 179,
+     "accuracy": 0.9322916666666666,
+     "sensitivity": 0.9375,
+     "specificity": 0.9305555555555556,
+     "balanced": 0.9340277777777778,
+     "tp": 45,
+     "tn": 134
+    },
+    "top": {
+     "hits": 165,
+     "accuracy": 0.859375,
+     "sensitivity": 0.4583333333333333,
+     "specificity": 0.9930555555555556,
+     "balanced": 0.7256944444444444,
+     "tp": 22,
+     "tn": 143
+    }
+   }
+  }
+ },
+ "mammal-presence": {
+  "t2_percent": 87.9,
+  "all": {
+   "n": 448,
+   "positive": 224,
+   "auroc": 0.9517697704081632,
+   "scores": {
+    "prior": {
+     "hits": 403,
+     "accuracy": 0.8995535714285714,
+     "sensitivity": 0.9330357142857143,
+     "specificity": 0.8660714285714286,
+     "balanced": 0.8995535714285714,
+     "tp": 209,
+     "tn": 194
+    },
+    "rank": {
+     "hits": 400,
+     "accuracy": 0.8928571428571429,
+     "sensitivity": 0.8928571428571429,
+     "specificity": 0.8928571428571429,
+     "balanced": 0.8928571428571429,
+     "tp": 200,
+     "tn": 200
+    },
+    "top": {
+     "hits": 307,
+     "accuracy": 0.6852678571428571,
+     "sensitivity": 0.3705357142857143,
+     "specificity": 1.0,
+     "balanced": 0.6852678571428572,
+     "tp": 83,
+     "tn": 224
+    }
+   }
+  },
+  "additional": {
+   "n": 239,
+   "positive": 56,
+   "auroc": 0.9712138953942233,
+   "scores": {
+    "prior": {
+     "hits": 212,
+     "accuracy": 0.8870292887029289,
+     "sensitivity": 0.9642857142857143,
+     "specificity": 0.8633879781420765,
+     "balanced": 0.9138368462138954,
+     "tp": 54,
+     "tn": 158
+    },
+    "rank": {
+     "hits": 217,
+     "accuracy": 0.9079497907949791,
+     "sensitivity": 0.9464285714285714,
+     "specificity": 0.8961748633879781,
+     "balanced": 0.9213017174082747,
+     "tp": 53,
+     "tn": 164
+    },
+    "top": {
+     "hits": 211,
+     "accuracy": 0.8828451882845189,
+     "sensitivity": 0.5,
+     "specificity": 1.0,
+     "balanced": 0.75,
+     "tp": 28,
+     "tn": 183
+    }
+   }
+  },
+  "inaturalist": {
+   "n": 325,
+   "positive": 196,
+   "auroc": 0.9456177819965196,
+   "scores": {
+    "prior": {
+     "hits": 291,
+     "accuracy": 0.8953846153846153,
+     "sensitivity": 0.9336734693877551,
+     "specificity": 0.8372093023255814,
+     "balanced": 0.8854413858566683,
+     "tp": 183,
+     "tn": 108
+    },
+    "rank": {
+     "hits": 285,
+     "accuracy": 0.8769230769230769,
+     "sensitivity": 0.8877551020408163,
+     "specificity": 0.8604651162790697,
+     "balanced": 0.874110109159943,
+     "tp": 174,
+     "tn": 111
+    },
+    "top": {
+     "hits": 212,
+     "accuracy": 0.6523076923076923,
+     "sensitivity": 0.42346938775510207,
+     "specificity": 1.0,
+     "balanced": 0.7117346938775511,
+     "tp": 83,
+     "tn": 129
+    }
+   }
+  },
+  "xeno-canto": {
+   "n": 123,
+   "positive": 28,
+   "auroc": 0.956015037593985,
+   "scores": {
+    "prior": {
+     "hits": 112,
+     "accuracy": 0.9105691056910569,
+     "sensitivity": 0.9285714285714286,
+     "specificity": 0.9052631578947369,
+     "balanced": 0.9169172932330827,
+     "tp": 26,
+     "tn": 86
+    },
+    "rank": {
+     "hits": 115,
+     "accuracy": 0.9349593495934959,
+     "sensitivity": 0.9285714285714286,
+     "specificity": 0.9368421052631579,
+     "balanced": 0.9327067669172933,
+     "tp": 26,
+     "tn": 89
+    },
+    "top": {
+     "hits": 95,
+     "accuracy": 0.7723577235772358,
+     "sensitivity": 0.0,
+     "specificity": 1.0,
+     "balanced": 0.5,
+     "tp": 0,
+     "tn": 95
+    }
+   }
+  }
+ }
+}

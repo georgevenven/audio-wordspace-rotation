@@ -1,0 +1,27 @@
+{
+ "n": 964,
+ "files": 964,
+ "metric": "cider_x100",
+ "scores": {
+  "rule": {
+   "n": 964,
+   "score": 0.522709144377924,
+   "nonempty": 964
+  },
+  "strict": {
+   "n": 964,
+   "score": 0.3642935893720684,
+   "nonempty": 964
+  },
+  "loose": {
+   "n": 964,
+   "score": 0.3277145905649947,
+   "nonempty": 964
+  },
+  "glimmer": {
+   "n": 964,
+   "score": 0.1912001008203419,
+   "nonempty": 964
+  }
+ }
+}

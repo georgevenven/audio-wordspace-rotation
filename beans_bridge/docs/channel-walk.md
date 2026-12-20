@@ -1,0 +1,18 @@
+# Can similarities between unlabelled classifier channels carry a taxon label?
+
+The nearby-label experiment recovered a usable lookup table with a few names. Its errors still leave a gap. Two decisions may be relevant. Glimmer often rejects valid names as “other”. Also, among sparse anchors, the closest five may all be distant. Many intervening output channels are available without any name attached. This follow-up uses a fixed walk across the weight vectors of the frozen classifier. Only its weights are needed to construct the graph. No recording, recording label, taxonomy file, test question or model response is needed for that part.
+
+Use exactly the channels, pooled vector and centering defined in [the earlier experiment](sparse-names.md). For each of the 14,795 channels find its 16 closest *other* channels by cosine. Place an edge in each direction for every selected pair. Give directional selections weight exp(12 × cosine), sum the two directions and normalize outgoing weights to one. The strength of every edge is fixed before any names are examined.
+
+For a particular dictionary, anchors get the one-hot vector of their revealed taxon. All remaining rows start at zero. Repeat 24 times. Take the weighted average at each channel's neighbors, multiply by 0.9, then restore the anchors exactly. Interpret each nonzero result by its largest coordinate. A zero vector is “other”. This is propagation on a classifier head, a form of graph-based semi-supervised inference. There are no paired downstream examples, weight updates, parameter fitting or use of a test set of recordings to construct the mapping.
+
+Freeze independent permutations for seeds 65429 through 65436. Use the first 64, 256, 1,024 and 4,096 indices in each. Reveal the model outputs and the name format of those indices only. Where a revealed name has the form of a Latin binomial, take the highest Glimmer logit among the four taxa. Otherwise ignore the row. **Primary** is the mean of the eight 1,024-name walk scores. Preserve these four controls.
+
+* Use the original Glimmer answer including E, ignoring any E as a seed.
+* Replace the walk by the earlier five-neighbor vote with either the new or the original seeds.
+* Permute the revealed four-way labels among the same channels. This preserves the set of revealed names and class frequencies.
+* Expose all taxon labels predicted by Glimmer on valid binomials, averaged by genus. This repeats the earlier, much more expensive linguistic comparison on the same files. Reproduce the original hard and registry scores too.
+
+As a separate label acquisition strategy, select the channels by coverage. A channel covers itself and any other channel which counts it among its 48 closest neighbors. Repeatedly take the channel with most newly covered rows, breaking ties by index. After complete coverage select any remaining channels in the order of the first independent permutation. Report these single deterministic dictionaries separately. Never mix these results with the eight random draws.
+
+Use all 4,940 presence questions with the same three Perch rates, averaging and class frequency thresholds. Report equal-task mean, scores by taxon, accuracy by taxon on the unnamed channels, shuffled labels, and the range over the fixed draws. Use the recording-cluster bootstrap for the difference between the primary mean across draws and the alternatives. Repeat the full genus calculation against the hard, registry and original soft dictionary. Continue to exclude follow-ups from the main comparison table. This analysis uses the same questions whose outcomes motivated it. The new random seeds do not give new test recordings.

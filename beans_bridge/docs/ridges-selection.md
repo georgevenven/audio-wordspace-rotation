@@ -1,0 +1,6 @@
+# Selecting a mean from the new paths
+
+This analysis was specified with the errors of the first pitch trial visible, and before inspecting outcomes on the new measurements. All paths are exploratory. There are no task-specific constants, clip IDs or taxa in the prompts. Glimmer chooses among the rounded means from a list of estimators. Each distinct frequency appears once in the choice list, ordered by a fixed hash of its numeric value.
+
+The hidden-only question gives the dominant displacement path, the version using four separate frequency blocks and the two harmonic-combination paths. One has a support requirement at the fundamental and one is intended as a diagnostic of possible subharmonics. The mixed question additionally gives the direct high-resolution ridge and a multi-speed supervised pitch track. Both share a fixed instruction. The direct rules are the median of the two dominant relative-tone paths and the supported harmonic reading, and the median of the primary displacement, supported harmonic and high-resolution readings, respectively. Keep separate the absolute and no-time-prior controls. The arithmetic formulas use neither Glimmer's selections nor any natural labels. Compare each question against its own direct rule and all component readouts.
+

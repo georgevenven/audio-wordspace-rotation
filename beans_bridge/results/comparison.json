@@ -1,0 +1,2201 @@
+{
+ "tallies": {
+  "initial": {
+   "1": {
+    "behind": 4,
+    "ahead": 3
+   },
+   "2": {
+    "ahead": 3,
+    "behind": 7
+   },
+   "3": {
+    "ahead": 6,
+    "behind": 11,
+    "tie": 1
+   },
+   "4": {
+    "behind": 3,
+    "ahead": 2
+   },
+   "total": {
+    "behind": 25,
+    "ahead": 14,
+    "tie": 1
+   }
+  },
+  "language": {
+   "1": {
+    "behind": 4,
+    "ahead": 3
+   },
+   "2": {
+    "behind": 8,
+    "tie": 1,
+    "ahead": 1
+   },
+   "3": {
+    "ahead": 6,
+    "behind": 11,
+    "tie": 1
+   },
+   "4": {
+    "behind": 1,
+    "ahead": 4
+   },
+   "total": {
+    "behind": 24,
+    "ahead": 14,
+    "tie": 2
+   }
+  },
+  "control": {
+   "1": {
+    "behind": 4,
+    "ahead": 3
+   },
+   "2": {
+    "ahead": 3,
+    "behind": 7
+   },
+   "3": {
+    "ahead": 11,
+    "behind": 7
+   },
+   "4": {
+    "behind": 1,
+    "ahead": 4
+   },
+   "total": {
+    "behind": 19,
+    "ahead": 21
+   }
+  }
+ },
+ "rows": [
+  {
+   "tier": 1,
+   "task": "t1-caption",
+   "name": "Acoustic caption",
+   "metric": "cider_x100",
+   "n": 213,
+   "table_n": 213,
+   "target": 2.8,
+   "decimals": 1,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "meaning.glimmer",
+    "value": 0.01600089860276976,
+    "ci95": null,
+    "scored": 213,
+    "coverage": null,
+    "file": "meaning/reports/t1-caption.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "meaning.glimmer",
+    "value": 0.01600089860276976,
+    "ci95": null,
+    "scored": 213,
+    "coverage": null,
+    "file": "meaning/reports/t1-caption.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "meaning.raw",
+    "value": 0.0010304520273084897,
+    "ci95": null,
+    "scored": 213,
+    "coverage": null,
+    "file": "meaning/reports/t1-caption.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 1,
+   "task": "t1-description-mcq",
+   "name": "General description",
+   "metric": "accuracy",
+   "n": 289,
+   "table_n": 290,
+   "target": 0.979,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "transfer.neural",
+    "value": 0.4532871972318339,
+    "ci95": [
+     0.3958333333333333,
+     0.5104166666666666
+    ],
+    "scored": 289,
+    "coverage": null,
+    "file": "transfer/description/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "meaning.notes",
+    "value": 0.4809688581314879,
+    "ci95": [
+     0.4236111111111111,
+     0.5413793103448276
+    ],
+    "scored": 289,
+    "coverage": null,
+    "file": "meaning/reports/t1-description-mcq.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "transfer.direct",
+    "value": 0.47058823529411764,
+    "ci95": [
+     0.4131944444444444,
+     0.5275862068965518
+    ],
+    "scored": 289,
+    "coverage": null,
+    "file": "transfer/description/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 1,
+   "task": "crow-description",
+   "name": "Crow description",
+   "metric": "accuracy",
+   "n": 200,
+   "table_n": 200,
+   "target": 0.275,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "crow.neural",
+    "value": 0.53,
+    "ci95": [
+     0.46,
+     0.6
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "crow/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "crow.neural",
+    "value": 0.53,
+    "ci95": [
+     0.46,
+     0.6
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "crow/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "crow.mel",
+    "value": 0.53,
+    "ci95": [
+     0.46,
+     0.6
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "crow/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 1,
+   "task": "t1-snr-mcq",
+   "name": "Signal-to-noise category",
+   "metric": "accuracy",
+   "n": 607,
+   "table_n": 607,
+   "target": 0.608,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "snr.weighted",
+    "value": 0.6622734761120264,
+    "ci95": [
+     0.6188118811881188,
+     0.7041380381353644
+    ],
+    "scored": 607,
+    "coverage": null,
+    "file": "instruments/snr_scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "snr.lm_meter",
+    "value": 0.6095551894563427,
+    "ci95": [
+     0.5650704283360791,
+     0.6534653465346535
+    ],
+    "scored": 607,
+    "coverage": null,
+    "file": "instruments/snr_scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "snr.weighted",
+    "value": 0.6622734761120264,
+    "ci95": [
+     0.6188118811881188,
+     0.7041380381353644
+    ],
+    "scored": 607,
+    "coverage": null,
+    "file": "instruments/snr_scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 1,
+   "task": "t1-snr-regression",
+   "name": "Signal-to-noise estimate",
+   "metric": "dB",
+   "n": 397,
+   "table_n": 397,
+   "target": 10.4,
+   "decimals": 1,
+   "lower": true,
+   "group": "comparison",
+   "initial": {
+    "method": "snr.weighted",
+    "value": 10.5088161209068,
+    "ci95": [
+     9.465994962216625,
+     11.546725440806043
+    ],
+    "scored": 397,
+    "coverage": 1,
+    "file": "instruments/snr_scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "snr.weighted",
+    "value": 10.5088161209068,
+    "ci95": [
+     9.465994962216625,
+     11.546725440806043
+    ],
+    "scored": 397,
+    "coverage": 1,
+    "file": "instruments/snr_scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "snr.weighted",
+    "value": 10.5088161209068,
+    "ci95": [
+     9.465994962216625,
+     11.546725440806043
+    ],
+    "scored": 397,
+    "coverage": 1,
+    "file": "instruments/snr_scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 1,
+   "task": "f0-mean-seen-taxa",
+   "name": "Mean pitch, seen",
+   "metric": "Hz",
+   "n": 2086,
+   "table_n": 2086,
+   "target": 253,
+   "decimals": 0,
+   "lower": true,
+   "group": "comparison",
+   "initial": {
+    "method": "pitch.tracked",
+    "value": 1126.07861936721,
+    "ci95": [
+     1038.9810642377759,
+     1214.4026845637582
+    ],
+    "scored": 2086,
+    "coverage": 1,
+    "file": "pitch/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "pitch.glimmer",
+    "value": 1186.888782358581,
+    "ci95": [
+     1095.6373441994247,
+     1279.8005752636623
+    ],
+    "scored": 2086,
+    "coverage": 1,
+    "file": "pitch/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "pitch.native",
+    "value": 3980.124640460211,
+    "ci95": [
+     3858.6040268456377,
+     4104.582933844678
+    ],
+    "scored": 2086,
+    "coverage": 1,
+    "file": "pitch/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 1,
+   "task": "f0-mean-heldout-taxa",
+   "name": "Mean pitch, held out",
+   "metric": "Hz",
+   "n": 571,
+   "table_n": 571,
+   "target": 125,
+   "decimals": 0,
+   "lower": true,
+   "group": "comparison",
+   "initial": {
+    "method": "pitch.tracked",
+    "value": 75.88441330998249,
+    "ci95": [
+     65.46370018742127,
+     89.82573048207206
+    ],
+    "scored": 571,
+    "coverage": 1,
+    "file": "pitch/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "pitch.glimmer",
+    "value": 74.3782837127846,
+    "ci95": [
+     64.85113835376532,
+     87.65323992994746
+    ],
+    "scored": 571,
+    "coverage": 1,
+    "file": "pitch/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "pitch.native",
+    "value": 64.72854640980735,
+    "ci95": [
+     59.66578947368421,
+     69.71978984238179
+    ],
+    "scored": 571,
+    "coverage": 1,
+    "file": "pitch/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 1,
+   "task": "zebra-description",
+   "name": "Zebra description",
+   "metric": "accuracy",
+   "n": 40,
+   "table_n": 40,
+   "target": null,
+   "decimals": 3,
+   "lower": false,
+   "group": "standalone",
+   "initial": {
+    "method": "transfer.neural",
+    "value": 0.275,
+    "ci95": [
+     0.15,
+     0.425
+    ],
+    "scored": 40,
+    "coverage": null,
+    "file": "transfer/zebra/scores.json",
+    "result": "unpublished"
+   },
+   "language": {
+    "method": "transfer.neural",
+    "value": 0.275,
+    "ci95": [
+     0.15,
+     0.425
+    ],
+    "scored": 40,
+    "coverage": null,
+    "file": "transfer/zebra/scores.json",
+    "result": "unpublished"
+   },
+   "control": {
+    "method": "transfer.direct",
+    "value": 0.275,
+    "ci95": [
+     0.15,
+     0.425
+    ],
+    "scored": 40,
+    "coverage": null,
+    "file": "transfer/zebra/scores.json",
+    "result": "unpublished"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "bird-presence",
+   "name": "Bird presence",
+   "metric": "accuracy",
+   "n": 2000,
+   "table_n": 2000,
+   "target": 0.915,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "presence.native",
+    "value": 0.936,
+    "ci95": [
+     0.925,
+     0.9465
+    ],
+    "scored": 2000,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "catalog.soft",
+    "value": 0.7425,
+    "ci95": [
+     0.723,
+     0.7610059720139929
+    ],
+    "scored": 2000,
+    "coverage": null,
+    "file": "catalog/taxonomy-scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "presence.tta",
+    "value": 0.939,
+    "ci95": [
+     0.9284284284284284,
+     0.9490254872563718
+    ],
+    "scored": 2000,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "amphibian-presence",
+   "name": "Amphibian presence",
+   "metric": "accuracy",
+   "n": 1856,
+   "table_n": 1856,
+   "target": 0.964,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "presence.native",
+    "value": 0.9525862068965517,
+    "ci95": [
+     0.9428263214670982,
+     0.9618084500280529
+    ],
+    "scored": 1856,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "catalog.soft",
+    "value": 0.8744612068965517,
+    "ci95": [
+     0.8589122240172321,
+     0.889487870619946
+    ],
+    "scored": 1856,
+    "coverage": null,
+    "file": "catalog/taxonomy-scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "presence.tta",
+    "value": 0.9498922413793104,
+    "ci95": [
+     0.9396551724137931,
+     0.9595905172413793
+    ],
+    "scored": 1856,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "mammal-presence",
+   "name": "Mammal presence",
+   "metric": "accuracy",
+   "n": 448,
+   "table_n": 448,
+   "target": 0.879,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "presence.native",
+    "value": 0.8928571428571429,
+    "ci95": [
+     0.8638392857142857,
+     0.921875
+    ],
+    "scored": 448,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "catalog.soft",
+    "value": 0.7366071428571429,
+    "ci95": [
+     0.6964285714285714,
+     0.7767857142857143
+    ],
+    "scored": 448,
+    "coverage": null,
+    "file": "catalog/taxonomy-scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "presence.tta",
+    "value": 0.9040178571428571,
+    "ci95": [
+     0.8772321428571429,
+     0.9308035714285714
+    ],
+    "scored": 448,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "insect-presence",
+   "name": "Insect presence",
+   "metric": "accuracy",
+   "n": 636,
+   "table_n": 636,
+   "target": 0.934,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "presence.native",
+    "value": 0.9308176100628931,
+    "ci95": [
+     0.910377358490566,
+     0.949685534591195
+    ],
+    "scored": 636,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "catalog.soft",
+    "value": 0.9339622641509434,
+    "ci95": [
+     0.9135220125786163,
+     0.9528301886792453
+    ],
+    "scored": 636,
+    "coverage": null,
+    "file": "catalog/taxonomy-scores.json",
+    "result": "tie"
+   },
+   "control": {
+    "method": "presence.tta",
+    "value": 0.940251572327044,
+    "ci95": [
+     0.9213836477987422,
+     0.9575471698113207
+    ],
+    "scored": 636,
+    "coverage": null,
+    "file": "presence/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "alarm-call-presence",
+   "name": "Alarm call",
+   "metric": "accuracy",
+   "n": 974,
+   "table_n": 974,
+   "target": 0.699,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "meaning.full",
+    "value": 0.5687885010266941,
+    "ci95": [
+     0.5375128468653648,
+     0.6002055498458376
+    ],
+    "scored": 974,
+    "coverage": null,
+    "file": "meaning/reports/alarm-call-presence.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "meaning.full",
+    "value": 0.5687885010266941,
+    "ci95": [
+     0.5375128468653648,
+     0.6002055498458376
+    ],
+    "scored": 974,
+    "coverage": null,
+    "file": "meaning/reports/alarm-call-presence.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "meaning.names",
+    "value": 0.5636550308008214,
+    "ci95": [
+     0.5327662460195778,
+     0.5944558521560575
+    ],
+    "scored": 974,
+    "coverage": null,
+    "file": "meaning/reports/alarm-call-presence.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "flight-call-presence",
+   "name": "Flight call",
+   "metric": "accuracy",
+   "n": 2000,
+   "table_n": 2000,
+   "target": 0.822,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "meaning.full",
+    "value": 0.5935,
+    "ci95": [
+     0.5717141429285357,
+     0.6148074037018509
+    ],
+    "scored": 2000,
+    "coverage": null,
+    "file": "meaning/reports/flight-call-presence.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "meaning.full",
+    "value": 0.5935,
+    "ci95": [
+     0.5717141429285357,
+     0.6148074037018509
+    ],
+    "scored": 2000,
+    "coverage": null,
+    "file": "meaning/reports/flight-call-presence.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "meaning.names",
+    "value": 0.696,
+    "ci95": [
+     0.6765,
+     0.7157191407191407
+    ],
+    "scored": 2000,
+    "coverage": null,
+    "file": "meaning/reports/flight-call-presence.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "begging-call-presence",
+   "name": "Begging call",
+   "metric": "accuracy",
+   "n": 586,
+   "table_n": 586,
+   "target": 0.746,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "meaning.full",
+    "value": 0.5,
+    "ci95": [
+     0.4590443686006826,
+     0.5409556313993175
+    ],
+    "scored": 586,
+    "coverage": null,
+    "file": "meaning/reports/begging-call-presence.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "meaning.full",
+    "value": 0.5,
+    "ci95": [
+     0.4590443686006826,
+     0.5409556313993175
+    ],
+    "scored": 586,
+    "coverage": null,
+    "file": "meaning/reports/begging-call-presence.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "meaning.names",
+    "value": 0.5,
+    "ci95": [
+     0.4590443686006826,
+     0.5409556313993175
+    ],
+    "scored": 586,
+    "coverage": null,
+    "file": "meaning/reports/begging-call-presence.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "call-type-fixed-vocab",
+   "name": "Call vocabulary",
+   "metric": "macro_f1",
+   "n": 1000,
+   "table_n": 1000,
+   "target": 0.59,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "meaning.full",
+    "value": 0.08298323894606159,
+    "ci95": [
+     0.06769426518931021,
+     0.09733638499094784
+    ],
+    "scored": 1000,
+    "coverage": null,
+    "file": "meaning/reports/call-type-fixed-vocab.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "meaning.full",
+    "value": 0.08298323894606159,
+    "ci95": [
+     0.06769426518931021,
+     0.09733638499094784
+    ],
+    "scored": 1000,
+    "coverage": null,
+    "file": "meaning/reports/call-type-fixed-vocab.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "meaning.names",
+    "value": 0.1912493630276461,
+    "ci95": [
+     0.1734617590755344,
+     0.20934556781186978
+    ],
+    "scored": 1000,
+    "coverage": null,
+    "file": "meaning/reports/call-type-fixed-vocab.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "t2-behavior",
+   "name": "Behavior",
+   "metric": "accuracy",
+   "n": 1167,
+   "table_n": 1169,
+   "target": 0.871,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "transfer.neural",
+    "value": 0.3736075407026564,
+    "ci95": [
+     0.3462182748964213,
+     0.40205347772790206
+    ],
+    "scored": 1167,
+    "coverage": null,
+    "file": "transfer/behavior/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "meaning.notes_names",
+    "value": 0.37617823479005996,
+    "ci95": [
+     0.3484978540772532,
+     0.4039451114922813
+    ],
+    "scored": 1167,
+    "coverage": null,
+    "file": "meaning/reports/t2-behavior.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "transfer.direct",
+    "value": 0.3873179091688089,
+    "ci95": [
+     0.3599656357388316,
+     0.4157471442378144
+    ],
+    "scored": 1167,
+    "coverage": null,
+    "file": "transfer/behavior/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 2,
+   "task": "t2-captioning",
+   "name": "Biological caption",
+   "metric": "cider_x100",
+   "n": 2999,
+   "table_n": 3000,
+   "target": 1.2,
+   "decimals": 1,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "meaning.glimmer",
+    "value": 2.2639447471285887,
+    "ci95": null,
+    "scored": 2999,
+    "coverage": null,
+    "file": "meaning/reports/t2-captioning.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "meaning.glimmer",
+    "value": 2.2639447471285887,
+    "ci95": null,
+    "scored": 2999,
+    "coverage": null,
+    "file": "meaning/reports/t2-captioning.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "meaning.raw",
+    "value": 8.369456608808605e-05,
+    "ci95": null,
+    "scored": 2999,
+    "coverage": null,
+    "file": "meaning/reports/t2-captioning.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-count-oe",
+   "name": "Species count",
+   "metric": "mae",
+   "n": 1000,
+   "table_n": 1000,
+   "target": 1.78,
+   "decimals": 2,
+   "lower": true,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 1.301,
+    "ci95": [
+     1.207,
+     1.395
+    ],
+    "scored": 1000,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 1.301,
+    "ci95": [
+     1.207,
+     1.395
+    ],
+    "scored": 1000,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 1.181,
+    "ci95": [
+     1.107,
+     1.253
+    ],
+    "scored": 1000,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-vocalization-count-total-oe",
+   "name": "Total calls",
+   "metric": "mae",
+   "n": 993,
+   "table_n": 993,
+   "target": 3.81,
+   "decimals": 2,
+   "lower": true,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 3.5387713997985903,
+    "ci95": [
+     3.206445115810675,
+     3.8872104733131922
+    ],
+    "scored": 993,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 3.5387713997985903,
+    "ci95": [
+     3.206445115810675,
+     3.8872104733131922
+    ],
+    "scored": 993,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 2.878147029204431,
+    "ci95": [
+     2.6122860020140988,
+     3.163141993957704
+    ],
+    "scored": 993,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-vocalization-count-per-species-oe",
+   "name": "Calls per species",
+   "metric": "count_mae",
+   "n": 866,
+   "table_n": 866,
+   "target": 1.72,
+   "decimals": 2,
+   "lower": true,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 1.7546904212031234,
+    "ci95": [
+     1.673499967924044,
+     1.8386177783276512
+    ],
+    "scored": 866,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 1.7546904212031234,
+    "ci95": [
+     1.673499967924044,
+     1.8386177783276512
+    ],
+    "scored": 866,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 1.6133824604956246,
+    "ci95": [
+     1.5440818757519106,
+     1.6842136060308706
+    ],
+    "scored": 866,
+    "coverage": 1.0,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-vocalization-referring-mcq",
+   "name": "Temporal reference",
+   "metric": "accuracy",
+   "n": 890,
+   "table_n": 893,
+   "target": 0.48,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.4258426966292135,
+    "ci95": [
+     0.3921348314606742,
+     0.4584269662921348
+    ],
+    "scored": 890,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.4258426966292135,
+    "ci95": [
+     0.3921348314606742,
+     0.4584269662921348
+    ],
+    "scored": 890,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.37191011235955057,
+    "ci95": [
+     0.3404494382022472,
+     0.40337078651685393
+    ],
+    "scored": 890,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-vocalization-cooccurrence-binary",
+   "name": "Overlap",
+   "metric": "accuracy",
+   "n": 883,
+   "table_n": 883,
+   "target": 0.617,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.5266138165345413,
+    "ci95": [
+     0.49377123442808607,
+     0.5594563986409966
+    ],
+    "scored": 883,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.5266138165345413,
+    "ci95": [
+     0.49377123442808607,
+     0.5594563986409966
+    ],
+    "scored": 883,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.5243488108720272,
+    "ci95": [
+     0.49150622876557193,
+     0.5571913929784824
+    ],
+    "scored": 883,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-frequency-range-description",
+   "name": "Frequency bands",
+   "metric": "band_iou",
+   "n": 855,
+   "table_n": 855,
+   "target": 0.113,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.28672448983896504,
+    "ci95": [
+     0.2630799910258942,
+     0.3103894819902819
+    ],
+    "scored": 399,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.28672448983896504,
+    "ci95": [
+     0.2630799910258942,
+     0.3103894819902819
+    ],
+    "scored": 399,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.3559759266801963,
+    "ci95": [
+     0.33043811635097114,
+     0.38123199330840335
+    ],
+    "scored": 399,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-ordered-species-summary",
+   "name": "Ordered summary",
+   "metric": "cider_x100",
+   "n": 1000,
+   "table_n": 1000,
+   "target": 5.0,
+   "decimals": 1,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 4.973102271422526,
+    "ci95": null,
+    "scored": 1000,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "tie"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 4.973102271422526,
+    "ci95": null,
+    "scored": 1000,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "tie"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 5.68873168787052,
+    "ci95": null,
+    "scored": 1000,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-structural-captioning",
+   "name": "Scene caption",
+   "metric": "cider_x100",
+   "n": 964,
+   "table_n": 1000,
+   "target": 1.6,
+   "decimals": 1,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.1912001008203419,
+    "ci95": null,
+    "scored": 964,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.1912001008203419,
+    "ci95": null,
+    "scored": 964,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.522709144377924,
+    "ci95": null,
+    "scored": 964,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-vocalization-order-oe",
+   "name": "Order · open",
+   "metric": "accuracy",
+   "n": 942,
+   "table_n": 942,
+   "target": 0.419,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.2653927813163482,
+    "ci95": [
+     0.23698193411264612,
+     0.29330499468650373
+    ],
+    "scored": 942,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.2653927813163482,
+    "ci95": [
+     0.23698193411264612,
+     0.29330499468650373
+    ],
+    "scored": 942,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.1624203821656051,
+    "ci95": [
+     0.13906581740976645,
+     0.18558779294522368
+    ],
+    "scored": 942,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-highest-pitch-oe",
+   "name": "Highest · open",
+   "metric": "accuracy",
+   "n": 868,
+   "table_n": 868,
+   "target": 0.37,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.3317972350230415,
+    "ci95": [
+     0.30069124423963134,
+     0.3629032258064516
+    ],
+    "scored": 868,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.3317972350230415,
+    "ci95": [
+     0.30069124423963134,
+     0.3629032258064516
+    ],
+    "scored": 868,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.3951612903225806,
+    "ci95": [
+     0.3629032258064516,
+     0.42857142857142855
+    ],
+    "scored": 868,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-lowest-pitch-oe",
+   "name": "Lowest · open",
+   "metric": "accuracy",
+   "n": 803,
+   "table_n": 803,
+   "target": 0.32,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.410958904109589,
+    "ci95": [
+     0.37733499377334995,
+     0.44458281444582815
+    ],
+    "scored": 803,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.410958904109589,
+    "ci95": [
+     0.37733499377334995,
+     0.44458281444582815
+    ],
+    "scored": 803,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.4259028642590286,
+    "ci95": [
+     0.39227895392278955,
+     0.46077210460772106
+    ],
+    "scored": 803,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-longest-vocalization-oe",
+   "name": "Longest · open",
+   "metric": "accuracy",
+   "n": 829,
+   "table_n": 829,
+   "target": 0.332,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.2316043425814234,
+    "ci95": [
+     0.20265379975874548,
+     0.2605548854041013
+    ],
+    "scored": 829,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.2316043425814234,
+    "ci95": [
+     0.20265379975874548,
+     0.2605548854041013
+    ],
+    "scored": 829,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.36429433051869725,
+    "ci95": [
+     0.33172496984318456,
+     0.3956574185765983
+    ],
+    "scored": 829,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-vocalization-frequency-oe",
+   "name": "Most calls · open",
+   "metric": "accuracy",
+   "n": 844,
+   "table_n": 844,
+   "target": 0.387,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.22511848341232227,
+    "ci95": [
+     0.1966824644549763,
+     0.25355450236966826
+    ],
+    "scored": 844,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.22511848341232227,
+    "ci95": [
+     0.1966824644549763,
+     0.25355450236966826
+    ],
+    "scored": 844,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.2950236966824645,
+    "ci95": [
+     0.26540284360189575,
+     0.32582938388625593
+    ],
+    "scored": 844,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-vocalization-order-mcq",
+   "name": "Order · choice",
+   "metric": "accuracy",
+   "n": 830,
+   "table_n": 832,
+   "target": 0.472,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.42409638554216866,
+    "ci95": [
+     0.39036144578313253,
+     0.4578313253012048
+    ],
+    "scored": 830,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.42409638554216866,
+    "ci95": [
+     0.39036144578313253,
+     0.4578313253012048
+    ],
+    "scored": 830,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.40481927710843374,
+    "ci95": [
+     0.3710843373493976,
+     0.43855421686746987
+    ],
+    "scored": 830,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-highest-pitch-mcq",
+   "name": "Highest · choice",
+   "metric": "accuracy",
+   "n": 782,
+   "table_n": 782,
+   "target": 0.618,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.7007672634271099,
+    "ci95": [
+     0.6687979539641944,
+     0.7327365728900256
+    ],
+    "scored": 782,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.7007672634271099,
+    "ci95": [
+     0.6687979539641944,
+     0.7327365728900256
+    ],
+    "scored": 782,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.6074168797953964,
+    "ci95": [
+     0.5728900255754475,
+     0.6406649616368286
+    ],
+    "scored": 782,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-lowest-pitch-mcq",
+   "name": "Lowest · choice",
+   "metric": "accuracy",
+   "n": 594,
+   "table_n": 594,
+   "target": 0.581,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.7811447811447811,
+    "ci95": [
+     0.7474747474747475,
+     0.8131313131313131
+    ],
+    "scored": 594,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.7811447811447811,
+    "ci95": [
+     0.7474747474747475,
+     0.8131313131313131
+    ],
+    "scored": 594,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.6750841750841751,
+    "ci95": [
+     0.6363636363636364,
+     0.7121212121212122
+    ],
+    "scored": 594,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-longest-vocalization-mcq",
+   "name": "Longest · choice",
+   "metric": "accuracy",
+   "n": 863,
+   "table_n": 863,
+   "target": 0.486,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.3904982618771727,
+    "ci95": [
+     0.35805330243337197,
+     0.4241019698725377
+    ],
+    "scored": 863,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.3904982618771727,
+    "ci95": [
+     0.35805330243337197,
+     0.4241019698725377
+    ],
+    "scored": 863,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.5063731170336037,
+    "ci95": [
+     0.4727694090382387,
+     0.5399768250289687
+    ],
+    "scored": 863,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-by-vocalization-frequency-mcq",
+   "name": "Most calls · choice",
+   "metric": "accuracy",
+   "n": 871,
+   "table_n": 873,
+   "target": 0.511,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.3811710677382319,
+    "ci95": [
+     0.35017221584385766,
+     0.4133180252583238
+    ],
+    "scored": 871,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.3811710677382319,
+    "ci95": [
+     0.35017221584385766,
+     0.4133180252583238
+    ],
+    "scored": 871,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.5384615384615384,
+    "ci95": [
+     0.5063145809414467,
+     0.5717566016073479
+    ],
+    "scored": 871,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-species-listing-open-list",
+   "name": "Open species list",
+   "metric": "f1",
+   "n": 1000,
+   "table_n": null,
+   "target": null,
+   "decimals": 2,
+   "lower": false,
+   "group": "standalone",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.3511191530691531,
+    "ci95": [
+     0.3289140840358193,
+     0.3734599265315027
+    ],
+    "scored": 1000,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.3511191530691531,
+    "ci95": [
+     0.3289140840358193,
+     0.3734599265315027
+    ],
+    "scored": 1000,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.38076155413214235,
+    "ci95": [
+     0.35788873029454304,
+     0.4039435835027662
+    ],
+    "scored": 1000,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-vocalization-count-total-mcq",
+   "name": "Flight count choice",
+   "metric": "accuracy",
+   "n": 970,
+   "table_n": null,
+   "target": null,
+   "decimals": 3,
+   "lower": false,
+   "group": "additional",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.4639175257731959,
+    "ci95": [
+     0.4329896907216495,
+     0.4948453608247423
+    ],
+    "scored": 970,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.4639175257731959,
+    "ci95": [
+     0.4329896907216495,
+     0.4948453608247423
+    ],
+    "scored": 970,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.6092783505154639,
+    "ci95": [
+     0.5793814432989691,
+     0.6402577319587621
+    ],
+    "scored": 970,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   }
+  },
+  {
+   "tier": 3,
+   "task": "t3-vocalization-presence-binary",
+   "name": "Flight presence",
+   "metric": "accuracy",
+   "n": 962,
+   "table_n": null,
+   "target": null,
+   "decimals": 3,
+   "lower": false,
+   "group": "additional",
+   "initial": {
+    "method": "scenes.glimmer",
+    "value": 0.7744282744282744,
+    "ci95": [
+     0.7484407484407485,
+     0.8014553014553014
+    ],
+    "scored": 962,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   },
+   "language": {
+    "method": "scenes.glimmer",
+    "value": 0.7744282744282744,
+    "ci95": [
+     0.7484407484407485,
+     0.8014553014553014
+    ],
+    "scored": 962,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   },
+   "control": {
+    "method": "scenes.rule",
+    "value": 0.7775467775467776,
+    "ci95": [
+     0.7515592515592515,
+     0.8035343035343036
+    ],
+    "scored": 962,
+    "coverage": null,
+    "file": "scenes/scores.json",
+    "result": "unpublished"
+   }
+  },
+  {
+   "tier": 4,
+   "task": "gibbon-fewshot-detection-balanced",
+   "name": "Gibbons",
+   "metric": "macro_f1",
+   "n": 200,
+   "table_n": 200,
+   "target": 0.243,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "tier4.soft",
+    "value": 0.23618744192220897,
+    "ci95": [
+     0.1656037078667277,
+     0.30591691260808906
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "tier4/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "sequence.soft",
+    "value": 0.2113095238095238,
+    "ci95": [
+     0.12568115486883152,
+     0.29904620841907026
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "behind"
+   },
+   "control": {
+    "method": "sequence.scale",
+    "value": 0.18778753134327109,
+    "ci95": [
+     0.1078831962892684,
+     0.2691630211261177
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "behind"
+   }
+  },
+  {
+   "tier": 4,
+   "task": "giant-otter-4way",
+   "name": "Giant otters",
+   "metric": "accuracy",
+   "n": 200,
+   "table_n": 200,
+   "target": 0.645,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "tier4.soft",
+    "value": 0.76,
+    "ci95": [
+     0.6934673366834171,
+     0.8217821782178217
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "tier4/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "sequence.soft",
+    "value": 0.73,
+    "ci95": [
+     0.6617647058823529,
+     0.7936589756177383
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "sequence.scale",
+    "value": 0.785,
+    "ci95": [
+     0.7202072538860104,
+     0.845771144278607
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 4,
+   "task": "dcase-fewshot-detection-balanced",
+   "name": "DCASE",
+   "metric": "macro_f1",
+   "n": 200,
+   "table_n": 200,
+   "target": 0.452,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "tier4.soft",
+    "value": 0.4252715447284176,
+    "ci95": [
+     0.35875708097553316,
+     0.48422222183190367
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "tier4/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "sequence.soft",
+    "value": 0.4823248406301304,
+    "ci95": [
+     0.4099688926314701,
+     0.5458881080725461
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "sequence.scale",
+    "value": 0.48665158371040723,
+    "ci95": [
+     0.4154086441472792,
+     0.5498777398606045
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 4,
+   "task": "crow-4way",
+   "name": "Crows",
+   "metric": "accuracy",
+   "n": 200,
+   "table_n": 200,
+   "target": 0.715,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "tier4.soft",
+    "value": 0.705,
+    "ci95": [
+     0.64,
+     0.77
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "tier4/scores.json",
+    "result": "behind"
+   },
+   "language": {
+    "method": "sequence.soft",
+    "value": 0.725,
+    "ci95": [
+     0.66,
+     0.785
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "sequence.scale",
+    "value": 0.74,
+    "ci95": [
+     0.68,
+     0.8
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 4,
+   "task": "unseen-species-4way",
+   "name": "Unseen species",
+   "metric": "accuracy",
+   "n": 200,
+   "table_n": 200,
+   "target": 0.65,
+   "decimals": 3,
+   "lower": false,
+   "group": "comparison",
+   "initial": {
+    "method": "tier4.soft",
+    "value": 0.66,
+    "ci95": [
+     0.592964824120603,
+     0.7263681592039801
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "tier4/scores.json",
+    "result": "ahead"
+   },
+   "language": {
+    "method": "sequence.soft",
+    "value": 0.68,
+    "ci95": [
+     0.6130653266331658,
+     0.7437185929648241
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   },
+   "control": {
+    "method": "sequence.scale",
+    "value": 0.685,
+    "ci95": [
+     0.62,
+     0.75
+    ],
+    "scored": 200,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "ahead"
+   }
+  },
+  {
+   "tier": 4,
+   "task": "zebra-4way",
+   "name": "Zebras",
+   "metric": "accuracy",
+   "n": 40,
+   "table_n": 40,
+   "target": null,
+   "decimals": 3,
+   "lower": false,
+   "group": "standalone",
+   "initial": {
+    "method": "sequence.soft",
+    "value": 0.75,
+    "ci95": [
+     0.6,
+     0.875
+    ],
+    "scored": 40,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "unpublished"
+   },
+   "language": {
+    "method": "sequence.soft",
+    "value": 0.75,
+    "ci95": [
+     0.6,
+     0.875
+    ],
+    "scored": 40,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "unpublished"
+   },
+   "control": {
+    "method": "sequence.scale",
+    "value": 0.75,
+    "ci95": [
+     0.6,
+     0.875
+    ],
+    "scored": 40,
+    "coverage": null,
+    "file": "sequence/scores.json",
+    "result": "unpublished"
+   }
+  }
+ ]
+}

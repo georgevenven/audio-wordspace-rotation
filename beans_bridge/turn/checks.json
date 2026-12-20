@@ -1,0 +1,11 @@
+{
+ "checked": 8320,
+ "baseline": 640,
+ "maximum": {
+  "random_vs_source": 1.1532584220930175e-08,
+  "rigid_vs_source": 2.8918918926201798e-09,
+  "rigid_vs_random": 1.169437435777354e-08,
+  "translated_distance": 1.2999759662856495e-08
+ },
+ "angles": 6400
+}

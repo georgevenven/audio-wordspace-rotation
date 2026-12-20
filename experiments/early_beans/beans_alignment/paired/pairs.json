@@ -1,0 +1,770 @@
+[
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_cf835d32b8efb0dc7f840732554e25ed",
+  "two": "beans_next_fd5f8a74f66f3f74441fee19e632a6f1",
+  "A": "a series of clear, whistled notes",
+  "B": "a raspy call",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_01b56be28a97777a19fc31e9067cc78f",
+  "two": "beans_next_196b5303a061d04e7fab90271292a7d8",
+  "A": "A loud and clear sound in the final two seconds",
+  "B": "a series of three distinct, whistle-like sounds",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_394ae6f5c2884f62cfc2c8fe92ed51a9",
+  "two": "beans_next_b3ba76476fc534858481f94e52cd4fdc",
+  "A": "a rapid, rhythmic, scratchy rattling",
+  "B": "a repeated soft trilling vocalization",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_f3abb53d178252c75a4a04559d8def22",
+  "two": "beans_next_f49bac34a37f7ecac2cafcca7380074d",
+  "A": "a low-pitched, repetitive series of sounds",
+  "B": "A high-pitched, short, and repetitive chip accompanied by warbling",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_ee5cc4542436d491ec52c64e46528ea1",
+  "two": "beans_next_770e5ac8eb29c0c3c9a996254326811c",
+  "A": "A repetitive, barking-like sound",
+  "B": "a series of notes ending with several very high-pitched sounds",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_dc8a7521cd9daeb0ebacf3c7f8a85f7a",
+  "two": "beans_next_a8f88f3af49eddd665ff5951d476cec2",
+  "A": "a series of rapid, staccato chatters",
+  "B": "a complex, modulated vocalization",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_b7fd0c5255db995a6f32b72368970158",
+  "two": "beans_next_f7a58b59a815bc2093997ed059ca7c58",
+  "A": "a series of low-pitched, rhythmic barking sounds",
+  "B": "A series of quiet, high-pitched, squeaky phrases",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_fda467a30f0beac3e31ce96ae6472b18",
+  "two": "beans_next_1b6108b55553cdfc14c7cf08921403c6",
+  "A": "a sharp, short chip",
+  "B": "a loud, emphatic sound",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_e48904605e91fbebb6d703535fae6ecc",
+  "two": "beans_next_57285e5ea4e5e7653580b0442c32476b",
+  "A": "A buzzy sound",
+  "B": "a series of clear, fluty, and melodic notes",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_032bce37097b21899f35fb61969129a3",
+  "two": "beans_next_2fe1863c37b0c84f005a0ae4a2c398e7",
+  "A": "a series of three notes followed by a trill",
+  "B": "High-pitched notes",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_5f94c98be11b33601a5894dbb98327c9",
+  "two": "beans_next_8a1f61ad3ae8924e92936cdfb4922c3f",
+  "A": "a high, buzzy sound",
+  "B": "a faint, buzzing sound",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_9eec55d18a8a7f3f1b50d573eb9abbd5",
+  "two": "beans_next_9f39cebe4b2e90f74d9fc995a68f990e",
+  "A": "A faint vocalization consisting of four notes with an undulating pitch",
+  "B": "a wavering whistle",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_c4244421789f9557d009679f1e447fc4",
+  "two": "beans_next_5d0c43e44330f36a8d13502199f75138",
+  "A": "A high-pitched, brief, and sharp tink",
+  "B": "a hoarse trill",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_d8ff3c4d107c669a6a719b4ee11f031f",
+  "two": "beans_next_a884a7d4a2bba824f57201066deb7848",
+  "A": "a repetitive, high-pitched, brassy whistle",
+  "B": "a soft, repetitive cackling",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_d5102bc764586bf6b79935ededca6e83",
+  "two": "beans_next_1689cae447eed685b2ec999ce968109a",
+  "A": "a low-pitched, repetitive clucking",
+  "B": "a vocalization that rises in pitch and then falls",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_3e79dce8e8945f75387a9144be71ab88",
+  "two": "beans_next_2dbf81e2ce707c0c615bda9b6cf55d10",
+  "A": "a rapid, rhythmic rat-a-tatting",
+  "B": "a continuous, harsh, and raspy sound",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_daa5f7a084c8a455c17a79755c130f8e",
+  "two": "beans_next_2a42d278f850375b46cdbad721fac2d0",
+  "A": "a loud, repetitive trill",
+  "B": "A deep, droning noise",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_ef542473acb9f6917463992d93631c9a",
+  "two": "beans_next_f27d3469cf64cc822135795fda33556f",
+  "A": "a series of high-pitched, squeaky, and chatty sounds",
+  "B": "a series of three distinct, repetitive notes",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_5c1bd31188c45889a6269a9629926823",
+  "two": "beans_next_a5dc55f589011319938f382089328cf3",
+  "A": "A repetitive, ringing sound similar to a telephone",
+  "B": "a series of descending notes",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_3e33182ba3d7d310233bb2281a3767f8",
+  "two": "beans_next_3e3c19d3c8565496ded902f48b946897",
+  "A": "repetitive, doubled notes with a lower pitch",
+  "B": "a slow series of scratchy notes",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_68c8a8ee053b73bb8b0218829435e1fe",
+  "two": "beans_next_9f1e2c0b4852ad9fe62191d5cb1c3afc",
+  "A": "A prolonged, descending, drawn-out sound",
+  "B": "a series of sharp, repetitive ticking sounds",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_e85878f690282150f2427d63065790f6",
+  "two": "beans_next_320b64a87f8754ede9c61517271527e3",
+  "A": "a piercing, repeatedly sounded, and harsh vocalization",
+  "B": "A high-pitched, rapid staccato sequence",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_0f85e2d0038cbc81444e158864d32d59",
+  "two": "beans_next_643b1d865136bad711dc84aa3e0cbe4d",
+  "A": "a soft, rhythmic rattle",
+  "B": "A buzzy vocalization",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_d7e8b44342bbc4d0a275ad78af678879",
+  "two": "beans_next_b85094eaca02f6bcc2b35c23431ae9d3",
+  "A": "a piercing, rapidly repeated chirp",
+  "B": "a sharp, rapid series of quick ticks",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_b9e885f380561ec7bfaf0a4a7af09048",
+  "two": "beans_next_2c9b14716b4f22fc40026fc16d73a709",
+  "A": "a soft, croaking sound",
+  "B": "a single, low-pitched, descending whinny",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_299d3746403eeed8585d3ad5964a27e7",
+  "two": "beans_next_ff6e87392f3a1a65cc432608638fa6a8",
+  "A": "A quiet, low-pitched grunt",
+  "B": "Distinct pulses",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_99508716544736765dca2eefbdcd7fb8",
+  "two": "beans_next_5df702b3bc73fc88fe2685d4964be08f",
+  "A": "a rapid, rhythmic trill",
+  "B": "A series of repeated notes that occasionally drop in pitch",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_b9a5c8ada7026405dfaa32e245537ae6",
+  "two": "beans_next_302c4d6dae8f7c7e41690230b6b345c5",
+  "A": "a vocalization with a modulated ending",
+  "B": "a repetitive trill",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_96475bf2218a97b35d35bae330b1ab38",
+  "two": "beans_next_c09bcf22fc83475eaa704582a4e2df1b",
+  "A": "A series of low-frequency, soft hoots",
+  "B": "a thin, under-slurred sequence of notes",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_7afada91a2caa2de46ccd71904e102c6",
+  "two": "beans_next_0e8289c2f6325021a2e2408d774f3fe4",
+  "A": "a hollow-sounding call",
+  "B": "A rapid trill preceded by a few high-pitched notes",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_a05e6c6ecb288082710812730613378c",
+  "two": "beans_next_d468437771e27a9c979e14a6f2abbfa8",
+  "A": "a rapid, rhythmic rattle",
+  "B": "a repetitive two-parted sound with a high terminal tone",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_b5928364eb9338fdc75c5c5fb829e7ab",
+  "two": "beans_next_4b5a2c46aedb76675ccc0c08ea0ce690",
+  "A": "a clear, whistle-like sound",
+  "B": "a buzzy, repetitive sequence",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_baa385f6e6f61477b1477e71a697c9c3",
+  "two": "beans_next_6e4de10962e26fb1f846feb678ad6956",
+  "A": "various whistle-like sounds with varying rhythms and patterns",
+  "B": "a series of rhythmic, liquid notes that accelerates in pace",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_c0dfe0fc6dbd844d68c0698cb6f96bf6",
+  "two": "beans_next_97572ff3eb2cc1aa87439a764fb94686",
+  "A": "a rhythmic, chuckling sound",
+  "B": "a sequence of short, whistle-like notes with rising and falling pitch",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_ad769ffd546146fe221087e36aa0812d",
+  "two": "beans_next_4f837f0711ca84118b83267efd7b4efb",
+  "A": "a low, repetitive series of hollow notes",
+  "B": "a trill that ascends slightly at the end",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_cf65c7e17774708c8e5d4353e1c29cc0",
+  "two": "beans_next_558bb3d9b5ac07a797fbc9bf4ea24343",
+  "A": "a series of low, rhythmic, pulsating thuds followed by harsh, repetitive caws",
+  "B": "a complex sequence featuring both whistles and crackling textures",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_6b2921cab8358b458e9fe5a4b06ad004",
+  "two": "beans_next_7d1366ae3a286054b29e40a26580dbfa",
+  "A": "A soft, repeated rattle-type sound",
+  "B": "a weird gurgly sound",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_0ae7b80060e2cd7d8bc1cbf40923c1c7",
+  "two": "beans_next_a375a79d18af66569936e0fa339306ee",
+  "A": "a low, buzzy growling noise",
+  "B": "a series of rhythmic, pulsed sounds",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_fcd05628b2d54e5fc6ef3b8c3b815a32",
+  "two": "beans_next_f3980536936304eb28dd2ef96bb02a19",
+  "A": "a long, deep, and low-pitched sound",
+  "B": "A sequence of notes that are relatively slow and slurred",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_a3b3283ea66cd598b5e20ab41319eafa",
+  "two": "beans_next_47823ba31faca5ceb89c2f719ab622f5",
+  "A": "a metallic, single-note sound",
+  "B": "a quaky, textured sound",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_cbc85f1db708c31a40a3e4cb3164b191",
+  "two": "beans_next_d016c8af2ec19b2c5a619262accfa01d",
+  "A": "a rough vocalization",
+  "B": "a loud, high-pitched sound lasting several seconds",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_42315299157801d19f5d254e2c4ed5c2",
+  "two": "beans_next_145f7fb89e882d545714f154f068f498",
+  "A": "a squaky and less emphatic sound",
+  "B": "a high-pitched, clear whistle",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_6de89bb3065777c37928f3d10b889365",
+  "two": "beans_next_eb4ad976f291165645e515d134f1b5a2",
+  "A": "a high, short, descending sound",
+  "B": "a down-slurred, burry sound with a plastic start",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_4bc6d5645506b498dc49f74fce016eb6",
+  "two": "beans_next_eb20e9a70d01f80691d603f7b077392d",
+  "A": "a rhythmic and continuous sound dominated by low-frequency components",
+  "B": "a fast, heavy sweep of a thick paper fan",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_79ca7cc811acc592be2cb746811ae5f5",
+  "two": "beans_next_b93163e18cf3915c00a0be0b8de1bd1d",
+  "A": "A series of rapid, two-parted notes",
+  "B": "a high-pitched constant sound",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_a48ed3b63ed99b0efc779740391c6d86",
+  "two": "beans_next_c78a7e243c5820a2671438a0dff6239c",
+  "A": "a high-pitched sound",
+  "B": "a loud, boisterous groan",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_186ae3606cc12df048b4b24c22f8b1b9",
+  "two": "beans_next_8de1473354f362d46d195f7b976d0d9b",
+  "A": "repetitive, rhythmic clicking",
+  "B": "constant harsh sounds interspersed with warbling",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_06970b93467553b5fc4c46cfaf00ae34",
+  "two": "beans_next_d727f654eedb18773dce4e3e8d672c3e",
+  "A": "Deep, two-parted stridulations",
+  "B": "a quiet, rapid series of short chatters",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_3c84609af84467b8521b49e8ddee300f",
+  "two": "beans_next_f721c060ebe2adeaa483603ccdc159f5",
+  "A": "a series of rapid trills followed by whistle-like sounds",
+  "B": "a high descending call",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_6c043b052bb701d368463c79b6597a98",
+  "two": "beans_next_b50030048d8307e5fcdbafef32424b64",
+  "A": "a deep, rhythmic series of repeated notes",
+  "B": "a high-pitched, repetitive beep-like sound",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_dfd95eb5a0232f13d71a81aae8671ccb",
+  "two": "beans_next_818520385a8f735f2b9be37b32a127d7",
+  "A": "Sharp, staccato snaps",
+  "B": "A high-pitched, repetitive, two-parted sound",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_5dc49ad996daeeedf7557069c87cfb7d",
+  "two": "beans_next_7e47ed9a93c808a122a822f36f1d08b0",
+  "A": "a sharp, scrape-like sound",
+  "B": "a loud, low-pitched croak",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_890cac7875fdf923d9f05406c0bf9905",
+  "two": "beans_next_e41a6c9dd115b2e44c570a029f2ac8a9",
+  "A": "A short, raspy sound",
+  "B": "a rapid sequence of sounds at the end of the recording",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_dbf7fd88e35e39eb0ad6a800e6f51696",
+  "two": "beans_next_57eada3a4315fa03696232468152e8e9",
+  "A": "a series of three repetitive, low-pitched sounds followed by a single, loud, sharp sound",
+  "B": "bright, clear sounds transitioning into a slightly harsher texture",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_baf687414f76381f1d9a53af0227a34f",
+  "two": "beans_next_8043275ff175c88ac165f08e76af1217",
+  "A": "Two rapid, buzzy, staccato bursts",
+  "B": "a series of long, thin, whistle-like notes",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_294d2d692f9d4dc92016782f95653fc9",
+  "two": "beans_next_7d38b0234883abc7e3f234b66cebd460",
+  "A": "a series of short, high-pitched repetitive notes",
+  "B": "a descending sound",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_209fc129ccf03b7bb51e4941cee76268",
+  "two": "beans_next_3ff3aa7a2586ebf53f8bfc782eadad39",
+  "A": "a sequence of sharp, rapid ticking notes",
+  "B": "a whistle that undulates in pitch",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_dde4c9204c4cbbd2cf74a19093fe740c",
+  "two": "beans_next_fa930e0c59d9124a255f948039cccb2c",
+  "A": "a series of occasional, sharp clicking sounds",
+  "B": "A single, prolonged, tonal sound",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_f032965eb591e623c31e82d34082241c",
+  "two": "beans_next_1658b2992c091081ee0e0ebfd3bf42de",
+  "A": "A narrow-bandwidth, low-frequency sound",
+  "B": "a sharp, single chip",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_5551e1cfc83ad444fd95cbfe27ac534d",
+  "two": "beans_next_4053f5ce870102ed9ff8179b4e027fb1",
+  "A": "a low-toned buzzing sound",
+  "B": "A series of low-pitched, repeated notes",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_db83434935f7fd4c9271b3b15a85cbf3",
+  "two": "beans_next_763b29c2928d94a86b0cdb5542326550",
+  "A": "A loud descending scream",
+  "B": "a fast, twittery series of sounds",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_20a1c44b7b340ac3bf74fc5b6b89dcd5",
+  "two": "beans_next_0ba4fba8ae590bf8c179e5f5b2a15e51",
+  "A": "a continuous hiss followed by sudden clicks",
+  "B": "a series of three rapid, bright, repetitive bursts",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_695a834cb8ac005764ec9fa9cdc44222",
+  "two": "beans_next_ec5fcea7f031b4715cfe8ba72cd60f77",
+  "A": "a series of soft, chuckling sounds",
+  "B": "a series of clear, whistled notes",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_da66d58bf3a5024b4bb9e2ba7d532095",
+  "two": "beans_next_f63e2414c1bf61d0d6f9a9031a37087b",
+  "A": "a short, repeated phrase with a buzzy, trilled quality",
+  "B": "a rhythmic, low-pitched quacking",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_e8cc24b05ddd37bb33bbd8b44aff4c87",
+  "two": "beans_next_525e395278323fab909df2a2d937e9d3",
+  "A": "a low-pitched, clear whistle",
+  "B": "a series of short, high-pitched whistles",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_56d22962792ac1d52066d41fab4faf8e",
+  "two": "beans_next_4a8af06d1fe973a889428d0fef2c48e7",
+  "A": "A series of clear, rapidly repeated chirps with a repetitive rhythmic pattern",
+  "B": "quiet, soft peeps",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_5ee4a87b2fb2deb18b9ef082a17f74ec",
+  "two": "beans_next_50f19d663a6f28a192cebc969f7da8d2",
+  "A": "a rapid, rhythmic trill",
+  "B": "a soft, repetitive rattle-type sound",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_0fc0f65d1924b15ba795b541d96fdcca",
+  "two": "beans_next_d2df3d67acac9212767f330f849cddfa",
+  "A": "a sharp, short chip",
+  "B": "a repetitive, high-pitched whistle and a two-parted call",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_186ecc831e13c14842cc50fc72120d92",
+  "two": "beans_next_d6c3af53e2679ce9192805a3139726fa",
+  "A": "a quiet, soft, and somewhat unclear vocalization",
+  "B": "a repetitive, high-pitched whistle and a two-parted vocalization",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_c64175ede19671c13a6162535721aaef",
+  "two": "beans_next_0d60bc087b5e17e393cffc79d0e6ccc1",
+  "A": "a repetitive, descending series of notes",
+  "B": "a quiet, melodic, and flowing series of notes",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_205bb1020c182d6ea7b088e3afe86acb",
+  "two": "beans_next_a1fbd6d9459141255c7df6b1d7567a97",
+  "A": "Sporadic chirps and gurgles",
+  "B": "a soft, rattling sound",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_d9f86df2102e7e0046302def7b299902",
+  "two": "beans_next_19b8b3da6c103abb875f48ee8efec1da",
+  "A": "high-pitched, thin, and weezy",
+  "B": "a high rattle",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_24a4c3953c6d3cb5d2481b36550de080",
+  "two": "beans_next_c6eb418c49272b85bfb0d307851d9fd7",
+  "A": "a high-pitched, clear note",
+  "B": "A high-pitched sound starting with a low note followed by a higher-pitched repeated note",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_61805b5c8cf6d9b76eb157c1f50ab0d1",
+  "two": "beans_next_0d4d408102c340d95f4373e3fb86894d",
+  "A": "a strong and continuous sound",
+  "B": "A husky, rapidly trilled note",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_f2cd1b5c5887ba5b35c1a24c5bbe192d",
+  "two": "beans_next_a0244f99122439f7d51c02f7436be99a",
+  "A": "a whinny followed by sharp, staccato chips",
+  "B": "a rapid, rattling sound",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_3118add0d6bc2de515253cc52f0ac447",
+  "two": "beans_next_81b65ef343198334099ef74f83275fa6",
+  "A": "High-pitched notes occurring in pairs",
+  "B": "a persistent, raspy bark",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_d353d819a73615c3d65a86056d33404b",
+  "two": "beans_next_8701e8ef11d75804852e758cc0b4ff56",
+  "A": "A high-pitched, clear, and tonal sound",
+  "B": "A high-pitched, multi-syllabic, and variable sound",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_831ce14c188fa092984b0d8edeb1a52d",
+  "two": "beans_next_fcac15575f4a58e53cc283d92b6679d6",
+  "A": "a nasal, drawn-out trilled squawk",
+  "B": "A pleasant, rolling, reeling sound",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_55253a270f0d9ae9591870041ac33626",
+  "two": "beans_next_dbc1c920b674196c66434653697bea1b",
+  "A": "a rhythmic, staccato sound with a hiccup-like quality",
+  "B": "A high-pitched, sharp ping",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_67fff55d66ed7ad32e43c871b33d9c78",
+  "two": "beans_next_2e7482a73e0029e6130ce66496fb3801",
+  "A": "rhythmically repeated calls that blend into a chatter",
+  "B": "a series of two to four notes with a varying pitch at the beginning",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_ab4b56c567b6ee451d9ac657f3658087",
+  "two": "beans_next_f7f286cdd6f9b0795a00f6b196966c80",
+  "A": "a low-pitched, gargling sound",
+  "B": "A sequence of clear, fluty phrases followed by harsh, rattling notes",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_2c522d6b07d9fa713c1b187eff9c9232",
+  "two": "beans_next_5c3b6f0062abdd2a0144312b5f31f0bd",
+  "A": "a repeated, trilling sound",
+  "B": "a high-pitched, piercing scream",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_ede13a1223cac5b785a5edc9e60389e3",
+  "two": "beans_next_6216fcf69d5115918c7db2a028851aac",
+  "A": "A loud and clear series of melodic notes",
+  "B": "a series of short, rhythmic, repetitive notes",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_5c54326164e4d52bc7b3db327e56fb6b",
+  "two": "beans_next_9774a075ec36944d1dedbdd8ba2f5ac6",
+  "A": "a series of repeated, harsh, staccato notes",
+  "B": "an infrequent nasal call",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_0063a31e1643f6a976e9591536f1d89f",
+  "two": "beans_next_a2241810643f72eadb1d1d89a5e0f94a",
+  "A": "a repetitive barking sound followed by a shrill call",
+  "B": "a short, buzzy burst",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_e5ddaaa28ff90db6a8b116c187171e13",
+  "two": "beans_next_7e7053a699369950a0d92b56a93fec43",
+  "A": "a rhythmic pattern consisting of repeated, modulated notes",
+  "B": "A buzzy, repetitive sound",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_a4bb3f7e4ed36bdbb1a09e6a39886275",
+  "two": "beans_next_9e95dfd053dd0ccd7ede9b45fef99568",
+  "A": "A series of low-pitched, bubbly calls followed by alternating fast, modulated low-pitched hoots and higher-pitched, mechanical-sounding, rising and falling trills, interspersed with raspy sounds",
+  "B": "a sharp, rapid rattle",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_3b3650ec0b925de4846e6d717c532ca2",
+  "two": "beans_next_27a0d2a03846d60b27044a80e4be162f",
+  "A": "a series of high-pitched, whistle-like sounds",
+  "B": "A high-pitched, less staccato vocalization",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_f4a32d1aea3b569d513feca86ee2c4b7",
+  "two": "beans_next_41ffed6461f3d23e786923a650256f7c",
+  "A": "a clear and musical whistle",
+  "B": "a series of rhythmically repeated calls",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_851647469fca56d4f4fe9aa6913f46ba",
+  "two": "beans_next_b5f7b54d43f39b7be8ccb4bd33588493",
+  "A": "a short, sharp, and rapid \"zip\" sound",
+  "B": "A full-sounding, lower-pitched sequence with characteristic rattles at the end",
+  "gold": "A"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_bc87a2f6c2bf078f97b41b05358e96c6",
+  "two": "beans_next_a9e4fa9abe5c8608dfec565a3a1a7052",
+  "A": "a deep, infrequent growl and repeated, higher-pitched chips",
+  "B": "a continuous, low-pitched whirring",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_368e8c7c1badb079d6f8ef16d7c23e67",
+  "two": "beans_next_fb4a91f4685f987586b50253168c1596",
+  "A": "A series of low, rhythmic chuckles",
+  "B": "a sound with a swelling buildup that drops to a low level at the end",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_c45975a2087343a444cc8a79686fae67",
+  "two": "beans_next_bc276d7eba632dc9968b6e8d00aa6cc3",
+  "A": "a series of short, repetitive, rhythmic pulses followed by a vibration",
+  "B": "a rapid, loud trill with a repetition at the end",
+  "gold": "A"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_b105b6fe349378dd3c7598a686a3405a",
+  "two": "beans_next_d190120d2277e937b45f35c958e920b6",
+  "A": "a low, liquid gargle",
+  "B": "a rapid, mechanical rattle",
+  "gold": "B"
+ },
+ {
+  "source": "xeno-canto",
+  "one": "beans_next_243118ee15e34c16971c6e2e4bcc64bc",
+  "two": "beans_next_ff21151807b8d92b9879dd3ac6b010e9",
+  "A": "a three-note trill",
+  "B": "a loud two-part sound followed by softer, single notes",
+  "gold": "B"
+ },
+ {
+  "source": "inaturalist",
+  "one": "beans_next_a257a10588897c628bdb094899a3dd15",
+  "two": "beans_next_bd92f745c6c15da86368889d80885b9c",
+  "A": "a shivering trill",
+  "B": "a series of rapid, repetitive bursts",
+  "gold": "B"
+ }
+]

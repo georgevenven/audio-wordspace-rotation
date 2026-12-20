@@ -1,0 +1,443 @@
+{
+ "note": "Exploratory cluster bootstrap. Intervals are pointwise. No method refit.",
+ "paired_accuracy": {
+  "perch_c-vs-perch_d": {
+   "delta": 0.13750000000000007,
+   "ci": [
+    0.08186597086543057,
+    0.19032417713778568
+   ],
+   "gained": 125,
+   "lost": 59
+  },
+  "song_c-vs-song_d": {
+   "delta": 0.06874999999999998,
+   "ci": [
+    0.008436136653269722,
+    0.13000773428885248
+   ],
+   "gained": 109,
+   "lost": 76
+  },
+  "perch_c-vs-direct": {
+   "delta": 0.06875000000000009,
+   "ci": [
+    0.018552365354662367,
+    0.11734370799528725
+   ],
+   "gained": 89,
+   "lost": 56
+  },
+  "song_c-vs-direct": {
+   "delta": 0.01041666666666674,
+   "ci": [
+    -0.03731775143182772,
+    0.057454596763237234
+   ],
+   "gained": 68,
+   "lost": 63
+  },
+  "perch_c-vs-song_c": {
+   "delta": 0.05833333333333335,
+   "ci": [
+    0.00540613817345837,
+    0.11038616216643245
+   ],
+   "gained": 90,
+   "lost": 62
+  },
+  "perch_c-vs-perch_both": {
+   "delta": 0.02083333333333337,
+   "ci": [
+    -0.017473639197862614,
+    0.057927866387592404
+   ],
+   "gained": 46,
+   "lost": 36
+  },
+  "song_c-vs-song_both": {
+   "delta": 0.022916666666666696,
+   "ci": [
+    -0.027672800277388058,
+    0.07271442487737596
+   ],
+   "gained": 74,
+   "lost": 63
+  }
+ },
+ "matched_one_semitone": {
+  "n_pairs": 533,
+  "n_files": 392,
+  "n_species": 240,
+  "mean_auc": {
+   "song_d": 0.6473227427400569,
+   "song_c": 0.6595947685315056,
+   "song_both": 0.670087558390555,
+   "perch_d": 0.5517430409028633,
+   "perch_c": 0.7304828456781842,
+   "perch_both": 0.7196253084688158,
+   "mel_both": 0.5796463107739468,
+   "direct": 0.7152328040069439
+  },
+  "by_task": {
+   "bird-presence": {
+    "n_pairs": 125,
+    "n_positive": 54,
+    "n_negative": 46,
+    "auc": {
+     "song_d": 0.616,
+     "song_c": 0.692,
+     "song_both": 0.656,
+     "perch_d": 0.568,
+     "perch_c": 0.836,
+     "perch_both": 0.808,
+     "mel_both": 0.516,
+     "direct": 0.808
+    }
+   },
+   "amphibian-presence": {
+    "n_pairs": 119,
+    "n_positive": 43,
+    "n_negative": 43,
+    "auc": {
+     "song_d": 0.7521008403361344,
+     "song_c": 0.8151260504201681,
+     "song_both": 0.7689075630252101,
+     "perch_d": 0.6512605042016807,
+     "perch_c": 0.8277310924369747,
+     "perch_both": 0.7983193277310925,
+     "mel_both": 0.7100840336134454,
+     "direct": 0.7058823529411765
+    }
+   },
+   "insect-presence": {
+    "n_pairs": 159,
+    "n_positive": 49,
+    "n_negative": 55,
+    "auc": {
+     "song_d": 0.6981132075471698,
+     "song_c": 0.8081761006289309,
+     "song_both": 0.7169811320754716,
+     "perch_d": 0.5723270440251572,
+     "perch_c": 0.7735849056603774,
+     "perch_both": 0.779874213836478,
+     "mel_both": 0.7232704402515723,
+     "direct": 0.720125786163522
+    }
+   },
+   "mammal-presence": {
+    "n_pairs": 130,
+    "n_positive": 47,
+    "n_negative": 55,
+    "auc": {
+     "song_d": 0.5230769230769231,
+     "song_c": 0.3230769230769231,
+     "song_both": 0.5384615384615384,
+     "perch_d": 0.4153846153846154,
+     "perch_c": 0.4846153846153846,
+     "perch_both": 0.49230769230769234,
+     "mel_both": 0.36923076923076925,
+     "direct": 0.6269230769230769
+    }
+   }
+  },
+  "intervals": {
+   "song_d": [
+    0.5614781479486974,
+    0.7283489621843069
+   ],
+   "song_c": [
+    0.5791578108062062,
+    0.7308517025197323
+   ],
+   "song_both": [
+    0.5858710829269155,
+    0.746966755006681
+   ],
+   "perch_d": [
+    0.46431671214627546,
+    0.6388131224608153
+   ],
+   "perch_c": [
+    0.6546380521430933,
+    0.7998032867012531
+   ],
+   "perch_both": [
+    0.6413551983411313,
+    0.7912794547937105
+   ],
+   "mel_both": [
+    0.5003162221159637,
+    0.6574795084145962
+   ],
+   "direct": [
+    0.6447550442745237,
+    0.7789729083343889
+   ]
+  },
+  "valid_draws": 20000,
+  "contrasts": {
+   "perch_c-vs-perch_d": {
+    "delta": 0.17873980477532092,
+    "ci": [
+     0.07751065863341315,
+     0.27559967179920336
+    ]
+   },
+   "song_c-vs-song_d": {
+    "delta": 0.012272025791448704,
+    "ci": [
+     -0.1000569518930319,
+     0.1236133937374242
+    ]
+   },
+   "perch_c-vs-direct": {
+    "delta": 0.015250041671240333,
+    "ci": [
+     -0.07830289872887851,
+     0.10806739121196858
+    ]
+   },
+   "song_c-vs-direct": {
+    "delta": -0.05563803547543833,
+    "ci": [
+     -0.15178546838000556,
+     0.0373329100058026
+    ]
+   },
+   "perch_c-vs-song_c": {
+    "delta": 0.07088807714667866,
+    "ci": [
+     -0.019829616230366613,
+     0.16410931888970542
+    ]
+   },
+   "perch_c-vs-perch_both": {
+    "delta": 0.01085753720936844,
+    "ci": [
+     -0.049359799375941954,
+     0.07279451962629568
+    ]
+   },
+   "song_c-vs-song_both": {
+    "delta": -0.010492789859049445,
+    "ci": [
+     -0.10773804121696728,
+     0.08640058713154794
+    ]
+   }
+  }
+ },
+ "alternative_calipers": {
+  "0.5": {
+   "n_pairs": 296,
+   "n_files": 314,
+   "n_species": 204,
+   "mean_auc": {
+    "song_d": 0.6368429430229803,
+    "song_c": 0.6257484896943852,
+    "song_both": 0.6598519678393746,
+    "perch_d": 0.5487264199834163,
+    "perch_c": 0.7158474739398246,
+    "perch_both": 0.7130047308102345,
+    "mel_both": 0.5645403932717366,
+    "direct": 0.7063242196754324
+   },
+   "by_task": {
+    "bird-presence": {
+     "n_pairs": 63,
+     "n_positive": 36,
+     "n_negative": 40,
+     "auc": {
+      "song_d": 0.5158730158730159,
+      "song_c": 0.6904761904761905,
+      "song_both": 0.5952380952380952,
+      "perch_d": 0.5555555555555556,
+      "perch_c": 0.8015873015873016,
+      "perch_both": 0.7619047619047619,
+      "mel_both": 0.42063492063492064,
+      "direct": 0.7777777777777778
+     }
+    },
+    "amphibian-presence": {
+     "n_pairs": 67,
+     "n_positive": 32,
+     "n_negative": 35,
+     "auc": {
+      "song_d": 0.7835820895522388,
+      "song_c": 0.8059701492537313,
+      "song_both": 0.7910447761194029,
+      "perch_d": 0.6716417910447762,
+      "perch_c": 0.8656716417910447,
+      "perch_both": 0.8283582089552238,
+      "mel_both": 0.7089552238805971,
+      "direct": 0.7164179104477612
+     }
+    },
+    "insect-presence": {
+     "n_pairs": 96,
+     "n_positive": 41,
+     "n_negative": 51,
+     "auc": {
+      "song_d": 0.6979166666666666,
+      "song_c": 0.7708333333333334,
+      "song_both": 0.703125,
+      "perch_d": 0.5677083333333334,
+      "perch_c": 0.7604166666666666,
+      "perch_both": 0.7760416666666666,
+      "mel_both": 0.75,
+      "direct": 0.7239583333333334
+     }
+    },
+    "mammal-presence": {
+     "n_pairs": 70,
+     "n_positive": 33,
+     "n_negative": 46,
+     "auc": {
+      "song_d": 0.55,
+      "song_c": 0.2357142857142857,
+      "song_both": 0.55,
+      "perch_d": 0.4,
+      "perch_c": 0.4357142857142857,
+      "perch_both": 0.4857142857142857,
+      "mel_both": 0.37857142857142856,
+      "direct": 0.6071428571428571
+     }
+    }
+   }
+  },
+  "2.0": {
+   "n_pairs": 979,
+   "n_files": 444,
+   "n_species": 260,
+   "mean_auc": {
+    "song_d": 0.607766360084075,
+    "song_c": 0.668258528591648,
+    "song_both": 0.6587980316645271,
+    "perch_d": 0.5631465789238576,
+    "perch_c": 0.7344936661541284,
+    "perch_both": 0.7230349466536886,
+    "mel_both": 0.5790474168535786,
+    "direct": 0.7025020854199289
+   },
+   "by_task": {
+    "bird-presence": {
+     "n_pairs": 247,
+     "n_positive": 60,
+     "n_negative": 50,
+     "auc": {
+      "song_d": 0.5870445344129555,
+      "song_c": 0.7145748987854251,
+      "song_both": 0.6639676113360324,
+      "perch_d": 0.6417004048582996,
+      "perch_c": 0.8380566801619433,
+      "perch_both": 0.8340080971659919,
+      "mel_both": 0.520242914979757,
+      "direct": 0.7813765182186235
+     }
+    },
+    "amphibian-presence": {
+     "n_pairs": 195,
+     "n_positive": 53,
+     "n_negative": 50,
+     "auc": {
+      "song_d": 0.7,
+      "song_c": 0.8051282051282052,
+      "song_both": 0.764102564102564,
+      "perch_d": 0.6435897435897436,
+      "perch_c": 0.8384615384615385,
+      "perch_both": 0.8051282051282052,
+      "mel_both": 0.6820512820512821,
+      "direct": 0.6666666666666666
+     }
+    },
+    "insect-presence": {
+     "n_pairs": 287,
+     "n_positive": 53,
+     "n_negative": 60,
+     "auc": {
+      "song_d": 0.662020905923345,
+      "song_c": 0.8153310104529616,
+      "song_both": 0.6951219512195121,
+      "perch_d": 0.5452961672473867,
+      "perch_c": 0.7874564459930313,
+      "perch_both": 0.7770034843205574,
+      "mel_both": 0.6898954703832753,
+      "direct": 0.7299651567944251
+     }
+    },
+    "mammal-presence": {
+     "n_pairs": 250,
+     "n_positive": 59,
+     "n_negative": 59,
+     "auc": {
+      "song_d": 0.482,
+      "song_c": 0.338,
+      "song_both": 0.512,
+      "perch_d": 0.422,
+      "perch_c": 0.474,
+      "perch_both": 0.476,
+      "mel_both": 0.424,
+      "direct": 0.632
+     }
+    }
+   }
+  }
+ },
+ "field_proxies": {
+  "song": {
+   "raw_spearman": {
+    "register_vs_dominant_hz": 0.6674324398871666,
+    "tonality_vs_concentration": 0.27136715333588474,
+    "rise_vs_slope": 0.04658213255981317,
+    "variation_vs_octave_range": -0.089227770072088,
+    "pulse_rate_vs_bursts_per_s": 0.31125170039210387,
+    "short_vs_negative_duration": 0.1646894205712722
+   },
+   "decile_spearman": {
+    "register_vs_dominant_hz": 0.6697791524313568,
+    "tonality_vs_concentration": 0.2578451219273598,
+    "rise_vs_slope": 0.044563018853065656,
+    "variation_vs_octave_range": -0.09376050246572025,
+    "pulse_rate_vs_bursts_per_s": 0.317869108761952,
+    "short_vs_negative_duration": 0.15459092037622785
+   }
+  },
+  "perch": {
+   "raw_spearman": {
+    "register_vs_dominant_hz": 0.26539949415293146,
+    "tonality_vs_concentration": 0.14922324359892394,
+    "rise_vs_slope": -0.004515464928095285,
+    "variation_vs_octave_range": 0.014412188828533375,
+    "pulse_rate_vs_bursts_per_s": -0.0659706270155673,
+    "short_vs_negative_duration": 0.10579191849607927
+   },
+   "decile_spearman": {
+    "register_vs_dominant_hz": 0.2560826581495692,
+    "tonality_vs_concentration": 0.1563597822293299,
+    "rise_vs_slope": -0.00627520687560316,
+    "variation_vs_octave_range": 0.01979334136745695,
+    "pulse_rate_vs_bursts_per_s": -0.06480937697027242,
+    "short_vs_negative_duration": 0.09602208654199079
+   }
+  },
+  "mel": {
+   "raw_spearman": {
+    "register_vs_dominant_hz": 0.6258937552961379,
+    "tonality_vs_concentration": 0.08702921643565416,
+    "rise_vs_slope": -0.053647893950545915,
+    "variation_vs_octave_range": -0.2006730314200006,
+    "pulse_rate_vs_bursts_per_s": 0.32825833679442673,
+    "short_vs_negative_duration": 0.0804389358248767
+   },
+   "decile_spearman": {
+    "register_vs_dominant_hz": 0.6361460691898306,
+    "tonality_vs_concentration": 0.08936177634058931,
+    "rise_vs_slope": -0.05460186951725986,
+    "variation_vs_octave_range": -0.19177641523906472,
+    "pulse_rate_vs_bursts_per_s": 0.3257937189621777,
+    "short_vs_negative_duration": 0.07809679826222232
+   }
+  }
+ }
+}

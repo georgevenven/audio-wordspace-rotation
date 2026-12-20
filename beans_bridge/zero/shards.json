@@ -1,0 +1,157 @@
+[
+ {
+  "file": "shard_000000.parquet",
+  "size": 1586609799,
+  "sha": "5fe209d6f36290d8de1830ef451144bdfc94987edc70031fbef58ee49b486774"
+ },
+ {
+  "file": "shard_000001.parquet",
+  "size": 1570956907,
+  "sha": "2d6a57ef583dc5d20e33827d443deb6a7cf08af714cb997cc907d5f086acd1f9"
+ },
+ {
+  "file": "shard_000002.parquet",
+  "size": 1553306563,
+  "sha": "3c592f4dfbbb1036a70f98e5c1eaa27840ecf04432468eb6ef38c25d2acc6235"
+ },
+ {
+  "file": "shard_000003.parquet",
+  "size": 1593413818,
+  "sha": "30ee885e5b9207bd43dbe1258e9206aba34f1cdf11596a7620449f26f8e15040"
+ },
+ {
+  "file": "shard_000004.parquet",
+  "size": 1653819339,
+  "sha": "cabaf07a23897b053cf0b49e73c551f333002f4cc716b74478faf9b82127f070"
+ },
+ {
+  "file": "shard_000005.parquet",
+  "size": 1648658798,
+  "sha": "3c137ff64803630ed14ce4ccb488c066040940fc3c02a02cb64ec1b0f2cda1f8"
+ },
+ {
+  "file": "shard_000006.parquet",
+  "size": 1710645192,
+  "sha": "764ae6d9985f054d8f379adfe71593afa147cacf2b028e3aa763588bf0303bbb"
+ },
+ {
+  "file": "shard_000007.parquet",
+  "size": 1583189436,
+  "sha": "c6542ced4081b806e6710bf163c76b08d5d7a44a1b0dd523a9c3918669bcdf93"
+ },
+ {
+  "file": "shard_000008.parquet",
+  "size": 1624461159,
+  "sha": "d0e130e33fa845f7daa2b92c5f5a145cdcc40975ac66442d69ec6c9dc95ec589"
+ },
+ {
+  "file": "shard_000009.parquet",
+  "size": 1703094354,
+  "sha": "c94da34c9481e33b60a573c19245afdc1570f2dac5c173d26e44a4ae44965287"
+ },
+ {
+  "file": "shard_000010.parquet",
+  "size": 1625968731,
+  "sha": "1e98ac30e095c8bdda331eb5818e1d54226a2162f7a73915c35cce633782c7d0"
+ },
+ {
+  "file": "shard_000011.parquet",
+  "size": 1611642682,
+  "sha": "2262921ff2151842b35365a379501d2afd969fb2dea7efe46880d436c7ce5d82"
+ },
+ {
+  "file": "shard_000012.parquet",
+  "size": 1631664228,
+  "sha": "8d870556e29876edc6fef838abee96e8b5b7259cd8656a43df5c6bf7e78a7676"
+ },
+ {
+  "file": "shard_000013.parquet",
+  "size": 1643827939,
+  "sha": "db401419b42cc955bd3b253c5c0f3d262d2cb86cba1195a5a08dcd089a037c60"
+ },
+ {
+  "file": "shard_000014.parquet",
+  "size": 1581336825,
+  "sha": "d3418f9f5cae2e5143a200fb30d61c73f87ee3059df82230e735ddaa03b04d0f"
+ },
+ {
+  "file": "shard_000015.parquet",
+  "size": 1853613936,
+  "sha": "586239fb06968c75b0f796d93e91040be8652d9d83173513e393c54466bb927a"
+ },
+ {
+  "file": "shard_000016.parquet",
+  "size": 1599833954,
+  "sha": "db30d5abc157ea2f63c12c8ac709cc22bfcf0344cba4cb7538065e84396d9453"
+ },
+ {
+  "file": "shard_000017.parquet",
+  "size": 1698101734,
+  "sha": "3da0640a3000b5ed9d29fa43bdd0edf2c0b78ef3fb596dce0187ef9f25c7e528"
+ },
+ {
+  "file": "shard_000018.parquet",
+  "size": 1608605300,
+  "sha": "9e75dbed93a6ac6872b4f34a13dc68b641831ac635388730bdf5a51a9ff9ee77"
+ },
+ {
+  "file": "shard_000019.parquet",
+  "size": 1642380179,
+  "sha": "1bb670da76cb1e2d0568f65cd3816e18b0c3ac3672015d60bf1f4a0b17b146a1"
+ },
+ {
+  "file": "shard_000020.parquet",
+  "size": 1660697888,
+  "sha": "3a3727254338778b6b92c17d441157b4fc370b21131209e48e6b51540a6b4530"
+ },
+ {
+  "file": "shard_000021.parquet",
+  "size": 1613992590,
+  "sha": "d051981e015d93a55e05af1b0ce6bd26f3a26a1fc191c346f9838548562e94fe"
+ },
+ {
+  "file": "shard_000022.parquet",
+  "size": 1664025593,
+  "sha": "65e8ae4d00fb7a68076ea58baf29394de0a1ec52d8670b5c13c3029f848e5381"
+ },
+ {
+  "file": "shard_000023.parquet",
+  "size": 1682528985,
+  "sha": "bdc199a25706f732e78e18dbeb03d2df3bf1ce2b135374ebbadcfd9bcc45f446"
+ },
+ {
+  "file": "shard_000024.parquet",
+  "size": 1645045695,
+  "sha": "0fde7ba903b89b55558b53714e4d3802837e96b73ecacb27dd88f64f6d837e12"
+ },
+ {
+  "file": "shard_000025.parquet",
+  "size": 1662914326,
+  "sha": "3b7fc7e964c40390f0ebc3617eff5e67537dce579daa53ba6071e7ee1e1e9543"
+ },
+ {
+  "file": "shard_000026.parquet",
+  "size": 1632852257,
+  "sha": "032462ef5955b2e290ed92637e7bcbc98028cac85737ac24a98632330a80fc12"
+ },
+ {
+  "file": "shard_000027.parquet",
+  "size": 1834199417,
+  "sha": "5b342ebd242be3a8bc4e661718d5caf509bad51df8a5c9bab88ae98f273beb15"
+ },
+ {
+  "file": "shard_000028.parquet",
+  "size": 1662961858,
+  "sha": "e19db53fa2be1bf8ba359507cfa21bcdccbdf3f5d92f3fa83fff6d2ba062e9fe"
+ },
+ {
+  "file": "shard_000029.parquet",
+  "size": 1586564404,
+  "sha": "5cddf280ede7476a982a61265b978b305faca7dd62d2837e7fabbff5b99ea684"
+ },
+ {
+  "file": "shard_000030.parquet",
+  "size": 1127688995,
+  "sha": "ba891bcf663bfbe354f314fec6159977097c69b3b245e3ca8aa91465441e28b4"
+ }
+]

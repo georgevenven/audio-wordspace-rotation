@@ -1,0 +1,401 @@
+task,id,family,hz,rule,family_majority,frequency_majority
+amphibian-presence,beans_next_969fddec4c57acc97eedf2d4c614c6dd,clicks,1200,1,1,1
+amphibian-presence,beans_next_a1150a6b50e864a1f8e4b517e8b00da3,varied notes,5400,0,0,0
+amphibian-presence,beans_next_2298fc04ec429d09d3a67bf73f2cbe64,clicks,1200,1,1,1
+amphibian-presence,beans_next_abcb26608cc7e7c07de5c71e139097a5,rising whistle,2000,1,1,1
+amphibian-presence,beans_next_13f943a4cd6b6cb0f75d928e1829a17e,raspy noise,230,1,0,1
+amphibian-presence,beans_next_e7dfecb479e0024ebc8d626972b0659c,varied notes,5400,0,0,0
+amphibian-presence,beans_next_464c315a2ef9b63fa6c887774e175cc8,wavy trill,2000,1,1,1
+amphibian-presence,beans_next_659430011f63b159a8249c18af713f59,varied notes,5400,0,0,0
+amphibian-presence,beans_next_1966257e88e1516d65822454d6f84656,varied notes,5400,0,0,0
+amphibian-presence,beans_next_83dce93b73d896c3b60384492045f573,steady tone,3300,1,1,1
+amphibian-presence,beans_next_72819adf6851b12680e72a57b72b8d29,raspy noise,230,1,0,1
+amphibian-presence,beans_next_1520287c97a0026372ad909046c96d8c,varied notes,3300,1,0,1
+amphibian-presence,beans_next_55c791436f95219d3fde21a3ec91f0c4,varied notes,3300,1,0,1
+amphibian-presence,beans_next_daa767804da9767fb02b7263ed703f04,varied notes,5400,0,0,0
+amphibian-presence,beans_next_dd7f686956eaa5cf9a36fe1c8ac4ea75,clicks,2000,1,1,1
+amphibian-presence,beans_next_28ec4d20f08ea03ca8d305525c76c00b,pulsed trill,3300,1,1,1
+amphibian-presence,beans_next_f12bcfb8fb9ad70e0dff963b891ba4a7,varied notes,5400,0,0,0
+amphibian-presence,beans_next_6c0dae3dc56cb4388a6d639dd8713c9d,clicks,700,1,1,1
+amphibian-presence,beans_next_6c16ab4b134d36ecbe5fd7ef2e49f52a,steady tone,5400,0,1,0
+amphibian-presence,beans_next_84e874820398483fa07234844109cc9e,varied notes,3300,1,0,1
+amphibian-presence,beans_next_009e348b130d05c16484f733c66d30bd,pulsed trill,3300,1,1,1
+amphibian-presence,beans_next_558c7d3be022922be607a75739062865,varied notes,2000,1,0,1
+amphibian-presence,beans_next_7f99991337ea44e7c6506d48ed49a8af,steady tone,2000,1,1,1
+amphibian-presence,beans_next_d92cf6faed9e89fb78f3140771f6d72b,varied notes,5400,0,0,0
+amphibian-presence,beans_next_958170e80827a7500a8a9de5c79de291,varied notes,3300,1,0,1
+amphibian-presence,beans_next_0b8ccac17e4926092bd08d7eb3ef84fe,raspy noise,230,1,0,1
+amphibian-presence,beans_next_a8e2c5b311dd691f05f0d45c50214da4,steady tone,5400,0,1,0
+amphibian-presence,beans_next_1a0da995363a999a3eee3e1d84ed368d,raspy noise,230,1,0,1
+amphibian-presence,beans_next_7b3d4999232b207491c9c702968fc1ef,harmonic moan,1200,1,1,1
+amphibian-presence,beans_next_4b8abf70990ce0dd2c1a4db3a8c40c0a,raspy noise,230,1,0,1
+amphibian-presence,beans_next_7ac3442dd1f0e50b405a50a5b119823e,raspy noise,230,1,0,1
+amphibian-presence,beans_next_eed0c23a8b6fc406628f0908f9f9b1a5,steady tone,400,1,1,0
+amphibian-presence,beans_next_6073520a7551e7247cdbe5341cacbdb4,raspy noise,230,1,0,1
+amphibian-presence,beans_next_8f46814abca44d8f713918444af2579b,steady tone,3300,1,1,1
+amphibian-presence,beans_next_3f20565560bcdd9a421d868ec3ded0f1,varied notes,5400,0,0,0
+amphibian-presence,beans_next_9eee494e9567fdab605a3bd0da8bcb90,varied notes,2000,1,0,1
+amphibian-presence,beans_next_f76b9cbff1c262639d55ec76b7aae338,raspy noise,700,1,0,1
+amphibian-presence,beans_next_80a5139463f1063d992f3413a723e14a,falling whistle,2000,1,1,1
+amphibian-presence,beans_next_5e0cb1431eed2924fb38ce237c60bea7,varied notes,5400,0,0,0
+amphibian-presence,beans_next_d75c18ee0fca33d7021473090ae3f92d,wavy trill,2000,1,1,1
+amphibian-presence,beans_next_5aab48eb935696f013a984069576cf26,varied notes,2000,1,0,1
+amphibian-presence,beans_next_52a77dcd196714a1ce10abac5ecc08c2,raspy noise,230,1,0,1
+amphibian-presence,beans_next_0fb1897fe913cd377c85ed515ccd3a49,varied notes,230,1,0,1
+amphibian-presence,beans_next_44875bf47206d0a6734ac8c287dca982,varied notes,5400,0,0,0
+amphibian-presence,beans_next_cd45b99e52d7b8b67ce7bf5effdbe330,varied notes,5400,0,0,0
+amphibian-presence,beans_next_f4539a8ea931fae679d4571c92939199,clicks,2000,1,1,1
+amphibian-presence,beans_next_e6cd2052c213b07b82a5a8daa9177bb3,steady tone,400,1,1,0
+amphibian-presence,beans_next_eb5df64c2000c7374f943b9bf794203c,varied notes,3300,1,0,1
+amphibian-presence,beans_next_620733961e33cb2b2e8c0eabfb383294,varied notes,2000,1,0,1
+amphibian-presence,beans_next_01a0e92d225632fef952fbd73fd76dad,falling whistle,2000,1,1,1
+amphibian-presence,beans_next_3e16981b156e383cac57d5d83522a1ff,varied notes,2000,1,0,1
+amphibian-presence,beans_next_2dcdea08dae9fd71944977794664bf41,clicks,700,1,1,1
+amphibian-presence,beans_next_88d44622bc6dd7ef1cca254d90216426,raspy noise,230,1,0,1
+amphibian-presence,beans_next_c7b872d13aac25d632158011a5a75e45,raspy noise,3300,1,0,1
+amphibian-presence,beans_next_fbfeae8d4e4c6c1baf1a5d2864feaeec,varied notes,5400,0,0,0
+amphibian-presence,beans_next_12111eb40546144ff0e3880f48658c04,steady tone,2000,1,1,1
+amphibian-presence,beans_next_fb40102b5ca1e94a3211fd14838ada76,steady tone,3300,1,1,1
+amphibian-presence,beans_next_c8dd8d458a58e0b71977b95ea14e8853,raspy noise,230,1,0,1
+amphibian-presence,beans_next_d24264319e099f4893d158109dc12e25,clicks,5400,0,1,0
+amphibian-presence,beans_next_3a6dd815391488ebbcc2b9a933a4cd3b,varied notes,2000,1,0,1
+amphibian-presence,beans_next_3098198323fcc864156242cb14e0e3c5,raspy noise,230,1,0,1
+amphibian-presence,beans_next_b487cc79fc39c973abf272739d24699b,raspy noise,1200,1,0,1
+amphibian-presence,beans_next_8405f7d4381eee3510861e522b3892f9,varied notes,5400,0,0,0
+amphibian-presence,beans_next_7f5fa247af4c17b60d7f6beda53e8982,varied notes,5400,0,0,0
+amphibian-presence,beans_next_2857d505b88a86c51b284b608b568c40,clicks,2000,1,1,1
+amphibian-presence,beans_next_0a11a0fe93e837a382c285f01f5cee3f,steady tone,400,1,1,0
+amphibian-presence,beans_next_4696b5d8453ceed1ec927692d4ebb808,short chirps,3300,1,1,1
+amphibian-presence,beans_next_3443ce96a4b4ef2513b9c2b321da4543,varied notes,5400,0,0,0
+amphibian-presence,beans_next_e550b894fe8667992cdaa9542a68bb94,steady tone,3300,1,1,1
+amphibian-presence,beans_next_a93ae5ef3e5e3e772d519cd804409029,steady tone,400,1,1,0
+amphibian-presence,beans_next_1f253c4f7a1f209882c87f36615aa654,pulsed trill,1200,1,1,1
+amphibian-presence,beans_next_4b4092f780e4f34ead25e8cbe5bea99a,varied notes,5400,0,0,0
+amphibian-presence,beans_next_de14f07c17c8cdfae10b6f9a9309f960,steady tone,3300,1,1,1
+amphibian-presence,beans_next_d82b9c827c7a99d96ea08dfbc4f3a1ac,raspy noise,1200,1,0,1
+amphibian-presence,beans_next_7ddcb6edcf7f3099c8a04ba62b638221,clicks,230,1,1,1
+amphibian-presence,beans_next_c94436f67018e1e9f6a46f564b18a75d,clicks,3300,1,1,1
+amphibian-presence,beans_next_ee4075920fb8645777e00de1b4abb86f,varied notes,3300,1,0,1
+amphibian-presence,beans_next_c6ff90fbada4fbe8e90481f8a79f2855,steady tone,3300,1,1,1
+amphibian-presence,beans_next_e2d88fc3adfc75fa81c8cc7f508ac77c,varied notes,5400,0,0,0
+amphibian-presence,beans_next_b0b8f95e219fd7f424161a79e63ee7bc,steady tone,1200,1,1,1
+amphibian-presence,beans_next_ba04c18a138d0d8eea49c6ca659ecf4c,clicks,2000,1,1,1
+amphibian-presence,beans_next_262784667c62950b6e1f9a95412c8322,harmonic moan,400,1,1,0
+amphibian-presence,beans_next_28962e246dd84069964f7518cfd6bdf4,varied notes,5400,0,0,0
+amphibian-presence,beans_next_9b9435ba95b711dba2a0ef0dfbf843a4,clicks,230,1,1,1
+amphibian-presence,beans_next_06d2081a91ee5fe12dce0da5c4d59e2e,varied notes,3300,1,0,1
+amphibian-presence,beans_next_55e5e0c7650cd069ad555a1b7e81ebac,varied notes,3300,1,0,1
+amphibian-presence,beans_next_22a59fe8a0f6ff3572c55828021ef575,varied notes,5400,0,0,0
+amphibian-presence,beans_next_8619f8bbd22f93b2a2253a5dfa0c4f43,rising whistle,1200,1,1,1
+amphibian-presence,beans_next_bba0070642f1f83c5755e920f43783a2,steady tone,3300,1,1,1
+amphibian-presence,beans_next_84dc2bc1fbb20c211c2e407c3d4f63c1,raspy noise,230,1,0,1
+amphibian-presence,beans_next_49aa75ca48e968cc9387710db89de0c5,varied notes,5400,0,0,0
+amphibian-presence,beans_next_315bc82f5b65b1961587e6f372704a68,steady tone,1200,1,1,1
+amphibian-presence,beans_next_8ad72d2d53b19cb39f0affe5e8d1c700,varied notes,5400,0,0,0
+amphibian-presence,beans_next_c12569bd8329576ad62173727e1f41e5,varied notes,2000,1,0,1
+amphibian-presence,beans_next_3c5c488ec242fc5a07a210d52782fcf8,varied notes,5400,0,0,0
+amphibian-presence,beans_next_d275fecd965e5159aa4e8e7bade4f266,varied notes,3300,1,0,1
+amphibian-presence,beans_next_8c06f58dcb16a3c7666a074d3c0b4f1f,raspy noise,230,1,0,1
+amphibian-presence,beans_next_8cd17db5736644b25e3589922322833b,varied notes,400,1,0,0
+amphibian-presence,beans_next_fce4376120f5dded4198398b13f0a27a,falling whistle,2000,1,1,1
+amphibian-presence,beans_next_1d076971342958b3ce393fc6bdce019c,falling whistle,2000,1,1,1
+amphibian-presence,beans_next_4bfde38a877b0b3bdcb91ac1f3d699fd,clicks,230,1,1,1
+amphibian-presence,beans_next_4a04fab6de18f118d6a30044155d7f10,steady tone,3300,1,1,1
+amphibian-presence,beans_next_88f530582cf854191ab649eace6759e6,steady tone,3300,1,1,1
+amphibian-presence,beans_next_fd5f5a65b0c2361e228f7735d9ed3230,varied notes,2000,1,0,1
+amphibian-presence,beans_next_0ba42955aaa663903ea222fea630fe99,varied notes,3300,1,0,1
+amphibian-presence,beans_next_586b8ca0a1b1e9a0f5aab1c7235f2363,raspy noise,230,1,0,1
+amphibian-presence,beans_next_1bb1711e7171ac43c55c08a3b4796295,varied notes,3300,1,0,1
+amphibian-presence,beans_next_68d24a588aaf9fe03fcc5ad735cec454,varied notes,5400,0,0,0
+amphibian-presence,beans_next_84634f924518d2610ae4948fd9214f99,varied notes,5400,0,0,0
+amphibian-presence,beans_next_6f6d24de9ec2f6ad1bbbd38016ca1453,varied notes,5400,0,0,0
+amphibian-presence,beans_next_646b7c6c391802b2ad6106d285820929,varied notes,3300,1,0,1
+amphibian-presence,beans_next_28aec9ae063082da8b6cca6cbbda75bb,steady tone,3300,1,1,1
+amphibian-presence,beans_next_ff0f886205bb2c95a8226779c8ffb09d,steady tone,3300,1,1,1
+amphibian-presence,beans_next_c0a0365e7e59f4db2f94f0adb2eb374f,steady tone,5400,0,1,0
+amphibian-presence,beans_next_019f1aef15c04eb9dee0f2cd59bbeebc,clicks,700,1,1,1
+amphibian-presence,beans_next_a13714eef30e2f4b9986bbe16fde6da1,varied notes,5400,0,0,0
+amphibian-presence,beans_next_5b3396a113d437f10138d35e65a6865f,clicks,3300,1,1,1
+amphibian-presence,beans_next_70c1773ad1f9de9e36f4e593c8e27d1d,harmonic moan,2000,1,1,1
+amphibian-presence,beans_next_80907e20b67108dff5a7384dfab5e5df,varied notes,5400,0,0,0
+amphibian-presence,beans_next_932f25abe12e54fa2372cc6443cb2da4,varied notes,5400,0,0,0
+amphibian-presence,beans_next_7ad7354fb82844484cb80e71dce5b3c6,raspy noise,230,1,0,1
+amphibian-presence,beans_next_78a5504096e5f51028e7f927e35e0c89,varied notes,5400,0,0,0
+amphibian-presence,beans_next_cc78e6ddf2fda45059ad170b8019ec33,steady tone,3300,1,1,1
+amphibian-presence,beans_next_15442f66265b198c14d86f6cbf2555ef,wavy trill,3300,1,1,1
+amphibian-presence,beans_next_25f555027a9b59fd1d09cbb9b625b777,varied notes,5400,0,0,0
+amphibian-presence,beans_next_f733da71ba92b775327232bcb0d5f5ca,rising whistle,2000,1,1,1
+amphibian-presence,beans_next_49b9ef3e3b4e2ae6a1476471fda606f4,clicks,3300,1,1,1
+amphibian-presence,beans_next_5aba416d53bfcaa414a8d442bac3825f,varied notes,5400,0,0,0
+amphibian-presence,beans_next_df9fdfc3ab06e9aaff95b7a79bdf8a36,varied notes,2000,1,0,1
+amphibian-presence,beans_next_5ca47e38a3d01e39cca083ecf8dbb302,raspy noise,230,1,0,1
+amphibian-presence,beans_next_4c7b48ed5e42d44b740a80d150a5e1cf,harmonic moan,700,1,1,1
+amphibian-presence,beans_next_67d1696484e09011f93caf244846dfff,steady tone,3300,1,1,1
+amphibian-presence,beans_next_01f995b23a673281937a90f1b4ac337c,clicks,1200,1,1,1
+amphibian-presence,beans_next_6062ebd2c841cd716cbb32e9c2442608,varied notes,2000,1,0,1
+amphibian-presence,beans_next_6ecd36b762e83d6fd46445616003a11f,rising whistle,1200,1,1,1
+amphibian-presence,beans_next_a0a2c8268e0b0379271c1243c7b24471,varied notes,5400,0,0,0
+amphibian-presence,beans_next_e5b6d9b2717b51b8cf2f067b188e51c4,steady tone,5400,0,1,0
+amphibian-presence,beans_next_b32a5b76a7765aaf3764678cd8d8bbf3,harmonic moan,700,1,1,1
+amphibian-presence,beans_next_c79318d4b8eccd536bde8720f6f9d2e1,varied notes,5400,0,0,0
+amphibian-presence,beans_next_ab6ed731123c5e629ec2c4bac3885ea9,raspy noise,5400,0,0,0
+amphibian-presence,beans_next_f605fb9e1a475c2b28f1c6010d692fb0,harmonic moan,2000,1,1,1
+amphibian-presence,beans_next_480481eaa0a266c1ee8e721ba57870d3,varied notes,5400,0,0,0
+amphibian-presence,beans_next_4d39bb2b5e31e363ea283891b54659c7,varied notes,5400,0,0,0
+amphibian-presence,beans_next_ab67db053677fe3b5c86ecf36789c36f,raspy noise,1200,1,0,1
+amphibian-presence,beans_next_1aabed0bab62dc4d468a96da2dc464ab,steady tone,3300,1,1,1
+amphibian-presence,beans_next_82810ac8f3f992004370ea5bfb777b05,wavy trill,5400,0,1,0
+amphibian-presence,beans_next_4d81fcd8650582af904dd57de8723fde,raspy noise,1200,1,0,1
+amphibian-presence,beans_next_de5111c9207489322dba6a20e1ec7d89,varied notes,5400,0,0,0
+amphibian-presence,beans_next_061a660cef6fc4f8559079457b112f89,steady tone,3300,1,1,1
+amphibian-presence,beans_next_7fca59ad91314f1cbf26d4de0b242f7d,raspy noise,230,1,0,1
+amphibian-presence,beans_next_8e4c382ea18ac9a528bcc26f03f20386,steady tone,3300,1,1,1
+amphibian-presence,beans_next_645766014513c2f2ee48233524c41918,clicks,5400,0,1,0
+amphibian-presence,beans_next_5a0f76363017f9951dd04ce29417f47e,varied notes,5400,0,0,0
+amphibian-presence,beans_next_3bc59f6b58096be232864abe7f0e837b,steady tone,1200,1,1,1
+amphibian-presence,beans_next_b65e37dbaa80fdbe22c8c9c55732e6f2,steady tone,5400,0,1,0
+amphibian-presence,beans_next_2e1fdfdec354ab557ffa4c2921b3469d,varied notes,5400,0,0,0
+amphibian-presence,beans_next_3292fc19f7165229c50b6300ce05de1e,raspy noise,230,1,0,1
+amphibian-presence,beans_next_714c7b753e880aa5e5a79aed0c9c2e41,raspy noise,230,1,0,1
+amphibian-presence,beans_next_dd58f2b9f9be4b871d1046f976afd5c9,clicks,1200,1,1,1
+amphibian-presence,beans_next_6e554388aa451b4e0de2fcadee525d2d,steady tone,3300,1,1,1
+amphibian-presence,beans_next_04ed797882a264963175e6beccd87429,varied notes,5400,0,0,0
+amphibian-presence,beans_next_7b3165dc3fe2b28431e24c14727afb98,clicks,400,1,1,0
+amphibian-presence,beans_next_119016a64eabff950ff92dec998f90a2,pulsed trill,3300,1,1,1
+amphibian-presence,beans_next_bcf4c0ade22fca4acbff846347c68561,clicks,5400,0,1,0
+amphibian-presence,beans_next_e8a8086ef66cce26ead86ce614d9611b,short chirps,3300,1,1,1
+amphibian-presence,beans_next_f6043a5f96ff92a89d4e74e0252f8eca,varied notes,3300,1,0,1
+amphibian-presence,beans_next_13d564b5a8f3e27f97f92973a192e1b2,steady tone,5400,0,1,0
+amphibian-presence,beans_next_ab307b8a13d0db3db8bfe47546caba02,varied notes,3300,1,0,1
+amphibian-presence,beans_next_c15b3a2823b73e6b962deef4102e0180,steady tone,2000,1,1,1
+amphibian-presence,beans_next_3a5867b95a2dc34ba2e430442c2b3bc1,harmonic moan,400,1,1,0
+amphibian-presence,beans_next_e310897c3aa13a068e8db3b0c6243d40,varied notes,5400,0,0,0
+amphibian-presence,beans_next_30860f3ca3ed471da470ea0ebbb507c7,raspy noise,700,1,0,1
+amphibian-presence,beans_next_066c70107cfcd46c2206a489ca462d2c,clicks,1200,1,1,1
+amphibian-presence,beans_next_b54f8bd3cafee552f2aca5fc9318c6db,raspy noise,2000,1,0,1
+amphibian-presence,beans_next_d80ccaf7edb3237742f35676794c4343,varied notes,5400,0,0,0
+amphibian-presence,beans_next_802400d5042b12f33da12f1d7eb73d3c,steady tone,3300,1,1,1
+amphibian-presence,beans_next_23ea29b4cb6df9bb47fceee8ab3b212b,varied notes,5400,0,0,0
+amphibian-presence,beans_next_59eaff464abeb049219c9d8ea386cdcf,clicks,230,1,1,1
+amphibian-presence,beans_next_155abce0a8eafd4e8157eb0163c41337,varied notes,3300,1,0,1
+amphibian-presence,beans_next_facae14126ff2ab4bed8fbb95db7edeb,clicks,5400,0,1,0
+amphibian-presence,beans_next_7f66929f0e766a61c39b328417a43a0e,varied notes,2000,1,0,1
+amphibian-presence,beans_next_122f1180a697366c206f008bccf5db13,varied notes,700,1,0,1
+amphibian-presence,beans_next_05bc6d8496bbfc13902aaa5cd1707104,clicks,700,1,1,1
+amphibian-presence,beans_next_df39ef2489c1061e4b2590e1fa35a0f8,steady tone,3300,1,1,1
+amphibian-presence,beans_next_215f74d555c25bfad79207a3eb792175,steady tone,3300,1,1,1
+amphibian-presence,beans_next_a46f84d79bf1b4e79f2ce3c68b6f0c57,varied notes,3300,1,0,1
+amphibian-presence,beans_next_cf448f19043078423cffef77416bfb15,varied notes,5400,0,0,0
+amphibian-presence,beans_next_2a286b74984e560029a9a0b9c45f4e99,clicks,230,1,1,1
+amphibian-presence,beans_next_24b35a92f881451c3576a42d33950b8c,steady tone,3300,1,1,1
+amphibian-presence,beans_next_278c4b1895e3e5ec304df89eda54ad00,varied notes,3300,1,0,1
+amphibian-presence,beans_next_2a96a9f87574f861cab7f527cdf68857,harmonic moan,1200,1,1,1
+amphibian-presence,beans_next_29ccede2ec3572ff8995a95f832edbd6,steady tone,3300,1,1,1
+amphibian-presence,beans_next_7f0469d3df56eaddc72ef018f3a12656,varied notes,5400,0,0,0
+amphibian-presence,beans_next_a44a220625cf79098194347e5feff09a,clicks,3300,1,1,1
+amphibian-presence,beans_next_332d8813844107cfb1e650a06fa9b015,steady tone,3300,1,1,1
+amphibian-presence,beans_next_ad3c59a028e4e25588034d3af693df09,wavy trill,230,1,1,1
+amphibian-presence,beans_next_3e84d94a44c5307b552020f67ee440e3,steady tone,5400,0,1,0
+amphibian-presence,beans_next_958c7ad5784b1f04083f9b2e9732ca11,raspy noise,230,1,0,1
+amphibian-presence,beans_next_31b8b32316c67e3ab3d5bf13634d0012,clicks,3300,1,1,1
+amphibian-presence,beans_next_a0359ab9ee5dd08345e4789154e576a1,harmonic moan,1200,1,1,1
+bird-presence,beans_next_9008c10910e01e4c81982370bddeab21,raspy noise,1200,0,0,0
+bird-presence,beans_next_703ca4e94bad47c4904fe7f8b861836c,varied notes,5400,1,1,1
+bird-presence,beans_next_94a43466eb4e073b1c1b87b46c5f1b7d,clicks,400,0,0,0
+bird-presence,beans_next_ed10e820380cd37a3784955b1221f81a,varied notes,5400,1,1,1
+bird-presence,beans_next_8c83a98eecfb1c0a73289dfe23e44f3a,varied notes,5400,1,1,1
+bird-presence,beans_next_9f79a2f5423b896efaa4766f22799b85,falling whistle,2000,0,1,1
+bird-presence,beans_next_e234e74cf537552bbaf6cc41bb1e4122,varied notes,5400,1,1,1
+bird-presence,beans_next_f99744858001d679b988d00106c2204d,steady tone,400,0,0,0
+bird-presence,beans_next_b29e8d5e1ae167ce5345095da213af6e,varied notes,2000,1,1,1
+bird-presence,beans_next_b4339c3afc2ad5d20bff04d317421eca,clicks,3300,0,0,0
+bird-presence,beans_next_0dae71203537ac548a3d60f8b8581260,clicks,3300,0,0,0
+bird-presence,beans_next_691546dd9aa913b2ab988e60665eadec,varied notes,5400,1,1,1
+bird-presence,beans_next_499a6a5633c5de2808c89f76551b3f03,varied notes,5400,1,1,1
+bird-presence,beans_next_d59eb9bafbc6bd32deaf2ac887d68461,clicks,5400,0,0,1
+bird-presence,beans_next_e6f7f24f6e7b85399ba5ba394274b92c,varied notes,5400,1,1,1
+bird-presence,beans_next_beecde63689ec1fe2308c681272be154,varied notes,5400,1,1,1
+bird-presence,beans_next_17e30f9f8c78cf6760682d96e93a4018,varied notes,5400,1,1,1
+bird-presence,beans_next_d93b85d26981740ce354a1dac0f2cde5,steady tone,5400,0,0,1
+bird-presence,beans_next_e127c9010c73c9d64cc54c2a33d25aa5,steady tone,3300,0,0,0
+bird-presence,beans_next_859ef966626bd9b52eefe58889e59afd,varied notes,5400,1,1,1
+bird-presence,beans_next_f10430f2cc6fa1cb382fce096831ff5c,steady tone,3300,0,0,0
+bird-presence,beans_next_b4e3360e0a1f2c0a0a9dea03be2e35ae,raspy noise,230,0,0,0
+bird-presence,beans_next_0bee30f3ad32204da84d7723bd11853f,pulsed trill,2000,0,0,1
+bird-presence,beans_next_907fe1f9c56e80ead55583390cb218ee,varied notes,5400,1,1,1
+bird-presence,beans_next_d93bbd13323fa3b7389e020a67ef7d90,raspy noise,1200,0,0,0
+bird-presence,beans_next_5300d9a824b143cc83d080ce611916ae,rough buzz,5400,0,0,1
+bird-presence,beans_next_653b0a17902497fcd90d17292f3d6a87,clicks,1200,0,0,0
+bird-presence,beans_next_fdd28b64c6b2c18b65fa1b4f191e6e23,varied notes,1200,1,1,0
+bird-presence,beans_next_f3493606f7f2c6eb64212adf81b86cfc,clicks,1200,0,0,0
+bird-presence,beans_next_f6217735a9e0625d303afe2541b521be,varied notes,1200,1,1,0
+bird-presence,beans_next_6c0f3e3dc343260fb428c44ad99f19f9,clicks,700,0,0,0
+bird-presence,beans_next_f41a19af83cf9fc463bd8035ad4d0de7,varied notes,5400,1,1,1
+bird-presence,beans_next_21a4d6ac0db4861a337b8917cec3f8c1,varied notes,3300,1,1,0
+bird-presence,beans_next_773d7a8bb2504a90060bc5ff30ff937a,steady tone,3300,0,0,0
+bird-presence,beans_next_1ab1c4fbb78072ff7880e8ccfe2bbe1f,short chirps,3300,0,1,0
+bird-presence,beans_next_17aba65ec308a714e348224fd7b96cf7,steady tone,700,0,0,0
+bird-presence,beans_next_f4327921a56f561fca4c9c6a002145b3,raspy noise,230,0,0,0
+bird-presence,beans_next_0813658f7d2bd30f29309209adb1f157,clicks,3300,0,0,0
+bird-presence,beans_next_6a5557d0377bbf840c44051263f09366,varied notes,2000,1,1,1
+bird-presence,beans_next_e3063198746f82326c1496ed2f7239db,varied notes,5400,1,1,1
+bird-presence,beans_next_a85f0ee255528d528b1b6e11debcaef7,steady tone,3300,0,0,0
+bird-presence,beans_next_388e7bcc1d9cf717b97a226c1849a462,steady tone,3300,0,0,0
+bird-presence,beans_next_2c70ebe63f0c279e3845e7fdc7d2df4e,varied notes,5400,1,1,1
+bird-presence,beans_next_21085adbe06c5e29cabd3613ce59e215,varied notes,5400,1,1,1
+bird-presence,beans_next_bc46972545d4c510be706656e8313e2f,steady tone,5400,0,0,1
+bird-presence,beans_next_8802955db04d966f3bf92e2bfe990637,raspy noise,230,0,0,0
+bird-presence,beans_next_597ccf858169281b44b067f624e8d13c,varied notes,5400,1,1,1
+bird-presence,beans_next_c8d4182fa229723d266ba0c9202b1b1d,varied notes,5400,1,1,1
+bird-presence,beans_next_a4a44ceff3efa2078d10c2c921efc10a,clicks,230,0,0,0
+bird-presence,beans_next_d385694f3486e253ea6d097fc11a47ff,wavy trill,5400,0,1,1
+bird-presence,beans_next_07b1d123d92551141b16b32a5d791468,varied notes,5400,1,1,1
+bird-presence,beans_next_9d291a24534a791072711bd44aefb773,varied notes,5400,1,1,1
+bird-presence,beans_next_cb18e20334907887c5f4b695b81ff925,raspy noise,230,0,0,0
+bird-presence,beans_next_faeda9d41fe7e2b34e330a99977b1c69,short chirps,3300,0,1,0
+bird-presence,beans_next_eeb29f3b4e90c9301c5b1f91a8b8b5d8,steady tone,400,0,0,0
+bird-presence,beans_next_1d51c47cd670f919340950011ceee56d,clicks,1200,0,0,0
+bird-presence,beans_next_0f123e2d6cd4bd767b7cc38778dae915,varied notes,1200,1,1,0
+bird-presence,beans_next_d5a66ebf40c543cd60625a944928cf9d,varied notes,5400,1,1,1
+bird-presence,beans_next_c47d4e0ac1b9ca01909ef16711e2724d,wavy trill,230,0,1,0
+bird-presence,beans_next_822e02df0fd29d62624ef1e7ca64d228,varied notes,5400,1,1,1
+bird-presence,beans_next_86653946909344281109a73db13f43f5,varied notes,3300,1,1,0
+bird-presence,beans_next_024c24b93f3b86e154e74a0eff0d34ea,varied notes,5400,1,1,1
+bird-presence,beans_next_fdb2c01b63eacecd9134aa785000ea93,steady tone,3300,0,0,0
+bird-presence,beans_next_a326238ad0ff484ed57b0bdc38668cd5,steady tone,3300,0,0,0
+bird-presence,beans_next_b09bb2585d2eda27ac05705589c30e1b,steady tone,3300,0,0,0
+bird-presence,beans_next_6c74b127026b14d96a07e38521d68608,steady tone,230,0,0,0
+bird-presence,beans_next_bb6e1d3e529d6618e977a6958b634292,steady tone,3300,0,0,0
+bird-presence,beans_next_ad1474adeef75afef9cf821740d5b2ec,varied notes,5400,1,1,1
+bird-presence,beans_next_ccf86419bde59272b10ffc5af3e03abb,varied notes,5400,1,1,1
+bird-presence,beans_next_b6e140ddebb5e97e578d4e7511804882,clicks,3300,0,0,0
+bird-presence,beans_next_664e4632ac9ec72559fabe128af302dd,varied notes,3300,1,1,0
+bird-presence,beans_next_46bc64c3d75f752d85aa9a5e8fe6e413,varied notes,5400,1,1,1
+bird-presence,beans_next_7d2e70eebc76f60a1f77bc9ae958ead6,steady tone,400,0,0,0
+bird-presence,beans_next_bdb4231a0e42db9067664e99df18459a,raspy noise,230,0,0,0
+bird-presence,beans_next_5835f233225bc713f94a7fc4128075cc,varied notes,5400,1,1,1
+bird-presence,beans_next_7050487914de7887e9d1f71f1afdfb53,steady tone,5400,0,0,1
+bird-presence,beans_next_eff31283af690327b43257622ceca0aa,varied notes,5400,1,1,1
+bird-presence,beans_next_fa35b487676b32c7c58686ce4b47ecc7,steady tone,3300,0,0,0
+bird-presence,beans_next_f2de6e5f655185d5909fe769f70a585b,raspy noise,230,0,0,0
+bird-presence,beans_next_cd9ee28d4f9346ce7728bd3a249ae1c1,varied notes,230,1,1,0
+bird-presence,beans_next_e14bd31c7509350a07e564a59432d750,steady tone,3300,0,0,0
+bird-presence,beans_next_dd15d78beb4e663c11ab449a0bb6028b,raspy noise,230,0,0,0
+bird-presence,beans_next_6325c0ae1f6eed71eadaa1764c5feeec,varied notes,5400,1,1,1
+bird-presence,beans_next_243d3b7d93d80a981981f59764b6b80d,steady tone,3300,0,0,0
+bird-presence,beans_next_f1fb4da33541e8788bdb092d09e1c21d,pulsed trill,5400,0,0,1
+bird-presence,beans_next_1730462a8e8c4ef57474b5b2b4928ca9,pulsed trill,3300,0,0,0
+bird-presence,beans_next_6bea617501bde4f099c730a1ea483b67,rough buzz,5400,0,0,1
+bird-presence,beans_next_8374c1b4f156e5e0bcdafaa72b094d8b,steady tone,5400,0,0,1
+bird-presence,beans_next_a8df97cd334e679be5c2d6dd4737b4b2,steady tone,3300,0,0,0
+bird-presence,beans_next_1019ddf8faf443109b8ebc65bb5a734f,varied notes,5400,1,1,1
+bird-presence,beans_next_7761c1899d362dd4f7d6e15b77ac6a16,varied notes,5400,1,1,1
+bird-presence,beans_next_77f5ea737b25e61bcd9e125b3d289030,steady tone,3300,0,0,0
+bird-presence,beans_next_b74994ce01faa2e179332153a465735f,varied notes,5400,1,1,1
+bird-presence,beans_next_c9a45f4ae26ed04793f267f76af92f90,varied notes,2000,1,1,1
+bird-presence,beans_next_bf9961d8b88f9dafad039c6aa97732d5,varied notes,5400,1,1,1
+bird-presence,beans_next_bac86da8b45b4d017003b5953ba44253,steady tone,3300,0,0,0
+bird-presence,beans_next_16797369df769906b969087842b0c633,varied notes,5400,1,1,1
+bird-presence,beans_next_879f4499651ea149508be60e1c98a7b6,raspy noise,230,0,0,0
+bird-presence,beans_next_06146649a78c8444cb3ec5382b2d482f,clicks,3300,0,0,0
+bird-presence,beans_next_8cbcc27a3fbf6da9921effaa1130aa9f,clicks,5400,0,0,1
+bird-presence,beans_next_bb4501c60884604498ab00ed9fa018e6,steady tone,5400,0,0,1
+bird-presence,beans_next_263f804fc09b896317c83c419eae20ee,varied notes,5400,1,1,1
+bird-presence,beans_next_122f23e0f9af19a1dd1079dd83c3dc37,steady tone,3300,0,0,0
+bird-presence,beans_next_6d4aa28613c95cad9a0b5e6dbd6c07bc,varied notes,5400,1,1,1
+bird-presence,beans_next_e74c454826d485502d433f43e4d1672c,raspy noise,230,0,0,0
+bird-presence,beans_next_a556c7fdc98ae115293e95a40e2b3c12,clicks,5400,0,0,1
+bird-presence,beans_next_ee680cd6033652e520f3c00be65014e3,varied notes,5400,1,1,1
+bird-presence,beans_next_0ae7658c925362285a28a361cb49714e,short chirps,3300,0,1,0
+bird-presence,beans_next_c2c2294fdb6ea2bb2372567ab1a17961,steady tone,5400,0,0,1
+bird-presence,beans_next_d6a35506868480d4a7c638613eb17c78,varied notes,5400,1,1,1
+bird-presence,beans_next_1f84c357d94572d5b0fde744e8eacb6f,steady tone,3300,0,0,0
+bird-presence,beans_next_3faf76765e9e14623987fcb4d520c134,raspy noise,230,0,0,0
+bird-presence,beans_next_2f4828b53ed6b52ea01bc40807cf7682,raspy noise,1200,0,0,0
+bird-presence,beans_next_bf610af774283af4b7254afcad44892a,steady tone,400,0,0,0
+bird-presence,beans_next_32063915278271a44b72067ca1fba1e8,varied notes,5400,1,1,1
+bird-presence,beans_next_5852580c10776c51f9cb660b396f3a7d,varied notes,5400,1,1,1
+bird-presence,beans_next_fccadad17635132592d71cd19c616cbc,raspy noise,230,0,0,0
+bird-presence,beans_next_f7116bc966c87962697b770037a460fc,pulsed trill,5400,0,0,1
+bird-presence,beans_next_e4e394f8469abf9af3f3b5e477b28839,raspy noise,230,0,0,0
+bird-presence,beans_next_90e5fe487c2ef1e4c3740131bce583b4,clicks,230,0,0,0
+bird-presence,beans_next_3be346f4fc4a791c01d109fda787299e,varied notes,5400,1,1,1
+bird-presence,beans_next_307f3da309a59a17f7555252ff65d591,varied notes,5400,1,1,1
+bird-presence,beans_next_40260976870dab216cf4aa7a6752134f,raspy noise,230,0,0,0
+bird-presence,beans_next_bd02ab9a65d0f2ac57518334bdb43518,varied notes,1200,1,1,0
+bird-presence,beans_next_1636f457fbd6b38321133432f96a554d,steady tone,5400,0,0,1
+bird-presence,beans_next_586e49d3804dbec51d9795712f2a4e4a,varied notes,2000,1,1,1
+bird-presence,beans_next_74c82fdcd0268b7174be2d7d7d2ec6d2,varied notes,5400,1,1,1
+bird-presence,beans_next_535ab8b8721ac005ae7cc3962372a0ac,harmonic moan,1200,0,1,0
+bird-presence,beans_next_59c1c8949a9c8a84bed7729b7c2b9cf8,steady tone,400,0,0,0
+bird-presence,beans_next_abad71d7543cf37445777e87c428f008,raspy noise,230,0,0,0
+bird-presence,beans_next_8915bd0367ffcffdb8a5b533b416bc35,varied notes,5400,1,1,1
+bird-presence,beans_next_f6a68d9266f3d606247b2bbd0debf9a2,raspy noise,2000,0,0,1
+bird-presence,beans_next_214b3c275d4f5dcdb3ab9b2d17648f00,raspy noise,230,0,0,0
+bird-presence,beans_next_565217e929882bebfd483fab165b01b8,raspy noise,230,0,0,0
+bird-presence,beans_next_4c3e218d5da19450aa1df2cd2004225a,steady tone,2000,0,0,1
+bird-presence,beans_next_2dd63ac68e3747ff2a7fe5a66466fa63,short chirps,1200,0,1,0
+bird-presence,beans_next_6d587c1d16581d172bd6367c8edb2005,varied notes,5400,1,1,1
+bird-presence,beans_next_d552eac2c10883d0d11fc308db1fa76e,pulsed trill,3300,0,0,0
+bird-presence,beans_next_d8edbfb8e3001d2d9a25ab7d554f1eb3,varied notes,2000,1,1,1
+bird-presence,beans_next_2fe67810e2b552d15c45716949e532f5,pulsed trill,3300,0,0,0
+bird-presence,beans_next_48440f56f58e94652719b28c52f02b28,raspy noise,5400,0,0,1
+bird-presence,beans_next_b19d0ad9bba9b55d950fee2233e74b9d,steady tone,3300,0,0,0
+bird-presence,beans_next_aa75b7cd83980e9809d4ac13f2754e41,clicks,230,0,0,0
+bird-presence,beans_next_9ff701b21e4bfddec938bb3f3d02bc2e,raspy noise,230,0,0,0
+bird-presence,beans_next_77f08da2f2471516295092e93bbbe651,varied notes,3300,1,1,0
+bird-presence,beans_next_ed4a9ea4db005d34c55248573e30f460,raspy noise,230,0,0,0
+bird-presence,beans_next_f2505d9f31b765bea586d1dc82fdab0a,varied notes,5400,1,1,1
+bird-presence,beans_next_d781053f13b4fb6ac0fb5663b2f190be,steady tone,3300,0,0,0
+bird-presence,beans_next_26346e2cd8cd9b3a75d4c058230e2434,raspy noise,230,0,0,0
+bird-presence,beans_next_1ba4159029b2b20e71721b6113f9be9b,steady tone,2000,0,0,1
+bird-presence,beans_next_766249703cf1b533c8b85d6e96bfd175,varied notes,5400,1,1,1
+bird-presence,beans_next_5d22fff60c272adab6aa57b2580039cd,steady tone,3300,0,0,0
+bird-presence,beans_next_e8c753e8f7eaca403a2359fe92238a45,varied notes,5400,1,1,1
+bird-presence,beans_next_750c345e8dcc1aba4f793bc18ecfa2f1,steady tone,3300,0,0,0
+bird-presence,beans_next_a6b3e9d29d7888d89265127c9483fd4a,varied notes,5400,1,1,1
+bird-presence,beans_next_bd0f72faafe391c9e8fab8493666b569,raspy noise,230,0,0,0
+bird-presence,beans_next_d96afe6b9822e05e0850e52a8bf9b162,varied notes,5400,1,1,1
+bird-presence,beans_next_7d46cdadac42fcdfebd4ab07e9df2bc8,varied notes,5400,1,1,1
+bird-presence,beans_next_2e69cd7d915a69776df99086c095a9a9,steady tone,400,0,0,0
+bird-presence,beans_next_8fbdf14bc98e945c4305d711a5907c5c,clicks,1200,0,0,0
+bird-presence,beans_next_9614e2d7324ad48f997b231b417a4c26,raspy noise,230,0,0,0
+bird-presence,beans_next_b44232dbdfd93fbf1efb52f363b06ac1,raspy noise,230,0,0,0
+bird-presence,beans_next_ceb50a1d6b0cda6ea0b3fe230e8b05cb,wavy trill,230,0,1,0
+bird-presence,beans_next_b7af043d02108d9e7c39cdbf6a01e206,harmonic moan,2000,0,1,1
+bird-presence,beans_next_5f9baa9799fe2766539b1ca9c8b4792a,steady tone,3300,0,0,0
+bird-presence,beans_next_f62b1238b92f92e239ca4adc9f036b93,harmonic moan,3300,0,1,0
+bird-presence,beans_next_b3bcafd286271947a8ea1d26dddfb759,varied notes,5400,1,1,1
+bird-presence,beans_next_1b975a0484dfe091f591e926d6efa81d,raspy noise,3300,0,0,0
+bird-presence,beans_next_0ba0c92d5ddfddd55aa05456895a0d8f,clicks,5400,0,0,1
+bird-presence,beans_next_3bdc8ad24b0a33b896f8bb8cf19bfb11,varied notes,5400,1,1,1
+bird-presence,beans_next_b1e93e6cab6b7ab289d4b03eae4b822b,raspy noise,1200,0,0,0
+bird-presence,beans_next_8e45a4de23c45a64aa6f8e2e5993373d,rough buzz,5400,0,0,1
+bird-presence,beans_next_bedd3d119de906f3572d2f8363c82903,wavy trill,230,0,1,0
+bird-presence,beans_next_261d09570e00d50b04f037cedd0d27e1,varied notes,5400,1,1,1
+bird-presence,beans_next_16b00d448578d741feb8e96bc5f97581,steady tone,3300,0,0,0
+bird-presence,beans_next_6094ea0479fa43e7bc96763a459663d3,wavy trill,230,0,1,0
+bird-presence,beans_next_fb44f30afee275cd656d52ee6cee97a0,clicks,1200,0,0,0
+bird-presence,beans_next_69ad283047216d7568de73af494549f8,rough buzz,5400,0,0,1
+bird-presence,beans_next_5d153287466c2402ad2cb2d972e17c3a,steady tone,2000,0,0,1
+bird-presence,beans_next_c320ecee50fa9d00c307bc69a671f584,wavy trill,230,0,1,0
+bird-presence,beans_next_9c214ad16e938089c2819edce5b43c06,clicks,5400,0,0,1
+bird-presence,beans_next_a3d98e51eccf43dad4a39f61ae44b157,varied notes,5400,1,1,1
+bird-presence,beans_next_41436c5c8b116baf77eb5a801c5e1103,steady tone,3300,0,0,0
+bird-presence,beans_next_4416fbff2b290cd4cfce201ba918fe87,varied notes,5400,1,1,1
+bird-presence,beans_next_a2ab1321a8832ade8267287de0eb0477,clicks,5400,0,0,1
+bird-presence,beans_next_ded1a0b7c6f4de712414a9923a0ddd0d,clicks,5400,0,0,1
+bird-presence,beans_next_03e1c720e891981f852300bfaf0e1034,varied notes,5400,1,1,1
+bird-presence,beans_next_c529746420a92ea0e9ddf537020ad7c6,clicks,5400,0,0,1
+bird-presence,beans_next_3342f65278f2504129e15c39e3197948,steady tone,3300,0,0,0
+bird-presence,beans_next_a869ebef928306eff7e23b19b35ff129,varied notes,5400,1,1,1
+bird-presence,beans_next_313f37539d5219f470836c85afa5c215,varied notes,5400,1,1,1
+bird-presence,beans_next_e8f5dd88262c997291618acbef14467f,clicks,5400,0,0,1
+bird-presence,beans_next_d7be6b1c0a540a8bbda11c65a8016a63,raspy noise,230,0,0,0
+bird-presence,beans_next_5cb1058fc338fce59a35bc3a97a1b9c5,raspy noise,5400,0,0,1
+bird-presence,beans_next_2fe1860a551139d97cdb4cb5f21e55d3,varied notes,3300,1,1,0
+bird-presence,beans_next_32a88692da74f99642f069a6f4c570c4,varied notes,5400,1,1,1
+bird-presence,beans_next_9215a1b81706e2d88f196b86cba587f4,steady tone,400,0,0,0
+bird-presence,beans_next_49ab488eb667f17bed34a99dfa339d44,raspy noise,230,0,0,0
+bird-presence,beans_next_2d9bab06ea70040585673a0cfdc60444,short chirps,3300,0,1,0
+bird-presence,beans_next_75de2fccc9cef6e0aaee7f26f864937c,raspy noise,230,0,0,0

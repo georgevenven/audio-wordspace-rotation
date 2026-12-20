@@ -1,0 +1,67 @@
+{
+ "measured": {
+  "none": {
+   "none": 60,
+   "single": 4
+  },
+  "single": {
+   "none": 37,
+   "single": 26,
+   "multiple": 1
+  },
+  "multiple": {
+   "none": 31,
+   "single": 7,
+   "multiple": 25,
+   "duet": 1
+  },
+  "duet": {
+   "none": 32,
+   "duet": 26,
+   "single": 6
+  }
+ },
+ "sensitive": {
+  "none": {
+   "none": 43,
+   "multiple": 7,
+   "single": 14
+  },
+  "single": {
+   "single": 33,
+   "none": 20,
+   "duet": 5,
+   "multiple": 6
+  },
+  "multiple": {
+   "single": 7,
+   "multiple": 33,
+   "none": 18,
+   "duet": 6
+  },
+  "duet": {
+   "none": 15,
+   "duet": 32,
+   "single": 15,
+   "multiple": 2
+  }
+ },
+ "specific": {
+  "none": {
+   "none": 64
+  },
+  "single": {
+   "none": 44,
+   "single": 20
+  },
+  "multiple": {
+   "none": 43,
+   "multiple": 21
+  },
+  "duet": {
+   "none": 35,
+   "duet": 23,
+   "single": 6
+  }
+ }
+}

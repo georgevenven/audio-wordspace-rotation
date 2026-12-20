@@ -1,0 +1,466 @@
+task,name,tier,metric,lower,column,method,score,n,scored,comparator,target,published_n,parse_rate,chosen_reference,result,same_size,strict
+t1-caption,Acoustic caption,1,cider_x100,False,initial,meaning.glimmer,0.01600089860276976,213,213,v1.0,0.3,213,,v1.0,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,initial,meaning.glimmer,0.01600089860276976,213,213,v1.1,0.0,213,,v1.1,tie,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,initial,meaning.glimmer,0.01600089860276976,213,213,specialist,2.8,213,,specialist,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,initial,meaning.glimmer,0.01600089860276976,213,213,strongest,2.8,213,,specialist,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,language,meaning.glimmer,0.01600089860276976,213,213,v1.0,0.3,213,,v1.0,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,language,meaning.glimmer,0.01600089860276976,213,213,v1.1,0.0,213,,v1.1,tie,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,language,meaning.glimmer,0.01600089860276976,213,213,specialist,2.8,213,,specialist,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,language,meaning.glimmer,0.01600089860276976,213,213,strongest,2.8,213,,specialist,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,control,meaning.raw,0.0010304520273084897,213,213,v1.0,0.3,213,,v1.0,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,control,meaning.raw,0.0010304520273084897,213,213,v1.1,0.0,213,,v1.1,tie,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,control,meaning.raw,0.0010304520273084897,213,213,specialist,2.8,213,,specialist,behind,True,True
+t1-caption,Acoustic caption,1,cider_x100,False,control,meaning.raw,0.0010304520273084897,213,213,strongest,2.8,213,,specialist,behind,True,True
+t1-description-mcq,General description,1,accuracy,False,initial,transfer.neural,0.4532871972318339,289,289,v1.0,0.284,290,,v1.0,ahead,False,False
+t1-description-mcq,General description,1,accuracy,False,initial,transfer.neural,0.4532871972318339,289,289,v1.1,0.287,290,,v1.1,ahead,False,False
+t1-description-mcq,General description,1,accuracy,False,initial,transfer.neural,0.4532871972318339,289,289,specialist,0.979,290,,specialist,behind,False,False
+t1-description-mcq,General description,1,accuracy,False,initial,transfer.neural,0.4532871972318339,289,289,strongest,0.979,290,,specialist,behind,False,False
+t1-description-mcq,General description,1,accuracy,False,language,meaning.notes,0.4809688581314879,289,289,v1.0,0.284,290,,v1.0,ahead,False,False
+t1-description-mcq,General description,1,accuracy,False,language,meaning.notes,0.4809688581314879,289,289,v1.1,0.287,290,,v1.1,ahead,False,False
+t1-description-mcq,General description,1,accuracy,False,language,meaning.notes,0.4809688581314879,289,289,specialist,0.979,290,,specialist,behind,False,False
+t1-description-mcq,General description,1,accuracy,False,language,meaning.notes,0.4809688581314879,289,289,strongest,0.979,290,,specialist,behind,False,False
+t1-description-mcq,General description,1,accuracy,False,control,transfer.direct,0.47058823529411764,289,289,v1.0,0.284,290,,v1.0,ahead,False,False
+t1-description-mcq,General description,1,accuracy,False,control,transfer.direct,0.47058823529411764,289,289,v1.1,0.287,290,,v1.1,ahead,False,False
+t1-description-mcq,General description,1,accuracy,False,control,transfer.direct,0.47058823529411764,289,289,specialist,0.979,290,,specialist,behind,False,False
+t1-description-mcq,General description,1,accuracy,False,control,transfer.direct,0.47058823529411764,289,289,strongest,0.979,290,,specialist,behind,False,False
+crow-description,Crow description,1,accuracy,False,initial,crow.neural,0.53,200,200,v1.0,0.335,200,,v1.0,ahead,True,True
+crow-description,Crow description,1,accuracy,False,initial,crow.neural,0.53,200,200,v1.1,0.3,200,,v1.1,ahead,True,True
+crow-description,Crow description,1,accuracy,False,initial,crow.neural,0.53,200,200,specialist,0.275,200,,specialist,ahead,True,True
+crow-description,Crow description,1,accuracy,False,initial,crow.neural,0.53,200,200,strongest,0.335,200,,v1.0,ahead,True,True
+crow-description,Crow description,1,accuracy,False,language,crow.neural,0.53,200,200,v1.0,0.335,200,,v1.0,ahead,True,True
+crow-description,Crow description,1,accuracy,False,language,crow.neural,0.53,200,200,v1.1,0.3,200,,v1.1,ahead,True,True
+crow-description,Crow description,1,accuracy,False,language,crow.neural,0.53,200,200,specialist,0.275,200,,specialist,ahead,True,True
+crow-description,Crow description,1,accuracy,False,language,crow.neural,0.53,200,200,strongest,0.335,200,,v1.0,ahead,True,True
+crow-description,Crow description,1,accuracy,False,control,crow.mel,0.53,200,200,v1.0,0.335,200,,v1.0,ahead,True,True
+crow-description,Crow description,1,accuracy,False,control,crow.mel,0.53,200,200,v1.1,0.3,200,,v1.1,ahead,True,True
+crow-description,Crow description,1,accuracy,False,control,crow.mel,0.53,200,200,specialist,0.275,200,,specialist,ahead,True,True
+crow-description,Crow description,1,accuracy,False,control,crow.mel,0.53,200,200,strongest,0.335,200,,v1.0,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,initial,snr.weighted,0.6622734761120264,607,607,v1.0,0.346,607,,v1.0,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,initial,snr.weighted,0.6622734761120264,607,607,v1.1,0.267,607,,v1.1,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,initial,snr.weighted,0.6622734761120264,607,607,specialist,0.608,607,,specialist,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,initial,snr.weighted,0.6622734761120264,607,607,strongest,0.608,607,,specialist,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,language,snr.lm_meter,0.6095551894563427,607,607,v1.0,0.346,607,,v1.0,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,language,snr.lm_meter,0.6095551894563427,607,607,v1.1,0.267,607,,v1.1,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,language,snr.lm_meter,0.6095551894563427,607,607,specialist,0.608,607,,specialist,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,language,snr.lm_meter,0.6095551894563427,607,607,strongest,0.608,607,,specialist,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,control,snr.weighted,0.6622734761120264,607,607,v1.0,0.346,607,,v1.0,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,control,snr.weighted,0.6622734761120264,607,607,v1.1,0.267,607,,v1.1,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,control,snr.weighted,0.6622734761120264,607,607,specialist,0.608,607,,specialist,ahead,True,True
+t1-snr-mcq,Signal-to-noise category,1,accuracy,False,control,snr.weighted,0.6622734761120264,607,607,strongest,0.608,607,,specialist,ahead,True,True
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,initial,snr.weighted,10.5088161209068,397,397,v1.0,22.6,397,0.922,v1.0,ahead,True,False
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,initial,snr.weighted,10.5088161209068,397,397,v1.1,19.1,397,0.521,v1.1,ahead,True,False
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,initial,snr.weighted,10.5088161209068,397,397,specialist,10.4,397,1.0,specialist,behind,True,True
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,initial,snr.weighted,10.5088161209068,397,397,strongest,10.4,397,1.0,specialist,behind,True,True
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,language,snr.weighted,10.5088161209068,397,397,v1.0,22.6,397,0.922,v1.0,ahead,True,False
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,language,snr.weighted,10.5088161209068,397,397,v1.1,19.1,397,0.521,v1.1,ahead,True,False
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,language,snr.weighted,10.5088161209068,397,397,specialist,10.4,397,1.0,specialist,behind,True,True
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,language,snr.weighted,10.5088161209068,397,397,strongest,10.4,397,1.0,specialist,behind,True,True
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,control,snr.weighted,10.5088161209068,397,397,v1.0,22.6,397,0.922,v1.0,ahead,True,False
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,control,snr.weighted,10.5088161209068,397,397,v1.1,19.1,397,0.521,v1.1,ahead,True,False
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,control,snr.weighted,10.5088161209068,397,397,specialist,10.4,397,1.0,specialist,behind,True,True
+t1-snr-regression,Signal-to-noise estimate,1,dB,True,control,snr.weighted,10.5088161209068,397,397,strongest,10.4,397,1.0,specialist,behind,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,initial,pitch.tracked,1126.07861936721,2086,2086,v1.0,4086.0,2086,1.0,v1.0,ahead,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,initial,pitch.tracked,1126.07861936721,2086,2086,v1.1,4334.0,2086,0.84,v1.1,ahead,True,False
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,initial,pitch.tracked,1126.07861936721,2086,2086,specialist,253.0,2086,1.0,specialist,behind,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,initial,pitch.tracked,1126.07861936721,2086,2086,strongest,253.0,2086,1.0,specialist,behind,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,language,pitch.glimmer,1186.888782358581,2086,2086,v1.0,4086.0,2086,1.0,v1.0,ahead,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,language,pitch.glimmer,1186.888782358581,2086,2086,v1.1,4334.0,2086,0.84,v1.1,ahead,True,False
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,language,pitch.glimmer,1186.888782358581,2086,2086,specialist,253.0,2086,1.0,specialist,behind,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,language,pitch.glimmer,1186.888782358581,2086,2086,strongest,253.0,2086,1.0,specialist,behind,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,control,pitch.native,3980.124640460211,2086,2086,v1.0,4086.0,2086,1.0,v1.0,ahead,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,control,pitch.native,3980.124640460211,2086,2086,v1.1,4334.0,2086,0.84,v1.1,ahead,True,False
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,control,pitch.native,3980.124640460211,2086,2086,specialist,253.0,2086,1.0,specialist,behind,True,True
+f0-mean-seen-taxa,"Mean pitch, seen",1,Hz,True,control,pitch.native,3980.124640460211,2086,2086,strongest,253.0,2086,1.0,specialist,behind,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,initial,pitch.tracked,75.88441330998249,571,571,v1.0,208.0,571,1.0,v1.0,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,initial,pitch.tracked,75.88441330998249,571,571,v1.1,360.0,571,0.9109999999999999,v1.1,ahead,True,False
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,initial,pitch.tracked,75.88441330998249,571,571,specialist,125.0,571,1.0,specialist,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,initial,pitch.tracked,75.88441330998249,571,571,strongest,125.0,571,1.0,specialist,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,language,pitch.glimmer,74.3782837127846,571,571,v1.0,208.0,571,1.0,v1.0,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,language,pitch.glimmer,74.3782837127846,571,571,v1.1,360.0,571,0.9109999999999999,v1.1,ahead,True,False
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,language,pitch.glimmer,74.3782837127846,571,571,specialist,125.0,571,1.0,specialist,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,language,pitch.glimmer,74.3782837127846,571,571,strongest,125.0,571,1.0,specialist,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,control,pitch.native,64.72854640980735,571,571,v1.0,208.0,571,1.0,v1.0,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,control,pitch.native,64.72854640980735,571,571,v1.1,360.0,571,0.9109999999999999,v1.1,ahead,True,False
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,control,pitch.native,64.72854640980735,571,571,specialist,125.0,571,1.0,specialist,ahead,True,True
+f0-mean-heldout-taxa,"Mean pitch, held out",1,Hz,True,control,pitch.native,64.72854640980735,571,571,strongest,125.0,571,1.0,specialist,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,initial,presence.native,0.936,2000,2000,v1.0,0.557,2000,,v1.0,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,initial,presence.native,0.936,2000,2000,v1.1,0.547,2000,,v1.1,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,initial,presence.native,0.936,2000,2000,specialist,0.915,2000,,specialist,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,initial,presence.native,0.936,2000,2000,strongest,0.915,2000,,specialist,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,language,catalog.soft,0.7425,2000,2000,v1.0,0.557,2000,,v1.0,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,language,catalog.soft,0.7425,2000,2000,v1.1,0.547,2000,,v1.1,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,language,catalog.soft,0.7425,2000,2000,specialist,0.915,2000,,specialist,behind,True,True
+bird-presence,Bird presence,2,accuracy,False,language,catalog.soft,0.7425,2000,2000,strongest,0.915,2000,,specialist,behind,True,True
+bird-presence,Bird presence,2,accuracy,False,control,presence.tta,0.939,2000,2000,v1.0,0.557,2000,,v1.0,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,control,presence.tta,0.939,2000,2000,v1.1,0.547,2000,,v1.1,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,control,presence.tta,0.939,2000,2000,specialist,0.915,2000,,specialist,ahead,True,True
+bird-presence,Bird presence,2,accuracy,False,control,presence.tta,0.939,2000,2000,strongest,0.915,2000,,specialist,ahead,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,initial,presence.native,0.9525862068965517,1856,1856,v1.0,0.68,1856,,v1.0,ahead,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,initial,presence.native,0.9525862068965517,1856,1856,v1.1,0.532,1856,,v1.1,ahead,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,initial,presence.native,0.9525862068965517,1856,1856,specialist,0.964,1856,,specialist,behind,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,initial,presence.native,0.9525862068965517,1856,1856,strongest,0.964,1856,,specialist,behind,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,language,catalog.soft,0.8744612068965517,1856,1856,v1.0,0.68,1856,,v1.0,ahead,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,language,catalog.soft,0.8744612068965517,1856,1856,v1.1,0.532,1856,,v1.1,ahead,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,language,catalog.soft,0.8744612068965517,1856,1856,specialist,0.964,1856,,specialist,behind,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,language,catalog.soft,0.8744612068965517,1856,1856,strongest,0.964,1856,,specialist,behind,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,control,presence.tta,0.9498922413793104,1856,1856,v1.0,0.68,1856,,v1.0,ahead,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,control,presence.tta,0.9498922413793104,1856,1856,v1.1,0.532,1856,,v1.1,ahead,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,control,presence.tta,0.9498922413793104,1856,1856,specialist,0.964,1856,,specialist,behind,True,True
+amphibian-presence,Amphibian presence,2,accuracy,False,control,presence.tta,0.9498922413793104,1856,1856,strongest,0.964,1856,,specialist,behind,True,True
+mammal-presence,Mammal presence,2,accuracy,False,initial,presence.native,0.8928571428571429,448,448,v1.0,0.634,448,,v1.0,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,initial,presence.native,0.8928571428571429,448,448,v1.1,0.652,448,,v1.1,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,initial,presence.native,0.8928571428571429,448,448,specialist,0.879,448,,specialist,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,initial,presence.native,0.8928571428571429,448,448,strongest,0.879,448,,specialist,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,language,catalog.soft,0.7366071428571429,448,448,v1.0,0.634,448,,v1.0,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,language,catalog.soft,0.7366071428571429,448,448,v1.1,0.652,448,,v1.1,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,language,catalog.soft,0.7366071428571429,448,448,specialist,0.879,448,,specialist,behind,True,True
+mammal-presence,Mammal presence,2,accuracy,False,language,catalog.soft,0.7366071428571429,448,448,strongest,0.879,448,,specialist,behind,True,True
+mammal-presence,Mammal presence,2,accuracy,False,control,presence.tta,0.9040178571428571,448,448,v1.0,0.634,448,,v1.0,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,control,presence.tta,0.9040178571428571,448,448,v1.1,0.652,448,,v1.1,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,control,presence.tta,0.9040178571428571,448,448,specialist,0.879,448,,specialist,ahead,True,True
+mammal-presence,Mammal presence,2,accuracy,False,control,presence.tta,0.9040178571428571,448,448,strongest,0.879,448,,specialist,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,initial,presence.native,0.9308176100628931,636,636,v1.0,0.56,636,,v1.0,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,initial,presence.native,0.9308176100628931,636,636,v1.1,0.593,636,,v1.1,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,initial,presence.native,0.9308176100628931,636,636,specialist,0.934,636,,specialist,behind,True,True
+insect-presence,Insect presence,2,accuracy,False,initial,presence.native,0.9308176100628931,636,636,strongest,0.934,636,,specialist,behind,True,True
+insect-presence,Insect presence,2,accuracy,False,language,catalog.soft,0.9339622641509434,636,636,v1.0,0.56,636,,v1.0,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,language,catalog.soft,0.9339622641509434,636,636,v1.1,0.593,636,,v1.1,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,language,catalog.soft,0.9339622641509434,636,636,specialist,0.934,636,,specialist,tie,True,True
+insect-presence,Insect presence,2,accuracy,False,language,catalog.soft,0.9339622641509434,636,636,strongest,0.934,636,,specialist,tie,True,True
+insect-presence,Insect presence,2,accuracy,False,control,presence.tta,0.940251572327044,636,636,v1.0,0.56,636,,v1.0,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,control,presence.tta,0.940251572327044,636,636,v1.1,0.593,636,,v1.1,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,control,presence.tta,0.940251572327044,636,636,specialist,0.934,636,,specialist,ahead,True,True
+insect-presence,Insect presence,2,accuracy,False,control,presence.tta,0.940251572327044,636,636,strongest,0.934,636,,specialist,ahead,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,initial,meaning.full,0.5687885010266941,974,974,v1.0,0.503,974,,v1.0,ahead,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,initial,meaning.full,0.5687885010266941,974,974,v1.1,0.588,974,,v1.1,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,initial,meaning.full,0.5687885010266941,974,974,specialist,0.699,974,,specialist,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,initial,meaning.full,0.5687885010266941,974,974,strongest,0.699,974,,specialist,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,language,meaning.full,0.5687885010266941,974,974,v1.0,0.503,974,,v1.0,ahead,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,language,meaning.full,0.5687885010266941,974,974,v1.1,0.588,974,,v1.1,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,language,meaning.full,0.5687885010266941,974,974,specialist,0.699,974,,specialist,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,language,meaning.full,0.5687885010266941,974,974,strongest,0.699,974,,specialist,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,control,meaning.names,0.5636550308008214,974,974,v1.0,0.503,974,,v1.0,ahead,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,control,meaning.names,0.5636550308008214,974,974,v1.1,0.588,974,,v1.1,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,control,meaning.names,0.5636550308008214,974,974,specialist,0.699,974,,specialist,behind,True,True
+alarm-call-presence,Alarm call,2,accuracy,False,control,meaning.names,0.5636550308008214,974,974,strongest,0.699,974,,specialist,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,initial,meaning.full,0.5935,2000,2000,v1.0,0.517,2000,,v1.0,ahead,True,True
+flight-call-presence,Flight call,2,accuracy,False,initial,meaning.full,0.5935,2000,2000,v1.1,0.715,2000,,v1.1,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,initial,meaning.full,0.5935,2000,2000,specialist,0.822,2000,,specialist,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,initial,meaning.full,0.5935,2000,2000,strongest,0.822,2000,,specialist,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,language,meaning.full,0.5935,2000,2000,v1.0,0.517,2000,,v1.0,ahead,True,True
+flight-call-presence,Flight call,2,accuracy,False,language,meaning.full,0.5935,2000,2000,v1.1,0.715,2000,,v1.1,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,language,meaning.full,0.5935,2000,2000,specialist,0.822,2000,,specialist,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,language,meaning.full,0.5935,2000,2000,strongest,0.822,2000,,specialist,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,control,meaning.names,0.696,2000,2000,v1.0,0.517,2000,,v1.0,ahead,True,True
+flight-call-presence,Flight call,2,accuracy,False,control,meaning.names,0.696,2000,2000,v1.1,0.715,2000,,v1.1,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,control,meaning.names,0.696,2000,2000,specialist,0.822,2000,,specialist,behind,True,True
+flight-call-presence,Flight call,2,accuracy,False,control,meaning.names,0.696,2000,2000,strongest,0.822,2000,,specialist,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,initial,meaning.full,0.5,586,586,v1.0,0.502,586,,v1.0,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,initial,meaning.full,0.5,586,586,v1.1,0.625,586,,v1.1,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,initial,meaning.full,0.5,586,586,specialist,0.746,586,,specialist,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,initial,meaning.full,0.5,586,586,strongest,0.746,586,,specialist,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,language,meaning.full,0.5,586,586,v1.0,0.502,586,,v1.0,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,language,meaning.full,0.5,586,586,v1.1,0.625,586,,v1.1,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,language,meaning.full,0.5,586,586,specialist,0.746,586,,specialist,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,language,meaning.full,0.5,586,586,strongest,0.746,586,,specialist,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,control,meaning.names,0.5,586,586,v1.0,0.502,586,,v1.0,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,control,meaning.names,0.5,586,586,v1.1,0.625,586,,v1.1,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,control,meaning.names,0.5,586,586,specialist,0.746,586,,specialist,behind,True,True
+begging-call-presence,Begging call,2,accuracy,False,control,meaning.names,0.5,586,586,strongest,0.746,586,,specialist,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,initial,meaning.full,0.08298323894606159,1000,1000,v1.0,0.482,1000,,v1.0,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,initial,meaning.full,0.08298323894606159,1000,1000,v1.1,0.395,1000,,v1.1,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,initial,meaning.full,0.08298323894606159,1000,1000,specialist,0.59,1000,,specialist,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,initial,meaning.full,0.08298323894606159,1000,1000,strongest,0.59,1000,,specialist,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,language,meaning.full,0.08298323894606159,1000,1000,v1.0,0.482,1000,,v1.0,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,language,meaning.full,0.08298323894606159,1000,1000,v1.1,0.395,1000,,v1.1,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,language,meaning.full,0.08298323894606159,1000,1000,specialist,0.59,1000,,specialist,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,language,meaning.full,0.08298323894606159,1000,1000,strongest,0.59,1000,,specialist,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,control,meaning.names,0.1912493630276461,1000,1000,v1.0,0.482,1000,,v1.0,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,control,meaning.names,0.1912493630276461,1000,1000,v1.1,0.395,1000,,v1.1,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,control,meaning.names,0.1912493630276461,1000,1000,specialist,0.59,1000,,specialist,behind,True,True
+call-type-fixed-vocab,Call vocabulary,2,macro_f1,False,control,meaning.names,0.1912493630276461,1000,1000,strongest,0.59,1000,,specialist,behind,True,True
+t2-behavior,Behavior,2,accuracy,False,initial,transfer.neural,0.3736075407026564,1167,1167,v1.0,0.399,1169,,v1.0,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,initial,transfer.neural,0.3736075407026564,1167,1167,v1.1,0.337,1169,,v1.1,ahead,False,False
+t2-behavior,Behavior,2,accuracy,False,initial,transfer.neural,0.3736075407026564,1167,1167,specialist,0.871,1169,,specialist,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,initial,transfer.neural,0.3736075407026564,1167,1167,strongest,0.871,1169,,specialist,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,language,meaning.notes_names,0.37617823479005996,1167,1167,v1.0,0.399,1169,,v1.0,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,language,meaning.notes_names,0.37617823479005996,1167,1167,v1.1,0.337,1169,,v1.1,ahead,False,False
+t2-behavior,Behavior,2,accuracy,False,language,meaning.notes_names,0.37617823479005996,1167,1167,specialist,0.871,1169,,specialist,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,language,meaning.notes_names,0.37617823479005996,1167,1167,strongest,0.871,1169,,specialist,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,control,transfer.direct,0.3873179091688089,1167,1167,v1.0,0.399,1169,,v1.0,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,control,transfer.direct,0.3873179091688089,1167,1167,v1.1,0.337,1169,,v1.1,ahead,False,False
+t2-behavior,Behavior,2,accuracy,False,control,transfer.direct,0.3873179091688089,1167,1167,specialist,0.871,1169,,specialist,behind,False,False
+t2-behavior,Behavior,2,accuracy,False,control,transfer.direct,0.3873179091688089,1167,1167,strongest,0.871,1169,,specialist,behind,False,False
+t2-captioning,Biological caption,2,cider_x100,False,initial,meaning.glimmer,2.2639447471285887,2999,2999,v1.0,1.7,3000,,v1.0,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,initial,meaning.glimmer,2.2639447471285887,2999,2999,v1.1,1.1,3000,,v1.1,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,initial,meaning.glimmer,2.2639447471285887,2999,2999,specialist,1.2,3000,,specialist,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,initial,meaning.glimmer,2.2639447471285887,2999,2999,strongest,1.7,3000,,v1.0,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,language,meaning.glimmer,2.2639447471285887,2999,2999,v1.0,1.7,3000,,v1.0,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,language,meaning.glimmer,2.2639447471285887,2999,2999,v1.1,1.1,3000,,v1.1,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,language,meaning.glimmer,2.2639447471285887,2999,2999,specialist,1.2,3000,,specialist,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,language,meaning.glimmer,2.2639447471285887,2999,2999,strongest,1.7,3000,,v1.0,ahead,False,False
+t2-captioning,Biological caption,2,cider_x100,False,control,meaning.raw,8.369456608808605e-05,2999,2999,v1.0,1.7,3000,,v1.0,behind,False,False
+t2-captioning,Biological caption,2,cider_x100,False,control,meaning.raw,8.369456608808605e-05,2999,2999,v1.1,1.1,3000,,v1.1,behind,False,False
+t2-captioning,Biological caption,2,cider_x100,False,control,meaning.raw,8.369456608808605e-05,2999,2999,specialist,1.2,3000,,specialist,behind,False,False
+t2-captioning,Biological caption,2,cider_x100,False,control,meaning.raw,8.369456608808605e-05,2999,2999,strongest,1.7,3000,,v1.0,behind,False,False
+t3-species-count-oe,Species count,3,mae,True,initial,scenes.glimmer,1.301,1000,1000,v1.0,1.54,1000,0.861,v1.0,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,initial,scenes.glimmer,1.301,1000,1000,v1.1,1.5,1000,0.767,v1.1,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,initial,scenes.glimmer,1.301,1000,1000,specialist,1.78,1000,1.0,specialist,ahead,True,True
+t3-species-count-oe,Species count,3,mae,True,initial,scenes.glimmer,1.301,1000,1000,strongest,1.5,1000,0.767,v1.1,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,language,scenes.glimmer,1.301,1000,1000,v1.0,1.54,1000,0.861,v1.0,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,language,scenes.glimmer,1.301,1000,1000,v1.1,1.5,1000,0.767,v1.1,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,language,scenes.glimmer,1.301,1000,1000,specialist,1.78,1000,1.0,specialist,ahead,True,True
+t3-species-count-oe,Species count,3,mae,True,language,scenes.glimmer,1.301,1000,1000,strongest,1.5,1000,0.767,v1.1,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,control,scenes.rule,1.181,1000,1000,v1.0,1.54,1000,0.861,v1.0,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,control,scenes.rule,1.181,1000,1000,v1.1,1.5,1000,0.767,v1.1,ahead,True,False
+t3-species-count-oe,Species count,3,mae,True,control,scenes.rule,1.181,1000,1000,specialist,1.78,1000,1.0,specialist,ahead,True,True
+t3-species-count-oe,Species count,3,mae,True,control,scenes.rule,1.181,1000,1000,strongest,1.5,1000,0.767,v1.1,ahead,True,False
+t3-vocalization-count-total-oe,Total calls,3,mae,True,initial,scenes.glimmer,3.5387713997985903,993,993,v1.0,4.09,993,1.0,v1.0,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,initial,scenes.glimmer,3.5387713997985903,993,993,v1.1,4.57,993,0.934,v1.1,ahead,True,False
+t3-vocalization-count-total-oe,Total calls,3,mae,True,initial,scenes.glimmer,3.5387713997985903,993,993,specialist,3.81,993,1.0,specialist,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,initial,scenes.glimmer,3.5387713997985903,993,993,strongest,3.81,993,1.0,specialist,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,language,scenes.glimmer,3.5387713997985903,993,993,v1.0,4.09,993,1.0,v1.0,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,language,scenes.glimmer,3.5387713997985903,993,993,v1.1,4.57,993,0.934,v1.1,ahead,True,False
+t3-vocalization-count-total-oe,Total calls,3,mae,True,language,scenes.glimmer,3.5387713997985903,993,993,specialist,3.81,993,1.0,specialist,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,language,scenes.glimmer,3.5387713997985903,993,993,strongest,3.81,993,1.0,specialist,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,control,scenes.rule,2.878147029204431,993,993,v1.0,4.09,993,1.0,v1.0,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,control,scenes.rule,2.878147029204431,993,993,v1.1,4.57,993,0.934,v1.1,ahead,True,False
+t3-vocalization-count-total-oe,Total calls,3,mae,True,control,scenes.rule,2.878147029204431,993,993,specialist,3.81,993,1.0,specialist,ahead,True,True
+t3-vocalization-count-total-oe,Total calls,3,mae,True,control,scenes.rule,2.878147029204431,993,993,strongest,3.81,993,1.0,specialist,ahead,True,True
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,initial,scenes.glimmer,1.7546904212031234,866,866,v1.0,1.94,866,0.016,v1.0,ahead,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,initial,scenes.glimmer,1.7546904212031234,866,866,v1.1,1.49,866,0.128,v1.1,behind,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,initial,scenes.glimmer,1.7546904212031234,866,866,specialist,1.72,866,0.9990000000000001,specialist,behind,True,True
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,initial,scenes.glimmer,1.7546904212031234,866,866,strongest,1.49,866,0.128,v1.1,behind,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,language,scenes.glimmer,1.7546904212031234,866,866,v1.0,1.94,866,0.016,v1.0,ahead,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,language,scenes.glimmer,1.7546904212031234,866,866,v1.1,1.49,866,0.128,v1.1,behind,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,language,scenes.glimmer,1.7546904212031234,866,866,specialist,1.72,866,0.9990000000000001,specialist,behind,True,True
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,language,scenes.glimmer,1.7546904212031234,866,866,strongest,1.49,866,0.128,v1.1,behind,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,control,scenes.rule,1.6133824604956246,866,866,v1.0,1.94,866,0.016,v1.0,ahead,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,control,scenes.rule,1.6133824604956246,866,866,v1.1,1.49,866,0.128,v1.1,behind,True,False
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,control,scenes.rule,1.6133824604956246,866,866,specialist,1.72,866,0.9990000000000001,specialist,ahead,True,True
+t3-vocalization-count-per-species-oe,Calls per species,3,count_mae,True,control,scenes.rule,1.6133824604956246,866,866,strongest,1.49,866,0.128,v1.1,behind,True,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,initial,scenes.glimmer,0.4258426966292135,890,890,v1.0,0.28,893,,v1.0,ahead,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,initial,scenes.glimmer,0.4258426966292135,890,890,v1.1,0.3,893,,v1.1,ahead,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,initial,scenes.glimmer,0.4258426966292135,890,890,specialist,0.48,893,,specialist,behind,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,initial,scenes.glimmer,0.4258426966292135,890,890,strongest,0.48,893,,specialist,behind,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,language,scenes.glimmer,0.4258426966292135,890,890,v1.0,0.28,893,,v1.0,ahead,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,language,scenes.glimmer,0.4258426966292135,890,890,v1.1,0.3,893,,v1.1,ahead,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,language,scenes.glimmer,0.4258426966292135,890,890,specialist,0.48,893,,specialist,behind,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,language,scenes.glimmer,0.4258426966292135,890,890,strongest,0.48,893,,specialist,behind,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,control,scenes.rule,0.37191011235955057,890,890,v1.0,0.28,893,,v1.0,ahead,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,control,scenes.rule,0.37191011235955057,890,890,v1.1,0.3,893,,v1.1,ahead,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,control,scenes.rule,0.37191011235955057,890,890,specialist,0.48,893,,specialist,behind,False,False
+t3-vocalization-referring-mcq,Temporal reference,3,accuracy,False,control,scenes.rule,0.37191011235955057,890,890,strongest,0.48,893,,specialist,behind,False,False
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,initial,scenes.glimmer,0.5266138165345413,883,883,v1.0,0.59,883,,v1.0,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,initial,scenes.glimmer,0.5266138165345413,883,883,v1.1,0.471,883,,v1.1,ahead,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,initial,scenes.glimmer,0.5266138165345413,883,883,specialist,0.617,883,,specialist,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,initial,scenes.glimmer,0.5266138165345413,883,883,strongest,0.617,883,,specialist,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,language,scenes.glimmer,0.5266138165345413,883,883,v1.0,0.59,883,,v1.0,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,language,scenes.glimmer,0.5266138165345413,883,883,v1.1,0.471,883,,v1.1,ahead,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,language,scenes.glimmer,0.5266138165345413,883,883,specialist,0.617,883,,specialist,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,language,scenes.glimmer,0.5266138165345413,883,883,strongest,0.617,883,,specialist,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,control,scenes.rule,0.5243488108720272,883,883,v1.0,0.59,883,,v1.0,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,control,scenes.rule,0.5243488108720272,883,883,v1.1,0.471,883,,v1.1,ahead,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,control,scenes.rule,0.5243488108720272,883,883,specialist,0.617,883,,specialist,behind,True,True
+t3-vocalization-cooccurrence-binary,Overlap,3,accuracy,False,control,scenes.rule,0.5243488108720272,883,883,strongest,0.617,883,,specialist,behind,True,True
+t3-frequency-range-description,Frequency bands,3,band_iou,False,initial,scenes.glimmer,0.28672448983896504,855,399,v1.0,0.0,855,,v1.0,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,initial,scenes.glimmer,0.28672448983896504,855,399,v1.1,0.0,855,,v1.1,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,initial,scenes.glimmer,0.28672448983896504,855,399,specialist,0.113,855,,specialist,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,initial,scenes.glimmer,0.28672448983896504,855,399,strongest,0.113,855,,specialist,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,language,scenes.glimmer,0.28672448983896504,855,399,v1.0,0.0,855,,v1.0,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,language,scenes.glimmer,0.28672448983896504,855,399,v1.1,0.0,855,,v1.1,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,language,scenes.glimmer,0.28672448983896504,855,399,specialist,0.113,855,,specialist,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,language,scenes.glimmer,0.28672448983896504,855,399,strongest,0.113,855,,specialist,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,control,scenes.rule,0.3559759266801963,855,399,v1.0,0.0,855,,v1.0,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,control,scenes.rule,0.3559759266801963,855,399,v1.1,0.0,855,,v1.1,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,control,scenes.rule,0.3559759266801963,855,399,specialist,0.113,855,,specialist,ahead,True,False
+t3-frequency-range-description,Frequency bands,3,band_iou,False,control,scenes.rule,0.3559759266801963,855,399,strongest,0.113,855,,specialist,ahead,True,False
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,initial,scenes.glimmer,4.973102271422526,1000,1000,v1.0,0.1,1000,,v1.0,ahead,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,initial,scenes.glimmer,4.973102271422526,1000,1000,v1.1,2.4,1000,,v1.1,ahead,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,initial,scenes.glimmer,4.973102271422526,1000,1000,specialist,5.0,1000,,specialist,tie,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,initial,scenes.glimmer,4.973102271422526,1000,1000,strongest,5.0,1000,,specialist,tie,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,language,scenes.glimmer,4.973102271422526,1000,1000,v1.0,0.1,1000,,v1.0,ahead,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,language,scenes.glimmer,4.973102271422526,1000,1000,v1.1,2.4,1000,,v1.1,ahead,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,language,scenes.glimmer,4.973102271422526,1000,1000,specialist,5.0,1000,,specialist,tie,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,language,scenes.glimmer,4.973102271422526,1000,1000,strongest,5.0,1000,,specialist,tie,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,control,scenes.rule,5.68873168787052,1000,1000,v1.0,0.1,1000,,v1.0,ahead,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,control,scenes.rule,5.68873168787052,1000,1000,v1.1,2.4,1000,,v1.1,ahead,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,control,scenes.rule,5.68873168787052,1000,1000,specialist,5.0,1000,,specialist,ahead,True,True
+t3-ordered-species-summary,Ordered summary,3,cider_x100,False,control,scenes.rule,5.68873168787052,1000,1000,strongest,5.0,1000,,specialist,ahead,True,True
+t3-structural-captioning,Scene caption,3,cider_x100,False,initial,scenes.glimmer,0.1912001008203419,964,964,v1.0,0.0,1000,,v1.0,ahead,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,initial,scenes.glimmer,0.1912001008203419,964,964,v1.1,0.1,1000,,v1.1,ahead,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,initial,scenes.glimmer,0.1912001008203419,964,964,specialist,1.6,1000,,specialist,behind,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,initial,scenes.glimmer,0.1912001008203419,964,964,strongest,1.6,1000,,specialist,behind,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,language,scenes.glimmer,0.1912001008203419,964,964,v1.0,0.0,1000,,v1.0,ahead,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,language,scenes.glimmer,0.1912001008203419,964,964,v1.1,0.1,1000,,v1.1,ahead,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,language,scenes.glimmer,0.1912001008203419,964,964,specialist,1.6,1000,,specialist,behind,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,language,scenes.glimmer,0.1912001008203419,964,964,strongest,1.6,1000,,specialist,behind,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,control,scenes.rule,0.522709144377924,964,964,v1.0,0.0,1000,,v1.0,ahead,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,control,scenes.rule,0.522709144377924,964,964,v1.1,0.1,1000,,v1.1,ahead,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,control,scenes.rule,0.522709144377924,964,964,specialist,1.6,1000,,specialist,behind,False,False
+t3-structural-captioning,Scene caption,3,cider_x100,False,control,scenes.rule,0.522709144377924,964,964,strongest,1.6,1000,,specialist,behind,False,False
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,initial,scenes.glimmer,0.2653927813163482,942,942,v1.0,0.347,942,,v1.0,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,initial,scenes.glimmer,0.2653927813163482,942,942,v1.1,0.306,942,,v1.1,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,initial,scenes.glimmer,0.2653927813163482,942,942,specialist,0.419,942,,specialist,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,initial,scenes.glimmer,0.2653927813163482,942,942,strongest,0.419,942,,specialist,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,language,scenes.glimmer,0.2653927813163482,942,942,v1.0,0.347,942,,v1.0,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,language,scenes.glimmer,0.2653927813163482,942,942,v1.1,0.306,942,,v1.1,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,language,scenes.glimmer,0.2653927813163482,942,942,specialist,0.419,942,,specialist,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,language,scenes.glimmer,0.2653927813163482,942,942,strongest,0.419,942,,specialist,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,control,scenes.rule,0.1624203821656051,942,942,v1.0,0.347,942,,v1.0,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,control,scenes.rule,0.1624203821656051,942,942,v1.1,0.306,942,,v1.1,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,control,scenes.rule,0.1624203821656051,942,942,specialist,0.419,942,,specialist,behind,True,True
+t3-species-by-vocalization-order-oe,Order · open,3,accuracy,False,control,scenes.rule,0.1624203821656051,942,942,strongest,0.419,942,,specialist,behind,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,initial,scenes.glimmer,0.3317972350230415,868,868,v1.0,0.159,868,,v1.0,ahead,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,initial,scenes.glimmer,0.3317972350230415,868,868,v1.1,0.333,868,,v1.1,behind,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,initial,scenes.glimmer,0.3317972350230415,868,868,specialist,0.37,868,,specialist,behind,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,initial,scenes.glimmer,0.3317972350230415,868,868,strongest,0.37,868,,specialist,behind,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,language,scenes.glimmer,0.3317972350230415,868,868,v1.0,0.159,868,,v1.0,ahead,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,language,scenes.glimmer,0.3317972350230415,868,868,v1.1,0.333,868,,v1.1,behind,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,language,scenes.glimmer,0.3317972350230415,868,868,specialist,0.37,868,,specialist,behind,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,language,scenes.glimmer,0.3317972350230415,868,868,strongest,0.37,868,,specialist,behind,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,control,scenes.rule,0.3951612903225806,868,868,v1.0,0.159,868,,v1.0,ahead,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,control,scenes.rule,0.3951612903225806,868,868,v1.1,0.333,868,,v1.1,ahead,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,control,scenes.rule,0.3951612903225806,868,868,specialist,0.37,868,,specialist,ahead,True,True
+t3-species-by-highest-pitch-oe,Highest · open,3,accuracy,False,control,scenes.rule,0.3951612903225806,868,868,strongest,0.37,868,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,initial,scenes.glimmer,0.410958904109589,803,803,v1.0,0.138,803,,v1.0,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,initial,scenes.glimmer,0.410958904109589,803,803,v1.1,0.259,803,,v1.1,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,initial,scenes.glimmer,0.410958904109589,803,803,specialist,0.32,803,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,initial,scenes.glimmer,0.410958904109589,803,803,strongest,0.32,803,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,language,scenes.glimmer,0.410958904109589,803,803,v1.0,0.138,803,,v1.0,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,language,scenes.glimmer,0.410958904109589,803,803,v1.1,0.259,803,,v1.1,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,language,scenes.glimmer,0.410958904109589,803,803,specialist,0.32,803,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,language,scenes.glimmer,0.410958904109589,803,803,strongest,0.32,803,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,control,scenes.rule,0.4259028642590286,803,803,v1.0,0.138,803,,v1.0,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,control,scenes.rule,0.4259028642590286,803,803,v1.1,0.259,803,,v1.1,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,control,scenes.rule,0.4259028642590286,803,803,specialist,0.32,803,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-oe,Lowest · open,3,accuracy,False,control,scenes.rule,0.4259028642590286,803,803,strongest,0.32,803,,specialist,ahead,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,initial,scenes.glimmer,0.2316043425814234,829,829,v1.0,0.142,829,,v1.0,ahead,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,initial,scenes.glimmer,0.2316043425814234,829,829,v1.1,0.373,829,,v1.1,behind,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,initial,scenes.glimmer,0.2316043425814234,829,829,specialist,0.332,829,,specialist,behind,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,initial,scenes.glimmer,0.2316043425814234,829,829,strongest,0.373,829,,v1.1,behind,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,language,scenes.glimmer,0.2316043425814234,829,829,v1.0,0.142,829,,v1.0,ahead,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,language,scenes.glimmer,0.2316043425814234,829,829,v1.1,0.373,829,,v1.1,behind,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,language,scenes.glimmer,0.2316043425814234,829,829,specialist,0.332,829,,specialist,behind,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,language,scenes.glimmer,0.2316043425814234,829,829,strongest,0.373,829,,v1.1,behind,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,control,scenes.rule,0.36429433051869725,829,829,v1.0,0.142,829,,v1.0,ahead,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,control,scenes.rule,0.36429433051869725,829,829,v1.1,0.373,829,,v1.1,behind,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,control,scenes.rule,0.36429433051869725,829,829,specialist,0.332,829,,specialist,ahead,True,True
+t3-species-by-longest-vocalization-oe,Longest · open,3,accuracy,False,control,scenes.rule,0.36429433051869725,829,829,strongest,0.373,829,,v1.1,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,initial,scenes.glimmer,0.22511848341232227,844,844,v1.0,0.27,844,,v1.0,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,initial,scenes.glimmer,0.22511848341232227,844,844,v1.1,0.36,844,,v1.1,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,initial,scenes.glimmer,0.22511848341232227,844,844,specialist,0.387,844,,specialist,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,initial,scenes.glimmer,0.22511848341232227,844,844,strongest,0.387,844,,specialist,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,language,scenes.glimmer,0.22511848341232227,844,844,v1.0,0.27,844,,v1.0,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,language,scenes.glimmer,0.22511848341232227,844,844,v1.1,0.36,844,,v1.1,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,language,scenes.glimmer,0.22511848341232227,844,844,specialist,0.387,844,,specialist,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,language,scenes.glimmer,0.22511848341232227,844,844,strongest,0.387,844,,specialist,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,control,scenes.rule,0.2950236966824645,844,844,v1.0,0.27,844,,v1.0,ahead,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,control,scenes.rule,0.2950236966824645,844,844,v1.1,0.36,844,,v1.1,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,control,scenes.rule,0.2950236966824645,844,844,specialist,0.387,844,,specialist,behind,True,True
+t3-species-by-vocalization-frequency-oe,Most calls · open,3,accuracy,False,control,scenes.rule,0.2950236966824645,844,844,strongest,0.387,844,,specialist,behind,True,True
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,initial,scenes.glimmer,0.42409638554216866,830,830,v1.0,0.377,832,,v1.0,ahead,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,initial,scenes.glimmer,0.42409638554216866,830,830,v1.1,0.292,832,,v1.1,ahead,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,initial,scenes.glimmer,0.42409638554216866,830,830,specialist,0.472,832,,specialist,behind,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,initial,scenes.glimmer,0.42409638554216866,830,830,strongest,0.472,832,,specialist,behind,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,language,scenes.glimmer,0.42409638554216866,830,830,v1.0,0.377,832,,v1.0,ahead,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,language,scenes.glimmer,0.42409638554216866,830,830,v1.1,0.292,832,,v1.1,ahead,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,language,scenes.glimmer,0.42409638554216866,830,830,specialist,0.472,832,,specialist,behind,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,language,scenes.glimmer,0.42409638554216866,830,830,strongest,0.472,832,,specialist,behind,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,control,scenes.rule,0.40481927710843374,830,830,v1.0,0.377,832,,v1.0,ahead,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,control,scenes.rule,0.40481927710843374,830,830,v1.1,0.292,832,,v1.1,ahead,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,control,scenes.rule,0.40481927710843374,830,830,specialist,0.472,832,,specialist,behind,False,False
+t3-species-by-vocalization-order-mcq,Order · choice,3,accuracy,False,control,scenes.rule,0.40481927710843374,830,830,strongest,0.472,832,,specialist,behind,False,False
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,initial,scenes.glimmer,0.7007672634271099,782,782,v1.0,0.434,782,,v1.0,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,initial,scenes.glimmer,0.7007672634271099,782,782,v1.1,0.316,782,,v1.1,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,initial,scenes.glimmer,0.7007672634271099,782,782,specialist,0.618,782,,specialist,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,initial,scenes.glimmer,0.7007672634271099,782,782,strongest,0.618,782,,specialist,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,language,scenes.glimmer,0.7007672634271099,782,782,v1.0,0.434,782,,v1.0,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,language,scenes.glimmer,0.7007672634271099,782,782,v1.1,0.316,782,,v1.1,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,language,scenes.glimmer,0.7007672634271099,782,782,specialist,0.618,782,,specialist,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,language,scenes.glimmer,0.7007672634271099,782,782,strongest,0.618,782,,specialist,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,control,scenes.rule,0.6074168797953964,782,782,v1.0,0.434,782,,v1.0,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,control,scenes.rule,0.6074168797953964,782,782,v1.1,0.316,782,,v1.1,ahead,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,control,scenes.rule,0.6074168797953964,782,782,specialist,0.618,782,,specialist,behind,True,True
+t3-species-by-highest-pitch-mcq,Highest · choice,3,accuracy,False,control,scenes.rule,0.6074168797953964,782,782,strongest,0.618,782,,specialist,behind,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,initial,scenes.glimmer,0.7811447811447811,594,594,v1.0,0.362,594,,v1.0,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,initial,scenes.glimmer,0.7811447811447811,594,594,v1.1,0.32,594,,v1.1,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,initial,scenes.glimmer,0.7811447811447811,594,594,specialist,0.581,594,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,initial,scenes.glimmer,0.7811447811447811,594,594,strongest,0.581,594,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,language,scenes.glimmer,0.7811447811447811,594,594,v1.0,0.362,594,,v1.0,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,language,scenes.glimmer,0.7811447811447811,594,594,v1.1,0.32,594,,v1.1,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,language,scenes.glimmer,0.7811447811447811,594,594,specialist,0.581,594,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,language,scenes.glimmer,0.7811447811447811,594,594,strongest,0.581,594,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,control,scenes.rule,0.6750841750841751,594,594,v1.0,0.362,594,,v1.0,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,control,scenes.rule,0.6750841750841751,594,594,v1.1,0.32,594,,v1.1,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,control,scenes.rule,0.6750841750841751,594,594,specialist,0.581,594,,specialist,ahead,True,True
+t3-species-by-lowest-pitch-mcq,Lowest · choice,3,accuracy,False,control,scenes.rule,0.6750841750841751,594,594,strongest,0.581,594,,specialist,ahead,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,initial,scenes.glimmer,0.3904982618771727,863,863,v1.0,0.435,863,,v1.0,behind,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,initial,scenes.glimmer,0.3904982618771727,863,863,v1.1,0.295,863,,v1.1,ahead,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,initial,scenes.glimmer,0.3904982618771727,863,863,specialist,0.486,863,,specialist,behind,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,initial,scenes.glimmer,0.3904982618771727,863,863,strongest,0.486,863,,specialist,behind,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,language,scenes.glimmer,0.3904982618771727,863,863,v1.0,0.435,863,,v1.0,behind,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,language,scenes.glimmer,0.3904982618771727,863,863,v1.1,0.295,863,,v1.1,ahead,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,language,scenes.glimmer,0.3904982618771727,863,863,specialist,0.486,863,,specialist,behind,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,language,scenes.glimmer,0.3904982618771727,863,863,strongest,0.486,863,,specialist,behind,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,control,scenes.rule,0.5063731170336037,863,863,v1.0,0.435,863,,v1.0,ahead,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,control,scenes.rule,0.5063731170336037,863,863,v1.1,0.295,863,,v1.1,ahead,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,control,scenes.rule,0.5063731170336037,863,863,specialist,0.486,863,,specialist,ahead,True,True
+t3-species-by-longest-vocalization-mcq,Longest · choice,3,accuracy,False,control,scenes.rule,0.5063731170336037,863,863,strongest,0.486,863,,specialist,ahead,True,True
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,initial,scenes.glimmer,0.3811710677382319,871,871,v1.0,0.407,873,,v1.0,behind,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,initial,scenes.glimmer,0.3811710677382319,871,871,v1.1,0.301,873,,v1.1,ahead,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,initial,scenes.glimmer,0.3811710677382319,871,871,specialist,0.511,873,,specialist,behind,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,initial,scenes.glimmer,0.3811710677382319,871,871,strongest,0.511,873,,specialist,behind,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,language,scenes.glimmer,0.3811710677382319,871,871,v1.0,0.407,873,,v1.0,behind,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,language,scenes.glimmer,0.3811710677382319,871,871,v1.1,0.301,873,,v1.1,ahead,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,language,scenes.glimmer,0.3811710677382319,871,871,specialist,0.511,873,,specialist,behind,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,language,scenes.glimmer,0.3811710677382319,871,871,strongest,0.511,873,,specialist,behind,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,control,scenes.rule,0.5384615384615384,871,871,v1.0,0.407,873,,v1.0,ahead,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,control,scenes.rule,0.5384615384615384,871,871,v1.1,0.301,873,,v1.1,ahead,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,control,scenes.rule,0.5384615384615384,871,871,specialist,0.511,873,,specialist,ahead,False,False
+t3-species-by-vocalization-frequency-mcq,Most calls · choice,3,accuracy,False,control,scenes.rule,0.5384615384615384,871,871,strongest,0.511,873,,specialist,ahead,False,False
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,initial,tier4.soft,0.23618744192220897,200,200,v1.1,0.176,200,,v1.1,ahead,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,initial,tier4.soft,0.23618744192220897,200,200,specialist,0.243,200,,specialist,behind,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,initial,tier4.soft,0.23618744192220897,200,200,strongest,0.243,200,,specialist,behind,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,language,sequence.soft,0.2113095238095238,200,200,v1.1,0.176,200,,v1.1,ahead,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,language,sequence.soft,0.2113095238095238,200,200,specialist,0.243,200,,specialist,behind,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,language,sequence.soft,0.2113095238095238,200,200,strongest,0.243,200,,specialist,behind,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,control,sequence.scale,0.18778753134327109,200,200,v1.1,0.176,200,,v1.1,ahead,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,control,sequence.scale,0.18778753134327109,200,200,specialist,0.243,200,,specialist,behind,True,True
+gibbon-fewshot-detection-balanced,Gibbons,4,macro_f1,False,control,sequence.scale,0.18778753134327109,200,200,strongest,0.243,200,,specialist,behind,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,initial,tier4.soft,0.76,200,200,v1.1,0.2,200,,v1.1,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,initial,tier4.soft,0.76,200,200,specialist,0.645,200,,specialist,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,initial,tier4.soft,0.76,200,200,strongest,0.645,200,,specialist,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,language,sequence.soft,0.73,200,200,v1.1,0.2,200,,v1.1,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,language,sequence.soft,0.73,200,200,specialist,0.645,200,,specialist,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,language,sequence.soft,0.73,200,200,strongest,0.645,200,,specialist,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,control,sequence.scale,0.785,200,200,v1.1,0.2,200,,v1.1,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,control,sequence.scale,0.785,200,200,specialist,0.645,200,,specialist,ahead,True,True
+giant-otter-4way,Giant otters,4,accuracy,False,control,sequence.scale,0.785,200,200,strongest,0.645,200,,specialist,ahead,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,initial,tier4.soft,0.4252715447284176,200,200,v1.1,0.048,200,,v1.1,ahead,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,initial,tier4.soft,0.4252715447284176,200,200,specialist,0.452,200,,specialist,behind,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,initial,tier4.soft,0.4252715447284176,200,200,strongest,0.452,200,,specialist,behind,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,language,sequence.soft,0.4823248406301304,200,200,v1.1,0.048,200,,v1.1,ahead,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,language,sequence.soft,0.4823248406301304,200,200,specialist,0.452,200,,specialist,ahead,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,language,sequence.soft,0.4823248406301304,200,200,strongest,0.452,200,,specialist,ahead,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,control,sequence.scale,0.48665158371040723,200,200,v1.1,0.048,200,,v1.1,ahead,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,control,sequence.scale,0.48665158371040723,200,200,specialist,0.452,200,,specialist,ahead,True,True
+dcase-fewshot-detection-balanced,DCASE,4,macro_f1,False,control,sequence.scale,0.48665158371040723,200,200,strongest,0.452,200,,specialist,ahead,True,True
+crow-4way,Crows,4,accuracy,False,initial,tier4.soft,0.705,200,200,v1.1,0.24,200,,v1.1,ahead,True,True
+crow-4way,Crows,4,accuracy,False,initial,tier4.soft,0.705,200,200,specialist,0.715,200,,specialist,behind,True,True
+crow-4way,Crows,4,accuracy,False,initial,tier4.soft,0.705,200,200,strongest,0.715,200,,specialist,behind,True,True
+crow-4way,Crows,4,accuracy,False,language,sequence.soft,0.725,200,200,v1.1,0.24,200,,v1.1,ahead,True,True
+crow-4way,Crows,4,accuracy,False,language,sequence.soft,0.725,200,200,specialist,0.715,200,,specialist,ahead,True,True
+crow-4way,Crows,4,accuracy,False,language,sequence.soft,0.725,200,200,strongest,0.715,200,,specialist,ahead,True,True
+crow-4way,Crows,4,accuracy,False,control,sequence.scale,0.74,200,200,v1.1,0.24,200,,v1.1,ahead,True,True
+crow-4way,Crows,4,accuracy,False,control,sequence.scale,0.74,200,200,specialist,0.715,200,,specialist,ahead,True,True
+crow-4way,Crows,4,accuracy,False,control,sequence.scale,0.74,200,200,strongest,0.715,200,,specialist,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,initial,tier4.soft,0.66,200,200,v1.1,0.27,200,,v1.1,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,initial,tier4.soft,0.66,200,200,specialist,0.65,200,,specialist,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,initial,tier4.soft,0.66,200,200,strongest,0.65,200,,specialist,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,language,sequence.soft,0.68,200,200,v1.1,0.27,200,,v1.1,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,language,sequence.soft,0.68,200,200,specialist,0.65,200,,specialist,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,language,sequence.soft,0.68,200,200,strongest,0.65,200,,specialist,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,control,sequence.scale,0.685,200,200,v1.1,0.27,200,,v1.1,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,control,sequence.scale,0.685,200,200,specialist,0.65,200,,specialist,ahead,True,True
+unseen-species-4way,Unseen species,4,accuracy,False,control,sequence.scale,0.685,200,200,strongest,0.65,200,,specialist,ahead,True,True

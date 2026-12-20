@@ -1,0 +1,162 @@
+{
+ "all": {
+  "n": 1024,
+  "correct": 661,
+  "any_events": 201,
+  "fp": 13,
+  "confusion": {
+   "none": {
+    "none": 499,
+    "single": 13,
+    "multiple": 0,
+    "duet": 0
+   },
+   "single": {
+    "none": 157,
+    "single": 99,
+    "multiple": 0,
+    "duet": 0
+   },
+   "multiple": {
+    "none": 86,
+    "single": 15,
+    "multiple": 27,
+    "duet": 0
+   },
+   "duet": {
+    "none": 68,
+    "single": 24,
+    "multiple": 0,
+    "duet": 36
+   }
+  }
+ },
+ "-28": {
+  "n": 256,
+  "correct": 127,
+  "any_events": 1,
+  "fp": 1,
+  "confusion": {
+   "none": {
+    "none": 127,
+    "single": 1,
+    "multiple": 0,
+    "duet": 0
+   },
+   "single": {
+    "none": 64,
+    "single": 0,
+    "multiple": 0,
+    "duet": 0
+   },
+   "multiple": {
+    "none": 32,
+    "single": 0,
+    "multiple": 0,
+    "duet": 0
+   },
+   "duet": {
+    "none": 31,
+    "single": 1,
+    "multiple": 0,
+    "duet": 0
+   }
+  }
+ },
+ "-23": {
+  "n": 256,
+  "correct": 131,
+  "any_events": 6,
+  "fp": 3,
+  "confusion": {
+   "none": {
+    "none": 125,
+    "single": 3,
+    "multiple": 0,
+    "duet": 0
+   },
+   "single": {
+    "none": 58,
+    "single": 6,
+    "multiple": 0,
+    "duet": 0
+   },
+   "multiple": {
+    "none": 32,
+    "single": 0,
+    "multiple": 0,
+    "duet": 0
+   },
+   "duet": {
+    "none": 32,
+    "single": 0,
+    "multiple": 0,
+    "duet": 0
+   }
+  }
+ },
+ "-18": {
+  "n": 256,
+  "correct": 159,
+  "any_events": 66,
+  "fp": 3,
+  "confusion": {
+   "none": {
+    "none": 125,
+    "single": 3,
+    "multiple": 0,
+    "duet": 0
+   },
+   "single": {
+    "none": 35,
+    "single": 29,
+    "multiple": 0,
+    "duet": 0
+   },
+   "multiple": {
+    "none": 22,
+    "single": 9,
+    "multiple": 1,
+    "duet": 0
+   },
+   "duet": {
+    "none": 5,
+    "single": 23,
+    "multiple": 0,
+    "duet": 4
+   }
+  }
+ },
+ "-13": {
+  "n": 256,
+  "correct": 244,
+  "any_events": 128,
+  "fp": 6,
+  "confusion": {
+   "none": {
+    "none": 122,
+    "single": 6,
+    "multiple": 0,
+    "duet": 0
+   },
+   "single": {
+    "none": 0,
+    "single": 64,
+    "multiple": 0,
+    "duet": 0
+   },
+   "multiple": {
+    "none": 0,
+    "single": 6,
+    "multiple": 26,
+    "duet": 0
+   },
+   "duet": {
+    "none": 0,
+    "single": 0,
+    "multiple": 0,
+    "duet": 32
+   }
+  }
+ }
+}

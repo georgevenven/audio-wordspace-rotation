@@ -1,0 +1,578 @@
+[
+ {
+  "id": "beans_next_89b64a38c83460dd0cc51eeb10da9b09",
+  "path": "audio/f3/f36bae877771b5bd56c858a3c909517fcbf7785e1405d6a6752e8a77ff62c629.wav",
+  "source": "xeno-canto",
+  "options": "a) a low-pitched, continuous nasal drone, b) a slow, rhythmic rolling trill, c) a series of sharp, staccato notes interspersed with high-pitched, thin sounds, d) a harsh, broadband buzzy burst"
+ },
+ {
+  "id": "beans_next_617df21e2268ebb670326199c87ad3d1",
+  "path": "audio/25/25d861bb3d9b7a0b534de25263787f8c773ad4a57c7cd9b60e60477dffd33940.wav",
+  "source": "xeno-canto",
+  "options": "a) a low, monotone, and rhythmic pulsing, b) a loud, harsh, and continuous buzzy sound, c) a quiet, modulated sequence of trilling and turning notes, d) a sharp, high-pitched, and rapid staccato burst"
+ },
+ {
+  "id": "beans_next_eac9981bdb6a0eeb00fa850c769663f2",
+  "path": "audio/ea/ea0441e6ee8c4663a5c4f7eaad44efe3f06909ce85d269fbb15d782f23a2dbfa.wav",
+  "source": "inaturalist",
+  "options": "a) a series of sharp, repetitive clicking sounds, b) a smooth, undulating trill, c) a continuous, low-pitched tonal drone, d) a high-pitched, descending whistle"
+ },
+ {
+  "id": "beans_next_00bd80f5b73d19cd428e1926c869c930",
+  "path": "audio/a5/a553b8d5d175771fdd6e4f886a270ea68e466a6819643128bc6169c292d62956.wav",
+  "source": "xeno-canto",
+  "options": "a) a low, moaning sound, b) a loud, buzzy rattle, c) a rapid, sharp staccato series, d) a high-pitched, thin whistle"
+ },
+ {
+  "id": "beans_next_ff0b5cfe8db55b91f49a3abee069ac03",
+  "path": "audio/ff/ff0452e49074e96c44e1819a434024f2579bc497a032e30fdec189ee7167a776.wav",
+  "source": "xeno-canto",
+  "options": "a) a series of short, high-pitched, repetitive staccato notes, b) a harsh, broadband, buzzing trill, c) a long, drawn-out, descending whistle, d) a continuous, low-pitched drone"
+ },
+ {
+  "id": "beans_next_71824c1249d05d3e51d747474b43bf42",
+  "path": "audio/93/939a2cb15faed1c145c29432c4173ff14633769403a2cb4cf986ca6382f4464a.wav",
+  "source": "xeno-canto",
+  "options": "a) a low-pitched, steady tonal whistle, b) a soft, liquid warble, c) a high-pitched, buzzy sound, d) a rapid, descending trill"
+ },
+ {
+  "id": "beans_next_b731ecf8839e56dedaaa664dd11137bd",
+  "path": "audio/f9/f907a159fd4dbf5fbfcee2ad0d6b678914a5d9b634b3d750e87c0ffa19033c89.wav",
+  "source": "xeno-canto",
+  "options": "a) A slow, rhythmic, and low-pitched pulsing sound, b) A series of metallic, sharp chips, c) A smooth, rising whistle with a liquid texture, d) A continuous, low-pitched, and buzzy drone"
+ },
+ {
+  "id": "beans_next_82b86f68af19aa7a331252e20ddb50bd",
+  "path": "audio/4d/4d096ec97af3d899267c903a06cca42bdd6804ae960fd6cdd63b9c4aaf57891a.wav",
+  "source": "xeno-canto",
+  "options": "a) a harsh, broadband rasp, b) a low-pitched, rhythmic trill, c) a high-pitched sound that becomes more typical in pitch toward the end, d) a slow, descending whistle"
+ },
+ {
+  "id": "beans_next_88151b1929f0494ed6201b22d2bb42a5",
+  "path": "audio/c4/c4661bf12c1e5b41292918ca944fb861e7e1b734a51d0edee07b128a665093ff.wav",
+  "source": "inaturalist",
+  "options": "a) a clear, ethereal, downward-spiraling whistle, b) a low-pitched, broadband, and raspy trill, c) a sharp, high-pitched, and monotonic chip, d) a harsh, buzzy, and staccato repetitive series"
+ },
+ {
+  "id": "beans_next_1e09084059e62aa8c4659d88c9caab32",
+  "path": "audio/4e/4ef0d0e0e5b9ea3e2cbec517fc181ccbc032469e243b6323965620c0ac927ff2.wav",
+  "source": "xeno-canto",
+  "options": "a) a rhythmic, repetitive sound resembling a galloping motion, b) a high-pitched, clear whistle, c) a sharp, staccato clicking, d) a continuous, low-frequency drone"
+ },
+ {
+  "id": "beans_next_be0dbf0a89ca3bdbf77aba857fe0004d",
+  "path": "audio/bf/bf6635e9a066f2af84334b5dc9df1c6a90178499bb8dee40c5356b26109d794a.wav",
+  "source": "inaturalist",
+  "options": "a) a sharp, rhythmic clicking, b) a high-pitched, pure whistle, c) a rapid, buzzy trill, d) a low, creaking sound"
+ },
+ {
+  "id": "beans_next_6f9254d287c565fe053c3589537a67a7",
+  "path": "audio/96/965a2b87a6f1fc25259f786445b159b96d6a1f70616ab2b4819e7139b572ed73.wav",
+  "source": "inaturalist",
+  "options": "a) a long, descending whistle, b) a low, rhythmic pulsing, c) a high-pitched, rapid crackle, d) a soft, continuous drone"
+ },
+ {
+  "id": "beans_next_e2f764a52f3bf88e5642694a68962bfb",
+  "path": "audio/ab/ab322e1a69a006cc45f9b9f28ebddf5acff867471db74296ec7f163258430ba3.wav",
+  "source": "inaturalist",
+  "options": "a) a high-pitched, rising whistle, b) a subtle, repeated chip, c) a low-pitched, rhythmic trill, d) a loud, harsh, and continuous buzz"
+ },
+ {
+  "id": "beans_next_e23c0a5aed055e790dd3ef95842697ff",
+  "path": "audio/2f/2feda295bfd7bb95691cbab8e20aaa5e90ad26c69e1001f29f04605f17d75045.wav",
+  "source": "inaturalist",
+  "options": "a) a thin, high-pitched whistle, b) a soft, liquid warble, c) a low, distinctive cawing, d) a rapid, rhythmic trill"
+ },
+ {
+  "id": "beans_next_a5ae14c92b026625e5b8ee1e9684c62d",
+  "path": "audio/83/83b9fe1f077ef0b8cc428ca84f192f5105006205ed414bc12df7584b68fbbe05.wav",
+  "source": "inaturalist",
+  "options": "a) a rapid, rhythmic ticking, b) a high-pitched, descending whistle, c) a harsh, buzzy trill, d) a low-pitched, continuous drone"
+ },
+ {
+  "id": "beans_next_9825865cdf1c07a854186299aec90cb1",
+  "path": "audio/ce/ce2d0bf804ec77c1e7da5f1b6fde5130110c207149d523ae51d8be9249b708b9.wav",
+  "source": "inaturalist",
+  "options": "a) intermittent, beep-like sounds, b) a continuous, low-pitched drone, c) a long, rising whistle, d) a harsh, broadband rasp"
+ },
+ {
+  "id": "beans_next_4f83e8d724b51348cc2941a63b5fd287",
+  "path": "audio/00/0047ced3029fd173487812f4da243bd74e32aeafb9d7691f5d3b24d488929a50.wav",
+  "source": "xeno-canto",
+  "options": "a) a continuous, low-pitched drone, b) a series of soft, short peeping notes, c) a loud, rhythmic buzzing sound, d) a sharp, high-pitched trill"
+ },
+ {
+  "id": "beans_next_59caefa7a8d0171ab3cddb620c043f21",
+  "path": "audio/ff/ffe0d41dd0d099f3e5f8c6a4b4093cd9e72b7316bc6120cd1dfdf373192a4118.wav",
+  "source": "xeno-canto",
+  "options": "a) a rhythmic, liquid trill, b) a series of short, sharp, high-pitched pips, c) a long, drawn-out, descending whistle, d) a continuous, low-pitched buzzing sound"
+ },
+ {
+  "id": "beans_next_a7e4b364fae80fa9367b0534f7892242",
+  "path": "audio/77/77665f7a886722fec1b6a1f04b94adbebee2fe741e13b5523cbb149e2cef0f4e.wav",
+  "source": "inaturalist",
+  "options": "a) a sharp, rapid-fire clicking pattern, b) a high-pitched, modulated trill, c) a high-pitched, continuous tonal drone, d) a low-pitched, steady sound"
+ },
+ {
+  "id": "beans_next_f7cdbd687cb15ddf3cddf591e32be094",
+  "path": "audio/f3/f36077da0206ae3f1b0dbc455a98bb312b146dcb67f93ea5962cc3cff8fab227.wav",
+  "source": "inaturalist",
+  "options": "a) a continuous, tonal drone, b) a high-pitched, clear whistle, c) a quiet, low-frequency buzz, d) a sharp, rapid clicking"
+ },
+ {
+  "id": "beans_next_fc9e7acc354e76bcc65fe141d34fa2ea",
+  "path": "audio/17/1715d36728a40b501e15e31ebea08e802b97e5175fa24a3b7e59ccf0ce1dfef5.wav",
+  "source": "inaturalist",
+  "options": "a) A series of short, two-parted, repetitive bursts, b) A continuous, low-pitched, and tonal drone, c) A harsh, broadband, and staccato rattling, d) A high-pitched, descending, and sweeping whistle"
+ },
+ {
+  "id": "beans_next_420fe1e7b02239ae29fbb817243d146e",
+  "path": "audio/f2/f2ad3a92bb34166e890440b4bce2fa7211c5cf54d2539cbcb393ed01ad7d4c21.wav",
+  "source": "xeno-canto",
+  "options": "a) a soft, continuous hum, b) a low-pitched, steady monotone, c) a high-pitched, rising whistle, d) a rapid, rattling sound"
+ },
+ {
+  "id": "beans_next_088cbcb4dea664afd076a6f1770eb8d1",
+  "path": "audio/1b/1b493870fe541d8b35fd73066be7a866d0f3e4715726bd2b5ca8792447afa47f.wav",
+  "source": "inaturalist",
+  "options": "a) a high-pitched, monotone, and repetitive sound, b) a broadband, rapid, and clicking sound, c) a low-pitched, harsh, and raspy sound, d) a soft, descending, and undulating sound"
+ },
+ {
+  "id": "beans_next_e6c288028d0ce2aff26e22742bee57fa",
+  "path": "audio/e4/e4c9bf18f8bba8a371efc826c3ba6d23e2f28cdcd5a205af12fb3a60721db58c.wav",
+  "source": "xeno-canto",
+  "options": "a) A harsh, repeated vocalization, b) A clear, melodic whistle with a rising pitch, c) A rhythmic, high-pitched, pure tone, d) A soft, low-pitched, liquid trill"
+ },
+ {
+  "id": "beans_next_faf5f827183f5f617c488c4649c1eccc",
+  "path": "audio/5e/5e6f75bd115e7da042d6e14cc8687a8ba7939ccf2a97b7cb74849652c5141ed0.wav",
+  "source": "inaturalist",
+  "options": "a) a sharp, rapid, and staccato burst, b) a soft, continuous, and nasal sound, c) a low, monotone, and buzzing sound, d) a loud, cyclical whistling sound"
+ },
+ {
+  "id": "beans_next_045736d9f2fa8037723cea68554e8801",
+  "path": "audio/06/0649d3343ef26ee7b3d173cf2975426435f292a6f0cc1930f78d417d0fd57fdc.wav",
+  "source": "xeno-canto",
+  "options": "a) a sharp, descending, staccato trill, b) a continuous, low-pitched, liquid drone, c) high-pitched intermittent notes and buzzing sounds, d) a series of slow, rhythmic, pure whistles"
+ },
+ {
+  "id": "beans_next_ced0d0cd566b4be98f01dc5fe55e7576",
+  "path": "audio/e7/e73216b801a7b149c882f36ebb76e31d0799c89ae3c4758411195a0071c1dc45.wav",
+  "source": "inaturalist",
+  "options": "a) A rapid, rhythmic trill, b) A low-pitched, liquid warble, c) A clear, high-pitched whistle, d) A harsh, single-syllable call"
+ },
+ {
+  "id": "beans_next_015625af8eeeac68d70b22ee264c0b68",
+  "path": "audio/62/62049f69d8665cb8ca7bef9f502085f73a7b442976f93c4138cc810e34ced630.wav",
+  "source": "inaturalist",
+  "options": "a) a slow, drawn-out, and descending whistle, b) a series of rapid, sharp, and zipping sounds, c) a rhythmic, liquid, and undulating series of sounds, d) a low-pitched, continuous, and buzzy drone"
+ },
+ {
+  "id": "beans_next_3c1b718d667f2208e23bee1e38bad745",
+  "path": "audio/4a/4ab2e458b728e5151c6cebad0f9ebd22c345814354f3c843ca1648208fd4c35c.wav",
+  "source": "inaturalist",
+  "options": "a) A harsh, broadband burst with a buzzy texture, b) A slow, undulating melodic sequence, c) A series of repetitive, steady-pitched notes, d) A high-pitched, sweeping whistle that descends rapidly"
+ },
+ {
+  "id": "beans_next_cf33ad3e63968fcefc24e7ceadef76c2",
+  "path": "audio/e5/e526fde4ac5aa17f943eee21ea9d916de0d3a321dc5dacd8a9615c39d3e72556.wav",
+  "source": "inaturalist",
+  "options": "a) A high-pitched, squeaky croak, b) A low-pitched, continuous liquid trill, c) A soft, descending tonal whistle, d) A sharp, rapid staccato clicking"
+ },
+ {
+  "id": "beans_next_b1448d44f7bf29c140b5ad7dfeb89b21",
+  "path": "audio/eb/eb9440c735ceab8513be8a825855a95929f14aa3b02440f2ca57da89dbbd91a6.wav",
+  "source": "inaturalist",
+  "options": "a) A wheezy and drawn out vocalization, b) A high-pitched, pure, and ringing whistle, c) A low-pitched, harsh, and buzzy sound, d) A sharp, rapid, and rhythmic series of clicks"
+ },
+ {
+  "id": "beans_next_6988ae61471b7446920bbe8beb4700b9",
+  "path": "audio/2b/2bcc61d736f28693ba23d75433c23d83a86485327fc5ef4871764cebda3be306.wav",
+  "source": "inaturalist",
+  "options": "a) a harsh, descending buzz, b) a rapid, high-pitched trill, c) two short, repetitive chirps, d) a long, continuous tonal whistle"
+ },
+ {
+  "id": "beans_next_308febe4545e2dcb94891170d8242a00",
+  "path": "audio/45/451a19f9f57a09d577da933be06652a987937c1da23079bc78ab44ee5baf9477.wav",
+  "source": "xeno-canto",
+  "options": "a) a continuous, high-pitched monotone, b) a low-pitched, steady whistle, c) a series of notes with an undulating pitch, d) a harsh, rapid staccato burst"
+ },
+ {
+  "id": "beans_next_c6a2fa83416c369e2f6a2a07e321d06d",
+  "path": "audio/ad/ad0a9c7fc4588fa12b43d29deb3ea3c8bd2283ee434e4d954f0d8258edc9128c.wav",
+  "source": "xeno-canto",
+  "options": "a) a buzzy sound, b) a low, rhythmic pulse, c) a high-pitched, clear whistle, d) a sharp, descending trill"
+ },
+ {
+  "id": "beans_next_b9e8a9da47c36ad6945f8a1c07f6a7a1",
+  "path": "audio/2b/2be9faa8c23894bcb3a1df530b626663ae40e20dfab1626ce0690a24591e98ec.wav",
+  "source": "inaturalist",
+  "options": "a) a rapid, staccato clicking pattern, b) a continuous, low-pitched drone, c) a high-pitched, descending sound that trails off, d) a clear, steady whistle"
+ },
+ {
+  "id": "beans_next_9f37221fee68c9485ba7d8dba5cbebde",
+  "path": "audio/58/58d73eaae327b068c3c806fb9ec9e74b3b5430389d88de04dd13d6721fc7a9c6.wav",
+  "source": "inaturalist",
+  "options": "a) a sharp, staccato clicking, b) a continuous, low-pitched monotone, c) a buzzing trill, d) a high-pitched, rising whistle"
+ },
+ {
+  "id": "beans_next_a082734b0cf5ec8cd9d107d7803b9ecc",
+  "path": "audio/e6/e6775e47c306a446fb1a29104bbab62352b434ca3611b60351c5f234fe67abf7.wav",
+  "source": "inaturalist",
+  "options": "a) a sharp, repetitive clicking, b) a slow, descending, liquid whistle, c) a high-pitched, whistled trill, d) a low, continuous, buzzy drone"
+ },
+ {
+  "id": "beans_next_0d03914e335cc59e56c6720396bb0d9d",
+  "path": "audio/34/34f01028a69a512733676dc1b025e3ef73bf79e05b3a97f885cf16353f26ccef.wav",
+  "source": "xeno-canto",
+  "options": "a) a high-pitched, thin, and sharp sound, b) a low, buzzy, and repetitive series of notes, c) a melodic, undulating, and liquid sequence, d) a low-frequency, broadband, and raspy burst"
+ },
+ {
+  "id": "beans_next_9a61bb4b243488a2286db58a30989176",
+  "path": "audio/91/914ccda7af0bed4d90ae0ce7efdbe7441ada8748426a384dd130c137e44044ba.wav",
+  "source": "inaturalist",
+  "options": "a) a high-frequency, thin whistle, b) a high-pitched, rapid trill, c) a sharp, repetitive clicking, d) a slow and low-pitched sound"
+ },
+ {
+  "id": "beans_next_22da7381167101840f6e9ad07b2305da",
+  "path": "audio/bf/bf0b7beb63b9c16e4fc6240ccf15778bcc0beb0592e4c009e7b9008b892ff4f1.wav",
+  "source": "inaturalist",
+  "options": "a) A low, rhythmic, and pulsing sound, b) A very high-pitched, thin sound, c) A low-pitched, raspy, and drawn-out sound, d) A mid-range, buzzy, and repetitive sound"
+ },
+ {
+  "id": "beans_next_90fcd0aba190dcdb229847d984d5bb8c",
+  "path": "audio/4c/4c74a811d77ca8b37494c94a8840a288f2dc9310b65f2c3446fa0f613ed7f17b.wav",
+  "source": "xeno-canto",
+  "options": "a) a soft, descending whistle, b) a sharp, short chip, c) a continuous, low-pitched tonal drone, d) a rapid, rhythmic trill"
+ },
+ {
+  "id": "beans_next_f4e11ccc85a1ef972aa73b55fcb6dd78",
+  "path": "audio/84/843d2d573690009ff22e48c24c80b890d8003b0c6efa97811387aafc3a24b325.wav",
+  "source": "xeno-canto",
+  "options": "a) a sharp, repetitive staccato clicking, b) a low, harsh and raspy buzz, c) a soft, regular churr with varying intensity, d) a high-pitched, continuous whistle"
+ },
+ {
+  "id": "beans_next_2526046d5fbcdba119708963338f6658",
+  "path": "audio/49/49d18fe846307531ec3d1c7b20a859057f2b4d574f0a58f861e70c28ca1c13a3.wav",
+  "source": "inaturalist",
+  "options": "a) A clear, pure, and flute-like tone, b) A harsh, buzzy, and repetitive sequence, c) A low-pitched, raspy, and descending series, d) A sharp, clicking, and staccato burst"
+ },
+ {
+  "id": "beans_next_9bb501dd2b88f53ce68c817383c9451d",
+  "path": "audio/d4/d4d94db76d6c158665c054fb471e77c5ea16d44cd928bad8d34010838682e005.wav",
+  "source": "inaturalist",
+  "options": "a) A harsh, rhythmic buzzing, b) A continuous, low-pitched tonal whistle, c) A series of rapid, high-pitched trills, d) A single note clicking"
+ },
+ {
+  "id": "beans_next_786c259a3415b7480898a5269e4d791d",
+  "path": "audio/bc/bc7f36db62e27fcaa423b5a89e9628de72d6fcef54bbce680f6e65936e3ada34.wav",
+  "source": "inaturalist",
+  "options": "a) a harsh, broadband buzzy burst, b) a soft, continuous melodic trill, c) a low-pitched, raspy series of repetitive pulses, d) a series of high-pitched whistles"
+ },
+ {
+  "id": "beans_next_ab22616576941c001daf258de7ccad3d",
+  "path": "audio/d0/d0c189cbc981f9b1183607a9752780135f2b1d240ace143565be0cad4403b632.wav",
+  "source": "xeno-canto",
+  "options": "a) a slow, rhythmic, low-pitched trill, b) a series of sounds that dip in pitch, c) a harsh, rapidly repeated staccato burst, d) a continuous, high-pitched whistle"
+ },
+ {
+  "id": "beans_next_6758e05253bd243d46cabc6ed61b1442",
+  "path": "audio/d4/d49cf499bed2220cab26cb10fd7548b01acfc7c257bde333a22c2970adc1a0e4.wav",
+  "source": "xeno-canto",
+  "options": "a) a series of three to four notes, b) a high-pitched, single, piercing whistle, c) a rapid, descending, and raspy trill, d) a continuous, low-pitched, and buzzy drone"
+ },
+ {
+  "id": "beans_next_01c5486702e7757c6b11ead0b8ac451a",
+  "path": "audio/76/76d1d4ef265519f98b2c36ec80ee497e6d470b44deb7c612a92033d8f59b75c0.wav",
+  "source": "xeno-canto",
+  "options": "a) a low, rhythmic clicking, b) a murmuring trilling, c) a high-pitched, continuous whistle, d) a sharp, explosive burst of sound"
+ },
+ {
+  "id": "beans_next_a66382b0b2584714dbd552afc9317498",
+  "path": "audio/ed/edffd16ee7050e74bd3d3c540d70a0e10f224e3bdead8dab917ab9d49292d3de.wav",
+  "source": "xeno-canto",
+  "options": "a) A low, scratchy, pulsed sound, b) A sharp, piercing burst, c) A smooth, high-pitched whistle, d) A rapid, melodic trill"
+ },
+ {
+  "id": "beans_next_d27e90971ec46ed6cf2aad07e98fb45c",
+  "path": "audio/96/96efa38574c86df132066504f5e2ef290cffa6abd676d579f108952eeb876064.wav",
+  "source": "inaturalist",
+  "options": "a) A thin and quiet tonal sound, b) A low-pitched and buzzy sequence, c) A rapid and rhythmic trill, d) A loud, harsh, and broadband burst"
+ },
+ {
+  "id": "beans_next_f33412c1adff8de9406f92d779285ecf",
+  "path": "audio/2b/2b06f6c41d3dd2cbe853a9ff9c2e01e035f07b37ec199c68de61a4b7be3625a3.wav",
+  "source": "xeno-canto",
+  "options": "a) A high-pitched, steady whistle, b) A slow, descending, liquid trill, c) A series of rhythmic, rapid rattles, d) A continuous, low-pitched tonal drone"
+ },
+ {
+  "id": "beans_next_c88f4008800f1ecb9913de3fbf7239d1",
+  "path": "audio/11/11f4dd3b657c0e0f8cdbd077843ef25882f0e08dc854938b344e8ea938869f2d.wav",
+  "source": "inaturalist",
+  "options": "a) A short, descending sequence that repeats, b) A series of continuous, high-pitched whistles, c) A low, steady, and monotone drone, d) A rapid, buzzy, and broadband burst"
+ },
+ {
+  "id": "beans_next_0c1144e4dd2f636f7d79368262589fad",
+  "path": "audio/ee/ee4224b22b648fe787bf188ee235b16921fb7ff509476e1e7ed928f5e84d422d.wav",
+  "source": "xeno-canto",
+  "options": "a) a continuous, low-pitched monotone, b) a single, rhythmic rattle, c) a high-pitched, descending whistle, d) a series of rapid, sharp clicks"
+ },
+ {
+  "id": "beans_next_16948808f30175194ab59353abd03c5b",
+  "path": "audio/79/798aaf29201b4844981e98eb70767afbad8775544c549b5c4d49715e3fcf70aa.wav",
+  "source": "xeno-canto",
+  "options": "a) a low, rhythmic buzzing, b) a continuous, high-pitched whistle, c) occasional clicking sounds, d) a sharp, descending trill"
+ },
+ {
+  "id": "beans_next_db628ccc1a63ae85616cd416f4cc420d",
+  "path": "audio/98/9887e2ea9bb54f202bc41d8c11f21e796eff4eb3276a0519fb479640d6b72057.wav",
+  "source": "inaturalist",
+  "options": "a) A rapid, rising trill, b) A low, continuous, and coarse buzzing, c) A high-pitched, steady drone, d) A series of sharp, staccato clicks"
+ },
+ {
+  "id": "beans_next_e04323ebe20802d10930ac687b42431b",
+  "path": "audio/5e/5e0d8e0bdf66b50ccbfcd5ec4cafd052b5f522765623b00ba0f0725ba4c0d8ec.wav",
+  "source": "xeno-canto",
+  "options": "a) a soft, descending, undulating trill, b) a sharp, stone-clicking sound, c) a series of low, harsh, rhythmic pulses, d) a continuous, high-pitched tonal whistle"
+ },
+ {
+  "id": "beans_next_564b9c8758429b25b598537e696cc1bf",
+  "path": "audio/b5/b567766f9955649d925b0f31361168fe139b9f52630093eb8433dfce34c5d83a.wav",
+  "source": "xeno-canto",
+  "options": "a) A soft, whistling, and undulating melody, b) Brief, high-pitched notes interspersed with dry, harsh, and clattering sounds, c) A continuous, high-pitched, and liquid trill, d) A low-pitched, rhythmic, and buzzy modulation"
+ },
+ {
+  "id": "beans_next_64b8ac7f4caf7587b8c51320f0a311aa",
+  "path": "audio/ec/ec581a99452f00e597e57662856aecdb84bd37d6509fbdf1afc11659626cab02.wav",
+  "source": "xeno-canto",
+  "options": "a) A low-pitched, continuous buzzing, b) A series of modulated notes, c) A high-pitched, steady whistle, d) A sharp, staccato clicking"
+ },
+ {
+  "id": "beans_next_9d48f1fa020900635cfdc7d3e0740d8c",
+  "path": "audio/ee/eeea9d9951f655abc46f7ae1f764072ff740d836b457905da242b690d13d68c4.wav",
+  "source": "xeno-canto",
+  "options": "a) a low, steady drone, b) a sharp, whinnying sound, c) a rhythmic, clicking pulse, d) a thin, rising whistle"
+ },
+ {
+  "id": "beans_next_41f81261c07f143b5974734d856d0975",
+  "path": "audio/af/afa8a1ac23e47094ebb7a9cb0efd2b19734c4ae42ef5a8818e1110b569f14774.wav",
+  "source": "inaturalist",
+  "options": "a) a soft, continuous melodic trill, b) a harsh, repetitive caw-like sound, c) a low, rhythmic pulsing, d) a thin, pure, high-pitched whistle"
+ },
+ {
+  "id": "beans_next_537d9fb4cfdf6703d948345ebe7ad28d",
+  "path": "audio/06/0695a507721eecce68d674c205e2cf08746eebca95b587b1ad31b0188f3b00bc.wav",
+  "source": "xeno-canto",
+  "options": "a) a soft, rhythmic pulsing, b) a loud, raucous and deafening racket, c) a thin, high-pitched whistle, d) a series of low-pitched, melodic trills"
+ },
+ {
+  "id": "beans_next_a86cc3e598164522b3b6145a0ec18cd9",
+  "path": "audio/9b/9b827fd36eb9c81e433fbbdca1dd8b3a943aa5be7ea78f9226463c1fc52e5b95.wav",
+  "source": "xeno-canto",
+  "options": "a) a continuous, low-pitched, tonal drone, b) a rhythmic, low-frequency trill, c) a series of high-pitched, tinkly sounds and a throatier texture with occasional cuts, d) a loud, explosive, and broadband burst"
+ },
+ {
+  "id": "beans_next_ea08fae8207a9367a4945fed22ef6c89",
+  "path": "audio/b6/b686b87f1221e5bcd4ba1c7a049e56774ed048d90b35ccf6ac886f08a184b7fe.wav",
+  "source": "xeno-canto",
+  "options": "a) high-pitched, brief sounds, b) a low-pitched, continuous rhythmic trill, c) a slow, undulating tonal whistle, d) a harsh, descending raspy buzz"
+ },
+ {
+  "id": "beans_next_a0ece9ba3ff931c7846a7020c973ed25",
+  "path": "audio/02/025fe7e7ca1e03fecf16db4842bc1c086b8e8a767624c674ef97c6dc83e7a969.wav",
+  "source": "xeno-canto",
+  "options": "a) a continuous, high-pitched whistle, b) a sharp, descending trill, c) a low, rhythmic pulsing, d) a raspy sound"
+ },
+ {
+  "id": "beans_next_5d8158143b7f7acf8e45f02dc9103d1b",
+  "path": "audio/bd/bdae0df47ab4c342184d6203242e6500986c9751a07a9e3c07d914b18e541958.wav",
+  "source": "inaturalist",
+  "options": "a) a short, clear whistle, b) a high-pitched, descending, and liquid sweep, c) a low-pitched, raspy, and prolonged sound, d) a rapid, buzzy, and trilled sequence"
+ },
+ {
+  "id": "beans_next_9b7086bbc0c9483d4aa01dd3d33d93c7",
+  "path": "audio/79/79dfcc27769667e723dcfcbf7dc0318c8489bd9857e305d5662490c3ce930055.wav",
+  "source": "xeno-canto",
+  "options": "a) A series of high-pitched, pure whistles, b) A single, sharp, staccato chirp, c) A repetitive, grating series of notes, d) A continuous, low-pitched buzzing sound"
+ },
+ {
+  "id": "beans_next_a8c8a6d3ce31b53e169fada711237a39",
+  "path": "audio/ba/ba49967855903fcbd20fd1b19b0788370825bafc0521ea99281cac8866a3d959.wav",
+  "source": "xeno-canto",
+  "options": "a) a short, low-pitched quack, b) a high-pitched, clear whistle, c) a rapid, metallic trill, d) a continuous, rhythmic buzzing"
+ },
+ {
+  "id": "beans_next_a843ce285d8db305f43323c11b5a3d87",
+  "path": "audio/c8/c84e1d8017a34d7d1b8bd9fc4dd6a666a9638576bd47c8ebbffe736bf55d223b.wav",
+  "source": "inaturalist",
+  "options": "a) A low-pitched, continuous buzzing, b) A high-pitched sound, c) A slow, descending whistle, d) A harsh, rhythmic clicking"
+ },
+ {
+  "id": "beans_next_6fd549d64db8452fed47045ed18fea78",
+  "path": "audio/8d/8d7d2078abf37e26ff90011aa953b077cd8b9841ba3429904e8c0a7c575fe401.wav",
+  "source": "inaturalist",
+  "options": "a) a high-pitched, pure whistle with a rising contour, b) a low-pitched, steady and monotone tone, c) a rapid, rhythmic trill with a liquid texture, d) a descending, harsh sound"
+ },
+ {
+  "id": "beans_next_9807456012e73f790e084607b879dff7",
+  "path": "audio/a6/a6af61f2fc210194a35f69802d0cad29e1960977a705de8d2f0ca3c6f4932965.wav",
+  "source": "inaturalist",
+  "options": "a) a low-pitched, continuous drone, b) a sharp, piercing, and staccato click, c) a musical sound, d) a harsh, raspy, and repetitive burst"
+ },
+ {
+  "id": "beans_next_a528e200f5707c80a0d32f25361e99e8",
+  "path": "audio/af/af483b3f57c3f86ac82f37baab5d2da43af03ec7efab071870d9e45f1a3bfa96.wav",
+  "source": "xeno-canto",
+  "options": "a) A sharp, piercing whistle with rapid staccato bursts, b) A soft, liquid warble with undulating pitch shifts, c) A musical, on-target sound accompanied by raspy trills, d) A continuous, low-pitched monotone"
+ },
+ {
+  "id": "beans_next_7f3edb1b27c60a39c8bf722598dea0a4",
+  "path": "audio/f8/f8047ce066fa5978f13bdf5209304d643f73d3c1ea0310a0cd97c7b50ef3b9aa.wav",
+  "source": "inaturalist",
+  "options": "a) a faint, swirling upward inflection, b) a clear, descending, and rapid trill, c) a low-pitched, monotone series of rhythmic clicks, d) a loud, harsh, and buzzy burst"
+ },
+ {
+  "id": "beans_next_6be1a66c27a5697a54bc77b87ea8e0ac",
+  "path": "audio/72/721e5a16711c0ceb9f7a5816ca53fbb1bf06fca8d26d697d8af6d071fa6dcc42.wav",
+  "source": "xeno-canto",
+  "options": "a) A buzzy sound, b) A sharp, staccato chip, c) A high-pitched, pure whistle, d) A low, rhythmic trill"
+ },
+ {
+  "id": "beans_next_efd18ca201acf0f76e0112d7849fbfce",
+  "path": "audio/88/882233e4431d2cd56442e9feb77c71a3f325832f7aff2c06df3013236a11c1db.wav",
+  "source": "inaturalist",
+  "options": "a) a series of rapid, sharp clicks, b) a rhythmic, melodic trill, c) a harsh, loud squawk, d) a continuous, low-pitched tonal whistle"
+ },
+ {
+  "id": "beans_next_2d9ac86c553036b0ed7b647b975a924f",
+  "path": "audio/86/867a3062e84ce5e7047ccccee1662c9ade0fd58c97077f2a9a50a78ec2b2768e.wav",
+  "source": "xeno-canto",
+  "options": "a) a sharp, high-pitched whistle with a rising pitch contour, b) a low-pitched, monotone sequence of four notes, c) a rapid, buzzy series of staccato pulses, d) a melodic, undulating series of liquid notes"
+ },
+ {
+  "id": "beans_next_56f9b3f5070dcf5cc7accf34e8933485",
+  "path": "audio/74/74345dc0104a974176715c73b84d59cdc1d78a52030c9cf5fba5c44a296e5ef8.wav",
+  "source": "inaturalist",
+  "options": "a) high-pitched sounds, b) a continuous, low-frequency drone, c) a harsh, broadband rasp, d) a series of low-pitched, rhythmic pulses"
+ },
+ {
+  "id": "beans_next_edf364b9e8746dd8b0716ae0ceae0faf",
+  "path": "audio/c1/c1e39b3bceb9fc56a656b95da35c1e214fc9634db36f5281d80771e18eadb12c.wav",
+  "source": "xeno-canto",
+  "options": "a) a sequence of four or five notes that crescendo in volume, b) a rapid, buzzy, and descending trill, c) a sharp, high-pitched, and staccato clicking, d) a continuous, low-pitched, and monotone drone"
+ },
+ {
+  "id": "beans_next_7bfae757dcf2f543a6c4de563adfe9c1",
+  "path": "audio/16/1656840a4a63e7e6a8e650ce495d7028c09bc277505166428ecf03e01f96753b.wav",
+  "source": "inaturalist",
+  "options": "a) a single, non-repetitive bark, b) a continuous, low-pitched drone, c) a high-pitched, rapidly trilled whistle, d) a rhythmic, melodic sequence"
+ },
+ {
+  "id": "beans_next_1aa50fbe3b3e868f91888d748074d940",
+  "path": "audio/b4/b4cb85aeb255e01f5e9cca8459982e2181610d6a3bf6a9172e90f3115a23e40a.wav",
+  "source": "inaturalist",
+  "options": "a) a sharp, rhythmic clicking, b) a rapid, trilled burst, c) a low, clucking-like noise, d) a high-pitched, piercing whistle"
+ },
+ {
+  "id": "beans_next_1851214628e19612f95d8cbeb6a85442",
+  "path": "audio/1f/1f2976970acd971a4ab6294fc57818f8b3cba8d34e7be2f4ea41c1830cba032b.wav",
+  "source": "xeno-canto",
+  "options": "a) A high-pitched, rapidly trilled sequence, b) A monotone, brief vocalization, c) A sharp, rhythmic series of clicks, d) A low-pitched, raspy, and drawn-out sound"
+ },
+ {
+  "id": "beans_next_fd693668aaaf4b88ef19cd66af08fddc",
+  "path": "audio/6b/6bf31ca0735dac9718c1afa70a10a0c8eff60415958003ac709acb5d1854ca03.wav",
+  "source": "xeno-canto",
+  "options": "a) a rhythmic, low-pitched, and liquid trill, b) a sharp, rapid, and descending staccato burst, c) a quiet, rattling sound and a loud, buzzy sound, d) a series of loud, continuous, high-pitched whistles"
+ },
+ {
+  "id": "beans_next_caa3e7858abcab7f3b781b668f6685d2",
+  "path": "audio/64/64b16b0584871790540a8397c52a57a5180c98adc3aaa88c3440ddc5b947904c.wav",
+  "source": "xeno-canto",
+  "options": "a) a low, buzzy rattle, b) a rapid, rhythmic trill, c) a sharp, piercing whistle, d) a soft, continuous churr"
+ },
+ {
+  "id": "beans_next_ffe991b423fb2085d02a06149f1fcbed",
+  "path": "audio/1a/1a74655fb706a8d2fb9143ac832c19ce35bb02dc7cb94a68656c57b8a354c9b1.wav",
+  "source": "inaturalist",
+  "options": "a) a harsh, rapid staccato burst, b) a sharp, descending buzz, c) a purring whistle, d) a low, rising trill"
+ },
+ {
+  "id": "beans_next_6cbd7c9d65ad85c39dd26dbe6b08b7f4",
+  "path": "audio/68/68f1da89806b6a975dd650c2e2432653cfecba19b34e4d0711f72cc8969d9f04.wav",
+  "source": "xeno-canto",
+  "options": "a) a continuous, high-pitched whistle with a rhythmic, pulsing quality, b) an undulating series of sounds with abrupt up and down pitch movements, c) a series of low, coarse, and repetitive staccato bursts, d) a steady, monotone, and thin-sounding tonal sequence"
+ },
+ {
+  "id": "beans_next_ae24e4aa6d15385a1142e0cae8e9a596",
+  "path": "audio/4f/4fa6fba7b2365458702ca6342f64901d2aac6eeae31f3fcb96d94fa9b4bfb035.wav",
+  "source": "xeno-canto",
+  "options": "a) a sound with a descending pitch sweep and a low-frequency start, b) a rhythmic, broadband series of clicks, c) a continuous, high-pitched whistle with a steady tone, d) a sharp, rising trill with a metallic quality"
+ },
+ {
+  "id": "beans_next_bb573c95dc10b8d3540bedc557d3407e",
+  "path": "audio/ac/ac9558092222a366eafde1c79d5ff46251848b4599207975079c9d31a50cd5a9.wav",
+  "source": "inaturalist",
+  "options": "a) a continuous, high-pitched tonal whistle, b) a rapid, rhythmic trill, c) a single, spaced out, cheeping sound, d) a low-pitched, harsh buzzy sound"
+ },
+ {
+  "id": "beans_next_fa2c6fe3171b455a880cd70042b7a622",
+  "path": "audio/b8/b880d6711531953125fef8f2bafff21bba8f806d618379a27c5baca68068edd8.wav",
+  "source": "inaturalist",
+  "options": "a) a high-pitched, rising whistle, b) a rapid trill followed by a warbling quality, c) a sharp, staccato burst, d) a steady, low-pitched monotone"
+ },
+ {
+  "id": "beans_next_ebd9712b794041d8f93ac9d6b41ee8a2",
+  "path": "audio/b4/b4ee94087d91e072f2b91d3b42cd70a3bfb9193e09202d4d719a4d3d5956e3d1.wav",
+  "source": "xeno-canto",
+  "options": "a) A melodic, rising whistle, b) A harsh, broadband buzz, c) A high-pitched, thin and wheezy sound, d) A low-pitched, rhythmic quacking sound"
+ },
+ {
+  "id": "beans_next_d7c2a51f7058f90d93a916dd89840777",
+  "path": "audio/22/22519843993b2af310e2c3be71949ad54c42d53ee9b8c035e13be057e5a895bd.wav",
+  "source": "xeno-canto",
+  "options": "a) a loud, rhythmic, rolling trill, b) a continuous, low-pitched tonal drone, c) a slow, descending, liquid whistle, d) a series of short, sharp, peeping squeaks"
+ },
+ {
+  "id": "beans_next_0b665327e14e61c174c67ef3254f6507",
+  "path": "audio/eb/eb846f1a26283e7174cc588666858e2fe5d26f03f288294037bea94747411eb1.wav",
+  "source": "xeno-canto",
+  "options": "a) a single, long, rising whistle, b) a brief, sharp, explosive click, c) a rhythmic, trilled sound with a brief, repetitive quality, d) a continuous, low-pitched drone"
+ },
+ {
+  "id": "beans_next_9840c133ab682e416259cd9f4bf598a5",
+  "path": "audio/0e/0eb45239301b12997fea873a67db09e6805769b00f2efc7b8e16d6ed76066c0c.wav",
+  "source": "inaturalist",
+  "options": "a) a soft, continuous whistle, b) a series of low, harsh buzzy notes, c) a loud, high-pitched screech, d) a low, rhythmic pulsing"
+ },
+ {
+  "id": "beans_next_134f563ee8f2591b01ac4d1781f754c9",
+  "path": "audio/8c/8ca3a72f165d49a569b2850c84cbb1dc6bd04fe2583db1ddc52bfd1c1b06757c.wav",
+  "source": "xeno-canto",
+  "options": "a) A rapid, staccato clicking, b) A high-pitched, thin whistle, c) A low, booming sound, d) A high-pitched, trilling sequence"
+ },
+ {
+  "id": "beans_next_2aff6405b557ca8dede85f2f871f05e5",
+  "path": "audio/e5/e52890599a98f5b2fd3eb2f496824430b5063dd3428c9c99bdb26d9b909f7904.wav",
+  "source": "inaturalist",
+  "options": "a) A long, continuous, low-pitched drone, b) A slow, descending whistle, c) A rapid, repetitive trill, d) A single, sharp, explosive burst"
+ },
+ {
+  "id": "beans_next_431183aa9e5643d9fd68546e1540d5c4",
+  "path": "audio/76/76a2b5c39bb2ad6737a49cb3e2bc1a8b8017f158a99f5fa143af7dfe94a52eb6.wav",
+  "source": "inaturalist",
+  "options": "a) a low, descending whistle, b) a steady, high-pitched monotone, c) a rapid, repetitive trill followed by a warbling sound, d) a harsh, staccato series of clicks"
+ },
+ {
+  "id": "beans_next_c60afe5387602234f244fe7c51618d09",
+  "path": "audio/bd/bd263a17500c36dc3a38071e0135df5fb16132b8f520650e6ce1fed4d00271d4.wav",
+  "source": "inaturalist",
+  "options": "a) a single, sharp and explosive burst, b) a rapid, descending series of clicks, c) a repetitive, low-pitched trill with pauses, d) a continuous, high-pitched whistle"
+ },
+ {
+  "id": "beans_next_473e93a56b257fa3b5c3bfbe6b53df50",
+  "path": "audio/97/97c7d27df302023c9c9059eaa5d7e93f1b74ffeb397705f8ec2b41a8221f8b16.wav",
+  "source": "inaturalist",
+  "options": "a) A faint and quiet sound, b) A loud, piercing, and sharp sound, c) A rapid and rhythmic sound, d) A constant and continuous sound"
+ }
+]

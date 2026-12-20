@@ -1,0 +1,15 @@
+{
+ "files": 3733,
+ "excluded": 608,
+ "short": 11,
+ "overlap": 0,
+ "eligible": 3114,
+ "max_difference": {
+  "perch": 0.0,
+  "song": 1.1398447552490865e-07,
+  "mel": 1.3761920913957226e-07
+ },
+ "silent": 0,
+ "duplicate": 0,
+ "new": 3114
+}

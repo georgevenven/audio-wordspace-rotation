@@ -1,0 +1,18 @@
+# Can Glimmer point to a second occurrence?
+
+An entire written annotation can fail because it requires counting, keeping track of the alphabet and finding repeats simultaneously. Here Glimmer has to identify one other occurrence at a time. This is a new diagnostic designed on known recordings. No human syllable identities, example types or pairwise comparison scores go into the prompts. A separate detector supplies the 429 energy intervals from the earlier benchmark. This is a test of grouping under proposed boundaries.
+
+## Procedure
+
+For every proposed sound, put the other sounds in a new pseudorandom order. Give each a distinct integer row ID from 1 to N−1 and a continuous embedding. Place the target sound by itself at the end. Ask for the ID of the closest other sound and require a single integer. Record the top token over the entire vocabulary, a possible end marker on a second ordinary step, plus scores for all available row IDs. Each ID is one output token. A deterministic permutation for each presentation breaks the relation between the printed number and position in the song. No prior reply enters the prompt. Test two independently numbered orders. There is no “none” option. Nearest-neighbor retrieval is intentionally forced, including on unique notes.
+
+* **Main.** The same event rotation as [the grouping request](song-grouping.md) acts on all interval means together. The mapping uses every unlabeled sound in the recording before selecting a query. The question is transductive. It does not carry the type of any event.
+* **No word orientation.** The random isometry preserves all the distances and dot products.
+* **Broken.** Use the main reference vectors and replace only the query with another event's vector, chosen independently of the annotation. This gives one identical reference. Report whether the model follows that reference.
+* **First-pass rotation.** Use the mean of the original uninterrupted frame vectors inside each automatic interval. No new rotation.
+* **Projected.** Keep only the directions spanned by event anchors. Also test the projected directions at native word scale with the word centroid restored. Both discard perpendicular components.
+* **Frame sequence.** Keep all the originally placed vectors in the automatic interval in each slot, preserving order inside each sound. This is the only variable-length condition.
+
+Use the first order for each condition. Repeat the main and random controls in a second order. The primary grade credits an unrestricted integer followed by an end marker only if it points to a different event with the same human type. A current event counts in this retrieval grade when it matches a human interval with IoU above 0.5 and there is another such instance of that type. Every distractor remains in the model's list, even if it did not match any human interval. Report complete answer validity over all 429 prompts per method, performance conditional on available ID scores and agreement across orders. Compare the exact input cosine with the same event pool, and report the uniform-choice expectation per query. No gold types select prompts or enter inference.
+
+For the separate label-free annotation score, regard each valid output ID as a directed link, and give each undirected connected component a distinct letter. No similarity threshold or clustering parameter is fitted. Report the equivalent graph for the conditional winner, for mutual links only, and for direct cosine. A single spurious link can merge many syllables. Also compare to ordinary Ward grouping without any graph. Report all twelve songs regardless of eligibility for retrieval. Keep this setting distinct from discovering silence and boundaries.

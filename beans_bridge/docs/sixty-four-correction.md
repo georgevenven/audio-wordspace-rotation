@@ -1,0 +1,5 @@
+# A generic channel was selected
+
+The first independent reconstruction matched all 14,795 propagated labels. A subsequent assertion in the sensitivity script failed before the new interventions. Channel 4271 is “Dishes_and_pots_and_pans”. The original graph rule correctly excludes that channel as an anchor because it has no Latin binomial. The diagnostic initially assumed every revealed channel was a seed.
+
+Keep the exact same set of 64 revealed names and the original mapping, including the 63 accepted anchors. For the intervention, continue to omit the generic channel as an anchor, exactly as in the original graph. Permute the 63 active labels among the active channels, keeping the 64th channel inactive. Removing it from the seed set changes nothing. For the probability removal tests, mask all 64 revealed channels. In the genus extension mask all of those and additional species with shared genus. Distinguish the imputed label of a channel from the labels used as seeds. Only the latter can claim to have a Glimmer label. Preserve the original implementation with its failed assertion. The corrected scripts are `sixty_v2.py` and `score64.py`.

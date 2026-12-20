@@ -1,0 +1,114 @@
+{
+ "pilot": {
+  "bird-presence": {
+   "head": {
+    "hits": 142,
+    "tp": 99,
+    "tn": 43
+   },
+   "top_species_class": {
+    "hits": 164,
+    "tp": 98,
+    "tn": 66
+   },
+   "auc": 0.9598,
+   "top_species_exact": 115,
+   "by_source": {
+    "inaturalist": {
+     "n": 160,
+     "hits": 122
+    },
+    "xeno-canto": {
+     "n": 40,
+     "hits": 20
+    }
+   }
+  },
+  "amphibian-presence": {
+   "head": {
+    "hits": 169,
+    "tp": 69,
+    "tn": 100
+   },
+   "top_species_class": {
+    "hits": 185,
+    "tp": 86,
+    "tn": 99
+   },
+   "auc": 0.9874,
+   "top_species_exact": 129,
+   "by_source": {
+    "inaturalist": {
+     "n": 160,
+     "hits": 140
+    },
+    "xeno-canto": {
+     "n": 40,
+     "hits": 29
+    }
+   }
+  }
+ },
+ "transfer": {
+  "bird-presence": {
+   "head": {
+    "hits": 125,
+    "tp": 100,
+    "tn": 25
+   },
+   "top_species_class": {
+    "hits": 164,
+    "tp": 98,
+    "tn": 66
+   },
+   "knn_astra": {
+    "hits": 129,
+    "tp": 46,
+    "tn": 83
+   },
+   "neighbor_concordance": 154,
+   "auc": 0.9299,
+   "top_species_exact": 89,
+   "by_source": {
+    "inaturalist": {
+     "n": 200,
+     "hits": 125
+    },
+    "xeno-canto": {
+     "n": 0,
+     "hits": 0
+    }
+   }
+  },
+  "amphibian-presence": {
+   "head": {
+    "hits": 131,
+    "tp": 31,
+    "tn": 100
+   },
+   "top_species_class": {
+    "hits": 164,
+    "tp": 65,
+    "tn": 99
+   },
+   "knn_astra": {
+    "hits": 130,
+    "tp": 84,
+    "tn": 46
+   },
+   "neighbor_concordance": 156,
+   "auc": 0.9792,
+   "top_species_exact": 88,
+   "by_source": {
+    "inaturalist": {
+     "n": 200,
+     "hits": 131
+    },
+    "xeno-canto": {
+     "n": 0,
+     "hits": 0
+    }
+   }
+  }
+ }
+}

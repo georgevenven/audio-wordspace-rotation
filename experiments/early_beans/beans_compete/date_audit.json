@@ -1,0 +1,251 @@
+{
+ "since_april": {
+  "n": 177,
+  "per_class": [
+   69,
+   62,
+   46
+  ],
+  "species": 160,
+  "methods": {
+   "perch_full": {
+    "correct": 96,
+    "correct_by_class": [
+     38,
+     32,
+     26
+    ],
+    "balanced_accuracy": 0.5440236870811905
+   },
+   "song_full": {
+    "correct": 81,
+    "correct_by_class": [
+     34,
+     28,
+     19
+    ],
+    "balanced_accuracy": 0.4524700015583606
+   },
+   "perch_pair": {
+    "correct": 90,
+    "correct_by_class": [
+     38,
+     37,
+     15
+    ],
+    "balanced_accuracy": 0.4911952625837619
+   },
+   "direct": {
+    "correct": 84,
+    "correct_by_class": [
+     35,
+     35,
+     14
+    ],
+    "balanced_accuracy": 0.4587034439769363
+   },
+   "perch_bands": {
+    "correct": 95,
+    "correct_by_class": [
+     39,
+     30,
+     26
+    ],
+    "balanced_accuracy": 0.5381019167835437
+   },
+   "mel_full": {
+    "correct": 85,
+    "correct_by_class": [
+     36,
+     35,
+     14
+    ],
+    "balanced_accuracy": 0.4635343618513324
+   },
+   "perch_timing": {
+    "correct": 58,
+    "correct_by_class": [
+     21,
+     23,
+     14
+    ],
+    "balanced_accuracy": 0.3265544647031323
+   },
+   "perch_repeat": {
+    "correct": 94,
+    "correct_by_class": [
+     36,
+     35,
+     23
+    ],
+    "balanced_accuracy": 0.5287517531556802
+   }
+  }
+ },
+ "before_april": {
+  "n": 93,
+  "per_class": [
+   21,
+   28,
+   44
+  ],
+  "species": 82,
+  "methods": {
+   "perch_full": {
+    "correct": 45,
+    "correct_by_class": [
+     11,
+     13,
+     21
+    ],
+    "balanced_accuracy": 0.4884559884559885
+   },
+   "song_full": {
+    "correct": 44,
+    "correct_by_class": [
+     11,
+     14,
+     19
+    ],
+    "balanced_accuracy": 0.4852092352092352
+   },
+   "perch_pair": {
+    "correct": 41,
+    "correct_by_class": [
+     11,
+     18,
+     12
+    ],
+    "balanced_accuracy": 0.47979797979797983
+   },
+   "direct": {
+    "correct": 37,
+    "correct_by_class": [
+     13,
+     16,
+     8
+    ],
+    "balanced_accuracy": 0.4574314574314574
+   },
+   "perch_bands": {
+    "correct": 46,
+    "correct_by_class": [
+     13,
+     11,
+     22
+    ],
+    "balanced_accuracy": 0.503968253968254
+   },
+   "mel_full": {
+    "correct": 31,
+    "correct_by_class": [
+     9,
+     16,
+     6
+    ],
+    "balanced_accuracy": 0.3787878787878788
+   },
+   "perch_timing": {
+    "correct": 30,
+    "correct_by_class": [
+     3,
+     11,
+     16
+    ],
+    "balanced_accuracy": 0.29978354978354976
+   },
+   "perch_repeat": {
+    "correct": 49,
+    "correct_by_class": [
+     11,
+     18,
+     20
+    ],
+    "balanced_accuracy": 0.5404040404040404
+   }
+  }
+ },
+ "since_april_absent_608": {
+  "n": 92,
+  "per_class": [
+   35,
+   34,
+   23
+  ],
+  "species": 89,
+  "methods": {
+   "perch_full": {
+    "correct": 47,
+    "correct_by_class": [
+     21,
+     14,
+     12
+    ],
+    "balanced_accuracy": 0.5111679454390452
+   },
+   "song_full": {
+    "correct": 42,
+    "correct_by_class": [
+     19,
+     14,
+     9
+    ],
+    "balanced_accuracy": 0.4486420655218609
+   },
+   "perch_pair": {
+    "correct": 46,
+    "correct_by_class": [
+     20,
+     21,
+     5
+    ],
+    "balanced_accuracy": 0.468822311533309
+   },
+   "direct": {
+    "correct": 49,
+    "correct_by_class": [
+     21,
+     17,
+     11
+    ],
+    "balanced_accuracy": 0.5260869565217391
+   },
+   "perch_bands": {
+    "correct": 48,
+    "correct_by_class": [
+     21,
+     14,
+     13
+    ],
+    "balanced_accuracy": 0.5256606990622336
+   },
+   "mel_full": {
+    "correct": 45,
+    "correct_by_class": [
+     18,
+     20,
+     7
+    ],
+    "balanced_accuracy": 0.46895627816343927
+   },
+   "perch_timing": {
+    "correct": 30,
+    "correct_by_class": [
+     9,
+     13,
+     8
+    ],
+    "balanced_accuracy": 0.3291072950919498
+   },
+   "perch_repeat": {
+    "correct": 48,
+    "correct_by_class": [
+     20,
+     18,
+     10
+    ],
+    "balanced_accuracy": 0.5118743149433687
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "lifestage": {
+  "task": "classification",
+  "labels": [
+   "adult",
+   "juvenile",
+   "nestling"
+  ],
+  "license": "per file licenses, please see individual files",
+  "sample_rate": 16000,
+  "max_duration": 10
+ },
+ "call-type": {
+  "task": "classification",
+  "labels": [
+   "call",
+   "song"
+  ],
+  "license": "per file licenses, please see individual files",
+  "sample_rate": 16000,
+  "max_duration": 10
+ },
+ "zf-indiv": {
+  "task": "classification",
+  "labels": [
+   "More",
+   "One"
+  ],
+  "license": "CC-BY",
+  "sample_rate": 16000,
+  "max_duration": 10
+ }
+}

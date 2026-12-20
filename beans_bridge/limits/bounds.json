@@ -1,0 +1,42 @@
+{
+ "pooled": {
+  "nearest": {
+   "n": 598,
+   "random": 240,
+   "word": 538,
+   "conflicts": 194,
+   "minimum_margin": 0.0022258758544921875,
+   "ceiling": 404,
+   "excess": 134
+  },
+  "truth": {
+   "n": 598,
+   "random": 198,
+   "word": 404,
+   "conflicts": 237,
+   "minimum_margin": 0.0002994537353515625,
+   "ceiling": 361,
+   "excess": 43
+  }
+ },
+ "timbre": {
+  "nearest": {
+   "n": 598,
+   "random": 226,
+   "word": 539,
+   "conflicts": 197,
+   "minimum_margin": 0.0001773834228515625,
+   "ceiling": 401,
+   "excess": 138
+  },
+  "truth": {
+   "n": 598,
+   "random": 196,
+   "word": 401,
+   "conflicts": 245,
+   "minimum_margin": 0.0028209686279296875,
+   "ceiling": 353,
+   "excess": 48
+  }
+ }
+}

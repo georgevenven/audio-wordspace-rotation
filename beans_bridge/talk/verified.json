@@ -1,0 +1,48 @@
+{
+ "archive": "c21ffd4026331c120572816134bc61cc52387a308e169b6f911a482da1be6348",
+ "live_examples": [
+  "crow 1 beans_next_f78f0f2cb8e978e9c4be6eacd277cd17 verified B",
+  "otter 1 beans_next_2b34971d5ee9dda16aae7dd80fd21882 verified C",
+  "unseen 1 beans_next_3f8481d66882721aeaa2ccbe5ebf1e7b verified B",
+  "zebra 1 beans_next_d6b63991d562834f2a30b0e38757dd58 verified D"
+ ],
+ "same_recordings": "beans_next_f78f0f2cb8e978e9c4be6eacd277cd17",
+ "cosine_cpu_to_original": [
+  0.9999999939586899,
+  0.9999999936507342,
+  0.9999999930088617,
+  0.9999999909871642,
+  0.9999999919398139
+ ],
+ "input_file_stems": [
+  "7ad71efd9262b826a9a2b46865c6890e07c58bf849c93a9a04278851f1cceda8",
+  "4e6bbcdc620c5cab99d8dddfe5a704d51a36778c2cec4bf1a936adf1d8364754",
+  "6b41255b536f591d995731b02e657592820dd338dab4f0e4160a99a2b00c9ca7",
+  "26d6a497bfa601b19efa8745ec5b33b7e2e1a344c3e14fc01135e60147238220",
+  "23d8dc3c2b95d7e10233181e86220627e50dc9c51088c2301601d33c074d1887"
+ ],
+ "direct_audio": {
+  "projection_check": "new input",
+  "source": "live",
+  "reference_to_letter": {
+   "A": "B",
+   "B": "D",
+   "C": "A",
+   "D": "C"
+  },
+  "question_for_display": "Classify the last item by matching it to one of the four examples.\n[A audio] B\n[B audio] D\n[C audio] A\n[D audio] C\n[query audio]\nGive the label of the most similar example. Output exactly one of A, B, C, D.",
+  "reference": "D",
+  "complete_one_letter": true,
+  "first_token": "C",
+  "next_token": "<|eot|>",
+  "probability_by_reference": {
+   "A": 0.028510221853472312,
+   "B": 0.02174856818231549,
+   "C": 0.045163853018534136,
+   "D": 0.8995607856694046
+  },
+  "other_token_probability": 0.005016571276273529,
+  "input_sha256": "a87b30ce5fbe36d25d5d073694ed846ce7937cd8e1ea8a45c9c4031a3cc1dcc4",
+  "cosine_reference": "D"
+ }
+}

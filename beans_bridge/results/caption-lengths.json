@@ -1,0 +1,344 @@
+{
+ "t1-caption": {
+  "language": {
+   "paired": {
+    "released": 0.01600089860276976,
+    "unpenalized": 0.6733161229298424,
+    "recorded_words": {
+     "minimum": 22.0,
+     "p25": 35.0,
+     "median": 39.0,
+     "p75": 46.0,
+     "maximum": 71.0
+    },
+    "reference_words": {
+     "minimum": 5.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 13.0,
+     "maximum": 30.0
+    },
+    "penalty": {
+     "minimum": 1.9654838241636744e-25,
+     "p25": 5.5255177203667114e-09,
+     "median": 3.726653172078671e-06,
+     "p75": 0.0006443798205686081,
+     "maximum": 0.9459594689067654
+    },
+    "factor_under_one_percent": 191,
+    "no_overlap": 18
+   },
+   "unpaired": {
+    "released": 0.014865722010018505,
+    "unpenalized": 0.6012511155387075,
+    "recorded_words": {
+     "minimum": 22.0,
+     "p25": 35.0,
+     "median": 39.0,
+     "p75": 46.0,
+     "maximum": 71.0
+    },
+    "reference_words": {
+     "minimum": 5.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 13.0,
+     "maximum": 30.0
+    },
+    "penalty": {
+     "minimum": 1.146876582225596e-24,
+     "p25": 5.5255177203667114e-09,
+     "median": 8.456665968701106e-06,
+     "p75": 0.00033546262790251185,
+     "maximum": 0.7066482778577162
+    },
+    "factor_under_one_percent": 190,
+    "no_overlap": 19
+   }
+  },
+  "control": {
+   "paired": {
+    "released": 0.0010304520273084897,
+    "unpenalized": 0.1613557463334499,
+    "recorded_words": {
+     "minimum": 31.0,
+     "p25": 39.0,
+     "median": 39.0,
+     "p75": 39.0,
+     "maximum": 39.0
+    },
+    "reference_words": {
+     "minimum": 5.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 13.0,
+     "maximum": 30.0
+    },
+    "penalty": {
+     "minimum": 1.0645371411076024e-07,
+     "p25": 6.658361469857315e-07,
+     "median": 8.456665968701106e-06,
+     "p75": 8.364834722972752e-05,
+     "maximum": 0.8824969025845953
+    },
+    "factor_under_one_percent": 202,
+    "no_overlap": 49
+   },
+   "unpaired": {
+    "released": 0.0011123656641539178,
+    "unpenalized": 0.16229403092112832,
+    "recorded_words": {
+     "minimum": 31.0,
+     "p25": 39.0,
+     "median": 39.0,
+     "p75": 39.0,
+     "maximum": 39.0
+    },
+    "reference_words": {
+     "minimum": 5.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 13.0,
+     "maximum": 30.0
+    },
+    "penalty": {
+     "minimum": 1.0645371411076024e-07,
+     "p25": 6.658361469857315e-07,
+     "median": 8.456665968701106e-06,
+     "p75": 8.364834722972752e-05,
+     "maximum": 0.32465246735834974
+    },
+    "factor_under_one_percent": 202,
+    "no_overlap": 45
+   }
+  }
+ },
+ "t2-captioning": {
+  "language": {
+   "paired": {
+    "released": 2.2639447471285887,
+    "unpenalized": 4.5557033544271,
+    "recorded_words": {
+     "minimum": 8.0,
+     "p25": 15.0,
+     "median": 17.0,
+     "p75": 20.0,
+     "maximum": 33.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 12.0,
+     "maximum": 56.0
+    },
+    "penalty": {
+     "minimum": 6.658361469857315e-07,
+     "p25": 0.1862704636977009,
+     "median": 0.41111229050718745,
+     "p75": 0.7066482778577162,
+     "maximum": 1.0
+    },
+    "factor_under_one_percent": 41,
+    "no_overlap": 162
+   },
+   "unpaired": {
+    "released": 0.1515004335149605,
+    "unpenalized": 0.2645856080896624,
+    "recorded_words": {
+     "minimum": 8.0,
+     "p25": 15.0,
+     "median": 17.0,
+     "p75": 20.0,
+     "maximum": 33.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 12.0,
+     "maximum": 56.0
+    },
+    "penalty": {
+     "minimum": 2.699578503363014e-07,
+     "p25": 0.1862704636977009,
+     "median": 0.41111229050718745,
+     "p75": 0.7066482778577162,
+     "maximum": 1.0
+    },
+    "factor_under_one_percent": 38,
+    "no_overlap": 276
+   }
+  },
+  "control": {
+   "paired": {
+    "released": 8.369456608808605e-05,
+    "unpenalized": 0.1687695042652225,
+    "recorded_words": {
+     "minimum": 48.0,
+     "p25": 62.0,
+     "median": 63.0,
+     "p75": 63.0,
+     "maximum": 66.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 12.0,
+     "maximum": 56.0
+    },
+    "penalty": {
+     "minimum": 5.114423731803711e-21,
+     "p25": 1.213563668125796e-19,
+     "median": 1.138894086518233e-17,
+     "p75": 3.2921938711724927e-15,
+     "maximum": 0.5063356166481006
+    },
+    "factor_under_one_percent": 2996,
+    "no_overlap": 47
+   },
+   "unpaired": {
+    "released": 0.00011966575314378387,
+    "unpenalized": 0.07588240263687145,
+    "recorded_words": {
+     "minimum": 48.0,
+     "p25": 62.0,
+     "median": 63.0,
+     "p75": 63.0,
+     "maximum": 66.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 7.0,
+     "median": 9.0,
+     "p75": 12.0,
+     "maximum": 56.0
+    },
+    "penalty": {
+     "minimum": 1.0070897447335544e-21,
+     "p25": 5.670219774923922e-19,
+     "median": 1.138894086518233e-17,
+     "p75": 3.2921938711724927e-15,
+     "maximum": 0.8007374029168081
+    },
+    "factor_under_one_percent": 2997,
+    "no_overlap": 49
+   }
+  }
+ },
+ "t3-structural-captioning": {
+  "language": {
+   "paired": {
+    "released": 0.1912001008203419,
+    "unpenalized": 0.605686654841304,
+    "recorded_words": {
+     "minimum": 11.0,
+     "p25": 24.0,
+     "median": 31.0,
+     "p75": 40.0,
+     "maximum": 96.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 32.0,
+     "median": 42.0,
+     "p75": 52.0,
+     "maximum": 76.0
+    },
+    "penalty": {
+     "minimum": 2.6602064159439866e-40,
+     "p25": 0.002187491118182885,
+     "median": 0.1353352832366127,
+     "p75": 0.7066482778577162,
+     "maximum": 1.0
+    },
+    "factor_under_one_percent": 295,
+    "no_overlap": 6
+   },
+   "unpaired": {
+    "released": 0.11676979977988881,
+    "unpenalized": 0.4613733097382047,
+    "recorded_words": {
+     "minimum": 11.0,
+     "p25": 24.0,
+     "median": 31.0,
+     "p75": 40.0,
+     "maximum": 96.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 32.0,
+     "median": 42.0,
+     "p75": 52.0,
+     "maximum": 76.0
+    },
+    "penalty": {
+     "minimum": 2.4891212533275478e-39,
+     "p25": 0.00033546262790251185,
+     "median": 0.06572852861653047,
+     "p75": 0.5063356166481006,
+     "maximum": 1.0
+    },
+    "factor_under_one_percent": 365,
+    "no_overlap": 10
+   }
+  },
+  "control": {
+   "paired": {
+    "released": 0.522709144377924,
+    "unpenalized": 1.7905823150016114,
+    "recorded_words": {
+     "minimum": 5.0,
+     "p25": 16.0,
+     "median": 38.0,
+     "p75": 49.0,
+     "maximum": 82.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 32.0,
+     "median": 42.0,
+     "p75": 52.0,
+     "maximum": 76.0
+    },
+    "penalty": {
+     "minimum": 3.276110390934766e-26,
+     "p25": 0.00033546262790251185,
+     "median": 0.04393693362340741,
+     "p75": 0.41111229050718745,
+     "maximum": 1.0
+    },
+    "factor_under_one_percent": 369,
+    "no_overlap": 89
+   },
+   "unpaired": {
+    "released": 0.06757299308212318,
+    "unpenalized": 0.31194087882210475,
+    "recorded_words": {
+     "minimum": 5.0,
+     "p25": 16.0,
+     "median": 38.0,
+     "p75": 49.0,
+     "maximum": 82.0
+    },
+    "reference_words": {
+     "minimum": 6.0,
+     "p25": 32.0,
+     "median": 42.0,
+     "p75": 52.0,
+     "maximum": 76.0
+    },
+    "penalty": {
+     "minimum": 7.180860192938406e-33,
+     "p25": 2.699578503363014e-07,
+     "median": 0.006645011282741398,
+     "p75": 0.24935220877729622,
+     "maximum": 1.0
+    },
+    "factor_under_one_percent": 507,
+    "no_overlap": 60
+   }
+  }
+ }
+}

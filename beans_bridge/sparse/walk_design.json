@@ -1,0 +1,921 @@
+{
+ "columns": [
+  {
+   "n": 64,
+   "dictionary": "65429",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65429",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65429",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65429",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65429",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65429",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65429",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65429",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65429",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65429",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65429",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65429",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65429",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65429",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65429",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65429",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65429",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65429",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65429",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65429",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "65430",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65430",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65430",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65430",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65430",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65430",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65430",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65430",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65430",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65430",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65430",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65430",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65430",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65430",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65430",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65430",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65430",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65430",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65430",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65430",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "65431",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65431",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65431",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65431",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65431",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65431",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65431",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65431",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65431",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65431",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65431",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65431",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65431",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65431",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65431",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65431",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65431",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65431",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65431",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65431",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "65432",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65432",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65432",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65432",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65432",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65432",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65432",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65432",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65432",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65432",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65432",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65432",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65432",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65432",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65432",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65432",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65432",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65432",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65432",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65432",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "65433",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65433",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65433",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65433",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65433",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65433",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65433",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65433",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65433",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65433",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65433",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65433",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65433",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65433",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65433",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65433",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65433",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65433",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65433",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65433",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "65434",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65434",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65434",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65434",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65434",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65434",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65434",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65434",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65434",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65434",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65434",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65434",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65434",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65434",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65434",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65434",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65434",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65434",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65434",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65434",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "65435",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65435",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65435",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65435",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65435",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65435",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65435",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65435",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65435",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65435",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65435",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65435",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65435",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65435",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65435",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65435",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65435",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65435",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65435",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65435",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "65436",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "65436",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "65436",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65436",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "65436",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "65436",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "65436",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "65436",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65436",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "65436",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65436",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65436",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65436",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65436",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "65436",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65436",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65436",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65436",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65436",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "65436",
+   "method": "shuffled"
+  },
+  {
+   "n": 64,
+   "dictionary": "coverage",
+   "method": "walk"
+  },
+  {
+   "n": 64,
+   "dictionary": "coverage",
+   "method": "original"
+  },
+  {
+   "n": 64,
+   "dictionary": "coverage",
+   "method": "nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "coverage",
+   "method": "original_nearest"
+  },
+  {
+   "n": 64,
+   "dictionary": "coverage",
+   "method": "shuffled"
+  },
+  {
+   "n": 256,
+   "dictionary": "coverage",
+   "method": "walk"
+  },
+  {
+   "n": 256,
+   "dictionary": "coverage",
+   "method": "original"
+  },
+  {
+   "n": 256,
+   "dictionary": "coverage",
+   "method": "nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "coverage",
+   "method": "original_nearest"
+  },
+  {
+   "n": 256,
+   "dictionary": "coverage",
+   "method": "shuffled"
+  },
+  {
+   "n": 1024,
+   "dictionary": "coverage",
+   "method": "walk"
+  },
+  {
+   "n": 1024,
+   "dictionary": "coverage",
+   "method": "original"
+  },
+  {
+   "n": 1024,
+   "dictionary": "coverage",
+   "method": "nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "coverage",
+   "method": "original_nearest"
+  },
+  {
+   "n": 1024,
+   "dictionary": "coverage",
+   "method": "shuffled"
+  },
+  {
+   "n": 4096,
+   "dictionary": "coverage",
+   "method": "walk"
+  },
+  {
+   "n": 4096,
+   "dictionary": "coverage",
+   "method": "original"
+  },
+  {
+   "n": 4096,
+   "dictionary": "coverage",
+   "method": "nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "coverage",
+   "method": "original_nearest"
+  },
+  {
+   "n": 4096,
+   "dictionary": "coverage",
+   "method": "shuffled"
+  },
+  {
+   "n": 14795,
+   "dictionary": "full",
+   "method": "direct"
+  },
+  {
+   "n": 14795,
+   "dictionary": "full",
+   "method": "closed"
+  },
+  {
+   "n": 14795,
+   "dictionary": "full",
+   "method": "genus"
+  }
+ ],
+ "greedy_count": 442,
+ "rows_reached": 14795
+}

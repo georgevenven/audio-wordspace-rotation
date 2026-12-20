@@ -1,0 +1,86 @@
+{
+  "amphibian-presence": {
+    "source": {
+      "n": 200,
+      "cells": 2,
+      "varying_rows": 200,
+      "hits": 125,
+      "expected_if_conditional_independence": 100.0,
+      "p_two_sided": 0.0006008180654013862
+    },
+    "source+freq1": {
+      "n": 200,
+      "cells": 14,
+      "varying_rows": 155,
+      "hits": 125,
+      "expected_if_conditional_independence": 123.07023411371236,
+      "p_two_sided": 0.8402159523199283
+    },
+    "source+freq1+freq2": {
+      "n": 200,
+      "cells": 41,
+      "varying_rows": 109,
+      "hits": 125,
+      "expected_if_conditional_independence": 124.60027056277056,
+      "p_two_sided": 1.0
+    },
+    "source+family": {
+      "n": 200,
+      "cells": 19,
+      "varying_rows": 155,
+      "hits": 125,
+      "expected_if_conditional_independence": 111.31110530336537,
+      "p_two_sided": 0.013338428399992362
+    },
+    "top_ref_2khz": {
+      "hits": 100,
+      "agreement": 113
+    },
+    "top_ref_5400hz": {
+      "hits": 126,
+      "agreement": 163
+    }
+  },
+  "bird-presence": {
+    "source": {
+      "n": 200,
+      "cells": 2,
+      "varying_rows": 200,
+      "hits": 130,
+      "expected_if_conditional_independence": 100.0,
+      "p_two_sided": 3.7955975434767855e-05
+    },
+    "source+freq1": {
+      "n": 200,
+      "cells": 14,
+      "varying_rows": 168,
+      "hits": 130,
+      "expected_if_conditional_independence": 108.13756456309648,
+      "p_two_sided": 0.00011420485640430682
+    },
+    "source+freq1+freq2": {
+      "n": 200,
+      "cells": 43,
+      "varying_rows": 104,
+      "hits": 130,
+      "expected_if_conditional_independence": 111.57142857142854,
+      "p_two_sided": 4.5745631332728504e-05
+    },
+    "source+family": {
+      "n": 200,
+      "cells": 20,
+      "varying_rows": 127,
+      "hits": 130,
+      "expected_if_conditional_independence": 129.00749863163657,
+      "p_two_sided": 0.9999999999999999
+    },
+    "top_ref_2khz": {
+      "hits": 101,
+      "agreement": 139
+    },
+    "top_ref_5400hz": {
+      "hits": 112,
+      "agreement": 146
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+ "paper": {
+  "n": 600,
+  "outcomes": {
+   "continued": 560,
+   "immediate": 38,
+   "invalid": 2
+  },
+  "valid": 38,
+  "correct": 31,
+  "most_common": [
+   [
+    "lake",
+    282
+   ],
+   [
+    "rope",
+    78
+   ],
+   [
+    " lake",
+    59
+   ],
+   [
+    " salt",
+    46
+   ],
+   [
+    "tank",
+    38
+   ],
+   [
+    "salt",
+    28
+   ],
+   [
+    " tank",
+    17
+   ],
+   [
+    " rope",
+    12
+   ]
+  ]
+ },
+ "crow": {
+  "n": 200,
+  "outcomes": {
+   "continued": 184,
+   "immediate": 15,
+   "invalid": 1
+  },
+  "valid": 15,
+  "correct": 11,
+  "most_common": [
+   [
+    "lake",
+    83
+   ],
+   [
+    "rope",
+    35
+   ],
+   [
+    " lake",
+    23
+   ],
+   [
+    " salt",
+    15
+   ],
+   [
+    "tank",
+    13
+   ],
+   [
+    "salt",
+    8
+   ],
+   [
+    " tank",
+    5
+   ],
+   [
+    " rope",
+    2
+   ]
+  ]
+ },
+ "otter": {
+  "n": 200,
+  "outcomes": {
+   "continued": 188,
+   "immediate": 11,
+   "invalid": 1
+  },
+  "valid": 11,
+  "correct": 10,
+  "most_common": [
+   [
+    "lake",
+    105
+   ],
+   [
+    " salt",
+    18
+   ],
+   [
+    "rope",
+    16
+   ],
+   [
+    " lake",
+    15
+   ],
+   [
+    "tank",
+    13
+   ],
+   [
+    "salt",
+    8
+   ],
+   [
+    " tank",
+    7
+   ],
+   [
+    " rope",
+    6
+   ]
+  ]
+ },
+ "unseen": {
+  "n": 200,
+  "outcomes": {
+   "continued": 188,
+   "immediate": 12
+  },
+  "valid": 12,
+  "correct": 10,
+  "most_common": [
+   [
+    "lake",
+    94
+   ],
+   [
+    "rope",
+    27
+   ],
+   [
+    " lake",
+    21
+   ],
+   [
+    " salt",
+    13
+   ],
+   [
+    "tank",
+    12
+   ],
+   [
+    "salt",
+    12
+   ],
+   [
+    " tank",
+    5
+   ],
+   [
+    " rope",
+    4
+   ]
+  ]
+ },
+ "zebra": {
+  "n": 40,
+  "outcomes": {
+   "continued": 38,
+   "immediate": 2
+  },
+  "valid": 2,
+  "correct": 2,
+  "most_common": [
+   [
+    "lake",
+    25
+   ],
+   [
+    "rope",
+    4
+   ],
+   [
+    "salt",
+    3
+   ],
+   [
+    " lake",
+    2
+   ],
+   [
+    " salt",
+    2
+   ],
+   [
+    "tank",
+    1
+   ],
+   [
+    " tank",
+    1
+   ]
+  ]
+ }
+}

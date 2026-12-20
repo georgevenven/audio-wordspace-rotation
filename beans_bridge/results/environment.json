@@ -1,0 +1,165 @@
+{
+ "python": "3.11.14",
+ "machine": "x86_64",
+ "packages": {
+  "numpy": "2.3.4",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.7.2",
+  "matplotlib": "3.10.6",
+  "Jinja2": "3.1.6",
+  "pyarrow": "22.0.0",
+  "librosa": "0.11.0",
+  "soundfile": "0.13.1",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "torchaudio": "2.6.0+cu124",
+  "transformers": "4.57.6",
+  "einops": "0.8.2",
+  "Pillow": "12.0.0",
+  "soxr": "1.0.0",
+  "onnxruntime-gpu": "1.21.0",
+  "torchcrepe": "0.0.24",
+  "dasheng": "0.0.9",
+  "resampy": "0.4.3",
+  "tokenizers": "0.22.2",
+  "requests": "2.32.5",
+  "pydantic": "2.12.4",
+  "pandas": "2.3.3",
+  "scikit-image": "0.25.2",
+  "safetensors": "0.7.0"
+ },
+ "gpu": "NVIDIA GeForce RTX 4090, 545.23.08",
+ "revisions": {
+  "beans_release": "bef51eaa9cba023266505ccbd276f87e19c7fef1",
+  "official": "f737a44a97abe8cf867ccc14ea4b33fed3be07d3",
+  "metadata_sha256": "1ae8b0a890b71a0dcc8cb4b96806315aeaa50f5a9c04082ecdf21cfc53c1776f",
+  "SongMAE": "d47970abb03ad01c575bd98ed21932283d00eaa0",
+  "lab": "c71d4454e2e5e8c28210a30baf8d365b0631d3ee",
+  "Glimmer": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+  "llama_cpp": "76559a2ae2a098a09386e04b0a36d6bce6d0f2d7"
+ },
+ "assets": {
+  "BirdNET_v2.4_fp32.onnx": {
+   "bytes": 62269581,
+   "sha256": "f49b686838f62fc8c5bcb4364cd514c64882f6fd666c204aa5d4eb80a7795264"
+  },
+  "CREPE/full.pth": {
+   "bytes": 88991291,
+   "sha256": "133225604dedd2e4005f8bbd1bd0a2ec073ba8b7a6cd31ff6d5edbbfa3539986"
+  },
+  "Dasheng/base.pt": {
+   "bytes": 341918087,
+   "sha256": "533784d2bfc026e21dde4562fb129d2d4911028fb2c0932615ea0b7b6278481f"
+  },
+  "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf": {
+   "bytes": 15686273440,
+   "sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91"
+  },
+  "Perch/groups.csv": {
+   "bytes": 491075,
+   "sha256": "f7e5909095c338a4975457f2052bd7080328d7ee379aeedbf328059a4c6bf6ea"
+  },
+  "Perch/labels.csv": {
+   "bytes": 312716,
+   "sha256": "e4d5c0397d8fb08bf90c6b13a34810af53504faad927e472fcc567793c9de057"
+  },
+  "Perch/perch_v2.onnx": {
+   "bytes": 409148616,
+   "sha256": "bf0c8467a924cb074663970ca4a0ab1e143602121930209657d0dff5d5cefa1f"
+  },
+  "SongMAE/config.json": {
+   "bytes": 850,
+   "sha256": "69068ec9fe0e996fb65d3593df4f84772f38b3cca71c31717867188d2af1fca0"
+  },
+  "SongMAE/configuration_songmae.py": {
+   "bytes": 110,
+   "sha256": "89ab046184b3f679cbbfbf21ad76c8bc5c0c12d5387d07c3a53ed60f039e077e"
+  },
+  "SongMAE/model.py": {
+   "bytes": 13465,
+   "sha256": "368c116719346ccd006126f83684eab35fe025af5c441799c035358723d0eee3"
+  },
+  "SongMAE/model.safetensors": {
+   "bytes": 59568340,
+   "sha256": "8fcad031264cb96f7ddbe50e37b3d88af4543461537da2731bd15251520b223b"
+  },
+  "SongMAE/modeling_songmae.py": {
+   "bytes": 3814,
+   "sha256": "1fb2946306032cdf39748857369bf9a01d7e778c3dd3f0eb411e2c85bb5185f5"
+  },
+  "aves-base-all.pt": {
+   "bytes": 377570545,
+   "sha256": "5bd781a0c221bf7b8aff0af6cb36d8d46895b9f0d534144356d4e9da9776638c"
+  },
+  "birdaves-biox-large.pt": {
+   "bytes": 1261870749,
+   "sha256": "63050b721c103a37cd2fba91c7b744b80075b819f02dbc867344138e2a92c5bf"
+  },
+  "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf": {
+   "bytes": 1664293760,
+   "sha256": "7b7ccaf0d05732d42c6c41add16616086cffdf426c7c55b9460db82429da2827"
+  }
+ },
+ "official_sha256": {
+  "beans_next/__init__.py": "40c772d2ad0ddb0d44744635f78cdb091bb6ce2c3bce38ec539247e0b43bd15b",
+  "beans_next/api/__init__.py": "06316c127ce489ec88a8a2ce413071ba2ad6e5c22d4a91d04193dcb82916e421",
+  "beans_next/api/http_schemas.py": "34d4b79d2a86a4737dfb68b0d5973892ec8bba15d71f6ffbad60255a4064446d",
+  "beans_next/api/messages.py": "165129398dbf57520b874ce2ad31ec37ecdbf24a044e5ecc2ef9258157a42c04",
+  "beans_next/api/types.py": "7b43e670817450c8baecea6e99e6eb57058403e78f2b5eb2ff53a0fe8c06f85e",
+  "beans_next/audio/__init__.py": "fb1de8415a586f9a85db582331092e2534dbe8e1a07f272159f19e735dab65ae",
+  "beans_next/audio/gaussian_noise.py": "2a5572889d99871165b676c605aa97f8cf9aa837c455dfffb114628d980f1bf4",
+  "beans_next/cache/__init__.py": "f696da5ebc451c8acf0ce2b3e8db4da1b86f573ee36e6a354c249435572613e4",
+  "beans_next/cache/sqlite_kv.py": "8b2acc2d3e71f8ff2fbc41e620e1d84bae19b49aca02049694b06213d3ef2f6a",
+  "beans_next/cache/two_layer.py": "09ffe6f9bb9d837615c9669e1a31f13a83dc100ebc67c7d08a7182cbf43df427",
+  "beans_next/cli.py": "449e718e580b084f243f48552a1eae7d77d100ff14f186b6cff58d5749db70e3",
+  "beans_next/config/__init__.py": "fa217b3472eded5951d707c18a1a2ccbce66bd6031fc9807f2dadfbbb2a98f5e",
+  "beans_next/config/eval_task.py": "74a889815f8d10dbf62132c974163e307ac360dbd91dc81730c2976de868d531",
+  "beans_next/config/run_config.py": "8b8445fe3d0b7092ea38a16821ff7f8436afb19c1cce72dc4aa86bbbd7bf1144",
+  "beans_next/datasets/__init__.py": "f66573bb36cf778c4dfb49c75968c0ba74a2296e08896a4a8970311bf8d6d14d",
+  "beans_next/datasets/base.py": "b8d2dfdef1988ee293743977801ff7f54ec76d928045ac71341bddc0268a2aec",
+  "beans_next/datasets/beans_next_hub.py": "bf09e880ba6ce95705f5fb36d4be091a25ce6705230fb10a7656dda316dc7162",
+  "beans_next/datasets/hf.py": "2f9536a62a2dbf94daeeb18b6453b1da1d55238da22c2e042a191468f47e82f5",
+  "beans_next/datasets/hf_birdset.py": "2794a62ab56b11115f50ee35097405a3771f19a7e23fecd0cc4b0ea26984b629",
+  "beans_next/datasets/hf_multiaudio.py": "34c75f696b95778340f6830a09993d1a86c641b1315c068e527930f1a3edf32f",
+  "beans_next/datasets/hf_streaming.py": "6c691f6a0cc90d749bbf67f0bce3af404d344386f0af5332a95dbe21f4183119",
+  "beans_next/datasets/hub_identifiers.py": "b619d5ebb410edc35f4b40b85ea7fa09e92016d29fc2632c89fb55a2c0499c90",
+  "beans_next/datasets/hub_provenance.py": "e5a605a130e3f7c15cd268b8b505a334fcf86da85be86d34a7f4591ca5ab8242",
+  "beans_next/datasets/hub_schema.py": "9218415b3cb134357a7dadf7cefb7a32de7dfd4006a28082f86f899e1205e379",
+  "beans_next/datasets/rows.py": "0e26bbecc98219e4f230812dc34e95322729bc5c39bf49f8e02eafe72757eea4",
+  "beans_next/metrics/__init__.py": "02bd07c479eeb53be85a9c66bf9d5994b615d09b350b076b734bdda08ace4045",
+  "beans_next/metrics/_cider/__init__.py": "692334643d159f2cce7a45ac8316fdf067ecaf3e33beab3d12a3b0816f205fdc",
+  "beans_next/metrics/_cider/cider.py": "fe16cd3193edeb4a5cffae01beab2fd0c501ab8177d14c8a332d1e72264170ad",
+  "beans_next/metrics/_cider/cider_scorer.py": "4e6a97fe97ddae5c5e67917d1478e853b73652efc762a995d60e027ef6a8d30a",
+  "beans_next/metrics/base.py": "185fb8867d3eff5db9149740f3f845ed2c07615ee1f7dd2679bc012b76cbd6c7",
+  "beans_next/metrics/captioning.py": "a8ecaf489f429842eacb54944b390c6b2d3528d54d5e0ad251624e73c3db054d",
+  "beans_next/metrics/classification.py": "60413d2e2ffbf3f3a0d3657c2831296977f17ec32848d3920740e4b573739395",
+  "beans_next/metrics/dataset.py": "b34870fe09ad2e20cf87c4e587b2ec58653e06d664da17fb4868f33f7d2f55e8",
+  "beans_next/metrics/detection.py": "1aed17ba38f96d89e608fb02a3efa3ecff4b214f029568e36ef0e810f0a5f861",
+  "beans_next/metrics/regression.py": "b4a0144be34dd44bf26b4893ea9c15e6a498b718b104b45e122acfb8475c148b",
+  "beans_next/metrics/species_counts.py": "4f89117b1b420d19be1858051756c90f7f14093608fa967a459275ff16b4b649",
+  "beans_next/models/__init__.py": "56c05eba61dca74e3be8318c8b682ddfd45a1e36deeca27ef88a49bccfc60a98",
+  "beans_next/models/base.py": "edac5f9a97fa79ab7f3b4e08f5131c2f34d10978d9c5e00e4ba1d30095ed96e8",
+  "beans_next/models/http.py": "fd6379f3a0abfec78ba9ab0868a1f4439c4c754c84d113e0b212363eec1e9e24",
+  "beans_next/post_process/__init__.py": "83e3c7f4f8784672da5a2e31e13474acfb19912ca6486a528cd04c34e422b228",
+  "beans_next/post_process/answers.py": "1a95f57591259309d717fd6c6fd1cd7b98c4fd71710c82daa0c877b1a778fcde",
+  "beans_next/post_process/cleaners.py": "3c7e9ee1258f66ee34c3c9fb7251b27002224eb0d5c4d382b2d947ff6cb4fafe",
+  "beans_next/post_process/parsers.py": "0b81b14cf0fbb3253456f6c959f6d3c7448cc09b423273f26ea413c64cf41a9e",
+  "beans_next/post_process/pipeline.py": "f85834bc28fb0c3957938ddcab0a624d0ee4f6f3c95862b8aa9fb79ef9acd87c",
+  "beans_next/prompts/__init__.py": "369bf1a4d54df644623832f7f4b7cf3591f3bce325d99036eda8db51e1edea08",
+  "beans_next/prompts/audio_tags.py": "70111227b3be8a776efde676850a37a85be4bf7233001695e5fa10505bc905a0",
+  "beans_next/prompts/renderer.py": "6c71cf252322421e18beffbe41ee59d3fc52f6beb7e71344a4614c54588a547c",
+  "beans_next/registry/__init__.py": "27067a002f8210937849682fecd7c20026e070d71a35d1c324f17b6918e90e78",
+  "beans_next/results/__init__.py": "4d126bfe42f8980a3f279d01ff6410ddd39f62035b9336df978bd327fe971aa5",
+  "beans_next/results/store.py": "c4ad2f2cd17258004aafce6388056765c5eb9e4e48ca6b837e895e7e280a595e",
+  "beans_next/runner/__init__.py": "7f6ac5b125f4a643a798ea45713313c8c9b8ddb06c5a4d983583111cf947fcd9",
+  "beans_next/runner/_utils.py": "b37799c95ec3d02f5eddd4c6ac03597f3490720e8d6d2118177917df0aac1e0a",
+  "beans_next/runner/batching.py": "aa5d348c66d5a2c692d83b860d96c3c810e75f7862085e68eee0e9f4843a7e72",
+  "beans_next/runner/checkpoint.py": "29df70e9637e7222c34d58355d3c6a8b42f8a5f0a012b95da686053b53fd3fc5",
+  "beans_next/runner/health.py": "a6849deab625e0df42070f10f383e0c71b8ad55f48bad138327f1b48652330b8",
+  "beans_next/runner/parallel.py": "1941ec0f436b9e6ad0ec1da424950623e3e40d02ea70417816f14cab2ae9d6a0",
+  "beans_next/runner/rescorer.py": "b96c6578b9afe6c903be02a1998d01882e87a780d027326f961d64395508423b",
+  "beans_next/runner/runner.py": "489c8d390b8a2ccd0624fd562d264f2a9c38481fad95bee3c26c6a3c2416f431",
+  "beans_next/scripts/__init__.py": "4aed309ce0c70aa859432f47202f7d44c9d105022929002981ae7007f0fcabb5",
+  "scripts/build_t3_results_table.py": "8c700ce1125c47fce7f47e17e80db9788f81126935b20ffcab198dab43bc0298"
+ }
+}

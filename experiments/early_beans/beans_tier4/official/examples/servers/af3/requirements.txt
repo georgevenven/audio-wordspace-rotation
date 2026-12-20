@@ -1,0 +1,20 @@
+# af3 launcher deps.
+# Serve deps (required for both stub and real inference):
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.7
+
+# Real inference deps (GPU required; install when AF3_STUB is not set).
+# PyTorch: use the PyTorch cu124 index so the wheel matches the NVIDIA driver
+# (see pyproject.toml [tool.uv]; prefer `uv sync --group gpu` in this directory).
+torch==2.5.1
+# Transformers ships AF-Next (`nvidia/audio-flamingo-next-hf`); `AutoProcessor`
+# resolves to `MusicFlamingoProcessor`. The launcher replaces the processor's
+# batch-parity check in `validate_inputs` with a placeholder/audio parity check
+# (see `_install_multi_audio_validation` in serve.py).
+transformers==5.16.1
+huggingface-hub>=1.5.0,<2.0
+accelerate>=1.1.0
+soundfile>=0.12.1
+librosa>=0.11.0
+

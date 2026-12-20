@@ -1,0 +1,462 @@
+{
+ "bird-presence": {
+  "fresh": {
+   "n": 1434,
+   "yes": 786,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.8584379358437936,
+     "sensitivity": 0.8664122137404581,
+     "specificity": 0.8487654320987654,
+     "auc": 0.8935361888606164,
+     "hits": 1231
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.4560669456066946,
+     "sensitivity": 0.4821882951653944,
+     "specificity": 0.4243827160493827,
+     "auc": 0.519957669713819,
+     "hits": 654
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.6861924686192469,
+     "sensitivity": 0.7086513994910941,
+     "specificity": 0.6589506172839505,
+     "auc": 0.7844552037194107,
+     "hits": 984
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.8807531380753139,
+     "sensitivity": 0.8893129770992366,
+     "specificity": 0.8703703703703703,
+     "auc": 0.9323873810196965,
+     "hits": 1263
+    },
+    "perch_astra_single": {
+     "accuracy": 0.801255230125523,
+     "sensitivity": 0.8091603053435115,
+     "specificity": 0.7916666666666666,
+     "auc": 0.8746367763013225,
+     "hits": 1149
+    },
+    "neural_astra_single": {
+     "accuracy": 0.6513249651324965,
+     "sensitivity": 0.6641221374045801,
+     "specificity": 0.6358024691358024,
+     "auc": 0.7277942700970691,
+     "hits": 934
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.6115760111576011,
+     "sensitivity": 0.6234096692111959,
+     "specificity": 0.5972222222222222,
+     "auc": 0.686104042974272,
+     "hits": 877
+    }
+   }
+  },
+  "dated_fresh": {
+   "n": 813,
+   "yes": 288,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.8585485854858549,
+     "sensitivity": 0.8506944444444444,
+     "specificity": 0.8628571428571429,
+     "auc": 0.8908796296296296,
+     "hits": 698
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.42066420664206644,
+     "sensitivity": 0.5104166666666666,
+     "specificity": 0.37142857142857144,
+     "auc": 0.5350396825396826,
+     "hits": 342
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.6494464944649446,
+     "sensitivity": 0.6979166666666666,
+     "specificity": 0.6228571428571428,
+     "auc": 0.7693121693121693,
+     "hits": 528
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.8806888068880688,
+     "sensitivity": 0.8784722222222222,
+     "specificity": 0.8819047619047619,
+     "auc": 0.9391402116402117,
+     "hits": 716
+    },
+    "perch_astra_single": {
+     "accuracy": 0.8093480934809348,
+     "sensitivity": 0.8090277777777778,
+     "specificity": 0.8095238095238095,
+     "auc": 0.8769708994708995,
+     "hits": 658
+    },
+    "neural_astra_single": {
+     "accuracy": 0.5990159901599016,
+     "sensitivity": 0.5347222222222222,
+     "specificity": 0.6342857142857143,
+     "auc": 0.6342460317460318,
+     "hits": 487
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.5313653136531366,
+     "sensitivity": 0.4236111111111111,
+     "specificity": 0.5904761904761905,
+     "auc": 0.5414748677248677,
+     "hits": 432
+    }
+   }
+  },
+  "new_species_fresh": {
+   "n": 693,
+   "yes": 482,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.8253968253968254,
+     "sensitivity": 0.8464730290456431,
+     "specificity": 0.7772511848341233,
+     "auc": 0.8889500698118031,
+     "hits": 572
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.5324675324675324,
+     "sensitivity": 0.4211618257261411,
+     "specificity": 0.7867298578199052,
+     "auc": 0.6927690704214273,
+     "hits": 369
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.7287157287157288,
+     "sensitivity": 0.6950207468879668,
+     "specificity": 0.8056872037914692,
+     "auc": 0.8212817840357122,
+     "hits": 505
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.8455988455988456,
+     "sensitivity": 0.8713692946058091,
+     "specificity": 0.7867298578199052,
+     "auc": 0.8946235078956166,
+     "hits": 586
+    },
+    "perch_astra_single": {
+     "accuracy": 0.7792207792207793,
+     "sensitivity": 0.7946058091286307,
+     "specificity": 0.7440758293838863,
+     "auc": 0.8502487660026351,
+     "hits": 540
+    },
+    "neural_astra_single": {
+     "accuracy": 0.6883116883116883,
+     "sensitivity": 0.6784232365145229,
+     "specificity": 0.7109004739336493,
+     "auc": 0.7636526321999567,
+     "hits": 477
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.6464646464646465,
+     "sensitivity": 0.6410788381742739,
+     "specificity": 0.6587677725118484,
+     "auc": 0.7318243495703133,
+     "hits": 448
+    }
+   }
+  },
+  "original_transfer": {
+   "n": 200,
+   "yes": 100,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.71,
+     "sensitivity": 0.65,
+     "specificity": 0.77,
+     "auc": 0.7907,
+     "hits": 142
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.56,
+     "sensitivity": 0.31,
+     "specificity": 0.81,
+     "auc": 0.6259,
+     "hits": 112
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.66,
+     "sensitivity": 0.48,
+     "specificity": 0.84,
+     "auc": 0.6684,
+     "hits": 132
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.735,
+     "sensitivity": 0.71,
+     "specificity": 0.76,
+     "auc": 0.8094,
+     "hits": 147
+    },
+    "perch_astra_single": {
+     "accuracy": 0.725,
+     "sensitivity": 0.64,
+     "specificity": 0.81,
+     "auc": 0.7799,
+     "hits": 145
+    },
+    "neural_astra_single": {
+     "accuracy": 0.58,
+     "sensitivity": 0.46,
+     "specificity": 0.7,
+     "auc": 0.6608,
+     "hits": 116
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.545,
+     "sensitivity": 0.39,
+     "specificity": 0.7,
+     "auc": 0.5937,
+     "hits": 109
+    }
+   }
+  },
+  "permutation": {
+   "n": 10000,
+   "mean": 0.4937124825662482,
+   "q95": 0.8110181311018131,
+   "maximum": 0.8765690376569037,
+   "at_least": 54,
+   "p_one_sided": 0.005499450054994501
+  }
+ },
+ "amphibian-presence": {
+  "fresh": {
+   "n": 1370,
+   "yes": 660,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.908029197080292,
+     "sensitivity": 0.9090909090909091,
+     "specificity": 0.9070422535211268,
+     "auc": 0.9591591976099019,
+     "hits": 1244
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.5401459854014599,
+     "sensitivity": 0.5106060606060606,
+     "specificity": 0.5676056338028169,
+     "auc": 0.6447119078104994,
+     "hits": 740
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.8386861313868613,
+     "sensitivity": 0.8333333333333334,
+     "specificity": 0.8436619718309859,
+     "auc": 0.8922108408023901,
+     "hits": 1149
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.9094890510948905,
+     "sensitivity": 0.9121212121212121,
+     "specificity": 0.9070422535211268,
+     "auc": 0.9626056338028169,
+     "hits": 1246
+    },
+    "perch_astra_single": {
+     "accuracy": 0.8583941605839416,
+     "sensitivity": 0.8560606060606061,
+     "specificity": 0.8605633802816901,
+     "auc": 0.9311715749039693,
+     "hits": 1176
+    },
+    "neural_astra_single": {
+     "accuracy": 0.6678832116788321,
+     "sensitivity": 0.6515151515151515,
+     "specificity": 0.6830985915492958,
+     "auc": 0.7436726419120785,
+     "hits": 915
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.6306569343065693,
+     "sensitivity": 0.6196969696969697,
+     "specificity": 0.6408450704225352,
+     "auc": 0.6969654289372599,
+     "hits": 864
+    }
+   }
+  },
+  "dated_fresh": {
+   "n": 837,
+   "yes": 568,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.9139784946236559,
+     "sensitivity": 0.9154929577464789,
+     "specificity": 0.9107806691449815,
+     "auc": 0.9633357767422378,
+     "hits": 765
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.5316606929510155,
+     "sensitivity": 0.5070422535211268,
+     "specificity": 0.5836431226765799,
+     "auc": 0.6706568406722865,
+     "hits": 445
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.8375149342891278,
+     "sensitivity": 0.8309859154929577,
+     "specificity": 0.8513011152416357,
+     "auc": 0.8988166919734017,
+     "hits": 701
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.9139784946236559,
+     "sensitivity": 0.9154929577464789,
+     "specificity": 0.9107806691449815,
+     "auc": 0.965763914341065,
+     "hits": 765
+    },
+    "perch_astra_single": {
+     "accuracy": 0.8721624850657109,
+     "sensitivity": 0.8644366197183099,
+     "specificity": 0.8884758364312267,
+     "auc": 0.9461424681920519,
+     "hits": 730
+    },
+    "neural_astra_single": {
+     "accuracy": 0.6308243727598566,
+     "sensitivity": 0.6443661971830986,
+     "specificity": 0.6022304832713754,
+     "auc": 0.681023875595581,
+     "hits": 528
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.5758661887694145,
+     "sensitivity": 0.6232394366197183,
+     "specificity": 0.4758364312267658,
+     "auc": 0.5833944185559453,
+     "hits": 482
+    }
+   }
+  },
+  "new_species_fresh": {
+   "n": 521,
+   "yes": 73,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.8982725527831094,
+     "sensitivity": 0.8356164383561644,
+     "specificity": 0.9084821428571429,
+     "auc": 0.9613808708414873,
+     "hits": 468
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.5566218809980806,
+     "sensitivity": 0.7397260273972602,
+     "specificity": 0.5267857142857143,
+     "auc": 0.712206457925636,
+     "hits": 290
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.8426103646833013,
+     "sensitivity": 0.8767123287671232,
+     "specificity": 0.8370535714285714,
+     "auc": 0.9118456457925636,
+     "hits": 439
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.8963531669865643,
+     "sensitivity": 0.8356164383561644,
+     "specificity": 0.90625,
+     "auc": 0.9552654109589042,
+     "hits": 467
+    },
+    "perch_astra_single": {
+     "accuracy": 0.8387715930902111,
+     "sensitivity": 0.8493150684931506,
+     "specificity": 0.8370535714285714,
+     "auc": 0.9278987279843445,
+     "hits": 437
+    },
+    "neural_astra_single": {
+     "accuracy": 0.6852207293666027,
+     "sensitivity": 0.6301369863013698,
+     "specificity": 0.6941964285714286,
+     "auc": 0.7486545988258317,
+     "hits": 357
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.6756238003838771,
+     "sensitivity": 0.6164383561643836,
+     "specificity": 0.6852678571428572,
+     "auc": 0.6981714774951077,
+     "hits": 352
+    }
+   }
+  },
+  "original_transfer": {
+   "n": 200,
+   "yes": 100,
+   "scores": {
+    "perch_astra_graph": {
+     "accuracy": 0.845,
+     "sensitivity": 0.84,
+     "specificity": 0.85,
+     "auc": 0.9247,
+     "hits": 169
+    },
+    "perch_swapped_graph": {
+     "accuracy": 0.57,
+     "sensitivity": 0.72,
+     "specificity": 0.42000000000000004,
+     "auc": 0.6699,
+     "hits": 114
+    },
+    "perch_pitch_graph": {
+     "accuracy": 0.755,
+     "sensitivity": 0.81,
+     "specificity": 0.7,
+     "auc": 0.8541,
+     "hits": 151
+    },
+    "perch_clap_graph": {
+     "accuracy": 0.855,
+     "sensitivity": 0.84,
+     "specificity": 0.87,
+     "auc": 0.9292,
+     "hits": 171
+    },
+    "perch_astra_single": {
+     "accuracy": 0.805,
+     "sensitivity": 0.83,
+     "specificity": 0.78,
+     "auc": 0.89,
+     "hits": 161
+    },
+    "neural_astra_single": {
+     "accuracy": 0.585,
+     "sensitivity": 0.69,
+     "specificity": 0.48,
+     "auc": 0.6284,
+     "hits": 117
+    },
+    "neural_astra_graph": {
+     "accuracy": 0.495,
+     "sensitivity": 0.56,
+     "specificity": 0.43000000000000005,
+     "auc": 0.5091,
+     "hits": 99
+    }
+   }
+  },
+  "permutation": {
+   "n": 10000,
+   "mean": 0.5063582481751825,
+   "q95": 0.8605839416058394,
+   "maximum": 0.9094890510948905,
+   "at_least": 3,
+   "p_one_sided": 0.00039996000399960006
+  }
+ }
+}

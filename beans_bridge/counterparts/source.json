@@ -1,0 +1,15 @@
+{
+ "checkpoint_sha256": "3790288876133d2479844c4b3fa453bd4cd7bd0902cba670e86a1f779d2a563f",
+ "revision": "2c66b8f610cd961200a60a42a3c5017cc5ba84dd",
+ "backbone": "6eb95936bf1061cacee1c0b89404a1aca9a3c62a",
+ "package": "1.0.22",
+ "files": {
+  "config.json": "2e7d67b4c77586cd495c9691152e49280c6be720a0e04da2c66822b1e94503ff",
+  "eat_model.py": "9a836c65a7e02e7b3df80cca93324ff96d50b3c380a777c393803671e17faf37",
+  "model_core.py": "f0157ab1d7f59e07db6da9d7845099dac7b818e1ea69322936da83364d8a2768",
+  "processor.py": "16c2ece1d7483d0840c1b34c8d646bcd3fce979f744756cc1394a1ec1e61aee0",
+  "avex-1.4.0-py3-none-any.whl": "08012bf38f8c1ec4b0232a08904593d3ddc17f9368999fa155cce6f0400029ca"
+ },
+ "mean": -5.553,
+ "std": 4.606
+}

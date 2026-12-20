@@ -1,0 +1,6 @@
+[
+ ["song_d","song_c"],["song_both","song_d"],["song_both","song_c"],
+ ["perch_d","perch_c"],["perch_both","perch_d"],["perch_both","perch_c"],
+ ["song_both","direct"],["perch_both","direct"],
+ ["song_both","mel_both"],["perch_both","mel_both"],["perch_both","song_both"]
+]

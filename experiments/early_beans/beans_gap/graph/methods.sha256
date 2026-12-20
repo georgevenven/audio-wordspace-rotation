@@ -1,0 +1,7 @@
+5f1fe913c06813e0a0bc7ade785db17607124df3cb228d8136ea126275894bc2  predict_graph.py
+18d569efe40e74a183ed9479d4adb9b3d8076aacf2ad866caf22c00e62697d9a  evaluate_graph.py
+bd91588a5be664bf53561f7c8b5022a533e09bb240d21e9f932bee75aebc3504  ../full/embeddings.npz
+b5d2a785ee060d3f0523ff2ba9600a547165b95d0da201816c7eac2ab2a0d896  ../predictions.json
+95be4c80839f3c50a5786aa46bc78f4eed3da90dbf67b752a70e3d689720fff1  ../../beans_presence/responses/m47.txt
+fa5bb3537068167909af493266b4408b92c49e5256a29e69f1797a13e61b4f20  ../../beans_presence/responses/r16.txt
+f1f184344dd8c2848663d8b07a253e31c5c9ac7b21b62abeff676f2a1a1acd35  ../../beans_presence/responses/w83.txt

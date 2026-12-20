@@ -1,0 +1,74 @@
+{
+ "n": 40,
+ "clips": 40,
+ "published": null,
+ "chance": 0.25,
+ "scores": {
+  "text": {
+   "n": 40,
+   "right": 11,
+   "score": 0.275,
+   "ci95": [
+    0.15,
+    0.425
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    -0.14999999999999997,
+    0.12500000000000003
+   ],
+   "wins": 4,
+   "losses": 4,
+   "paired_exact_two_sided": 1.0
+  },
+  "neural": {
+   "n": 40,
+   "right": 11,
+   "score": 0.275,
+   "ci95": [
+    0.15,
+    0.425
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 0
+  },
+  "direct": {
+   "n": 40,
+   "right": 11,
+   "score": 0.275,
+   "ci95": [
+    0.15,
+    0.425
+   ],
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 0
+  },
+  "mismatch": {
+   "n": 40,
+   "right": 10,
+   "score": 0.25,
+   "ci95": [
+    0.125,
+    0.4
+   ],
+   "diff": 0.025,
+   "diff_ci95": [
+    0.0,
+    0.07500000000000001
+   ],
+   "wins": 1,
+   "losses": 0,
+   "paired_exact_two_sided": 1.0
+  }
+ }
+}

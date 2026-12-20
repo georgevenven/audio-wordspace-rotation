@@ -1,0 +1,38 @@
+{
+  "crow": {
+    "n": 29,
+    "local": 9,
+    "lcs": 15,
+    "rounded_local": 10,
+    "rounded_lcs": 15,
+    "equal_z": 15,
+    "either": 24
+  },
+  "otter": {
+    "n": 28,
+    "local": 11,
+    "lcs": 12,
+    "rounded_local": 11,
+    "rounded_lcs": 12,
+    "equal_z": 14,
+    "either": 23
+  },
+  "unseen": {
+    "n": 15,
+    "local": 6,
+    "lcs": 6,
+    "rounded_local": 6,
+    "rounded_lcs": 6,
+    "equal_z": 7,
+    "either": 12
+  },
+  "total": {
+    "n": 72,
+    "local": 26,
+    "lcs": 33,
+    "rounded_local": 27,
+    "rounded_lcs": 33,
+    "equal_z": 36,
+    "either": 59
+  }
+}

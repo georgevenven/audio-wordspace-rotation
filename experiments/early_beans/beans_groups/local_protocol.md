@@ -1,0 +1,5 @@
+# Can a minority call propagate from an individual exemplar?
+
+This is an exploratory follow-up prompted by the lack of any mammal-majority community and the 0/212 mammal sensitivity of the primary Perch rule. It uses the four saved Astra outputs, no new guesses. Fix k=7 to match the earlier presence pilot. For each clip, find the seven closest of the 81 labeled examples in that encoder by cosine, excluding an exact match, and average the seven individual probability vectors. Apply the same three rounds of 32-neighbor smoothing as the group method. Also test the equal mean of that local result with the original grouped result. Both keep four scores per clip.
+
+Evaluate top category, score above unlabeled pool mean, and upper half by task. Keep the 159 representative files out of the main comparison. Show the outcome for both encoders and all tasks, including mistakes. This is an analysis after seeing results on the same clips and should be tested on new data before drawing general conclusions.

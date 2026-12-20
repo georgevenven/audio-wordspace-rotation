@@ -1,0 +1,32 @@
+{
+  "differences": {
+    "beans_next_56c785ec277b4cf239ba7d358b137f24/span": {
+      "coordinate": 2612,
+      "mkl": 4.876171288969999e-08,
+      "openblas": 4.8761709336986314e-08
+    },
+    "beans_next_56c785ec277b4cf239ba7d358b137f24/broken": {
+      "coordinate": 2612,
+      "mkl": 4.876171288969999e-08,
+      "openblas": 4.8761709336986314e-08
+    }
+  },
+  "pairs": {
+    "beans_next_56c785ec277b4cf239ba7d358b137f24/span/100": [
+      "918e891fead8165025c60431731ac81d26adfe11b2d8010abb372f69336f1b8d",
+      "e558a5600099761309abf53df794c17c59854608789225f7a473ede287eab67a"
+    ],
+    "beans_next_56c785ec277b4cf239ba7d358b137f24/span/101": [
+      "918e891fead8165025c60431731ac81d26adfe11b2d8010abb372f69336f1b8d",
+      "255b1641cff027c20c18d63f03bd77df52990256cecbcafe95b8740f1f255148"
+    ],
+    "beans_next_56c785ec277b4cf239ba7d358b137f24/span/102": [
+      "918e891fead8165025c60431731ac81d26adfe11b2d8010abb372f69336f1b8d",
+      "0557073c14e563f5777141dc4a74feb78a91b8c36f3a64d91e78c251b64dcf15"
+    ],
+    "beans_next_56c785ec277b4cf239ba7d358b137f24/broken/100": [
+      "918e891fead8165025c60431731ac81d26adfe11b2d8010abb372f69336f1b8d",
+      "09177ca947ddfb8cf6c11d31a514b7f37fb60bae92e0adc6565c3a2641c3bfa2"
+    ]
+  }
+}

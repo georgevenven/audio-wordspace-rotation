@@ -1,0 +1,4360 @@
+{
+ "unshown": {
+  "n": 4724,
+  "files": 3574,
+  "species": 1196,
+  "methods": {
+   "perch_group": {
+    "macro": 0.7372458670496027,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1585,
+      "accuracy": 0.8324579831932774,
+      "tp": 906,
+      "tn": 679,
+      "sensitivity": 0.9536842105263158,
+      "specificity": 0.7117400419287212,
+      "auc": 0.9325576519916142
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1622,
+      "accuracy": 0.9102132435465768,
+      "tp": 768,
+      "tn": 854,
+      "sensitivity": 0.8677966101694915,
+      "specificity": 0.9520624303232998,
+      "auc": 0.9574425738021906
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 428,
+      "accuracy": 0.7016393442622951,
+      "tp": 125,
+      "tn": 303,
+      "sensitivity": 0.41118421052631576,
+      "specificity": 0.9901960784313726,
+      "auc": 0.9265888372893016
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 216,
+      "accuracy": 0.5046728971962616,
+      "tp": 0,
+      "tn": 216,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.8408674004192872
+     }
+    }
+   },
+   "perch_single": {
+    "macro": 0.7322976515193818,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1619,
+      "accuracy": 0.8503151260504201,
+      "tp": 810,
+      "tn": 809,
+      "sensitivity": 0.8526315789473684,
+      "specificity": 0.8480083857442348,
+      "auc": 0.9233002317113539
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1238,
+      "accuracy": 0.6947250280583613,
+      "tp": 423,
+      "tn": 815,
+      "sensitivity": 0.47796610169491527,
+      "specificity": 0.9085841694537347,
+      "auc": 0.922108220118537
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 498,
+      "accuracy": 0.8163934426229508,
+      "tp": 203,
+      "tn": 295,
+      "sensitivity": 0.6677631578947368,
+      "specificity": 0.9640522875816994,
+      "auc": 0.9266855865153079
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 243,
+      "accuracy": 0.5677570093457944,
+      "tp": 35,
+      "tn": 208,
+      "sensitivity": 0.1650943396226415,
+      "specificity": 0.9629629629629629,
+      "auc": 0.6657494758909853
+     }
+    }
+   },
+   "perch_raw_group": {
+    "macro": 0.7555186044644613,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1568,
+      "accuracy": 0.8235294117647058,
+      "tp": 861,
+      "tn": 707,
+      "sensitivity": 0.9063157894736842,
+      "specificity": 0.7410901467505241,
+      "auc": 0.8933625730994152
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1586,
+      "accuracy": 0.8900112233445566,
+      "tp": 723,
+      "tn": 863,
+      "sensitivity": 0.8169491525423729,
+      "specificity": 0.9620958751393534,
+      "auc": 0.9179682431708961
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 459,
+      "accuracy": 0.7524590163934426,
+      "tp": 158,
+      "tn": 301,
+      "sensitivity": 0.5197368421052632,
+      "specificity": 0.9836601307189542,
+      "auc": 0.8752526229790162
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 238,
+      "accuracy": 0.5560747663551402,
+      "tp": 29,
+      "tn": 209,
+      "sensitivity": 0.13679245283018868,
+      "specificity": 0.9675925925925926,
+      "auc": 0.7707787386443047
+     }
+    }
+   },
+   "perch_raw_single": {
+    "macro": 0.7102041632404574,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1560,
+      "accuracy": 0.819327731092437,
+      "tp": 733,
+      "tn": 827,
+      "sensitivity": 0.771578947368421,
+      "specificity": 0.8668763102725366,
+      "auc": 0.8455759682224429
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1135,
+      "accuracy": 0.6369248035914703,
+      "tp": 348,
+      "tn": 787,
+      "sensitivity": 0.39322033898305087,
+      "specificity": 0.8773690078037905,
+      "auc": 0.8672127430417776
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 484,
+      "accuracy": 0.7934426229508197,
+      "tp": 200,
+      "tn": 284,
+      "sensitivity": 0.6578947368421053,
+      "specificity": 0.9281045751633987,
+      "auc": 0.8910066219470244
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 253,
+      "accuracy": 0.5911214953271028,
+      "tp": 49,
+      "tn": 204,
+      "sensitivity": 0.23113207547169812,
+      "specificity": 0.9444444444444444,
+      "auc": 0.6568723794549266
+     }
+    }
+   },
+   "perch_pitch": {
+    "macro": 0.5390627210480152,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1011,
+      "accuracy": 0.5309873949579832,
+      "tp": 911,
+      "tn": 100,
+      "sensitivity": 0.9589473684210527,
+      "specificity": 0.10482180293501048,
+      "auc": 0.5471063665452941
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 975,
+      "accuracy": 0.5471380471380471,
+      "tp": 109,
+      "tn": 866,
+      "sensitivity": 0.12316384180790961,
+      "specificity": 0.9654403567447045,
+      "auc": 0.4764267583722263
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group": {
+    "macro": 0.5614417254284607,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1116,
+      "accuracy": 0.5861344537815126,
+      "tp": 741,
+      "tn": 375,
+      "sensitivity": 0.78,
+      "specificity": 0.39308176100628933,
+      "auc": 0.6882400970980911
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 979,
+      "accuracy": 0.5493827160493827,
+      "tp": 97,
+      "tn": 882,
+      "sensitivity": 0.1096045197740113,
+      "specificity": 0.9832775919732442,
+      "auc": 0.7538820550611265
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 358,
+      "accuracy": 0.5868852459016394,
+      "tp": 55,
+      "tn": 303,
+      "sensitivity": 0.18092105263157895,
+      "specificity": 0.9901960784313726,
+      "auc": 0.7237917096663227
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 224,
+      "accuracy": 0.5233644859813084,
+      "tp": 54,
+      "tn": 170,
+      "sensitivity": 0.25471698113207547,
+      "specificity": 0.7870370370370371,
+      "auc": 0.6288434661076171
+     }
+    }
+   },
+   "song_single": {
+    "macro": 0.5725522033178934,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1165,
+      "accuracy": 0.6118697478991597,
+      "tp": 687,
+      "tn": 478,
+      "sensitivity": 0.7231578947368421,
+      "specificity": 0.5010482180293501,
+      "auc": 0.6883658832616132
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 971,
+      "accuracy": 0.5448933782267116,
+      "tp": 96,
+      "tn": 875,
+      "sensitivity": 0.10847457627118644,
+      "specificity": 0.9754738015607581,
+      "auc": 0.7490757011759223
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 375,
+      "accuracy": 0.6147540983606558,
+      "tp": 79,
+      "tn": 296,
+      "sensitivity": 0.2598684210526316,
+      "specificity": 0.9673202614379085,
+      "auc": 0.7265006879944961
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 222,
+      "accuracy": 0.5186915887850467,
+      "tp": 58,
+      "tn": 164,
+      "sensitivity": 0.27358490566037735,
+      "specificity": 0.7592592592592593,
+      "auc": 0.6194313417190775
+     }
+    }
+   },
+   "song_raw_group": {
+    "macro": 0.6117171088045652,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1298,
+      "accuracy": 0.6817226890756303,
+      "tp": 712,
+      "tn": 586,
+      "sensitivity": 0.7494736842105263,
+      "specificity": 0.6142557651991615,
+      "auc": 0.7261309720842988
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1127,
+      "accuracy": 0.632435465768799,
+      "tp": 318,
+      "tn": 809,
+      "sensitivity": 0.3593220338983051,
+      "specificity": 0.9018952062430323,
+      "auc": 0.7512902392784485
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 366,
+      "accuracy": 0.6,
+      "tp": 69,
+      "tn": 297,
+      "sensitivity": 0.22697368421052633,
+      "specificity": 0.9705882352941176,
+      "auc": 0.7272048073615411
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 228,
+      "accuracy": 0.5327102803738317,
+      "tp": 43,
+      "tn": 185,
+      "sensitivity": 0.2028301886792453,
+      "specificity": 0.8564814814814815,
+      "auc": 0.6366723445143256
+     }
+    }
+   },
+   "song_raw_single": {
+    "macro": 0.6165701316287062,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1245,
+      "accuracy": 0.6538865546218487,
+      "tp": 540,
+      "tn": 705,
+      "sensitivity": 0.5684210526315789,
+      "specificity": 0.7389937106918238,
+      "auc": 0.7170511971753283
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1134,
+      "accuracy": 0.6363636363636364,
+      "tp": 296,
+      "tn": 838,
+      "sensitivity": 0.3344632768361582,
+      "specificity": 0.9342251950947603,
+      "auc": 0.7663794569468851
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 391,
+      "accuracy": 0.6409836065573771,
+      "tp": 126,
+      "tn": 265,
+      "sensitivity": 0.4144736842105263,
+      "specificity": 0.8660130718954249,
+      "auc": 0.7245603285173718
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 229,
+      "accuracy": 0.5350467289719626,
+      "tp": 56,
+      "tn": 173,
+      "sensitivity": 0.2641509433962264,
+      "specificity": 0.8009259259259259,
+      "auc": 0.6357442348008385
+     }
+    }
+   },
+   "song_pitch": {
+    "macro": 0.5583728861915136,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1045,
+      "accuracy": 0.5488445378151261,
+      "tp": 609,
+      "tn": 436,
+      "sensitivity": 0.6410526315789473,
+      "specificity": 0.4570230607966457,
+      "auc": 0.6224539335760786
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1012,
+      "accuracy": 0.5679012345679012,
+      "tp": 431,
+      "tn": 581,
+      "sensitivity": 0.48700564971751414,
+      "specificity": 0.6477146042363434,
+      "auc": 0.6318494164477952
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_group_rank": {
+    "macro": 0.8510154155458014,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1638,
+      "accuracy": 0.8602941176470589,
+      "tp": 819,
+      "tn": 819,
+      "sensitivity": 0.8621052631578947,
+      "specificity": 0.8584905660377359,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1607,
+      "accuracy": 0.9017957351290684,
+      "tp": 799,
+      "tn": 808,
+      "sensitivity": 0.9028248587570622,
+      "specificity": 0.9007803790412486,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 527,
+      "accuracy": 0.8639344262295082,
+      "tp": 264,
+      "tn": 263,
+      "sensitivity": 0.868421052631579,
+      "specificity": 0.8594771241830066,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 333,
+      "accuracy": 0.7780373831775701,
+      "tp": 164,
+      "tn": 169,
+      "sensitivity": 0.7735849056603774,
+      "specificity": 0.7824074074074074,
+      "auc": null
+     }
+    }
+   },
+   "perch_single_rank": {
+    "macro": 0.7812230675396349,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1616,
+      "accuracy": 0.8487394957983193,
+      "tp": 810,
+      "tn": 806,
+      "sensitivity": 0.8526315789473684,
+      "specificity": 0.8448637316561844,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1464,
+      "accuracy": 0.8215488215488216,
+      "tp": 730,
+      "tn": 734,
+      "sensitivity": 0.8248587570621468,
+      "specificity": 0.8182831661092531,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 531,
+      "accuracy": 0.8704918032786885,
+      "tp": 266,
+      "tn": 265,
+      "sensitivity": 0.875,
+      "specificity": 0.8660130718954249,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 250,
+      "accuracy": 0.5841121495327103,
+      "tp": 123,
+      "tn": 127,
+      "sensitivity": 0.5801886792452831,
+      "specificity": 0.5879629629629629,
+      "auc": null
+     }
+    }
+   },
+   "perch_pitch_rank": {
+    "macro": 0.5426389832027086,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1093,
+      "accuracy": 0.5740546218487395,
+      "tp": 546,
+      "tn": 547,
+      "sensitivity": 0.5747368421052632,
+      "specificity": 0.5733752620545073,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 911,
+      "accuracy": 0.5112233445566778,
+      "tp": 452,
+      "tn": 459,
+      "sensitivity": 0.5107344632768361,
+      "specificity": 0.5117056856187291,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group_rank": {
+    "macro": 0.6442737397630834,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1222,
+      "accuracy": 0.6418067226890757,
+      "tp": 612,
+      "tn": 610,
+      "sensitivity": 0.6442105263157895,
+      "specificity": 0.639412997903564,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1211,
+      "accuracy": 0.6795735129068462,
+      "tp": 601,
+      "tn": 610,
+      "sensitivity": 0.6790960451977401,
+      "specificity": 0.6800445930880713,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 394,
+      "accuracy": 0.6459016393442623,
+      "tp": 195,
+      "tn": 199,
+      "sensitivity": 0.6414473684210527,
+      "specificity": 0.6503267973856209,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 261,
+      "accuracy": 0.6098130841121495,
+      "tp": 128,
+      "tn": 133,
+      "sensitivity": 0.6037735849056604,
+      "specificity": 0.6157407407407407,
+      "auc": null
+     }
+    }
+   },
+   "song_single_rank": {
+    "macro": 0.6451069102842413,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1231,
+      "accuracy": 0.6465336134453782,
+      "tp": 616,
+      "tn": 615,
+      "sensitivity": 0.6484210526315789,
+      "specificity": 0.6446540880503144,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1211,
+      "accuracy": 0.6795735129068462,
+      "tp": 601,
+      "tn": 610,
+      "sensitivity": 0.6790960451977401,
+      "specificity": 0.6800445930880713,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 396,
+      "accuracy": 0.6491803278688525,
+      "tp": 196,
+      "tn": 200,
+      "sensitivity": 0.6447368421052632,
+      "specificity": 0.6535947712418301,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 259,
+      "accuracy": 0.6051401869158879,
+      "tp": 126,
+      "tn": 133,
+      "sensitivity": 0.5943396226415094,
+      "specificity": 0.6157407407407407,
+      "auc": null
+     }
+    }
+   },
+   "song_pitch_rank": {
+    "macro": 0.577837784945628,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1086,
+      "accuracy": 0.5703781512605042,
+      "tp": 542,
+      "tn": 544,
+      "sensitivity": 0.5705263157894737,
+      "specificity": 0.570230607966457,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1043,
+      "accuracy": 0.5852974186307519,
+      "tp": 519,
+      "tn": 524,
+      "sensitivity": 0.5864406779661017,
+      "specificity": 0.5841694537346711,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "species_head": {
+    "macro": 0.9199092793062562,
+    "tasks": {
+     "bird-presence": {
+      "n": 1904,
+      "pos": 950,
+      "hits": 1752,
+      "accuracy": 0.9201680672268907,
+      "tp": 867,
+      "tn": 885,
+      "sensitivity": 0.9126315789473685,
+      "specificity": 0.9276729559748428,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1782,
+      "pos": 885,
+      "hits": 1696,
+      "accuracy": 0.9517396184062851,
+      "tp": 863,
+      "tn": 833,
+      "sensitivity": 0.9751412429378531,
+      "specificity": 0.9286510590858417,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 610,
+      "pos": 304,
+      "hits": 554,
+      "accuracy": 0.9081967213114754,
+      "tp": 274,
+      "tn": 280,
+      "sensitivity": 0.9013157894736842,
+      "specificity": 0.9150326797385621,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 428,
+      "pos": 212,
+      "hits": 385,
+      "accuracy": 0.8995327102803738,
+      "tp": 197,
+      "tn": 188,
+      "sensitivity": 0.9292452830188679,
+      "specificity": 0.8703703703703703,
+      "auc": null
+     }
+    }
+   }
+  }
+ },
+ "all": {
+  "n": 4940,
+  "files": 3733,
+  "species": 1212,
+  "methods": {
+   "perch_group": {
+    "macro": 0.7363198533398395,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1668,
+      "accuracy": 0.834,
+      "tp": 953,
+      "tn": 715,
+      "sensitivity": 0.953,
+      "specificity": 0.715,
+      "auc": 0.933106
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1689,
+      "accuracy": 0.9100215517241379,
+      "tp": 804,
+      "tn": 885,
+      "sensitivity": 0.8663793103448276,
+      "specificity": 0.9536637931034483,
+      "auc": 0.9577709293252081
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 446,
+      "accuracy": 0.7012578616352201,
+      "tp": 131,
+      "tn": 315,
+      "sensitivity": 0.4119496855345912,
+      "specificity": 0.9905660377358491,
+      "auc": 0.9249238558601321
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 224,
+      "accuracy": 0.5,
+      "tp": 0,
+      "tn": 224,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.8438496492346939
+     }
+    }
+   },
+   "perch_single": {
+    "macro": 0.7321362812529045,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1701,
+      "accuracy": 0.8505,
+      "tp": 850,
+      "tn": 851,
+      "sensitivity": 0.85,
+      "specificity": 0.851,
+      "auc": 0.924725
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1290,
+      "accuracy": 0.6950431034482759,
+      "tp": 445,
+      "tn": 845,
+      "sensitivity": 0.4795258620689655,
+      "specificity": 0.9105603448275862,
+      "auc": 0.9230280636890607
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 519,
+      "accuracy": 0.8160377358490566,
+      "tp": 212,
+      "tn": 307,
+      "sensitivity": 0.6666666666666666,
+      "specificity": 0.9654088050314465,
+      "auc": 0.9259226296428148
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 254,
+      "accuracy": 0.5669642857142857,
+      "tp": 38,
+      "tn": 216,
+      "sensitivity": 0.16964285714285715,
+      "specificity": 0.9642857142857143,
+      "auc": 0.6704799107142857
+     }
+    }
+   },
+   "perch_raw_group": {
+    "macro": 0.7546341531895777,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1650,
+      "accuracy": 0.825,
+      "tp": 905,
+      "tn": 745,
+      "sensitivity": 0.905,
+      "specificity": 0.745,
+      "auc": 0.894452
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1653,
+      "accuracy": 0.890625,
+      "tp": 759,
+      "tn": 894,
+      "sensitivity": 0.8178879310344828,
+      "specificity": 0.9633620689655172,
+      "auc": 0.9193668252080857
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 478,
+      "accuracy": 0.7515723270440252,
+      "tp": 165,
+      "tn": 313,
+      "sensitivity": 0.5188679245283019,
+      "specificity": 0.9842767295597484,
+      "auc": 0.8774425457853724
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 247,
+      "accuracy": 0.5513392857142857,
+      "tp": 31,
+      "tn": 216,
+      "sensitivity": 0.13839285714285715,
+      "specificity": 0.9642857142857143,
+      "auc": 0.7720523756377551
+     }
+    }
+   },
+   "perch_raw_single": {
+    "macro": 0.7105701747761564,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1641,
+      "accuracy": 0.8205,
+      "tp": 769,
+      "tn": 872,
+      "sensitivity": 0.769,
+      "specificity": 0.872,
+      "auc": 0.8481765
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1185,
+      "accuracy": 0.6384698275862069,
+      "tp": 369,
+      "tn": 816,
+      "sensitivity": 0.39762931034482757,
+      "specificity": 0.8793103448275862,
+      "auc": 0.8693142232089774
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 505,
+      "accuracy": 0.7940251572327044,
+      "tp": 209,
+      "tn": 296,
+      "sensitivity": 0.6572327044025157,
+      "specificity": 0.9308176100628931,
+      "auc": 0.8915539337842648
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 264,
+      "accuracy": 0.5892857142857143,
+      "tp": 53,
+      "tn": 211,
+      "sensitivity": 0.23660714285714285,
+      "specificity": 0.9419642857142857,
+      "auc": 0.6578643176020408
+     }
+    }
+   },
+   "perch_pitch": {
+    "macro": 0.537801724137931,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1065,
+      "accuracy": 0.5325,
+      "tp": 959,
+      "tn": 106,
+      "sensitivity": 0.959,
+      "specificity": 0.106,
+      "auc": 0.54696
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1008,
+      "accuracy": 0.5431034482758621,
+      "tp": 114,
+      "tn": 894,
+      "sensitivity": 0.12284482758620689,
+      "specificity": 0.9633620689655172,
+      "auc": 0.475145265123365
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group": {
+    "macro": 0.5603413256730799,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1176,
+      "accuracy": 0.588,
+      "tp": 779,
+      "tn": 397,
+      "sensitivity": 0.779,
+      "specificity": 0.397,
+      "auc": 0.690267
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1019,
+      "accuracy": 0.5490301724137931,
+      "tp": 106,
+      "tn": 913,
+      "sensitivity": 0.11422413793103449,
+      "specificity": 0.9838362068965517,
+      "auc": 0.7574519498736623
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 373,
+      "accuracy": 0.5864779874213837,
+      "tp": 58,
+      "tn": 315,
+      "sensitivity": 0.18238993710691823,
+      "specificity": 0.9905660377358491,
+      "auc": 0.7281357541236502
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 232,
+      "accuracy": 0.5178571428571429,
+      "tp": 58,
+      "tn": 174,
+      "sensitivity": 0.25892857142857145,
+      "specificity": 0.7767857142857143,
+      "auc": 0.6226682079081632
+     }
+    }
+   },
+   "song_single": {
+    "macro": 0.572529860659293,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1229,
+      "accuracy": 0.6145,
+      "tp": 721,
+      "tn": 508,
+      "sensitivity": 0.721,
+      "specificity": 0.508,
+      "auc": 0.689897
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1009,
+      "accuracy": 0.5436422413793104,
+      "tp": 103,
+      "tn": 906,
+      "sensitivity": 0.11099137931034483,
+      "specificity": 0.9762931034482759,
+      "auc": 0.7531584423305588
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 392,
+      "accuracy": 0.6163522012578616,
+      "tp": 84,
+      "tn": 308,
+      "sensitivity": 0.2641509433962264,
+      "specificity": 0.9685534591194969,
+      "auc": 0.7311221866223646
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 231,
+      "accuracy": 0.515625,
+      "tp": 64,
+      "tn": 167,
+      "sensitivity": 0.2857142857142857,
+      "specificity": 0.7455357142857143,
+      "auc": 0.6128029336734694
+     }
+    }
+   },
+   "song_raw_group": {
+    "macro": 0.6119032302413483,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1371,
+      "accuracy": 0.6855,
+      "tp": 751,
+      "tn": 620,
+      "sensitivity": 0.751,
+      "specificity": 0.62,
+      "auc": 0.7308505
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1178,
+      "accuracy": 0.634698275862069,
+      "tp": 339,
+      "tn": 839,
+      "sensitivity": 0.36530172413793105,
+      "specificity": 0.9040948275862069,
+      "auc": 0.7548781677318668
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 382,
+      "accuracy": 0.60062893081761,
+      "tp": 73,
+      "tn": 309,
+      "sensitivity": 0.22955974842767296,
+      "specificity": 0.9716981132075472,
+      "auc": 0.7354436137811005
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 236,
+      "accuracy": 0.5267857142857143,
+      "tp": 45,
+      "tn": 191,
+      "sensitivity": 0.20089285714285715,
+      "specificity": 0.8526785714285714,
+      "auc": 0.6285774075255102
+     }
+    }
+   },
+   "song_raw_single": {
+    "macro": 0.6169007449189825,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1312,
+      "accuracy": 0.656,
+      "tp": 567,
+      "tn": 745,
+      "sensitivity": 0.567,
+      "specificity": 0.745,
+      "auc": 0.7208895
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1184,
+      "accuracy": 0.6379310344827587,
+      "tp": 316,
+      "tn": 868,
+      "sensitivity": 0.34051724137931033,
+      "specificity": 0.9353448275862069,
+      "auc": 0.7691457342449465
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 410,
+      "accuracy": 0.6446540880503144,
+      "tp": 133,
+      "tn": 277,
+      "sensitivity": 0.41823899371069184,
+      "specificity": 0.8710691823899371,
+      "auc": 0.7337723982437404
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 237,
+      "accuracy": 0.5290178571428571,
+      "tp": 60,
+      "tn": 177,
+      "sensitivity": 0.26785714285714285,
+      "specificity": 0.7901785714285714,
+      "auc": 0.6283681441326531
+     }
+    }
+   },
+   "song_pitch": {
+    "macro": 0.5587133620689655,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1098,
+      "accuracy": 0.549,
+      "tp": 639,
+      "tn": 459,
+      "sensitivity": 0.639,
+      "specificity": 0.459,
+      "auc": 0.623281
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1055,
+      "accuracy": 0.568426724137931,
+      "tp": 451,
+      "tn": 604,
+      "sensitivity": 0.4859913793103448,
+      "specificity": 0.6508620689655172,
+      "auc": 0.634755754867717
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_group_rank": {
+    "macro": 0.8524923823465625,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1724,
+      "accuracy": 0.862,
+      "tp": 862,
+      "tn": 862,
+      "sensitivity": 0.862,
+      "specificity": 0.862,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1674,
+      "accuracy": 0.9019396551724138,
+      "tp": 837,
+      "tn": 837,
+      "sensitivity": 0.9019396551724138,
+      "specificity": 0.9019396551724138,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 550,
+      "accuracy": 0.8647798742138365,
+      "tp": 275,
+      "tn": 275,
+      "sensitivity": 0.8647798742138365,
+      "specificity": 0.8647798742138365,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 350,
+      "accuracy": 0.78125,
+      "tp": 175,
+      "tn": 175,
+      "sensitivity": 0.78125,
+      "specificity": 0.78125,
+      "auc": null
+     }
+    }
+   },
+   "perch_single_rank": {
+    "macro": 0.7834076896861543,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1700,
+      "accuracy": 0.85,
+      "tp": 850,
+      "tn": 850,
+      "sensitivity": 0.85,
+      "specificity": 0.85,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1528,
+      "accuracy": 0.8232758620689655,
+      "tp": 764,
+      "tn": 764,
+      "sensitivity": 0.8232758620689655,
+      "specificity": 0.8232758620689655,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 554,
+      "accuracy": 0.8710691823899371,
+      "tp": 277,
+      "tn": 277,
+      "sensitivity": 0.8710691823899371,
+      "specificity": 0.8710691823899371,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 264,
+      "accuracy": 0.5892857142857143,
+      "tp": 132,
+      "tn": 132,
+      "sensitivity": 0.5892857142857143,
+      "specificity": 0.5892857142857143,
+      "auc": null
+     }
+    }
+   },
+   "perch_pitch_rank": {
+    "macro": 0.5423491379310345,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1150,
+      "accuracy": 0.575,
+      "tp": 575,
+      "tn": 575,
+      "sensitivity": 0.575,
+      "specificity": 0.575,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 946,
+      "accuracy": 0.509698275862069,
+      "tp": 473,
+      "tn": 473,
+      "sensitivity": 0.509698275862069,
+      "specificity": 0.509698275862069,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group_rank": {
+    "macro": 0.6436473456331133,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1284,
+      "accuracy": 0.642,
+      "tp": 642,
+      "tn": 642,
+      "sensitivity": 0.642,
+      "specificity": 0.642,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1266,
+      "accuracy": 0.6821120689655172,
+      "tp": 633,
+      "tn": 633,
+      "sensitivity": 0.6821120689655172,
+      "specificity": 0.6821120689655172,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 412,
+      "accuracy": 0.6477987421383647,
+      "tp": 206,
+      "tn": 206,
+      "sensitivity": 0.6477987421383647,
+      "specificity": 0.6477987421383647,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 270,
+      "accuracy": 0.6026785714285714,
+      "tp": 135,
+      "tn": 135,
+      "sensitivity": 0.6026785714285714,
+      "specificity": 0.6026785714285714,
+      "auc": null
+     }
+    }
+   },
+   "song_single_rank": {
+    "macro": 0.6467196726771385,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1296,
+      "accuracy": 0.648,
+      "tp": 648,
+      "tn": 648,
+      "sensitivity": 0.648,
+      "specificity": 0.648,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1266,
+      "accuracy": 0.6821120689655172,
+      "tp": 633,
+      "tn": 633,
+      "sensitivity": 0.6821120689655172,
+      "specificity": 0.6821120689655172,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 416,
+      "accuracy": 0.6540880503144654,
+      "tp": 208,
+      "tn": 208,
+      "sensitivity": 0.6540880503144654,
+      "specificity": 0.6540880503144654,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 270,
+      "accuracy": 0.6026785714285714,
+      "tp": 135,
+      "tn": 135,
+      "sensitivity": 0.6026785714285714,
+      "specificity": 0.6026785714285714,
+      "auc": null
+     }
+    }
+   },
+   "song_pitch_rank": {
+    "macro": 0.5775646551724138,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1140,
+      "accuracy": 0.57,
+      "tp": 570,
+      "tn": 570,
+      "sensitivity": 0.57,
+      "specificity": 0.57,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1086,
+      "accuracy": 0.5851293103448276,
+      "tp": 543,
+      "tn": 543,
+      "sensitivity": 0.5851293103448276,
+      "specificity": 0.5851293103448276,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "species_head": {
+    "macro": 0.920726504167054,
+    "tasks": {
+     "bird-presence": {
+      "n": 2000,
+      "pos": 1000,
+      "hits": 1845,
+      "accuracy": 0.9225,
+      "tp": 916,
+      "tn": 929,
+      "sensitivity": 0.916,
+      "specificity": 0.929,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1856,
+      "pos": 928,
+      "hits": 1767,
+      "accuracy": 0.9520474137931034,
+      "tp": 905,
+      "tn": 862,
+      "sensitivity": 0.9752155172413793,
+      "specificity": 0.9288793103448276,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 636,
+      "pos": 318,
+      "hits": 578,
+      "accuracy": 0.9088050314465409,
+      "tp": 286,
+      "tn": 292,
+      "sensitivity": 0.89937106918239,
+      "specificity": 0.9182389937106918,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 448,
+      "pos": 224,
+      "hits": 403,
+      "accuracy": 0.8995535714285714,
+      "tp": 209,
+      "tn": 194,
+      "sensitivity": 0.9330357142857143,
+      "specificity": 0.8660714285714286,
+      "auc": null
+     }
+    }
+   }
+  }
+ },
+ "novel_species": {
+  "n": 3070,
+  "files": 2390,
+  "species": 1090,
+  "methods": {
+   "perch_group": {
+    "macro": 0.7170787266548435,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 994,
+      "accuracy": 0.7990353697749196,
+      "tp": 669,
+      "tn": 325,
+      "sensitivity": 0.9516358463726885,
+      "specificity": 0.600739371534196,
+      "auc": 0.8988780589130818
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 899,
+      "accuracy": 0.875365141187926,
+      "tp": 266,
+      "tn": 633,
+      "sensitivity": 0.751412429378531,
+      "specificity": 0.9405646359583952,
+      "auc": 0.9183687175225191
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 330,
+      "accuracy": 0.6762295081967213,
+      "tp": 114,
+      "tn": 216,
+      "sensitivity": 0.4222222222222222,
+      "specificity": 0.9908256880733946,
+      "auc": 0.9298165137614679
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 161,
+      "accuracy": 0.5176848874598071,
+      "tp": 0,
+      "tn": 161,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.8012008281573499
+     }
+    }
+   },
+   "perch_single": {
+    "macro": 0.7441587675177052,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 1030,
+      "accuracy": 0.8279742765273312,
+      "tp": 605,
+      "tn": 425,
+      "sensitivity": 0.8605974395448079,
+      "specificity": 0.7855822550831792,
+      "auc": 0.8961908693400084
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 802,
+      "accuracy": 0.7809152872444012,
+      "tp": 199,
+      "tn": 603,
+      "sensitivity": 0.5621468926553672,
+      "specificity": 0.8959881129271917,
+      "auc": 0.8925546293264831
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 396,
+      "accuracy": 0.8114754098360656,
+      "tp": 184,
+      "tn": 212,
+      "sensitivity": 0.6814814814814815,
+      "specificity": 0.9724770642201835,
+      "auc": 0.9410125722052327
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 173,
+      "accuracy": 0.5562700964630225,
+      "tp": 19,
+      "tn": 154,
+      "sensitivity": 0.12666666666666668,
+      "specificity": 0.9565217391304348,
+      "auc": 0.5975569358178053
+     }
+    }
+   },
+   "perch_raw_group": {
+    "macro": 0.7360987937079385,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 977,
+      "accuracy": 0.7853697749196141,
+      "tp": 628,
+      "tn": 349,
+      "sensitivity": 0.8933143669985776,
+      "specificity": 0.6451016635859519,
+      "auc": 0.8522426989690343
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 874,
+      "accuracy": 0.8510223953261928,
+      "tp": 235,
+      "tn": 639,
+      "sensitivity": 0.6638418079096046,
+      "specificity": 0.9494799405646359,
+      "auc": 0.8493863382610959
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 359,
+      "accuracy": 0.735655737704918,
+      "tp": 146,
+      "tn": 213,
+      "sensitivity": 0.5407407407407407,
+      "specificity": 0.9770642201834863,
+      "auc": 0.8790434930343187
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 178,
+      "accuracy": 0.572347266881029,
+      "tp": 23,
+      "tn": 155,
+      "sensitivity": 0.15333333333333332,
+      "specificity": 0.9627329192546584,
+      "auc": 0.7301035196687371
+     }
+    }
+   },
+   "perch_raw_single": {
+    "macro": 0.7189362179639021,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 988,
+      "accuracy": 0.7942122186495176,
+      "tp": 552,
+      "tn": 436,
+      "sensitivity": 0.7852062588904695,
+      "specificity": 0.8059149722735675,
+      "auc": 0.8182518543448595
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 734,
+      "accuracy": 0.7147030185004869,
+      "tp": 150,
+      "tn": 584,
+      "sensitivity": 0.423728813559322,
+      "specificity": 0.8677563150074294,
+      "auc": 0.82404865640819
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 383,
+      "accuracy": 0.7848360655737705,
+      "tp": 178,
+      "tn": 205,
+      "sensitivity": 0.6592592592592592,
+      "specificity": 0.9403669724770642,
+      "auc": 0.8958800543662929
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 181,
+      "accuracy": 0.5819935691318328,
+      "tp": 31,
+      "tn": 150,
+      "sensitivity": 0.20666666666666667,
+      "specificity": 0.9316770186335404,
+      "auc": 0.6032298136645963
+     }
+    }
+   },
+   "perch_pitch": {
+    "macro": 0.6207051882140409,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 717,
+      "accuracy": 0.5763665594855305,
+      "tp": 687,
+      "tn": 30,
+      "sensitivity": 0.9772403982930299,
+      "specificity": 0.05545286506469501,
+      "auc": 0.5924937487346282
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 683,
+      "accuracy": 0.6650438169425511,
+      "tp": 28,
+      "tn": 655,
+      "sensitivity": 0.07909604519774012,
+      "specificity": 0.9732540861812778,
+      "auc": 0.5522787753628663
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group": {
+    "macro": 0.5862115102706088,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 727,
+      "accuracy": 0.5844051446945338,
+      "tp": 527,
+      "tn": 200,
+      "sensitivity": 0.7496443812233285,
+      "specificity": 0.36968576709796674,
+      "auc": 0.6405791918974135
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 691,
+      "accuracy": 0.6728334956183057,
+      "tp": 32,
+      "tn": 659,
+      "sensitivity": 0.0903954802259887,
+      "specificity": 0.9791976225854383,
+      "auc": 0.7116692270884227
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 264,
+      "accuracy": 0.5409836065573771,
+      "tp": 49,
+      "tn": 215,
+      "sensitivity": 0.1814814814814815,
+      "specificity": 0.9862385321100917,
+      "auc": 0.7211179068977234
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 170,
+      "accuracy": 0.5466237942122186,
+      "tp": 40,
+      "tn": 130,
+      "sensitivity": 0.26666666666666666,
+      "specificity": 0.8074534161490683,
+      "auc": 0.6196687370600414
+     }
+    }
+   },
+   "song_single": {
+    "macro": 0.5960754341159368,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 745,
+      "accuracy": 0.5988745980707395,
+      "tp": 481,
+      "tn": 264,
+      "sensitivity": 0.6842105263157895,
+      "specificity": 0.4879852125693161,
+      "auc": 0.6453593392984385
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 695,
+      "accuracy": 0.676728334956183,
+      "tp": 43,
+      "tn": 652,
+      "sensitivity": 0.12146892655367232,
+      "specificity": 0.9687964338781575,
+      "auc": 0.7074025570638258
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 279,
+      "accuracy": 0.5717213114754098,
+      "tp": 69,
+      "tn": 210,
+      "sensitivity": 0.25555555555555554,
+      "specificity": 0.963302752293578,
+      "auc": 0.722714916751614
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 167,
+      "accuracy": 0.5369774919614148,
+      "tp": 42,
+      "tn": 125,
+      "sensitivity": 0.28,
+      "specificity": 0.7763975155279503,
+      "auc": 0.6178467908902692
+     }
+    }
+   },
+   "song_raw_group": {
+    "macro": 0.6135086642775677,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 797,
+      "accuracy": 0.6406752411575563,
+      "tp": 502,
+      "tn": 295,
+      "sensitivity": 0.7140825035561877,
+      "specificity": 0.5452865064695009,
+      "auc": 0.6750945906505786
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 712,
+      "accuracy": 0.6932814021421616,
+      "tp": 115,
+      "tn": 597,
+      "sensitivity": 0.3248587570621469,
+      "specificity": 0.8870728083209509,
+      "auc": 0.7148970374661059
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 272,
+      "accuracy": 0.5573770491803278,
+      "tp": 61,
+      "tn": 211,
+      "sensitivity": 0.22592592592592592,
+      "specificity": 0.9678899082568807,
+      "auc": 0.7308868501529052
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 175,
+      "accuracy": 0.5627009646302251,
+      "tp": 33,
+      "tn": 142,
+      "sensitivity": 0.22,
+      "specificity": 0.8819875776397516,
+      "auc": 0.6327950310559006
+     }
+    }
+   },
+   "song_raw_single": {
+    "macro": 0.618767058592018,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 749,
+      "accuracy": 0.6020900321543409,
+      "tp": 383,
+      "tn": 366,
+      "sensitivity": 0.5448079658605974,
+      "specificity": 0.6765249537892791,
+      "auc": 0.6752444632588616
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 720,
+      "accuracy": 0.7010710808179162,
+      "tp": 96,
+      "tn": 624,
+      "sensitivity": 0.2711864406779661,
+      "specificity": 0.9271916790490342,
+      "auc": 0.7347151215990464
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 302,
+      "accuracy": 0.6188524590163934,
+      "tp": 115,
+      "tn": 187,
+      "sensitivity": 0.42592592592592593,
+      "specificity": 0.8577981651376146,
+      "auc": 0.7259768943255182
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 172,
+      "accuracy": 0.5530546623794212,
+      "tp": 40,
+      "tn": 132,
+      "sensitivity": 0.26666666666666666,
+      "specificity": 0.8198757763975155,
+      "auc": 0.6365217391304347
+     }
+    }
+   },
+   "song_pitch": {
+    "macro": 0.5757110273421479,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 685,
+      "accuracy": 0.5506430868167203,
+      "tp": 439,
+      "tn": 246,
+      "sensitivity": 0.6244665718349929,
+      "specificity": 0.45471349353049906,
+      "auc": 0.6026864007698719
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 617,
+      "accuracy": 0.6007789678675755,
+      "tp": 184,
+      "tn": 433,
+      "sensitivity": 0.519774011299435,
+      "specificity": 0.6433878157503715,
+      "auc": 0.6332636562822677
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_group_rank": {
+    "macro": 0.8270039943223956,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 1032,
+      "accuracy": 0.8295819935691319,
+      "tp": 599,
+      "tn": 433,
+      "sensitivity": 0.8520625889046942,
+      "specificity": 0.800369685767098,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 883,
+      "accuracy": 0.8597857838364168,
+      "tp": 288,
+      "tn": 595,
+      "sensitivity": 0.8135593220338984,
+      "specificity": 0.8841010401188707,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 429,
+      "accuracy": 0.8790983606557377,
+      "tp": 235,
+      "tn": 194,
+      "sensitivity": 0.8703703703703703,
+      "specificity": 0.8899082568807339,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 230,
+      "accuracy": 0.7395498392282959,
+      "tp": 107,
+      "tn": 123,
+      "sensitivity": 0.7133333333333334,
+      "specificity": 0.7639751552795031,
+      "auc": null
+     }
+    }
+   },
+   "perch_single_rank": {
+    "macro": 0.7549195305503192,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 1017,
+      "accuracy": 0.817524115755627,
+      "tp": 597,
+      "tn": 420,
+      "sensitivity": 0.8492176386913229,
+      "specificity": 0.7763401109057301,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 813,
+      "accuracy": 0.7916260954235638,
+      "tp": 282,
+      "tn": 531,
+      "sensitivity": 0.7966101694915254,
+      "specificity": 0.7890044576523031,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 431,
+      "accuracy": 0.8831967213114754,
+      "tp": 237,
+      "tn": 194,
+      "sensitivity": 0.8777777777777778,
+      "specificity": 0.8899082568807339,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 164,
+      "accuracy": 0.5273311897106109,
+      "tp": 69,
+      "tn": 95,
+      "sensitivity": 0.46,
+      "specificity": 0.5900621118012422,
+      "auc": null
+     }
+    }
+   },
+   "perch_pitch_rank": {
+    "macro": 0.5631882109099334,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 735,
+      "accuracy": 0.5908360128617364,
+      "tp": 395,
+      "tn": 340,
+      "sensitivity": 0.561877667140825,
+      "specificity": 0.6284658040665434,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 550,
+      "accuracy": 0.5355404089581305,
+      "tp": 209,
+      "tn": 341,
+      "sensitivity": 0.5903954802259888,
+      "specificity": 0.5066864784546805,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group_rank": {
+    "macro": 0.6226924418462311,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 755,
+      "accuracy": 0.6069131832797428,
+      "tp": 432,
+      "tn": 323,
+      "sensitivity": 0.6145092460881935,
+      "specificity": 0.5970425138632163,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 675,
+      "accuracy": 0.6572541382667965,
+      "tp": 228,
+      "tn": 447,
+      "sensitivity": 0.6440677966101694,
+      "specificity": 0.6641901931649331,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 313,
+      "accuracy": 0.6413934426229508,
+      "tp": 172,
+      "tn": 141,
+      "sensitivity": 0.6370370370370371,
+      "specificity": 0.6467889908256881,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 182,
+      "accuracy": 0.5852090032154341,
+      "tp": 82,
+      "tn": 100,
+      "sensitivity": 0.5466666666666666,
+      "specificity": 0.6211180124223602,
+      "auc": null
+     }
+    }
+   },
+   "song_single_rank": {
+    "macro": 0.6311497913178301,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 763,
+      "accuracy": 0.6133440514469454,
+      "tp": 429,
+      "tn": 334,
+      "sensitivity": 0.6102418207681366,
+      "specificity": 0.6173752310536045,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 665,
+      "accuracy": 0.6475170399221032,
+      "tp": 230,
+      "tn": 435,
+      "sensitivity": 0.6497175141242938,
+      "specificity": 0.6463595839524517,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 317,
+      "accuracy": 0.6495901639344263,
+      "tp": 173,
+      "tn": 144,
+      "sensitivity": 0.6407407407407407,
+      "specificity": 0.6605504587155964,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 191,
+      "accuracy": 0.6141479099678456,
+      "tp": 89,
+      "tn": 102,
+      "sensitivity": 0.5933333333333334,
+      "specificity": 0.6335403726708074,
+      "auc": null
+     }
+    }
+   },
+   "song_pitch_rank": {
+    "macro": 0.5842137684449134,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 711,
+      "accuracy": 0.5715434083601286,
+      "tp": 395,
+      "tn": 316,
+      "sensitivity": 0.561877667140825,
+      "specificity": 0.5841035120147874,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 613,
+      "accuracy": 0.5968841285296982,
+      "tp": 226,
+      "tn": 387,
+      "sensitivity": 0.6384180790960452,
+      "specificity": 0.575037147102526,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "species_head": {
+    "macro": 0.9047123576922641,
+    "tasks": {
+     "bird-presence": {
+      "n": 1244,
+      "pos": 703,
+      "hits": 1125,
+      "accuracy": 0.9043408360128617,
+      "tp": 641,
+      "tn": 484,
+      "sensitivity": 0.9118065433854907,
+      "specificity": 0.8946395563770795,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1027,
+      "pos": 354,
+      "hits": 957,
+      "accuracy": 0.9318403115871471,
+      "tp": 339,
+      "tn": 618,
+      "sensitivity": 0.9576271186440678,
+      "specificity": 0.9182763744427934,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 488,
+      "pos": 270,
+      "hits": 440,
+      "accuracy": 0.9016393442622951,
+      "tp": 242,
+      "tn": 198,
+      "sensitivity": 0.8962962962962963,
+      "specificity": 0.908256880733945,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 150,
+      "hits": 274,
+      "accuracy": 0.8810289389067524,
+      "tp": 135,
+      "tn": 139,
+      "sensitivity": 0.9,
+      "specificity": 0.8633540372670807,
+      "auc": null
+     }
+    }
+   }
+  }
+ },
+ "earlier_graph": {
+  "n": 3301,
+  "files": 2755,
+  "species": 1012,
+  "methods": {
+   "perch_group": {
+    "macro": 0.8742267984381549,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1437,
+      "accuracy": 0.8374125874125874,
+      "tp": 817,
+      "tn": 620,
+      "sensitivity": 0.9544392523364486,
+      "specificity": 0.7209302325581395,
+      "auc": 0.9359283307976527
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1444,
+      "accuracy": 0.9110410094637224,
+      "tp": 684,
+      "tn": 760,
+      "sensitivity": 0.8691232528589581,
+      "specificity": 0.9523809523809523,
+      "auc": 0.9580240308522259
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_single": {
+    "macro": 0.7714165434985625,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1462,
+      "accuracy": 0.8519813519813519,
+      "tp": 729,
+      "tn": 733,
+      "sensitivity": 0.8516355140186916,
+      "specificity": 0.8523255813953489,
+      "auc": 0.9253640512931971
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1095,
+      "accuracy": 0.6908517350157729,
+      "tp": 372,
+      "tn": 723,
+      "sensitivity": 0.4726810673443456,
+      "specificity": 0.9060150375939849,
+      "auc": 0.9206768509583998
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_raw_group": {
+    "macro": 0.8593497459428059,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1426,
+      "accuracy": 0.831002331002331,
+      "tp": 777,
+      "tn": 649,
+      "sensitivity": 0.9077102803738317,
+      "specificity": 0.7546511627906977,
+      "auc": 0.8990803629645729
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1407,
+      "accuracy": 0.8876971608832808,
+      "tp": 640,
+      "tn": 767,
+      "sensitivity": 0.8132147395171537,
+      "specificity": 0.9611528822055138,
+      "auc": 0.9165663523484696
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_raw_single": {
+    "macro": 0.7274139110101255,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1416,
+      "accuracy": 0.8251748251748252,
+      "tp": 666,
+      "tn": 750,
+      "sensitivity": 0.7780373831775701,
+      "specificity": 0.872093023255814,
+      "auc": 0.8528431319278418
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 998,
+      "accuracy": 0.6296529968454259,
+      "tp": 303,
+      "tn": 695,
+      "sensitivity": 0.3850063532401525,
+      "specificity": 0.8709273182957393,
+      "auc": 0.863375879342575
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_pitch": {
+    "macro": 0.5410081768914576,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 917,
+      "accuracy": 0.5343822843822844,
+      "tp": 821,
+      "tn": 96,
+      "sensitivity": 0.9591121495327103,
+      "specificity": 0.11162790697674418,
+      "auc": 0.5485526244294718
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 868,
+      "accuracy": 0.5476340694006309,
+      "tp": 97,
+      "tn": 771,
+      "sensitivity": 0.12325285895806862,
+      "specificity": 0.9661654135338346,
+      "auc": 0.4798814061838204
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group": {
+    "macro": 0.5725730368474848,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1021,
+      "accuracy": 0.594988344988345,
+      "tp": 679,
+      "tn": 342,
+      "sensitivity": 0.7932242990654206,
+      "specificity": 0.39767441860465114,
+      "auc": 0.7031283960008694
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 872,
+      "accuracy": 0.5501577287066246,
+      "tp": 86,
+      "tn": 786,
+      "sensitivity": 0.10927573062261753,
+      "specificity": 0.9849624060150376,
+      "auc": 0.7483177448067436
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_single": {
+    "macro": 0.5837921804798776,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1066,
+      "accuracy": 0.6212121212121212,
+      "tp": 631,
+      "tn": 435,
+      "sensitivity": 0.7371495327102804,
+      "specificity": 0.5058139534883721,
+      "auc": 0.7046946316018257
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 866,
+      "accuracy": 0.546372239747634,
+      "tp": 84,
+      "tn": 782,
+      "sensitivity": 0.10673443456162643,
+      "specificity": 0.9799498746867168,
+      "auc": 0.7470279892870677
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_raw_group": {
+    "macro": 0.6604698403594302,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1183,
+      "accuracy": 0.6893939393939394,
+      "tp": 651,
+      "tn": 532,
+      "sensitivity": 0.7605140186915887,
+      "specificity": 0.6186046511627907,
+      "auc": 0.734674527276679
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1001,
+      "accuracy": 0.6315457413249211,
+      "tp": 277,
+      "tn": 724,
+      "sensitivity": 0.3519695044472681,
+      "specificity": 0.9072681704260651,
+      "auc": 0.7491194632069373
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_raw_single": {
+    "macro": 0.6487161103880347,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1134,
+      "accuracy": 0.6608391608391608,
+      "tp": 497,
+      "tn": 637,
+      "sensitivity": 0.580607476635514,
+      "specificity": 0.7406976744186047,
+      "auc": 0.7268888556835471
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1009,
+      "accuracy": 0.6365930599369085,
+      "tp": 259,
+      "tn": 750,
+      "sensitivity": 0.3290978398983482,
+      "specificity": 0.9398496240601504,
+      "auc": 0.7661060210882988
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_pitch": {
+    "macro": 0.5679520269425632,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 964,
+      "accuracy": 0.5617715617715617,
+      "tp": 563,
+      "tn": 401,
+      "sensitivity": 0.6577102803738317,
+      "specificity": 0.4662790697674419,
+      "auc": 0.6402989839165398
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 910,
+      "accuracy": 0.5741324921135647,
+      "tp": 382,
+      "tn": 528,
+      "sensitivity": 0.48538754764930114,
+      "specificity": 0.6616541353383458,
+      "auc": 0.6419009722527411
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_group_rank": {
+    "macro": 0.8816363709896833,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1483,
+      "accuracy": 0.8642191142191142,
+      "tp": 741,
+      "tn": 742,
+      "sensitivity": 0.8656542056074766,
+      "specificity": 0.8627906976744186,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1425,
+      "accuracy": 0.8990536277602523,
+      "tp": 709,
+      "tn": 716,
+      "sensitivity": 0.9008894536213469,
+      "specificity": 0.8972431077694235,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_single_rank": {
+    "macro": 0.8351871052186509,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1460,
+      "accuracy": 0.8508158508158508,
+      "tp": 732,
+      "tn": 728,
+      "sensitivity": 0.8551401869158879,
+      "specificity": 0.8465116279069768,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1299,
+      "accuracy": 0.8195583596214511,
+      "tp": 646,
+      "tn": 653,
+      "sensitivity": 0.820838627700127,
+      "specificity": 0.818295739348371,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_pitch_rank": {
+    "macro": 0.5440542895590215,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 987,
+      "accuracy": 0.5751748251748252,
+      "tp": 501,
+      "tn": 486,
+      "sensitivity": 0.5852803738317757,
+      "specificity": 0.5651162790697675,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 813,
+      "accuracy": 0.5129337539432177,
+      "tp": 400,
+      "tn": 413,
+      "sensitivity": 0.5082592121982211,
+      "specificity": 0.5175438596491229,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group_rank": {
+    "macro": 0.6634679726162376,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1124,
+      "accuracy": 0.655011655011655,
+      "tp": 565,
+      "tn": 559,
+      "sensitivity": 0.6600467289719626,
+      "specificity": 0.65,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1065,
+      "accuracy": 0.6719242902208202,
+      "tp": 527,
+      "tn": 538,
+      "sensitivity": 0.6696315120711563,
+      "specificity": 0.6741854636591479,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_single_rank": {
+    "macro": 0.6668657577963573,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1127,
+      "accuracy": 0.6567599067599068,
+      "tp": 571,
+      "tn": 556,
+      "sensitivity": 0.6670560747663551,
+      "specificity": 0.6465116279069767,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1073,
+      "accuracy": 0.6769716088328076,
+      "tp": 528,
+      "tn": 545,
+      "sensitivity": 0.6709021601016518,
+      "specificity": 0.6829573934837093,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_pitch_rank": {
+    "macro": 0.587541638172553,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1002,
+      "accuracy": 0.583916083916084,
+      "tp": 507,
+      "tn": 495,
+      "sensitivity": 0.5922897196261683,
+      "specificity": 0.5755813953488372,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 937,
+      "accuracy": 0.591167192429022,
+      "tp": 461,
+      "tn": 476,
+      "sensitivity": 0.5857687420584498,
+      "specificity": 0.5964912280701754,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "species_head": {
+    "macro": 0.938534152493143,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1583,
+      "accuracy": 0.9224941724941725,
+      "tp": 781,
+      "tn": 802,
+      "sensitivity": 0.9123831775700935,
+      "specificity": 0.9325581395348838,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1513,
+      "accuracy": 0.9545741324921135,
+      "tp": 768,
+      "tn": 745,
+      "sensitivity": 0.9758576874205845,
+      "specificity": 0.9335839598997494,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "old_axis": {
+    "macro": 0.8620443699308054,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1432,
+      "accuracy": 0.8344988344988346,
+      "tp": 715,
+      "tn": 717,
+      "sensitivity": 0.8352803738317757,
+      "specificity": 0.8337209302325581,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1410,
+      "accuracy": 0.889589905362776,
+      "tp": 700,
+      "tn": 710,
+      "sensitivity": 0.8894536213468869,
+      "specificity": 0.8897243107769424,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "old_graph": {
+    "macro": 0.8702968167479208,
+    "tasks": {
+     "bird-presence": {
+      "n": 1716,
+      "pos": 856,
+      "hits": 1443,
+      "accuracy": 0.8409090909090909,
+      "tp": 721,
+      "tn": 722,
+      "sensitivity": 0.8422897196261683,
+      "specificity": 0.8395348837209302,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1585,
+      "pos": 787,
+      "hits": 1426,
+      "accuracy": 0.8996845425867508,
+      "tp": 708,
+      "tn": 718,
+      "sensitivity": 0.8996188055908514,
+      "specificity": 0.899749373433584,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   }
+  }
+ },
+ "inat": {
+  "n": 3519,
+  "files": 2488,
+  "species": 869,
+  "methods": {
+   "perch_group": {
+    "macro": 0.6844644867998426,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 1143,
+      "accuracy": 0.8037974683544303,
+      "tp": 496,
+      "tn": 647,
+      "sensitivity": 0.9520153550863724,
+      "specificity": 0.7180910099889012,
+      "auc": 0.9220039154618136
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 1227,
+      "accuracy": 0.9015429831006613,
+      "tp": 749,
+      "tn": 478,
+      "sensitivity": 0.8719441210710128,
+      "specificity": 0.952191235059761,
+      "auc": 0.9570194194119912
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 268,
+      "accuracy": 0.6305882352941177,
+      "tp": 102,
+      "tn": 166,
+      "sensitivity": 0.3953488372093023,
+      "specificity": 0.9940119760479041,
+      "auc": 0.9140788191059741
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 125,
+      "accuracy": 0.40192926045016075,
+      "tp": 0,
+      "tn": 125,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.8068387096774193
+     }
+    }
+   },
+   "perch_single": {
+    "macro": 0.6815366055202031,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 1202,
+      "accuracy": 0.8452883263009845,
+      "tp": 439,
+      "tn": 763,
+      "sensitivity": 0.8426103646833013,
+      "specificity": 0.8468368479467259,
+      "auc": 0.9124112470468939
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 865,
+      "accuracy": 0.6355620867009552,
+      "tp": 405,
+      "tn": 460,
+      "sensitivity": 0.47147846332945287,
+      "specificity": 0.9163346613545816,
+      "auc": 0.9236488272752993
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 327,
+      "accuracy": 0.7694117647058824,
+      "tp": 167,
+      "tn": 160,
+      "sensitivity": 0.6472868217054264,
+      "specificity": 0.9580838323353293,
+      "auc": 0.9099707561620944
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 148,
+      "accuracy": 0.4758842443729904,
+      "tp": 31,
+      "tn": 117,
+      "sensitivity": 0.16666666666666666,
+      "specificity": 0.936,
+      "auc": 0.5893763440860215
+     }
+    }
+   },
+   "perch_raw_group": {
+    "macro": 0.7034185352988316,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 1130,
+      "accuracy": 0.7946554149085795,
+      "tp": 454,
+      "tn": 676,
+      "sensitivity": 0.8714011516314779,
+      "specificity": 0.7502774694783574,
+      "auc": 0.8853033843820366
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 1187,
+      "accuracy": 0.8721528288023512,
+      "tp": 704,
+      "tn": 483,
+      "sensitivity": 0.819557625145518,
+      "specificity": 0.9621513944223108,
+      "auc": 0.9213935874662004
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 292,
+      "accuracy": 0.6870588235294117,
+      "tp": 126,
+      "tn": 166,
+      "sensitivity": 0.4883720930232558,
+      "specificity": 0.9940119760479041,
+      "auc": 0.8603258599080907
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 143,
+      "accuracy": 0.45980707395498394,
+      "tp": 25,
+      "tn": 118,
+      "sensitivity": 0.13440860215053763,
+      "specificity": 0.944,
+      "auc": 0.7361720430107527
+     }
+    }
+   },
+   "perch_raw_single": {
+    "macro": 0.6654886207032628,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 1176,
+      "accuracy": 0.8270042194092827,
+      "tp": 398,
+      "tn": 778,
+      "sensitivity": 0.763915547024952,
+      "specificity": 0.8634850166481687,
+      "auc": 0.8321006090481678
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 780,
+      "accuracy": 0.5731080088170463,
+      "tp": 331,
+      "tn": 449,
+      "sensitivity": 0.3853317811408615,
+      "specificity": 0.8944223107569721,
+      "auc": 0.8713098711092765
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 319,
+      "accuracy": 0.7505882352941177,
+      "tp": 165,
+      "tn": 154,
+      "sensitivity": 0.6395348837209303,
+      "specificity": 0.9221556886227545,
+      "auc": 0.8865872905352087
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 159,
+      "accuracy": 0.5112540192926045,
+      "tp": 45,
+      "tn": 114,
+      "sensitivity": 0.24193548387096775,
+      "specificity": 0.912,
+      "auc": 0.6114838709677419
+     }
+    }
+   },
+   "perch_pitch": {
+    "macro": 0.4238077817770709,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 592,
+      "accuracy": 0.41631504922644164,
+      "tp": 496,
+      "tn": 96,
+      "sensitivity": 0.9520153550863724,
+      "specificity": 0.10654827968923418,
+      "auc": 0.48208537751826186
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 587,
+      "accuracy": 0.4313005143277002,
+      "tp": 107,
+      "tn": 480,
+      "sensitivity": 0.12456344586728754,
+      "specificity": 0.9561752988047809,
+      "auc": 0.43124591274019175
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group": {
+    "macro": 0.4670635132598407,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 712,
+      "accuracy": 0.5007032348804501,
+      "tp": 351,
+      "tn": 361,
+      "sensitivity": 0.6737044145873321,
+      "specificity": 0.40066592674805773,
+      "auc": 0.5923531329020219
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 586,
+      "accuracy": 0.4305657604702425,
+      "tp": 92,
+      "tn": 494,
+      "sensitivity": 0.10710128055878929,
+      "specificity": 0.9840637450199203,
+      "auc": 0.7186689794952901
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 211,
+      "accuracy": 0.4964705882352941,
+      "tp": 44,
+      "tn": 167,
+      "sensitivity": 0.17054263565891473,
+      "specificity": 1.0,
+      "auc": 0.690920484612171
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 137,
+      "accuracy": 0.4405144694533762,
+      "tp": 49,
+      "tn": 88,
+      "sensitivity": 0.26344086021505375,
+      "specificity": 0.704,
+      "auc": 0.5233548387096775
+     }
+    }
+   },
+   "song_single": {
+    "macro": 0.48459038570504964,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 769,
+      "accuracy": 0.5407876230661041,
+      "tp": 313,
+      "tn": 456,
+      "sensitivity": 0.6007677543186181,
+      "specificity": 0.5061043285238623,
+      "auc": 0.5752235200385155
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 580,
+      "accuracy": 0.426157237325496,
+      "tp": 90,
+      "tn": 490,
+      "sensitivity": 0.10477299185098952,
+      "specificity": 0.9760956175298805,
+      "auc": 0.7080710916520182
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 227,
+      "accuracy": 0.5341176470588235,
+      "tp": 62,
+      "tn": 165,
+      "sensitivity": 0.24031007751937986,
+      "specificity": 0.9880239520958084,
+      "auc": 0.687926472636123
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 136,
+      "accuracy": 0.43729903536977494,
+      "tp": 53,
+      "tn": 83,
+      "sensitivity": 0.2849462365591398,
+      "specificity": 0.664,
+      "auc": 0.4955698924731183
+     }
+    }
+   },
+   "song_raw_group": {
+    "macro": 0.5364390606051712,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 896,
+      "accuracy": 0.630098452883263,
+      "tp": 337,
+      "tn": 559,
+      "sensitivity": 0.6468330134357005,
+      "specificity": 0.6204217536071032,
+      "auc": 0.6596051305757519
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 750,
+      "accuracy": 0.5510653930933137,
+      "tp": 303,
+      "tn": 447,
+      "sensitivity": 0.35273573923166474,
+      "specificity": 0.8904382470119522,
+      "auc": 0.7164543224076917
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 220,
+      "accuracy": 0.5176470588235295,
+      "tp": 56,
+      "tn": 164,
+      "sensitivity": 0.21705426356589147,
+      "specificity": 0.9820359281437125,
+      "auc": 0.6613517151743026
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 139,
+      "accuracy": 0.44694533762057875,
+      "tp": 38,
+      "tn": 101,
+      "sensitivity": 0.20430107526881722,
+      "specificity": 0.808,
+      "auc": 0.5410537634408602
+     }
+    }
+   },
+   "song_raw_single": {
+    "macro": 0.5518674135035332,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 905,
+      "accuracy": 0.6364275668073136,
+      "tp": 241,
+      "tn": 664,
+      "sensitivity": 0.46257197696737046,
+      "specificity": 0.7369589345172031,
+      "auc": 0.6406519946913325
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 745,
+      "accuracy": 0.547391623806025,
+      "tp": 282,
+      "tn": 463,
+      "sensitivity": 0.32828870779976715,
+      "specificity": 0.9223107569721115,
+      "auc": 0.7352812266649351
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 241,
+      "accuracy": 0.5670588235294117,
+      "tp": 95,
+      "tn": 146,
+      "sensitivity": 0.3682170542635659,
+      "specificity": 0.874251497005988,
+      "auc": 0.6555377616859305
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 142,
+      "accuracy": 0.4565916398713826,
+      "tp": 51,
+      "tn": 91,
+      "sensitivity": 0.27419354838709675,
+      "specificity": 0.728,
+      "auc": 0.5323870967741936
+     }
+    }
+   },
+   "song_pitch": {
+    "macro": 0.49372358993914256,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 678,
+      "accuracy": 0.4767932489451477,
+      "tp": 261,
+      "tn": 417,
+      "sensitivity": 0.5009596928982726,
+      "specificity": 0.462819089900111,
+      "auc": 0.5001448593053996
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 695,
+      "accuracy": 0.5106539309331374,
+      "tp": 419,
+      "tn": 276,
+      "sensitivity": 0.48777648428405124,
+      "specificity": 0.549800796812749,
+      "auc": 0.5370462271983081
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_group_rank": {
+    "macro": 0.8363305137398845,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 1201,
+      "accuracy": 0.8445850914205345,
+      "tp": 432,
+      "tn": 769,
+      "sensitivity": 0.8291746641074856,
+      "specificity": 0.853496115427303,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 1231,
+      "accuracy": 0.9044819985304923,
+      "tp": 778,
+      "tn": 453,
+      "sensitivity": 0.9057043073341094,
+      "specificity": 0.9023904382470119,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 360,
+      "accuracy": 0.8470588235294118,
+      "tp": 219,
+      "tn": 141,
+      "sensitivity": 0.8488372093023255,
+      "specificity": 0.844311377245509,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 233,
+      "accuracy": 0.7491961414790996,
+      "tp": 140,
+      "tn": 93,
+      "sensitivity": 0.7526881720430108,
+      "specificity": 0.744,
+      "auc": null
+     }
+    }
+   },
+   "perch_single_rank": {
+    "macro": 0.7571724516771243,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 1189,
+      "accuracy": 0.8361462728551337,
+      "tp": 431,
+      "tn": 758,
+      "sensitivity": 0.8272552783109405,
+      "specificity": 0.8412874583795783,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 1115,
+      "accuracy": 0.8192505510653931,
+      "tp": 708,
+      "tn": 407,
+      "sensitivity": 0.8242142025611175,
+      "specificity": 0.8107569721115537,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 365,
+      "accuracy": 0.8588235294117647,
+      "tp": 220,
+      "tn": 145,
+      "sensitivity": 0.8527131782945736,
+      "specificity": 0.8682634730538922,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 160,
+      "accuracy": 0.5144694533762058,
+      "tp": 105,
+      "tn": 55,
+      "sensitivity": 0.5645161290322581,
+      "specificity": 0.44,
+      "auc": null
+     }
+    }
+   },
+   "perch_pitch_rank": {
+    "macro": 0.5060557772218037,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 758,
+      "accuracy": 0.5330520393811533,
+      "tp": 249,
+      "tn": 509,
+      "sensitivity": 0.4779270633397313,
+      "specificity": 0.564927857935627,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 652,
+      "accuracy": 0.4790595150624541,
+      "tp": 437,
+      "tn": 215,
+      "sensitivity": 0.5087310826542492,
+      "specificity": 0.42828685258964144,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group_rank": {
+    "macro": 0.6141665328732236,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 860,
+      "accuracy": 0.6047819971870605,
+      "tp": 278,
+      "tn": 582,
+      "sensitivity": 0.5335892514395394,
+      "specificity": 0.6459489456159823,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 894,
+      "accuracy": 0.65686994856723,
+      "tp": 579,
+      "tn": 315,
+      "sensitivity": 0.6740395809080326,
+      "specificity": 0.6274900398406374,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 266,
+      "accuracy": 0.6258823529411764,
+      "tp": 150,
+      "tn": 116,
+      "sensitivity": 0.5813953488372093,
+      "specificity": 0.6946107784431138,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 177,
+      "accuracy": 0.5691318327974276,
+      "tp": 120,
+      "tn": 57,
+      "sensitivity": 0.6451612903225806,
+      "specificity": 0.456,
+      "auc": null
+     }
+    }
+   },
+   "song_single_rank": {
+    "macro": 0.6066428512793935,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 847,
+      "accuracy": 0.5956399437412095,
+      "tp": 263,
+      "tn": 584,
+      "sensitivity": 0.5047984644913628,
+      "specificity": 0.6481687014428413,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 899,
+      "accuracy": 0.6605437178545187,
+      "tp": 582,
+      "tn": 317,
+      "sensitivity": 0.6775320139697323,
+      "specificity": 0.6314741035856574,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 261,
+      "accuracy": 0.6141176470588235,
+      "tp": 153,
+      "tn": 108,
+      "sensitivity": 0.5930232558139535,
+      "specificity": 0.6467065868263473,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 173,
+      "accuracy": 0.5562700964630225,
+      "tp": 117,
+      "tn": 56,
+      "sensitivity": 0.6290322580645161,
+      "specificity": 0.448,
+      "auc": null
+     }
+    }
+   },
+   "song_pitch_rank": {
+    "macro": 0.527804904766186,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 730,
+      "accuracy": 0.5133614627285513,
+      "tp": 211,
+      "tn": 519,
+      "sensitivity": 0.4049904030710173,
+      "specificity": 0.5760266370699223,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 738,
+      "accuracy": 0.5422483468038207,
+      "tp": 502,
+      "tn": 236,
+      "sensitivity": 0.5844004656577415,
+      "specificity": 0.4701195219123506,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "species_head": {
+    "macro": 0.9153561167297986,
+    "tasks": {
+     "bird-presence": {
+      "n": 1422,
+      "pos": 521,
+      "hits": 1293,
+      "accuracy": 0.9092827004219409,
+      "tp": 458,
+      "tn": 835,
+      "sensitivity": 0.8790786948176583,
+      "specificity": 0.9267480577136515,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 1361,
+      "pos": 859,
+      "hits": 1295,
+      "accuracy": 0.9515062454077884,
+      "tp": 838,
+      "tn": 457,
+      "sensitivity": 0.9755529685681025,
+      "specificity": 0.9103585657370518,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 425,
+      "pos": 258,
+      "hits": 384,
+      "accuracy": 0.9035294117647059,
+      "tp": 233,
+      "tn": 151,
+      "sensitivity": 0.9031007751937985,
+      "specificity": 0.9041916167664671,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 311,
+      "pos": 186,
+      "hits": 279,
+      "accuracy": 0.8971061093247589,
+      "tp": 173,
+      "tn": 106,
+      "sensitivity": 0.9301075268817204,
+      "specificity": 0.848,
+      "auc": null
+     }
+    }
+   }
+  }
+ },
+ "xc": {
+  "n": 1205,
+  "files": 1086,
+  "species": 540,
+  "methods": {
+   "perch_group": {
+    "macro": 0.8744743427651146,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 442,
+      "accuracy": 0.91701244813278,
+      "tp": 410,
+      "tn": 32,
+      "sensitivity": 0.9557109557109557,
+      "specificity": 0.6037735849056604,
+      "auc": 0.9645951532743986
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 395,
+      "accuracy": 0.9382422802850356,
+      "tp": 19,
+      "tn": 376,
+      "sensitivity": 0.7307692307692307,
+      "specificity": 0.9518987341772152,
+      "auc": 0.9386562804284323
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 160,
+      "accuracy": 0.8648648648648649,
+      "tp": 23,
+      "tn": 137,
+      "sensitivity": 0.5,
+      "specificity": 0.9856115107913669,
+      "auc": 0.9791992492962152
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 91,
+      "accuracy": 0.7777777777777778,
+      "tp": 0,
+      "tn": 91,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "auc": 0.9298393913778529
+     }
+    }
+   },
+   "perch_single": {
+    "macro": 0.8718552781811078,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 417,
+      "accuracy": 0.8651452282157677,
+      "tp": 371,
+      "tn": 46,
+      "sensitivity": 0.8648018648018648,
+      "specificity": 0.8679245283018868,
+      "auc": 0.9477063816686458
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 373,
+      "accuracy": 0.8859857482185273,
+      "tp": 18,
+      "tn": 355,
+      "sensitivity": 0.6923076923076923,
+      "specificity": 0.8987341772151899,
+      "auc": 0.9287244401168452
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 171,
+      "accuracy": 0.9243243243243243,
+      "tp": 36,
+      "tn": 135,
+      "sensitivity": 0.782608695652174,
+      "specificity": 0.9712230215827338,
+      "auc": 0.9796684391617141
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 95,
+      "accuracy": 0.811965811965812,
+      "tp": 4,
+      "tn": 91,
+      "sensitivity": 0.15384615384615385,
+      "specificity": 1.0,
+      "auc": 0.8106508875739645
+     }
+    }
+   },
+   "perch_raw_group": {
+    "macro": 0.8927814188870162,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 438,
+      "accuracy": 0.9087136929460581,
+      "tp": 407,
+      "tn": 31,
+      "sensitivity": 0.9487179487179487,
+      "specificity": 0.5849056603773585,
+      "auc": 0.9061661608831421
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 399,
+      "accuracy": 0.9477434679334917,
+      "tp": 19,
+      "tn": 380,
+      "sensitivity": 0.7307692307692307,
+      "specificity": 0.9620253164556962,
+      "auc": 0.9075949367088607
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 167,
+      "accuracy": 0.9027027027027027,
+      "tp": 32,
+      "tn": 135,
+      "sensitivity": 0.6956521739130435,
+      "specificity": 0.9712230215827338,
+      "auc": 0.9449483891147952
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 95,
+      "accuracy": 0.811965811965812,
+      "tp": 4,
+      "tn": 91,
+      "sensitivity": 0.15384615384615385,
+      "specificity": 1.0,
+      "auc": 0.893491124260355
+     }
+    }
+   },
+   "perch_raw_single": {
+    "macro": 0.8338053992591203,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 384,
+      "accuracy": 0.7966804979253111,
+      "tp": 335,
+      "tn": 49,
+      "sensitivity": 0.7808857808857809,
+      "specificity": 0.9245283018867925,
+      "auc": 0.8627347495272023
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 355,
+      "accuracy": 0.8432304038004751,
+      "tp": 17,
+      "tn": 338,
+      "sensitivity": 0.6538461538461539,
+      "specificity": 0.8556962025316456,
+      "auc": 0.8875365141187926
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 165,
+      "accuracy": 0.8918918918918919,
+      "tp": 35,
+      "tn": 130,
+      "sensitivity": 0.7608695652173914,
+      "specificity": 0.935251798561151,
+      "auc": 0.9466687519549578
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 94,
+      "accuracy": 0.8034188034188035,
+      "tp": 4,
+      "tn": 90,
+      "sensitivity": 0.15384615384615385,
+      "specificity": 0.989010989010989,
+      "auc": 0.6821639898562976
+     }
+    }
+   },
+   "perch_pitch": {
+    "macro": 0.8954549038546831,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 419,
+      "accuracy": 0.8692946058091287,
+      "tp": 415,
+      "tn": 4,
+      "sensitivity": 0.9673659673659674,
+      "specificity": 0.07547169811320754,
+      "auc": 0.7330342613361481
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 388,
+      "accuracy": 0.9216152019002375,
+      "tp": 2,
+      "tn": 386,
+      "sensitivity": 0.07692307692307693,
+      "specificity": 0.9772151898734177,
+      "auc": 0.5788704965920156
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group": {
+    "macro": 0.8274625746260167,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 404,
+      "accuracy": 0.8381742738589212,
+      "tp": 390,
+      "tn": 14,
+      "sensitivity": 0.9090909090909091,
+      "specificity": 0.2641509433962264,
+      "auc": 0.7739367550688305
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 393,
+      "accuracy": 0.9334916864608076,
+      "tp": 5,
+      "tn": 388,
+      "sensitivity": 0.19230769230769232,
+      "specificity": 0.9822784810126582,
+      "auc": 0.8601752677702045
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 147,
+      "accuracy": 0.7945945945945946,
+      "tp": 11,
+      "tn": 136,
+      "sensitivity": 0.2391304347826087,
+      "specificity": 0.9784172661870504,
+      "auc": 0.8986549890522365
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 87,
+      "accuracy": 0.7435897435897436,
+      "tp": 5,
+      "tn": 82,
+      "sensitivity": 0.19230769230769232,
+      "specificity": 0.9010989010989011,
+      "auc": 0.7202028740490279
+     }
+    }
+   },
+   "song_single": {
+    "macro": 0.8213401477911979,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 396,
+      "accuracy": 0.8215767634854771,
+      "tp": 374,
+      "tn": 22,
+      "sensitivity": 0.8717948717948718,
+      "specificity": 0.41509433962264153,
+      "auc": 0.794607907815455
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 391,
+      "accuracy": 0.9287410926365796,
+      "tp": 6,
+      "tn": 385,
+      "sensitivity": 0.23076923076923078,
+      "specificity": 0.9746835443037974,
+      "auc": 0.8468354430379746
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 148,
+      "accuracy": 0.8,
+      "tp": 17,
+      "tn": 131,
+      "sensitivity": 0.3695652173913043,
+      "specificity": 0.9424460431654677,
+      "auc": 0.8888020018767595
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 86,
+      "accuracy": 0.7350427350427351,
+      "tp": 5,
+      "tn": 81,
+      "sensitivity": 0.19230769230769232,
+      "specificity": 0.8901098901098901,
+      "auc": 0.7383770076077768
+     }
+    }
+   },
+   "song_raw_group": {
+    "macro": 0.8198461955013734,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 402,
+      "accuracy": 0.8340248962655602,
+      "tp": 375,
+      "tn": 27,
+      "sensitivity": 0.8741258741258742,
+      "specificity": 0.5094339622641509,
+      "auc": 0.7785547785547785
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 377,
+      "accuracy": 0.8954869358669834,
+      "tp": 15,
+      "tn": 362,
+      "sensitivity": 0.5769230769230769,
+      "specificity": 0.9164556962025316,
+      "auc": 0.8786270691333983
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 146,
+      "accuracy": 0.7891891891891892,
+      "tp": 13,
+      "tn": 133,
+      "sensitivity": 0.2826086956521739,
+      "specificity": 0.9568345323741008,
+      "auc": 0.8842664998436034
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 89,
+      "accuracy": 0.7606837606837606,
+      "tp": 5,
+      "tn": 84,
+      "sensitivity": 0.19230769230769232,
+      "specificity": 0.9230769230769231,
+      "auc": 0.746196111580727
+     }
+    }
+   },
+   "song_raw_single": {
+    "macro": 0.7959463110210688,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 340,
+      "accuracy": 0.7053941908713693,
+      "tp": 299,
+      "tn": 41,
+      "sensitivity": 0.696969696969697,
+      "specificity": 0.7735849056603774,
+      "auc": 0.8217882746184633
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 389,
+      "accuracy": 0.9239904988123515,
+      "tp": 14,
+      "tn": 375,
+      "sensitivity": 0.5384615384615384,
+      "specificity": 0.9493670886075949,
+      "auc": 0.8602726387536515
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 150,
+      "accuracy": 0.8108108108108109,
+      "tp": 31,
+      "tn": 119,
+      "sensitivity": 0.6739130434782609,
+      "specificity": 0.8561151079136691,
+      "auc": 0.8722239599624648
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 87,
+      "accuracy": 0.7435897435897436,
+      "tp": 5,
+      "tn": 82,
+      "sensitivity": 0.19230769230769232,
+      "specificity": 0.9010989010989011,
+      "auc": 0.7578191039729502
+     }
+    }
+   },
+   "song_pitch": {
+    "macro": 0.7571899547609426,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 367,
+      "accuracy": 0.7614107883817427,
+      "tp": 348,
+      "tn": 19,
+      "sensitivity": 0.8111888111888111,
+      "specificity": 0.3584905660377358,
+      "auc": 0.6996965298852091
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 317,
+      "accuracy": 0.7529691211401425,
+      "tp": 12,
+      "tn": 305,
+      "sensitivity": 0.46153846153846156,
+      "specificity": 0.7721518987341772,
+      "auc": 0.7487828627069133
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "perch_group_rank": {
+    "macro": 0.8892885501269511,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 437,
+      "accuracy": 0.9066390041493776,
+      "tp": 387,
+      "tn": 50,
+      "sensitivity": 0.9020979020979021,
+      "specificity": 0.9433962264150944,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 376,
+      "accuracy": 0.8931116389548693,
+      "tp": 21,
+      "tn": 355,
+      "sensitivity": 0.8076923076923077,
+      "specificity": 0.8987341772151899,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 167,
+      "accuracy": 0.9027027027027027,
+      "tp": 45,
+      "tn": 122,
+      "sensitivity": 0.9782608695652174,
+      "specificity": 0.8776978417266187,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 100,
+      "accuracy": 0.8547008547008547,
+      "tp": 24,
+      "tn": 76,
+      "sensitivity": 0.9230769230769231,
+      "specificity": 0.8351648351648352,
+      "auc": null
+     }
+    }
+   },
+   "perch_single_rank": {
+    "macro": 0.8453497012596075,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 427,
+      "accuracy": 0.8858921161825726,
+      "tp": 379,
+      "tn": 48,
+      "sensitivity": 0.8834498834498834,
+      "specificity": 0.9056603773584906,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 349,
+      "accuracy": 0.828978622327791,
+      "tp": 22,
+      "tn": 327,
+      "sensitivity": 0.8461538461538461,
+      "specificity": 0.8278481012658228,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 166,
+      "accuracy": 0.8972972972972973,
+      "tp": 46,
+      "tn": 120,
+      "sensitivity": 1.0,
+      "specificity": 0.8633093525179856,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 90,
+      "accuracy": 0.7692307692307693,
+      "tp": 18,
+      "tn": 72,
+      "sensitivity": 0.6923076923076923,
+      "specificity": 0.7912087912087912,
+      "auc": null
+     }
+    }
+   },
+   "perch_pitch_rank": {
+    "macro": 0.6551113235627483,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 335,
+      "accuracy": 0.6950207468879668,
+      "tp": 297,
+      "tn": 38,
+      "sensitivity": 0.6923076923076923,
+      "specificity": 0.7169811320754716,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 259,
+      "accuracy": 0.6152019002375297,
+      "tp": 15,
+      "tn": 244,
+      "sensitivity": 0.5769230769230769,
+      "specificity": 0.6177215189873417,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "song_group_rank": {
+    "macro": 0.7284617688447732,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 362,
+      "accuracy": 0.7510373443983402,
+      "tp": 334,
+      "tn": 28,
+      "sensitivity": 0.7785547785547785,
+      "specificity": 0.5283018867924528,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 317,
+      "accuracy": 0.7529691211401425,
+      "tp": 22,
+      "tn": 295,
+      "sensitivity": 0.8461538461538461,
+      "specificity": 0.7468354430379747,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 128,
+      "accuracy": 0.6918918918918919,
+      "tp": 45,
+      "tn": 83,
+      "sensitivity": 0.9782608695652174,
+      "specificity": 0.5971223021582733,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 84,
+      "accuracy": 0.717948717948718,
+      "tp": 8,
+      "tn": 76,
+      "sensitivity": 0.3076923076923077,
+      "specificity": 0.8351648351648352,
+      "auc": null
+     }
+    }
+   },
+   "song_single_rank": {
+    "macro": 0.7506363998193372,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 384,
+      "accuracy": 0.7966804979253111,
+      "tp": 353,
+      "tn": 31,
+      "sensitivity": 0.8228438228438228,
+      "specificity": 0.5849056603773585,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 312,
+      "accuracy": 0.7410926365795725,
+      "tp": 19,
+      "tn": 293,
+      "sensitivity": 0.7307692307692307,
+      "specificity": 0.7417721518987341,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 135,
+      "accuracy": 0.7297297297297297,
+      "tp": 43,
+      "tn": 92,
+      "sensitivity": 0.9347826086956522,
+      "specificity": 0.6618705035971223,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 86,
+      "accuracy": 0.7350427350427351,
+      "tp": 9,
+      "tn": 77,
+      "sensitivity": 0.34615384615384615,
+      "specificity": 0.8461538461538461,
+      "auc": null
+     }
+    }
+   },
+   "song_pitch_rank": {
+    "macro": 0.7315273849065158,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 356,
+      "accuracy": 0.7385892116182573,
+      "tp": 331,
+      "tn": 25,
+      "sensitivity": 0.7715617715617715,
+      "specificity": 0.4716981132075472,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 305,
+      "accuracy": 0.7244655581947743,
+      "tp": 17,
+      "tn": 288,
+      "sensitivity": 0.6538461538461539,
+      "specificity": 0.7291139240506329,
+      "auc": null
+     },
+     "insect-presence": null,
+     "mammal-presence": null
+    }
+   },
+   "species_head": {
+    "macro": 0.9324195110839733,
+    "tasks": {
+     "bird-presence": {
+      "n": 482,
+      "pos": 429,
+      "hits": 459,
+      "accuracy": 0.9522821576763485,
+      "tp": 409,
+      "tn": 50,
+      "sensitivity": 0.9533799533799534,
+      "specificity": 0.9433962264150944,
+      "auc": null
+     },
+     "amphibian-presence": {
+      "n": 421,
+      "pos": 26,
+      "hits": 401,
+      "accuracy": 0.9524940617577197,
+      "tp": 25,
+      "tn": 376,
+      "sensitivity": 0.9615384615384616,
+      "specificity": 0.9518987341772152,
+      "auc": null
+     },
+     "insect-presence": {
+      "n": 185,
+      "pos": 46,
+      "hits": 170,
+      "accuracy": 0.918918918918919,
+      "tp": 41,
+      "tn": 129,
+      "sensitivity": 0.8913043478260869,
+      "specificity": 0.9280575539568345,
+      "auc": null
+     },
+     "mammal-presence": {
+      "n": 117,
+      "pos": 26,
+      "hits": 106,
+      "accuracy": 0.905982905982906,
+      "tp": 24,
+      "tn": 82,
+      "sensitivity": 0.9230769230769231,
+      "specificity": 0.9010989010989011,
+      "auc": null
+     }
+    }
+   }
+  }
+ }
+}

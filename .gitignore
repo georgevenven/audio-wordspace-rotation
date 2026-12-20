@@ -1,0 +1,46 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.a
+*.dylib
+*.dll
+.pytest_cache/
+.mypy_cache/
+
+# Model weights, audio corpora, and large binary/data caches
+*.gguf
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.bin
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.npz
+*.npy
+*.parquet
+*.sqlite
+*.db
+*.zip
+*.tar.gz
+*.tgz
+*.gz
+*.jsonl
+*.pdf
+
+# Local caches, vendor toolchains, and scratch outputs
+beans_bridge/cache/
+beans_bridge/models/
+beans_bridge/release/
+beans_bridge/tools/build/
+beans_bridge/tools/ort/
+beans_bridge/tools/llama/
+beans_bridge/tools/pitch/
+beans_bridge/tools/build-tools/
+local_logs/
+*.log
+.DS_Store

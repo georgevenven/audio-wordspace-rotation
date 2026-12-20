@@ -1,0 +1,103 @@
+{
+  "recording": "llb11_01201_2018_05_07_16_00_37",
+  "human_units": 20,
+  "labels": {
+    "10": "A",
+    "14": "B",
+    "6": "C",
+    "7": "D"
+  },
+  "human_sequence": "ABCCCCCCCCDDDDDDAAAA",
+  "grid_upper_bound_20ms": 16,
+  "grid_infeasible_onsets_20ms": [
+    12,
+    13,
+    14,
+    16
+  ],
+  "grid_minimum_boundary_mae_ms": 8.328495314131311,
+  "exact": {
+    "n_units": 20,
+    "voiced_agreement": 0.927,
+    "voiced_iou": 0.9188888888888889,
+    "nmi": 1.0,
+    "ari": 1.0,
+    "shared_frames": 827,
+    "sequence": "ABCCCCCCCCDDDDDDAAAA",
+    "types": 4,
+    "positive_gaps": 12,
+    "label_sequence_match": true,
+    "nearest_grid_edges": 34,
+    "mean_event_iou": 0.8633296624474772,
+    "boundary_mae_ms": 15.95321186741931,
+    "onset_mae_ms": 11.525823382648161,
+    "offset_mae_ms": 20.38060035219046,
+    "prompt_tokens": 4566,
+    "within_20ms": {
+      "onsets": 15,
+      "offsets": 15,
+      "both": 14
+    },
+    "within_50ms": {
+      "onsets": 20,
+      "offsets": 15,
+      "both": 15
+    }
+  },
+  "anchors": {
+    "n_units": 20,
+    "voiced_agreement": 0.908,
+    "voiced_iou": 0.9007551240560949,
+    "nmi": 1.0,
+    "ari": 1.0,
+    "shared_frames": 835,
+    "sequence": "ABCCCCCCCCDDDDDDAAAA",
+    "types": 4,
+    "positive_gaps": 9,
+    "label_sequence_match": true,
+    "nearest_grid_edges": 32,
+    "mean_event_iou": 0.8880045917280086,
+    "boundary_mae_ms": 12.893091432646504,
+    "onset_mae_ms": 20.107396572059507,
+    "offset_mae_ms": 5.678786293233496,
+    "prompt_tokens": 2418,
+    "within_20ms": {
+      "onsets": 12,
+      "offsets": 20,
+      "both": 12
+    },
+    "within_50ms": {
+      "onsets": 18,
+      "offsets": 20,
+      "both": 18
+    }
+  },
+  "intersection": {
+    "n_units": 20,
+    "voiced_agreement": 0.933,
+    "voiced_iou": 0.9226327944572749,
+    "nmi": 1.0,
+    "ari": 1.0,
+    "shared_frames": 799,
+    "sequence": "ABCCCCCCCCDDDDDDAAAA",
+    "types": 4,
+    "positive_gaps": 17,
+    "label_sequence_match": true,
+    "nearest_grid_edges": 39,
+    "mean_event_iou": 0.90974364933486,
+    "boundary_mae_ms": 8.60230483794083,
+    "onset_mae_ms": 11.525823382648161,
+    "offset_mae_ms": 5.678786293233496,
+    "post_hoc": true,
+    "within_20ms": {
+      "onsets": 15,
+      "offsets": 20,
+      "both": 15
+    },
+    "within_50ms": {
+      "onsets": 20,
+      "offsets": 20,
+      "both": 20
+    }
+  }
+}

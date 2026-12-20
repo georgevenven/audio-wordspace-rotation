@@ -1,0 +1,7 @@
+# Timing follow-up
+
+The first six clips suggested that smoothing 5 ms SongMAE states into long code spans destroys individual note boundaries. On those six, we inspected log-mel energy with several smoothing choices. Freeze the simplest unsmoothed rule in note_events.py. Drop the lowest 15 bins, sum the remaining mel energies in linear units, return to dB and threshold at the midpoint of the 5th and 95th percentiles per clip. Keep runs of at least two frames. No species-specific settings or human labels enter the detector.
+
+Assess 100 more recordings per species, excluding all original 12, earlier windows and known code-fit recordings. Keep the first five seconds. Score timing F1 at 20 and 50 ms and event F1 at temporal IoU above 0.5. Use the same routine to estimate how many events could have been marked if limited to the old code boundaries. Report all recordings including failures. These 300 clips receive no Astra calls.
+
+Apply the same timing rule to each of the earlier Astra predictions. A candidate takes the type assigned to its midpoint and is dropped if its midpoint was in a predicted gap. This uses no additional model calls. The original six are exploratory. A separate replication is the six reserved clips from the locked manifest. Check the original effects again there in all four conditions. Include a Ward clustering baseline with the cluster count selected via cosine silhouette, pooling SongMAE features over the automatic energy events. Treat these comparisons as descriptive and keep groups separate.

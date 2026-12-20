@@ -1,0 +1,290 @@
+[
+ {
+  "id": "beans_next_7db69de79a93715c158edce7276b1097",
+  "path": "audio/09/093ecf66b09e549776cdf155ffd6d619096670246bd55465c582b26c770529af.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Barn Swallow producing in this recording? a) Song, b) Alarm call, c) Contact call"
+ },
+ {
+  "id": "beans_next_4ef450f2f1df9504bc4a5098042caaed",
+  "path": "audio/f5/f51940f90437e22da5ea94bdab4866850ae2973cd915bfc2667d2ddb1e90b032.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the common nighthawk producing in this recording? a) Contact call, b) Begging call, c) Booming"
+ },
+ {
+  "id": "beans_next_06b6c85de1b062685a1a163c23273f7d",
+  "path": "audio/11/11c92d4ca141a1648bb5985f213196d433c9a2594e49f25a8b2df4a153312eb7.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Long-billed Curlew making in this recording? a) Song, b) Alarm call, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_949472f172aec868ebc87150e1a59a87",
+  "path": "audio/8d/8d297c62909aa6147eeaba46bf3f9bd101171373644a333e1e1bfd6a2d3801a6.wav",
+  "source": "inaturalist",
+  "options": "What behavior is the American Crow exhibiting in this recording? a) Alarm calling, b) Foraging, c) Begging"
+ },
+ {
+  "id": "beans_next_c53eed97639b753ba8ce6017aa359e2a",
+  "path": "audio/44/44ec326e85686cb241d486c2a13010a6643c416cb233cff62e4318767d1912df.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Snow Goose producing in this recording? a) No vocalization / silent, b) Flight call, c) Song"
+ },
+ {
+  "id": "beans_next_e54dd3ba900e381ebcaa7a149116dd21",
+  "path": "audio/f2/f2d2adbbc5f5770f4ecd19e55d61972d90778cba3bcb6b0410c87dba919ef13b.wav",
+  "source": "inaturalist",
+  "options": "What behavior is the long-eared owl exhibiting in this recording? a) Begging call, b) Adult song, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_406e007bdab2ea0c841a22847ec0382b",
+  "path": "audio/29/2904d25be26c6479602791eaa07e10f406850a2863809da840c3c2aa0910eab7.wav",
+  "source": "xeno-canto",
+  "options": "What is being heard in this recording of a Double-crested Cormorant? a) No vocalization / silent, b) Flight call and wing noise, c) Song"
+ },
+ {
+  "id": "beans_next_2857e75678e5c1ebdd7cb7b680d0f450",
+  "path": "audio/32/32303514fb9abe6c0e98ed50c3ef8194f0b617e8786c8214c8171890cc437aa7.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Nuttall's Woodpecker making in this recording? a) Drumming, b) Flight call, c) Song"
+ },
+ {
+  "id": "beans_next_128b09c070b847b5d65ba98d6c636f17",
+  "path": "audio/bc/bc8ea4bc4d5180b2d8c26411a34c77f34684cfd932cc81681ecda7dfd1a3c2fc.wav",
+  "source": "inaturalist",
+  "options": "Which type of vocalization is the eastern towhee producing in this recording? a) Begging calls, b) Contact/alarm calls, c) Song"
+ },
+ {
+  "id": "beans_next_6ce35896ccbce5446993142a352739c8",
+  "path": "audio/21/2158b67af5926b76c85461fdb10e573738643fd88fa5da6f433d7acaf18bdc6b.wav",
+  "source": "inaturalist",
+  "options": "Which vocalization is the Hutton's vireo producing in this recording? a) No vocalization / silent, b) Song, c) Peewit-peewit call"
+ },
+ {
+  "id": "beans_next_6c9a4ab0563044c8a83caaf1f8a1df0d",
+  "path": "audio/2f/2f8f79953b7a8b72bb7bc30e21a78cda94b8d617f45e99299a0f8651a72bb2cc.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Common Blackbird performing in this recording? a) No vocalization / silent, b) Dawn song, c) Alarm call"
+ },
+ {
+  "id": "beans_next_ae4407de214f09f456c5ba4bb2f7f135",
+  "path": "audio/f6/f6f0cc757b6aa2d4812e055c49e5ce8e95872098e924630b80cb78dcf532e6cf.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the White-winged Tern producing in this recording? a) Song, b) Flight call, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_eb90539b4c39e0a8d5a8783d84b3cbdb",
+  "path": "audio/af/af07b5687060aeb0a105782a88ecb4c8407b8c6817607ed84bec7ca1d9221b29.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the Steller's Jay producing in this recording? a) Song, b) No vocalization / silent, c) Calling"
+ },
+ {
+  "id": "beans_next_3954c68c2c6d61aaa01633cbe0b94a6f",
+  "path": "audio/dc/dcc5107ada4681548e0ca47b63ad8727e8b64438194efa7740d33f454a51e23a.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Cedar Waxwing producing in this recording? a) Alarm call, b) Song, c) Begging call"
+ },
+ {
+  "id": "beans_next_511c108ab6205f9b552e0745d54479a5",
+  "path": "audio/89/8949af9250da9f6890ef9ed90c92d991ebf13161f611a9c7b6b29bda2877b5e2.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the common kingfisher making in this recording? a) No vocalization / silent, b) Flight call, c) Song"
+ },
+ {
+  "id": "beans_next_7bc6f7c5bb6e7c15200b19eb192fe300",
+  "path": "audio/6e/6e82539f897b9bf750a749a75b3befa975451c6a32eed40699a67d574a490619.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Great Spotted Woodpecker producing in this recording? a) Song, b) No vocalization / silent, c) Alarm call"
+ },
+ {
+  "id": "beans_next_5d9f84d4d70eafdee1e99ee2e1761097",
+  "path": "audio/52/527360d7ace2c39e3bb308964f1d5c7faf79338f660fc259a275a56526fd24fb.wav",
+  "source": "inaturalist",
+  "options": "What behavior is the black-billed magpie exhibiting in this recording? a) Begging call, b) Singing, c) Alarm call"
+ },
+ {
+  "id": "beans_next_b346fedbb7710954c6f7cbb0066d02f2",
+  "path": "audio/9a/9af699c0b8074cdc8e38212feb004f4d87f79adf86dfb3809bbf6cd7cc604f0f.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the Fieldfare producing in this recording? a) Alarm call, b) Begging call, c) Song"
+ },
+ {
+  "id": "beans_next_fe36f5d0496905ed768abeb396832f9e",
+  "path": "audio/d6/d6caacd237cce220e2b03a27989e9e153608e47e0e578229be17a811187579ae.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the black-faced cuckoo-shrike producing in this recording? a) Song, b) Quiet bird call, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_1684875862aecba67a12e9505812a095",
+  "path": "audio/7c/7cc1c44dec75debc4e8ec68f681fc4f13da1400db519d3c5e6715824eeef6d1c.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the black coot producing in this recording? a) Song, b) Begging call, c) Alarm call"
+ },
+ {
+  "id": "beans_next_07ef28d0853bbe87660c46da596bd871",
+  "path": "audio/c8/c8dda1931770c3a6fe9f4f719ac004de81ca5018e2a18b85f705956534fd0088.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the Blue Jay producing in this recording? a) Jeer call, b) No vocalization / silent, c) Song"
+ },
+ {
+  "id": "beans_next_c8f23670f38b346a1cd2a57d734c14a5",
+  "path": "audio/e6/e621848fd9930a87a1ef7d46a455b9f36b5f0969e67fccee3ed4cdcf5159b9f6.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Red-shouldered Hawk producing in this recording? a) Song, b) Begging call, c) Alarm call"
+ },
+ {
+  "id": "beans_next_b0e6daa567899dfb1c8c4cf7b2b8f4b6",
+  "path": "audio/43/437df288d63956f7772df8b87a3636d6da2e07dacdf989a50de4e3586da40365.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the Australian Golden Whistler producing in this recording? a) Whipping/pew sound, b) No vocalization / silent, c) Song"
+ },
+ {
+  "id": "beans_next_92aef5b8992a0788ca3c56b56e6d8c70",
+  "path": "audio/0c/0c201fbfb0a0ce340eb1772cf59243a3692e7a31829d2f1fce0eba36a0fd9793.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Blyth's Reed Warbler producing in this recording? a) No vocalization / silent, b) Song, c) Alarm call"
+ },
+ {
+  "id": "beans_next_915a07dfba0f0f3004fc06f6d05037d2",
+  "path": "audio/35/35a7979e1133ef98c1f3de0244ced786a66567ee5bfbfddf1c99b5b81b70dee8.wav",
+  "source": "inaturalist",
+  "options": "Based on the audio, which behavior is the Cape Sparrow exhibiting? a) Alarm call, b) Song, c) Begging call"
+ },
+ {
+  "id": "beans_next_66efb1662e532bbcf582652eadf5e2f1",
+  "path": "audio/64/64835687ecabdb10ffa73edf81a4c170531470bad94d90bbe3bbc1d1eab6f63e.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the black-crested titmouse producing in this recording? a) Song, b) No vocalization / silent, c) Alarm call"
+ },
+ {
+  "id": "beans_next_7bdde5702c60716fa7cff01aecbbbdfe",
+  "path": "audio/09/09c49b4ae176dfb7c345c70d75b1e5b4f817cdcd39ab654b10414ee16f377bde.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Eurasian Wren performing in this recording? a) Alarm call, b) Contact call, c) Dawn song"
+ },
+ {
+  "id": "beans_next_f5334f2af74d8a454d3140a9194cad63",
+  "path": "audio/e3/e33b48d62c8aa4f62f4a5262a2ff57e0d63a0a21004e97222996f2e974a33b42.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the autillo yanqui producing in this recording? a) Song, b) No vocalization / silent, c) Call"
+ },
+ {
+  "id": "beans_next_eea3819cc261bd699763b2312b7a5250",
+  "path": "audio/5e/5eb64767f78bf106b093c6ece06032e8e881783785468f28ffccc5c3e975b60c.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the gray treefrog producing in this recording? a) No vocalization / silent, b) Trill, c) Churr"
+ },
+ {
+  "id": "beans_next_128cb77941e0721b3a488507d70d1ff7",
+  "path": "audio/46/468acd65181bd61329a0d92151399481d9f1ea3e23441254225f8493a3afe338.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Eurasian Teal producing in this recording? a) Song, b) Flight call, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_cf42ea1e06047d49725f99b16134a4ed",
+  "path": "audio/f7/f7ba40ffafdd215d5009d70b179b7184096f6377d19d5f7de7113caab53c1f10.wav",
+  "source": "xeno-canto",
+  "options": "Which type of vocalization is being produced by the Western Grebe in this recording? a) Song, b) Alarm call, c) Begging call"
+ },
+ {
+  "id": "beans_next_cdc2a8da3c523fa3396808949a69410f",
+  "path": "audio/8f/8f12dd7ffb62a7315bc68e29cdebfb495c76055b210fd1b386eae3e057eb1e0f.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the American Coot producing in this recording? a) Alarm call, b) Song, c) Begging call"
+ },
+ {
+  "id": "beans_next_bc7cb503f8edd99b47e22d693e5da6b2",
+  "path": "audio/4f/4fd4d1146db4cff35cf0cbbdc25e990c26818d5c7880d0c62df309af2eeea1c3.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the continental robin producing in this recording? a) Begging call, b) Song, c) Alarm call"
+ },
+ {
+  "id": "beans_next_6843dfaed218a31a65c4011aa0b280f7",
+  "path": "audio/b7/b7590c0f36d90fe8e60dd288c5e29683811b9f9427882f915a8c8c085e8b7170.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the blackbird producing in this recording? a) Begging call, b) Song, c) Alarm call and whistling"
+ },
+ {
+  "id": "beans_next_7d15e8e0ef70e85f98252726a10c7617",
+  "path": "audio/d8/d8167de6157d47cfd456d08bafc97af8f88f7d40d97b1de3830e618bce927cad.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Brown-headed Cowbird producing in this recording? a) Flight call, b) Song, c) Begging call"
+ },
+ {
+  "id": "beans_next_0d8981a8aac3b817235ada2920f835eb",
+  "path": "audio/a6/a60942eddb08f04a8d4972224dac69970a274c8ae5ef287f64b703c662e45c8a.wav",
+  "source": "inaturalist",
+  "options": "Which behavior is being exhibited by the American Crows in this recording? a) Single bird singing, b) Two crows calling back and forth, c) No vocalization"
+ },
+ {
+  "id": "beans_next_ae0e04b6cea71a5cf596c4fed3338d0b",
+  "path": "audio/0b/0ba2d023312fd6f09cf7b48040670767b4ec27571f71f1166fd41a6feb089c72.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Bonaparte's Gull producing in this recording? a) Song, b) Alarm call, c) Flight call"
+ },
+ {
+  "id": "beans_next_66cec2ca67f961f8b362c18e42b6c805",
+  "path": "audio/4d/4db1c565ea9733fd0a867cce9d43899acb7675b78c0558f7cf30f6e552e55e51.wav",
+  "source": "inaturalist",
+  "options": "What is the primary vocalization being produced by the Asian drongo-cuckoo in this recording? a) Song, b) Constant calling, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_b63dbb40b71f43d4f39b9b7e51ac44c3",
+  "path": "audio/b2/b2aed27deac0e2f752d1200ddb7dc0540c337e65761f4e17f8d646ca917fd483.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Black-headed Gull producing in this recording? a) Flight call, b) Song, c) Alarm call"
+ },
+ {
+  "id": "beans_next_bd19231ff4a2f6f36a045314d371b96e",
+  "path": "audio/cc/ccff4d4b2e1dfa4ff345fc28908f654b5acdfa0e02d44b15098bf1053742dd40.wav",
+  "source": "xeno-canto",
+  "options": "What type of acoustic activity is being produced by the Brown Long-eared Bat in this recording? a) Social call, b) Echolocation, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_61b0a44c50e94dbed2cb6f2c9996f9c0",
+  "path": "audio/d9/d95b0c51f3579e52de6eba5243fba3a6d9d3882b82c8e12bb4543adb5d1dc0c8.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the Hawfinch producing in this recording? a) Alarm call, b) No vocalization / silent, c) Song"
+ },
+ {
+  "id": "beans_next_1604c65a0282ec4c3759e18342d42f07",
+  "path": "audio/c7/c7d971fbac5ac8dde63102ccf4369a64d145dc4d55515cb3fbcfb47372ecce77.wav",
+  "source": "inaturalist",
+  "options": "Which behavior is the Pileated Woodpecker performing in this recording? a) No vocalization / silent, b) Alarm call, c) Drumming"
+ },
+ {
+  "id": "beans_next_e61e2fb9c76d3a5222cd01ed07177c8c",
+  "path": "audio/2a/2ae03ffbe7a1274f8f9c36105f5e8867fe559dd08a6a90fc3e964f1bea1dc68a.wav",
+  "source": "xeno-canto",
+  "options": "Which type of vocalization is the Red Crossbill producing in this recording? a) No vocalization / silent, b) Flight call, c) Song"
+ },
+ {
+  "id": "beans_next_4486c5e2094929d5a93010845f6c4f4e",
+  "path": "audio/a8/a813464d176978fdca8ba20a648a261dfa071fa782dbd531a8aa5dcf6e8a8ec1.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the Fox Squirrel producing in this recording? a) Alarm call, b) Foraging sounds, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_7b1bf80ccc493bb0c3acfc17c23ed0f7",
+  "path": "audio/51/51ac70b6849cf465ef6a5a8b46df30608f58b83475facf1cf9566b9732ad342b.wav",
+  "source": "inaturalist",
+  "options": "What type of vocalization is the hooded merganser producing in this recording? a) No vocalization / silent, b) Growl, c) Contact call"
+ },
+ {
+  "id": "beans_next_a170281cd22992b0fa34e77344bb843a",
+  "path": "audio/63/637d0fa0b6ecdc7dac9f19dfd57812f5b0fb8194a05ec6148e35bd8963807ac2.wav",
+  "source": "xeno-canto",
+  "options": "Which vocalization is being produced by the Eurasian Wren in this recording? a) Alarm call, b) Song, c) Begging call"
+ },
+ {
+  "id": "beans_next_801fb878fa5aa7cf32a71833aeece3fd",
+  "path": "audio/6d/6d2f887e7009e6ad11baff161dcd637d9e7e3a1870e0fa498dfe16942706b93b.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the European Bee-eater producing in this recording? a) Flight call, b) Song, c) No vocalization / silent"
+ },
+ {
+  "id": "beans_next_95f2308bf9974c729f98d0c3c0a7077f",
+  "path": "audio/c4/c48c4a29ef5252bb0eb4d37674b8b8e20c12f90959cf6df471db628998134e02.wav",
+  "source": "xeno-canto",
+  "options": "What type of vocalization is the American Redstart producing in this recording? a) Song, b) Alarm call, c) Begging call"
+ }
+]
