@@ -1,0 +1,1660 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WordSpace — Training-Free Geometric Alignment of Audio Into Frozen Text LLMs</title>
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #f8fafc;
+  --fg: #111827;
+  --muted: #6b7280;
+  --faint: #cbd5e1;
+  --border: #e5e7eb;
+  --hover: #f1f5f9;
+  --accent: #1d4ed8;
+  --accent-bg: #eff6ff;
+  --best-bg: #ecfdf5;
+  --best-fg: #065f46;
+  --run-fg: #047857;
+  --run-bg: #ecfdf5;
+  --warn-bg: #fffbeb;
+  --warn-fg: #92400e;
+  --warn-bd: #fde68a;
+  --bad-bg: #fef2f2;
+  --bad-fg: #991b1b;
+  --good: #006c10;
+  --bad: #c0282a;
+  --grid: #e5e7eb;
+  --a: #257de0;
+  --b: #f47230;
+  --c: #0d9488;
+  --d: #7c3aed;
+  --extra: #c98500;
+  --other: #9ca3af;
+}
+html.dark {
+  --bg: #0f1115;
+  --surface: #161920;
+  --fg: #f3f4f6;
+  --muted: #9ca3af;
+  --faint: #374151;
+  --border: #262a34;
+  --hover: #1d222c;
+  --accent: #60a5fa;
+  --accent-bg: #172554;
+  --best-bg: #064e3b;
+  --best-fg: #a7f3d0;
+  --run-fg: #6ee7b7;
+  --run-bg: #064e3b;
+  --warn-bg: #2a2111;
+  --warn-fg: #fcd34d;
+  --warn-bd: #4d3b17;
+  --bad-bg: #2c1417;
+  --bad-fg: #fca5a5;
+  --good: #53c556;
+  --bad: #f07373;
+  --grid: #2a2f3a;
+  --a: #338ced;
+  --b: #e76624;
+  --c: #2dd4bf;
+  --d: #a78bfa;
+  --extra: #eda100;
+  --other: #7b818c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 20px 24px 64px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code, .mono {
+  font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+code {
+  font-size: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+
+/* Header (BioIndex exact style) */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.title-block { max-width: 980px; }
+.title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 14px;
+}
+.wordmark {
+  font: italic 600 28px/1 ui-monospace, "SF Mono", "JetBrains Mono", "IBM Plex Mono", Menlo, Consolas, monospace;
+  letter-spacing: -0.06em;
+  word-spacing: -0.25em;
+  color: var(--fg);
+  text-decoration: none;
+}
+.wordmark:hover { color: var(--accent); text-decoration: none; }
+h1 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.thesis {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+  max-width: 940px;
+}
+.thesis strong { color: var(--fg); font-weight: 600; }
+.status-line {
+  margin-top: 9px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  align-items: center;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+.pill.best {
+  background: var(--best-bg);
+  border-color: transparent;
+  color: var(--best-fg);
+  font-weight: 600;
+}
+.pill.running {
+  background: var(--run-bg);
+  border-color: transparent;
+  color: var(--run-fg);
+  font-weight: 600;
+}
+.pill.running::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  display: inline-block;
+}
+.pill.accent {
+  background: var(--accent-bg);
+  border-color: transparent;
+  color: var(--accent);
+  font-weight: 600;
+}
+.pill.muted { color: var(--muted); }
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+button, input { font: inherit; color: inherit; }
+.btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 4px 10px;
+  font-size: 12.5px;
+  cursor: pointer;
+  line-height: 1.35;
+}
+.btn:hover { background: var(--hover); }
+.btn.active {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Jump Tabs */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  margin-top: 2px;
+  border-bottom: 1px solid var(--border);
+}
+.tab {
+  border-bottom: 2px solid transparent;
+  padding: 9px 11px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+}
+.tab:hover { color: var(--fg); text-decoration: none; }
+.tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+/* KPI Strip */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+.kpi {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.kpi-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.kpi-val {
+  font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  line-height: 1.2;
+}
+.kpi-val.hi { color: var(--best-fg); }
+html.dark .kpi-val.hi { color: var(--run-fg); }
+.kpi-sub {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.kpi-sub strong { color: var(--fg); font-weight: 600; }
+
+/* Sections & Panels */
+section {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-bottom: 12px;
+}
+.sec-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+}
+h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.fig-tag {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-bg);
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+.sec-sub {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.grid-even {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+.panel-bg {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.panel-title {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--fg);
+  margin: 0;
+}
+.panel-meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Terse Bullet Lists */
+.bullets {
+  margin: 0;
+  padding-left: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13.5px;
+}
+.bullets li { line-height: 1.45; }
+.bullets li strong { color: var(--fg); font-weight: 600; }
+.bullets .num-hi {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  color: var(--accent);
+}
+
+/* Callouts */
+.callout {
+  margin-top: 12px;
+  padding: 10px 13px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 13px;
+}
+.callout.best {
+  background: var(--best-bg);
+  border-color: transparent;
+  color: var(--best-fg);
+}
+.callout.warn {
+  background: var(--warn-bg);
+  border-color: var(--warn-bd);
+  color: var(--warn-fg);
+}
+.callout-title {
+  font-weight: 650;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 4px;
+}
+.token-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 7px 0 4px;
+}
+.tok {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 12.5px;
+  font-weight: 650;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+}
+
+/* Tables (BioIndex exact style) */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 14px;
+  margin-bottom: 10px;
+}
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.label { font-size: 12px; color: var(--muted); }
+.search {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 4px 10px;
+  font-size: 13px;
+  width: 220px;
+}
+.search:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+th, td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--surface);
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+  user-select: none;
+}
+thead th.sortable { cursor: pointer; }
+thead th.sortable:hover { color: var(--fg); }
+thead th.sorted { color: var(--fg); }
+thead th:first-child, tbody td:first-child {
+  text-align: left;
+}
+tbody tr:hover td { background: var(--hover); }
+tbody tr:last-child td { border-bottom: 0; }
+td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  font-size: 12.5px;
+}
+td.center, th.center { text-align: center; }
+td.best {
+  font-weight: 700;
+  color: var(--best-fg);
+  background: var(--best-bg);
+}
+tbody tr.ours td { background: var(--accent-bg); }
+tbody tr.ours td.best { background: var(--best-bg); }
+td.wrap-cell { white-space: normal; min-width: 200px; }
+.sub-id {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-weight: 400;
+}
+.mk-yes {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-weight: 700;
+  font-size: 12px;
+  background: var(--best-bg);
+  color: var(--best-fg);
+}
+.mk-part {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-weight: 600;
+  font-size: 11.5px;
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+}
+.mk-no {
+  color: var(--faint);
+  font-weight: 500;
+}
+
+/* SVG styling */
+.chart-box { width: 100%; overflow-x: auto; }
+svg.chart { display: block; width: 100%; height: auto; font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
+.svg-mono { font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.bar-hover { cursor: pointer; transition: opacity 0.12s ease; }
+.bar-hover:hover { opacity: 0.82; }
+
+/* Tooltip (BioIndex compare.html style) */
+#tip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 11px;
+  font-size: 12px;
+  line-height: 1.4;
+  max-width: 340px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+#tip[hidden] { display: none; }
+#tip .t-head { font-weight: 650; margin-bottom: 2px; }
+#tip .t-val { font-family: ui-monospace, "SF Mono", Menlo, monospace; color: var(--accent); font-weight: 600; }
+#tip .t-sub { color: var(--muted); }
+
+/* Viewer Cards */
+.viewer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.viewer-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 11px 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.viewer-card:hover {
+  background: var(--hover);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.viewer-title { font-weight: 600; font-size: 13px; color: var(--accent); }
+.viewer-desc { font-size: 12px; color: var(--muted); line-height: 1.35; }
+.viewer-path { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11px; color: var(--muted); margin-top: 2px; word-break: break-all; }
+
+footer {
+  margin-top: 32px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+@media (max-width: 1200px) {
+  .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .viewer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 920px) {
+  .grid-2, .grid-even { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .wrap { padding: 14px 14px 48px; }
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .viewer-grid { grid-template-columns: 1fr; }
+  .search { width: 100%; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- TOP HEADER -->
+  <header>
+    <div class="title-block">
+      <div class="title-row">
+        <a class="wordmark" href="#top">WordSpace</a>
+        <h1>Rigid Rotation Into Arbitrary Word Embeddings Unlocks Audio Reasoning in a Frozen Text LLM</h1>
+      </div>
+      <p class="thesis">
+        A frozen 30B text-only LLM reads, matches, binds, and reasons over raw continuous audio vectors with <strong>zero multimodal training</strong> when those vectors are rigidly rotated (orthogonal Procrustes isometry) onto arbitrary unrelated English word directions — holding every pairwise cosine strictly constant.
+      </p>
+      <div class="status-line">
+        <span class="pill best">Zero Training</span>
+        <span class="pill">Frozen 30B LLM (Muse Glimmer 1.5 Q4_K)</span>
+        <span class="pill accent">Pairwise Cosines Invariant &lt; 10⁻⁷</span>
+        <span class="pill muted">7 Frozen Audio Encoders</span>
+        <span class="pill muted">ICML Working Board · Dec 20, 2026</span>
+      </div>
+    </div>
+    <div class="controls">
+      <button class="btn" id="theme" type="button" title="Toggle dark / light theme">Light / dark</button>
+    </div>
+  </header>
+
+  <!-- SECTION JUMP TABS -->
+  <nav class="tabs" aria-label="Board sections">
+    <a class="tab active" href="#kpis">KPIs</a>
+    <a class="tab" href="#fig1">Fig 1 · Rigid Rotation</a>
+    <a class="tab" href="#fig2">Fig 2 · Induction Heads &amp; Spill</a>
+    <a class="tab" href="#fig3">Fig 3 · Birdsong 1,000 Frames</a>
+    <a class="tab" href="#fig4">Fig 4 · Synthetic-TTS Speech</a>
+    <a class="tab" href="#fig5">Fig 5 · Prior-Art Matrix</a>
+    <a class="tab" href="#sec6">Queue &amp; Audio Viewers</a>
+  </nav>
+
+  <!-- KPI STRIP -->
+  <div id="kpis" class="kpi-grid">
+    <div class="kpi">
+      <span class="kpi-label">Orientation Jump</span>
+      <span class="kpi-val hi">33.2% → 67.7%</span>
+      <span class="kpi-sub"><strong>+34.5 pp</strong> (406/600); <strong>97.4%</strong> of 69.5% cosine ceiling</span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label">Additive-Bias Bound</span>
+      <span class="kpi-val">≤ 361 vs 404 / 598</span>
+      <span class="kpi-sub">Certified by <strong>237 disjoint pairs</strong> (+7.2 pp over oracle bias)</span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label">Spilled Silent Words</span>
+      <span class="kpi-val hi">560 / 560</span>
+      <span class="kpi-sub">100% continuations emit absent <code>lake salt rope tank</code></span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label">Text-Head Steering</span>
+      <span class="kpi-val">79.7%</span>
+      <span class="kpi-sub">16 pure-text heads steer closest-audio swaps (<strong>+0.425</strong> logits)</span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label">Lossless Birdsong</span>
+      <span class="kpi-val hi">102,000 / 102,000</span>
+      <span class="kpi-sub">Frames in 24 anchor cells · inv err <code>&lt;8.5e-8</code> · 51.8% intra-word var</span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label">Robotic-TTS Speech</span>
+      <span class="kpi-val hi">91.4%</span>
+      <span class="kpi-sub">All 4 human speech tasks from <strong>4 eSpeak clips</strong> (vs 91.6% ceiling)</span>
+    </div>
+  </div>
+
+  <!-- FIGURE 1 -->
+  <section id="fig1">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span class="fig-tag">FIG 1</span>
+        <h2>Core Result: Rigid Rotation Into Arbitrary Word Space</h2>
+      </div>
+      <div class="group" id="fig1-tabs">
+        <button class="btn active" data-view="pooled" type="button">5-Encoder Pooled (n=600)</button>
+        <button class="btn" data-view="songmae" type="button">SongMAE Only (n=600)</button>
+        <button class="btn" data-view="tasks" type="button">Per-Task Breakdown</button>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel-bg">
+        <div class="panel-head">
+          <p class="panel-title" id="fig1-chart-title">5-Sound 4-Way In-Context Matching · Identical Pairwise Cosines (&lt; 2.4 × 10⁻⁸)</p>
+          <span class="panel-meta" id="fig1-chart-meta">Hover bars for exact counts &amp; 95% query-clustered CIs</span>
+        </div>
+        <div class="chart-box" id="fig1-svg-wrap"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <p class="panel-title">Key Takeaways</p>
+          <span class="pill best">+34.5 pp [+29.8, +39.3]</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Pure rigid isometry, zero semantics:</strong> Hash-pair the 4 centered references to 4 arbitrary words (<code>lake, salt, rope, tank</code> — absent from the prompt), fit closed-form orthogonal Procrustes <code>Q* = UWᵀ</code>, and apply that single rotation to all 5 vectors. Every pairwise cosine stays invariant to <code>&lt; 2.4×10⁻⁸</code>.</li>
+          <li><strong>69.5% is a fidelity ceiling, not a weakness:</strong> Exact cosine lookup on these vectors caps at <span class="num-hi">69.5%</span> (417/600). Rotating into word space lifts frozen Glimmer from <span class="num-hi">33.2%</span> → <span class="num-hi">67.7%</span> (<strong>97.4%</strong> of ceiling; 90.0% decision agreement, <strong>97.2%</strong> when top-2 cosine margin ≥ 0.10).</li>
+          <li><strong>Pure self-supervised encoders replicate:</strong> With <code>SongMAE</code> alone (no Perch supervision), rigid word rotation hits <span class="num-hi">58.2%</span> (349/600) vs <span class="num-hi">59.0%</span> exact cosine (<strong>90.8%</strong> exact agreement), collapsing to <span class="num-hi">26.8%</span> when turning only the query.</li>
+          <li><strong>Rules out letter/position bias mathematically:</strong> On the 598 non-duplicate trials, <strong>237 disjoint contradictory pairs</strong> certify that <em>any</em> oracle additive logit calibration (varying by task, template, and letter) caps at <span class="num-hi">≤ 361/598 (60.4%)</span> in random coordinates — beaten by <span class="num-hi">404/598 (67.6%)</span> after rigid rotation (+43 items).</li>
+        </ul>
+        <div class="callout">
+          <strong>Stability &amp; Invertibility:</strong> 1,000 / 1,000 disjoint-file subsamples (zero waveform reuse) favor word rotation (median <code>+31.6 pp</code>, range <code>+15.2</code> to <code>+48.0</code>). Full-space invertible map recovers original 32-bit audio features across 2,919 trials with max error <code>&lt; 2×10⁻⁹</code>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURE 2 -->
+  <section id="fig2">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span class="fig-tag">FIG 2</span>
+        <h2>Mechanistic Proof: Pure-Text Induction Heads &amp; Spilled Silent Anchors</h2>
+      </div>
+      <p class="sec-sub">16 of 1,664 heads selected on 256 pure-text prompts (zero audio) · 28,328 causal patching forward passes</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel-bg">
+        <div class="panel-head">
+          <p class="panel-title">Counterfactual Label-Binding Logit Contrast (Mean &amp; 95% Query-Clustered CI, n = 600)</p>
+          <span class="panel-meta">Split scale: 16-head patch vs Full Prompt reference</span>
+        </div>
+        <div class="chart-box" id="fig2-svg-wrap"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <p class="panel-title">Causal Circuit &amp; Anchor Spill Evidence</p>
+          <span class="pill accent">16 / 1,664 heads (0.96%)</span>
+        </div>
+        <div class="callout best" style="margin-top:0; margin-bottom:12px;">
+          <div class="callout-title">Spilled Silent Anchor Words · 560 / 560 (100%)</div>
+          Whenever Glimmer continued generating past a newline on the pattern-completion prompt, its very next word was one of the 4 silent orientation targets — despite none appearing anywhere in the prompt text:
+          <div class="token-row">
+            <span class="tok">lake</span>
+            <span class="tok">salt</span>
+            <span class="tok">rope</span>
+            <span class="tok">tank</span>
+          </div>
+        </div>
+        <ul class="bullets">
+          <li><strong>Pure-text heads causally steer audio answers:</strong> Patching just 16 text-selected heads shifts the new−old label logit by <span class="num-hi">+0.363</span> (<code>[+0.325, +0.401]</code>), beating location-matched (<span class="num-hi">+0.229</span>, Δ<code>+0.134</code>), random (<span class="num-hi">−0.042</span>), and high-mass unselective heads (<span class="num-hi">−0.319</span>).</li>
+          <li><strong>Acoustic-proximity specificity (3,600 pair swaps):</strong> Holding the exact same 16 sites fixed, swapping labels shifts logits in the predicted direction on <span class="num-hi">79.7%</span> of closest-sound swaps (<code>+0.425</code>) vs <span class="num-hi">55.1%</span> of non-closest swaps (<code>+0.023</code>; Δ<code>+0.402</code> <code>[+0.361, +0.442]</code>).</li>
+          <li><strong>Rigid rotation strengthens head binding:</strong> Rotating the identical 5 audio vectors into word space raises the 16-head binding contrast from <span class="num-hi">+0.363 → +0.419</span> (Δ<code>+0.056</code> <code>[+0.028, +0.084]</code>; outpacing location-matched shift by <code>+0.061</code>). Pasting those 16 rotated heads into a random-frame receiver adds <code>+19</code> cosine agreements &amp; <code>+17</code> right answers (<code>+2.83 pp</code>).</li>
+          <li><strong>Honest boundary condition:</strong> On synthetic Gaussian vectors, the selected-vs-matched edge reversed (<code>−0.060</code>), and raw attention sums already reached <code>502/600</code> on matched heads (vs <code>529/600</code> selected) — these 16 heads are a real causal contributor, not a sole bottleneck.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURE 3 -->
+  <section id="fig3">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span class="fig-tag">FIG 3</span>
+        <h2>Zero-Example Birdsong (SongMAE 1,000 Frames): Geometry vs. Overt Failure vs. Internal Recurrence</h2>
+      </div>
+      <p class="sec-sub">5 ms frames (5s clips) · 24 unlabeled anchors → 24 unrelated words per song · 12 dev + 90 held-out songs (102,000 frames)</p>
+    </div>
+
+    <div class="grid-even">
+      <!-- Panel A: Geometry + Z1 strip -->
+      <div class="panel-bg">
+        <div class="panel-head">
+          <p class="panel-title">Panel A · Lossless Voronoi Capture (Zebra Finch Z1 Opening 24 Frames = 120 ms)</p>
+          <span class="pill best">102,000 / 102,000 nearest</span>
+        </div>
+        <div class="chart-box" id="fig3a-svg-wrap"></div>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>100% anchor-cell capture without discretization:</strong> Every frame (<code>102,000/102,000</code>) and energy mean (<code>3,315/3,315</code>) lands nearest one of its song's 24 anchor words across all 202,048 vocab tokens (vs <code>35/102,000</code> random; mean cosine <code>0.4558</code> vs <code>0.0551</code>).</li>
+          <li><strong>Exact invertibility &amp; continuous detail retained:</strong> Inverse error <code>&lt; 8.5×10⁻⁸</code>; all 50.95M pairwise cosines preserved to <code>&lt; 1.57×10⁻⁸</code>. Snapping each frame to its nearest word loses <strong>51.8%</strong> of directional variance (e.g., Z1 <code>gate</code> frames 6 &amp; 199 have cosine only <code>0.256</code>).</li>
+        </ul>
+      </div>
+
+      <!-- Panel B: Dissociation chart -->
+      <div class="panel-bg">
+        <div class="panel-head">
+          <p class="panel-title">Panel B · Dissociation: Overt Timestamp Failure vs. Scrambled Grouping &amp; Internal Attention</p>
+          <span class="panel-meta">12 dev songs (401 human events)</span>
+        </div>
+        <div class="chart-box" id="fig3b-svg-wrap"></div>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>Overt free timestamping collapses:</strong> Bare 1,000-frame stream gives <span class="num-hi">0.025</span> joint F1 (9/12 dev and 71/90 held-out songs receive boilerplate 10×0.5s chunks A–J). Adding 100 ms ticks yields <span class="num-hi">0.150</span> (630/632 endpoints snap to clock ticks; wrong bird = <code>0.136</code>).</li>
+          <li><strong>Internal attention tracks repeats on the exact same bare stream:</strong> Fixed-lag (0.2–3.5s) attention hits <span class="num-hi">0.626 AUC</span> (vs <code>0.497</code> shuffled, 12/12 clips; SongMAE cosine <code>0.664</code>) and jumps back to non-adjacent repeats on <strong>46/58</strong> cases.</li>
+          <li><strong>Letters follow sounds when order is scrambled:</strong> Scoring Glimmer's letters in printed list order gives <span class="num-hi">0.324</span> joint F1; mapping those exact letters to their sounds jumps to <span class="num-hi">0.547</span> (beats 9,999/9,999 perms, max <code>0.380</code>; <em>p</em> = 0.0039). Splitting segments into thirds raises plain SongMAE Ward from <code>0.689 → 0.752</code>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURE 4 -->
+  <section id="fig4">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span class="fig-tag">FIG 4</span>
+        <h2>Synthetic-TTS Speech Bridge &amp; Compositional Rule Switching (HuBERT + eSpeak NG)</h2>
+      </div>
+      <p class="sec-sub">Zero real human speech used in alignment · Frozen HuBERT → Procrustes → Glimmer written word embeddings</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel-bg">
+        <div class="panel-head">
+          <p class="panel-title">Single-Slot 4-Task Reasoning (n = 1,639) &amp; Two-Slot Rule Switching (n = 496 Pairs)</p>
+          <span class="panel-meta">Hover bars for CIs &amp; controls</span>
+        </div>
+        <div class="chart-box" id="fig4-svg-wrap"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <p class="panel-title">Verified Breakdown &amp; Kielian et al. Contrast</p>
+          <span class="pill best">91.40% all-4 tasks</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:10px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Condition / Metric</th>
+                <th>Continuous</th>
+                <th>Control / Ceiling</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>4-word: All 4 tasks right <span class="sub-id">repeat · compass · map 1 · map 2</span></td>
+                <td class="num best">91.40%</td>
+                <td class="num">91.58% <span style="color:var(--muted);font-size:11px;">(proto)</span></td>
+              </tr>
+              <tr>
+                <td>4-word: Scrambled / Centroid</td>
+                <td class="num">28.07% / 25.14%</td>
+                <td class="num">25.00% <span style="color:var(--muted);font-size:11px;">(chance)</span></td>
+              </tr>
+              <tr>
+                <td>4-word: Shifted key (orig → new)</td>
+                <td class="num">2.50% → 91.03%</td>
+                <td class="num">99.94% <span style="color:var(--muted);font-size:11px;">(boardΔ)</span></td>
+              </tr>
+              <tr>
+                <td>2-slot (6 words): Usual rule</td>
+                <td class="num best">73.39%</td>
+                <td class="num">100.0% <span style="color:var(--muted);font-size:11px;">(text)</span></td>
+              </tr>
+              <tr>
+                <td>2-slot: Reversed / Both rules</td>
+                <td class="num">59.48% / 50.40%</td>
+                <td class="num">75.0% / 75.0% <span style="color:var(--muted);font-size:11px;">(text)</span></td>
+              </tr>
+              <tr>
+                <td>2-slot: Spoken <code>yes→no</code> flip</td>
+                <td class="num">211 / 248 (85.1%)</td>
+                <td class="num">434 / 496 <span style="color:var(--muted);font-size:11px;">(bind swap)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warn" style="margin-top:0;">
+          <div class="callout-title">Direct Counterpoint to Kielian et al. (Nov 2026, arXiv:2611.36942)</div>
+          Kielian et al. reported <strong>0.00%</strong> speech-to-LLM bridge success when fit without real human audio (open-vocabulary ASR). Using just <strong>4–6 robotic eSpeak NG clips</strong>, our Procrustes bridge achieves <strong>91.40%</strong> across 4 multi-task queries from one frozen vector and <strong>73.39% / 50.40%</strong> on 2-slot compositional rule switching — demonstrating that closed-vocabulary &amp; relational speech bridges succeed without real training audio.
+        </div>
+        <ul class="bullets" style="margin-top:10px;">
+          <li><strong>Error localization:</strong> Even with <em>perfect literal text words</em>, Glimmer drops to <code>75%</code> reversed / <code>50%</code> all-4 (missing <code>off, yes</code> and <code>stop, yes</code>), cleanly separating downstream logic limits from audio reading.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURE 5 -->
+  <section id="fig5">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span class="fig-tag">FIG 5</span>
+        <h2>Prior-Art Novelty Matrix (Audit Through December 2026)</h2>
+      </div>
+      <p class="sec-sub">Click column headers to sort · Filter by literature cluster · Audited by 6 independent deep-search agents</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="group" id="prior-filters">
+        <span class="label">Cluster:</span>
+        <button class="btn active" data-cat="all" type="button">All (9)</button>
+        <button class="btn" data-cat="critical" type="button">Critical Neighbors</button>
+        <button class="btn" data-cat="mech" type="button">Mechanistic</button>
+        <button class="btn" data-cat="token" type="button">Token / Speech Bridges</button>
+      </div>
+      <div class="group">
+        <input class="search" id="prior-search" type="search" placeholder="Filter paper, venue, delta…">
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table id="prior-table">
+        <thead>
+          <tr>
+            <th class="sortable" data-key="name">Paper / Method</th>
+            <th class="sortable center" data-key="zero">Zero Training</th>
+            <th class="sortable center" data-key="audio">Audio / Speech</th>
+            <th class="sortable center" data-key="proc">Procrustes Isometry</th>
+            <th class="sortable center" data-key="arb">Arbitrary Words</th>
+            <th class="sortable center" data-key="cos">Pairwise-Cosine Ctrl</th>
+            <th class="sortable center" data-key="head">Causal Text-Head Patch</th>
+            <th class="sortable center" data-key="spill">Silent Word Spill</th>
+            <th class="sortable center" data-key="bias">Bias Proof</th>
+            <th style="text-align:left;">Key Delta vs. Ours</th>
+          </tr>
+        </thead>
+        <tbody id="prior-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 6: LIVE QUEUE & INTERACTIVE VIEWERS -->
+  <section id="sec6">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span class="fig-tag">SEC 6</span>
+        <h2>Live Experiment Queue &amp; Interactive Audio Viewers</h2>
+      </div>
+      <p class="sec-sub">In-flight controls for ICML camera-ready · Stable DOM <code>id</code> hooks for instant result drop-in</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Experiment / Control</th>
+            <th style="text-align:left;">Status</th>
+            <th style="text-align:left;">What Reviewer Objection It Closes</th>
+            <th>Metric / Hook</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Implicit Discretization</strong> <span class="sub-id">vocabControl · vocabWithin</span></td>
+            <td><span class="pill running" id="status-vocab">Running</span></td>
+            <td class="wrap-cell">Snaps continuous rotated frames to exact nearest anchor word vs. shuffling within-word residuals — tests if LLM uses the 51.8% intra-word variance.</td>
+            <td class="num" id="result-vocab">Pending GPU/CPU</td>
+          </tr>
+          <tr>
+            <td><strong>90 Held-Out Birdsongs</strong> <span class="sub-id">freshLabels · freshAngles · motifGrade · axisGrade</span></td>
+            <td><span class="pill running" id="status-90songs">Running</span></td>
+            <td class="wrap-cell">CPU grading of all 1,350 sealed Glimmer outputs &amp; 270 attention traces against unopened human annotations (confirms 0.547 grouping + random-orient control).</td>
+            <td class="num" id="result-90songs">1,350 outputs sealed</td>
+          </tr>
+          <tr>
+            <td><strong>ESC-50 &amp; Orientation Controls</strong> <span class="sub-id">direct.md · SongMAE &amp; Dasheng (1,600 ep)</span></td>
+            <td><span class="pill running" id="status-direct-esc50">Running</span></td>
+            <td class="wrap-cell">Generalizes 5-sound isometry beyond bioacoustics; adds same-word-span random rotation + disjoint 4-word bank to isolate word directions vs. 3D span.</td>
+            <td class="num" id="result-direct-esc50">1,600 ep queued</td>
+          </tr>
+          <tr>
+            <td><strong>Wider-K Scaling Sweep</strong> <span class="sub-id">direct.md · 4-way / 8-way / 16-way (1,046 ep)</span></td>
+            <td><span class="pill running" id="status-direct-kway">Running</span></td>
+            <td class="wrap-cell">Tests how arbitrary-word Procrustes accuracy and cosine fidelity scale as in-context choices grow from 4 → 8 → 16 classes.</td>
+            <td class="num" id="result-direct-kway">4 / 8 / 16-way</td>
+          </tr>
+          <tr>
+            <td><strong>Context &amp; Clock Calibration</strong> <span class="sub-id">heldReplay (450 runs) · clockTest (180 synthetic)</span></td>
+            <td><span class="pill running" id="status-held-clock">Running</span></td>
+            <td class="wrap-cell">Shuffles 75% of surrounding song while holding 2 frames fixed; synthetic on-grid exact repeats separate timestamp-output collapse from song recognition.</td>
+            <td class="num" id="result-held-clock">450 + 180 locked</td>
+          </tr>
+          <tr>
+            <td><strong>Multi-Model &amp; Unquantized Replication</strong> <span class="sub-id">Qwen-2.5-7B/14B · Llama-3.1-8B (bf16)</span></td>
+            <td><span class="pill running" id="status-multimodel">Running</span></td>
+            <td class="wrap-cell">Replicates 5-sound isometry, bias bound, silent word spill, induction-head patching, and 4-word TTS speech bridge across LLM families &amp; unquantized weights.</td>
+            <td class="num" id="result-multimodel">Priority 4 battery</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="viewer-grid">
+      <a class="viewer-card" href="file:///home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_bridge/cache/exhibit/preview.html">
+        <span class="viewer-title">Audio Fieldbook Exhibit ↗</span>
+        <span class="viewer-desc">Interactive 5-sound BEANS-Next listening exhibit with rotation geometry, matched trials &amp; SNR audit.</span>
+        <span class="viewer-path">beans_bridge/cache/exhibit/preview.html</span>
+      </a>
+      <a class="viewer-card" href="file:///home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_bridge/song_view/songs.html">
+        <span class="viewer-title">Birdsong Transcripts &amp; Attention ↗</span>
+        <span class="viewer-desc">Listen to the 12 dev songs with aligned human syllables, 20 ms attention traces &amp; scrambled letters.</span>
+        <span class="viewer-path">beans_bridge/song_view/songs.html</span>
+      </a>
+      <a class="viewer-card" href="file:///home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_bridge/song_recall/recurrence.html">
+        <span class="viewer-title">Syllable Recurrence Explorer ↗</span>
+        <span class="viewer-desc">Inspect and listen to individual non-adjacent repeat jumps (46/58 attention vs 57/58 SongMAE).</span>
+        <span class="viewer-path">beans_bridge/song_recall/recurrence.html</span>
+      </a>
+      <a class="viewer-card" href="file:///home/george-vengrovski/.t3/scratch/2026-12-17-pushed-to-georgevenven-songmae-song-b5b8b03b/beans_bridge/song_vocabulary/words.html">
+        <span class="viewer-title">24-Anchor Voronoi Frame Explorer ↗</span>
+        <span class="viewer-desc">Play 5 ms excerpts across all 102 songs and inspect intra-word variation inside shared anchor cells.</span>
+        <span class="viewer-path">beans_bridge/song_vocabulary/words.html</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span>Verified directly from disk: <code>question/scores.json</code>, <code>heads/scores.json</code>, <code>rotor/scores.json</code>, <code>syllables/REPORT.md</code>, <code>song_attention/REPORT.md</code>, <code>song_groups/REPORT.md</code>, <code>song_vocabulary/GEOMETRY.md</code>, <code>native/REPORT.md</code>, <code>switch/REPORT.md</code>, <code>taxa/REPORT.md</code>.</span>
+    <span>Self-contained single-file board · Zero external dependencies</span>
+  </footer>
+</div>
+
+<div id="tip" hidden></div>
+
+<script>
+(function() {
+  "use strict";
+
+  // ===== THEME TOGGLE (BioIndex style) =====
+  const THEME_KEY = "wordspace-board-theme";
+  function store(v) {
+    try { return v === undefined ? localStorage.getItem(THEME_KEY) : localStorage.setItem(THEME_KEY, v); }
+    catch { return null; }
+  }
+  if (store() === "light") document.documentElement.classList.remove("dark");
+  document.getElementById("theme").onclick = () => {
+    const isDark = document.documentElement.classList.toggle("dark");
+    store(isDark ? "dark" : "light");
+  };
+
+  // Active nav tab highlight on click
+  const navTabs = Array.from(document.querySelectorAll(".tabs .tab"));
+  navTabs.forEach(t => t.addEventListener("click", () => {
+    navTabs.forEach(x => x.classList.remove("active"));
+    t.classList.add("active");
+  }));
+
+  // ===== TOOLTIP =====
+  const tip = document.getElementById("tip");
+  function showTip(e, head, val, sub) {
+    tip.innerHTML = `<div class="t-head">${head}</div><div class="t-val">${val}</div>${sub ? `<div class="t-sub">${sub}</div>` : ""}`;
+    tip.hidden = false;
+    moveTip(e);
+  }
+  function moveTip(e) {
+    if (tip.hidden) return;
+    const pad = 14;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    let x = e.clientX + pad, y = e.clientY + pad;
+    if (x + w > window.innerWidth - 10) x = e.clientX - w - pad;
+    if (y + h > window.innerHeight - 10) y = e.clientY - h - pad;
+    tip.style.left = Math.max(8, x) + "px";
+    tip.style.top = Math.max(8, y) + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+  function bindTips(container) {
+    container.querySelectorAll("[data-tip-head]").forEach(el => {
+      el.addEventListener("mouseenter", e => showTip(e, el.dataset.tipHead, el.dataset.tipVal, el.dataset.tipSub || ""));
+      el.addEventListener("mousemove", moveTip);
+      el.addEventListener("mouseleave", hideTip);
+    });
+  }
+
+  // ===== FIGURE 1: RIGID ROTATION INTERACTIVE SVG =====
+  const FIG1_DATA = {
+    pooled: {
+      title: "5-Encoder Pooled (n = 600 BEANS-Next 4-Way) · Identical Pairwise Cosines (< 2.4 × 10⁻⁸)",
+      meta: "All 5 conditions share the same frozen encoders; chance = 25.0%",
+      rows: [
+        { label: "Query-Only Turn", sub: "breaks query–ref geometry", val: 26.17, ci: [22.60, 29.94], count: "157 / 600", color: "var(--bad)", note: "Preserves norm & ref span; destroys alignment" },
+        { label: "Random Coordinates", sub: "identical pairwise cosines", val: 33.17, ci: [29.40, 36.98], count: "199 / 600", color: "var(--other)", note: "Haar/DCT random orthogonal frame; cosine err < 2.4e-8" },
+        { label: "Fixed-Bias Certified Bound", sub: "237 disjoint pairs (n=598)", val: 60.37, ci: null, count: "≤ 361 / 598", color: "var(--extra)", dashed: true, note: "Oracle upper bound over ALL additive logit shifts (by task, template & letter)" },
+        { label: "Arbitrary-Word Procrustes", sub: "lake, salt, rope, tank", val: 67.67, ci: [63.79, 71.41], count: "406 / 600", color: "var(--accent)", highlight: true, note: "+34.5 pp over random [+29.8, +39.3]; 97.4% of exact cosine ceiling; 90.0% agreement" },
+        { label: "Exact Cosine Ceiling", sub: "direct arithmetic argmax", val: 69.50, ci: [65.68, 73.16], count: "417 / 600", color: "var(--good)", note: "Maximum fidelity available in the 5-encoder geometry" }
+      ]
+    },
+    songmae: {
+      title: "SongMAE Only (n = 600, Pure Self-Supervised — Zero Species Supervision)",
+      meta: "Single frozen SSL bioacoustic encoder; 90.8% exact decision agreement with cosine (545/600)",
+      rows: [
+        { label: "Query-Only Turn (Disrupted)", sub: "breaks query–ref geometry", val: 26.83, ci: [23.33, 30.43], count: "161 / 600", color: "var(--bad)", note: "Collapses to chance when query orientation is broken" },
+        { label: "Arbitrary-Word Procrustes", sub: "lake, salt, rope, tank", val: 58.17, ci: [54.03, 62.23], count: "349 / 600", color: "var(--accent)", highlight: true, note: "+31.3 pp [+26.1, +36.5] over disrupted; 98.6% of SongMAE cosine ceiling" },
+        { label: "Exact Cosine Ceiling", sub: "SongMAE direct argmax", val: 59.00, ci: [54.89, 63.07], count: "354 / 600", color: "var(--good)", note: "545 / 600 (90.8%) exact agreement with word-rotated Glimmer" }
+      ]
+    },
+    tasks: {
+      title: "Per-Task Breakdown: 5-Encoder Random vs. Word-Rotated vs. Cosine vs. NatureLM T4",
+      meta: "Crow (n=200), Giant Otter (n=200), Unseen Species (n=200), Supp. Zebra (n=40)",
+      groups: [
+        { name: "Crow (n=200)", rand: 30.0, word: 66.5, cos: 67.5, nlm: 71.5, sm: 54.5 },
+        { name: "Giant Otter (n=200)", rand: 35.0, word: 71.0, cos: 75.5, nlm: 64.5, sm: 69.5 },
+        { name: "Unseen Species (n=200)", rand: 34.5, word: 65.5, cos: 65.5, nlm: 65.0, sm: 50.5 },
+        { name: "Zebra Supp. (n=40)", rand: 30.0, word: 72.5, cos: 75.0, nlm: null, sm: 65.0 }
+      ]
+    }
+  };
+
+  function renderFig1(view) {
+    const wrap = document.getElementById("fig1-svg-wrap");
+    const d = FIG1_DATA[view];
+    document.getElementById("fig1-chart-title").textContent = d.title;
+    document.getElementById("fig1-chart-meta").textContent = d.meta;
+
+    if (view === "tasks") {
+      const W = 720, H = 310, ml = 50, mr = 18, mt = 38, mb = 52;
+      const pw = W - ml - mr, ph = H - mt - mb;
+      const yOf = v => mt + ph * (1 - v / 85);
+      const ticks = [0, 25, 50, 75];
+      let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Per-task breakdown chart">`;
+      // Legend
+      const leg = [
+        ["Random coords", "var(--other)"],
+        ["Word-rotated (5-enc)", "var(--accent)"],
+        ["Exact cosine", "var(--good)"],
+        ["NatureLM T4 (pub.)", "var(--b)"]
+      ];
+      let lx = ml;
+      leg.forEach(([txt, col]) => {
+        svg += `<rect x="${lx}" y="10" width="11" height="11" rx="2" fill="${col}"/>`;
+        svg += `<text x="${lx + 15}" y="19.5" fill="var(--muted)" font-size="11.5">${txt}</text>`;
+        lx += txt.length * 6.5 + 34;
+      });
+      // Grid
+      ticks.forEach(t => {
+        const y = yOf(t);
+        const dash = t === 25 ? `stroke-dasharray="4 3"` : "";
+        svg += `<line x1="${ml}" y1="${y}" x2="${W - mr}" y2="${y}" stroke="${t === 25 ? 'var(--faint)' : 'var(--grid)'}" ${dash}/>`;
+        svg += `<text x="${ml - 8}" y="${y + 4}" text-anchor="end" fill="var(--muted)" font-size="11" class="svg-mono">${t}%</text>`;
+      });
+      svg += `<text x="${W - mr}" y="${yOf(25) - 4}" text-anchor="end" fill="var(--muted)" font-size="10.5">chance 25%</text>`;
+      // Bars
+      const gw = pw / d.groups.length;
+      const bw = 28, gap = 6;
+      d.groups.forEach((g, gi) => {
+        const cx = ml + gw * gi + gw / 2;
+        const series = [
+          { k: "Random", v: g.rand, c: "var(--other)" },
+          { k: "Word-Rotated (5-enc)", v: g.word, c: "var(--accent)" },
+          { k: "Exact Cosine", v: g.cos, c: "var(--good)" },
+          ...(g.nlm != null ? [{ k: "NatureLM T4 (published)", v: g.nlm, c: "var(--b)" }] : [])
+        ];
+        const totW = series.length * bw + (series.length - 1) * gap;
+        const x0 = cx - totW / 2;
+        series.forEach((s, si) => {
+          const x = x0 + si * (bw + gap);
+          const y = yOf(s.v);
+          const h = yOf(0) - y;
+          svg += `<g class="bar-hover" data-tip-head="${g.name} · ${s.k}" data-tip-val="${s.v.toFixed(1)}%" data-tip-sub="SongMAE word-rotated alone: ${g.sm.toFixed(1)}%">`;
+          svg += `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="3" fill="${s.c}" opacity="${s.k.startsWith('Word') ? 1 : 0.85}"/>`;
+          svg += `<text x="${x + bw / 2}" y="${y - 5}" text-anchor="middle" fill="var(--fg)" font-size="10.5" font-weight="${s.k.startsWith('Word') ? 700 : 500}" class="svg-mono">${s.v.toFixed(1)}</text>`;
+          svg += `</g>`;
+        });
+        svg += `<text x="${cx}" y="${H - 24}" text-anchor="middle" fill="var(--fg)" font-size="12" font-weight="600">${g.name}</text>`;
+        svg += `<text x="${cx}" y="${H - 9}" text-anchor="middle" fill="var(--muted)" font-size="10.5" class="svg-mono">SongMAE word: ${g.sm.toFixed(1)}%</text>`;
+      });
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+      bindTips(wrap);
+      return;
+    }
+
+    const rows = d.rows;
+    const rowH = 50, mt = 18, mb = 32, ml = 195, mr = 108;
+    const W = 720, H = mt + rows.length * rowH + mb;
+    const pw = W - ml - mr;
+    const xOf = v => ml + (v / 80) * pw;
+
+    let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Rigid rotation accuracy chart">`;
+    // Grid lines
+    [0, 25, 50, 75].forEach(t => {
+      const x = xOf(t);
+      const isChance = t === 25;
+      svg += `<line x1="${x}" y1="${mt - 4}" x2="${x}" y2="${H - mb}" stroke="${isChance ? 'var(--muted)' : 'var(--grid)'}" stroke-dasharray="${isChance ? '4 3' : ''}" stroke-width="1"/>`;
+      svg += `<text x="${x}" y="${H - mb + 16}" text-anchor="middle" fill="var(--muted)" font-size="11" class="svg-mono">${t}%</text>`;
+    });
+    svg += `<text x="${xOf(25) + 4}" y="${mt + 6}" fill="var(--muted)" font-size="10.5">chance (25%)</text>`;
+
+    // Highlight ceiling gap connector on pooled
+    rows.forEach((r, i) => {
+      const y = mt + i * rowH + 8;
+      const bh = 24;
+      const xEnd = xOf(r.val);
+      const ciTxt = r.ci ? `95% CI [${r.ci[0].toFixed(1)}%, ${r.ci[1].toFixed(1)}%]` : "Deterministic upper bound";
+
+      if (r.highlight) {
+        svg += `<rect x="4" y="${y - 6}" width="${W - 8}" height="${rowH - 6}" rx="5" fill="var(--accent-bg)" opacity="0.55"/>`;
+      }
+      svg += `<g class="bar-hover" data-tip-head="${r.label}" data-tip-val="${r.val.toFixed(1)}% (${r.count})" data-tip-sub="${ciTxt} · ${r.note}">`;
+      svg += `<text x="${ml - 10}" y="${y + 11}" text-anchor="end" fill="var(--fg)" font-size="12.5" font-weight="${r.highlight ? 700 : 500}">${r.label}</text>`;
+      svg += `<text x="${ml - 10}" y="${y + 25}" text-anchor="end" fill="var(--muted)" font-size="10.5">${r.sub}</text>`;
+
+      if (r.dashed) {
+        svg += `<rect x="${ml}" y="${y}" width="${xEnd - ml}" height="${bh}" rx="3" fill="${r.color}" fill-opacity="0.18" stroke="${r.color}" stroke-width="1.5" stroke-dasharray="5 3"/>`;
+      } else {
+        svg += `<rect x="${ml}" y="${y}" width="${xEnd - ml}" height="${bh}" rx="3" fill="${r.color}" opacity="${r.highlight ? 1 : 0.85}"/>`;
+      }
+
+      // 95% CI whisker
+      if (r.ci) {
+        const cx1 = xOf(r.ci[0]), cx2 = xOf(r.ci[1]), cy = y + bh / 2;
+        svg += `<line x1="${cx1}" y1="${cy}" x2="${cx2}" y2="${cy}" stroke="var(--fg)" stroke-width="1.75"/>`;
+        svg += `<line x1="${cx1}" y1="${cy - 4.5}" x2="${cx1}" y2="${cy + 4.5}" stroke="var(--fg)" stroke-width="1.5"/>`;
+        svg += `<line x1="${cx2}" y1="${cy - 4.5}" x2="${cx2}" y2="${cy + 4.5}" stroke="var(--fg)" stroke-width="1.5"/>`;
+      }
+
+      const labelX = (r.ci ? xOf(r.ci[1]) : xEnd) + 8;
+      svg += `<text x="${labelX}" y="${y + 12}" fill="var(--fg)" font-size="12.5" font-weight="${r.highlight ? 700 : 600}" class="svg-mono">${r.val.toFixed(1)}%</text>`;
+      svg += `<text x="${labelX}" y="${y + 24}" fill="var(--muted)" font-size="10.5" class="svg-mono">${r.count}</text>`;
+      svg += `</g>`;
+    });
+
+    svg += `</svg>`;
+    wrap.innerHTML = svg;
+    bindTips(wrap);
+  }
+
+  document.querySelectorAll("#fig1-tabs .btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#fig1-tabs .btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderFig1(btn.dataset.view);
+    });
+  });
+  renderFig1("pooled");
+
+  // ===== FIGURE 2: FOREST PLOT + PAIR SWAP PANEL =====
+  function renderFig2() {
+    const wrap = document.getElementById("fig2-svg-wrap");
+    const items = [
+      { label: "16 Text-Selected (Word-Rotated)", val: 0.419, lo: 0.389, hi: 0.450, col: "var(--accent)", bold: true, sub: "Rigid rotation boosts binding +0.056 [+0.028, +0.084]" },
+      { label: "16 Text-Selected (Random Frame)", val: 0.363, lo: 0.325, hi: 0.401, col: "var(--a)", bold: true, sub: "Beats location-matched by +0.134 [+0.091, +0.178]" },
+      { label: "16 Location-Matched Controls", val: 0.229, lo: 0.200, hi: 0.258, col: "var(--other)", sub: "Same layers & KV groups as selected 16" },
+      { label: "16 Random Heads", val: -0.042, lo: -0.050, hi: -0.034, col: "var(--other)", sub: "No binding transfer" },
+      { label: "16 High-Mass Unselective", val: -0.319, lo: -0.371, hi: -0.267, col: "var(--bad)", sub: "78.9% attention to letters, low key selectivity" }
+    ];
+    const swaps = [
+      { label: "Closest-Sound Swaps (1,800)", val: 0.425, lo: 0.387, hi: 0.463, pct: "79.7%", col: "var(--good)", sub: "Predicted logit direction on 79.7% of swaps" },
+      { label: "Non-Closest Swaps (1,800)", val: 0.023, lo: 0.016, hi: 0.030, pct: "55.1%", col: "var(--other)", sub: "Near-zero shift when closest sound is uninvolved (Δ +0.402)" }
+    ];
+
+    const W = 720, H = 372, ml = 212, mr = 104;
+    const pw = W - ml - mr;
+    const minX = -0.45, maxX = 0.55;
+    const xOf = v => ml + ((v - minX) / (maxX - minX)) * pw;
+
+    let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Induction head logit contrast forest plot">`;
+
+    // Top reference strip: Full Prompt (+2.124)
+    svg += `<rect x="6" y="6" width="${W - 12}" height="34" rx="5" fill="var(--surface)" stroke="var(--border)"/>`;
+    svg += `<text x="16" y="27" fill="var(--fg)" font-size="12" font-weight="600">Reference · Full Prompt Relabel (all 4 labels)</text>`;
+    svg += `<text x="${W - 16}" y="27" text-anchor="end" fill="var(--good)" font-size="12.5" font-weight="700" class="svg-mono">+2.124  [+1.995, +2.255] logits</text>`;
+
+    // Section A: Cyclic relabeling forest plot
+    const topA = 62, rowH = 34;
+    svg += `<text x="6" y="${topA - 6}" fill="var(--muted)" font-size="11" font-weight="600" letter-spacing="0.03em">A · CYCLIC 4-LABEL PATCHING (16 / 1,664 HEADS)</text>`;
+
+    const botA = topA + items.length * rowH;
+    [-0.4, -0.2, 0, 0.2, 0.4].forEach(t => {
+      const x = xOf(t);
+      const zero = t === 0;
+      svg += `<line x1="${x}" y1="${topA + 2}" x2="${x}" y2="${botA + 4}" stroke="${zero ? 'var(--fg)' : 'var(--grid)'}" stroke-width="${zero ? 1.25 : 1}" stroke-dasharray="${zero ? '3 3' : ''}"/>`;
+    });
+
+    items.forEach((it, i) => {
+      const cy = topA + i * rowH + 17;
+      const x = xOf(it.val), x1 = xOf(it.lo), x2 = xOf(it.hi);
+      const sign = it.val >= 0 ? "+" : "−";
+      const valStr = `${sign}${Math.abs(it.val).toFixed(3)}`;
+      const ciStr = `[${it.lo >= 0 ? "+" : "−"}${Math.abs(it.lo).toFixed(3)}, ${it.hi >= 0 ? "+" : "−"}${Math.abs(it.hi).toFixed(3)}]`;
+
+      if (i === 0) {
+        svg += `<rect x="4" y="${cy - 14}" width="${W - 8}" height="28" rx="4" fill="var(--accent-bg)" opacity="0.5"/>`;
+      }
+      svg += `<g class="bar-hover" data-tip-head="${it.label}" data-tip-val="${valStr} logits · 95% CI ${ciStr}" data-tip-sub="${it.sub}">`;
+      svg += `<text x="${ml - 10}" y="${cy + 4}" text-anchor="end" fill="var(--fg)" font-size="12" font-weight="${it.bold ? 650 : 400}">${it.label}</text>`;
+      svg += `<line x1="${x1}" y1="${cy}" x2="${x2}" y2="${cy}" stroke="${it.col}" stroke-width="2.5"/>`;
+      svg += `<line x1="${x1}" y1="${cy - 5}" x2="${x1}" y2="${cy + 5}" stroke="${it.col}" stroke-width="1.5"/>`;
+      svg += `<line x1="${x2}" y1="${cy - 5}" x2="${x2}" y2="${cy + 5}" stroke="${it.col}" stroke-width="1.5"/>`;
+      svg += `<circle cx="${x}" cy="${cy}" r="5" fill="${it.col}"/>`;
+      svg += `<text x="${W - 8}" y="${cy + 4}" text-anchor="end" fill="var(--fg)" font-size="11.5" font-weight="${it.bold ? 700 : 500}" class="svg-mono">${valStr} ${ciStr}</text>`;
+      svg += `</g>`;
+    });
+
+    // Section B: Pairwise swap specificity (3,600 swaps)
+    const topB = botA + 34;
+    const botB = topB + swaps.length * rowH;
+    svg += `<line x1="6" y1="${topB - 20}" x2="${W - 6}" y2="${topB - 20}" stroke="var(--border)"/>`;
+    svg += `<text x="6" y="${topB - 6}" fill="var(--muted)" font-size="11" font-weight="600" letter-spacing="0.03em">B · PAIRWISE SWAP SPECIFICITY (SAME 16 HEADS, 3,600 SWAPS)</text>`;
+
+    [-0.4, -0.2, 0, 0.2, 0.4].forEach(t => {
+      const x = xOf(t);
+      const zero = t === 0;
+      svg += `<line x1="${x}" y1="${topB + 2}" x2="${x}" y2="${botB + 4}" stroke="${zero ? 'var(--fg)' : 'var(--grid)'}" stroke-width="${zero ? 1.25 : 1}" stroke-dasharray="${zero ? '3 3' : ''}"/>`;
+      svg += `<text x="${x}" y="${botB + 18}" text-anchor="middle" fill="var(--muted)" font-size="11" class="svg-mono">${t > 0 ? "+" + t.toFixed(1) : t.toFixed(1)}</text>`;
+    });
+    svg += `<text x="${ml + pw / 2}" y="${botB + 34}" text-anchor="middle" fill="var(--muted)" font-size="11">Mean new − old label logit contrast (95% CI)</text>`;
+
+    swaps.forEach((s, i) => {
+      const cy = topB + i * rowH + 17;
+      const x = xOf(s.val), x1 = xOf(s.lo), x2 = xOf(s.hi);
+      svg += `<g class="bar-hover" data-tip-head="${s.label}" data-tip-val="+${s.val.toFixed(3)} logits · ${s.pct} directional" data-tip-sub="${s.sub}">`;
+      svg += `<text x="${ml - 10}" y="${cy + 4}" text-anchor="end" fill="var(--fg)" font-size="12" font-weight="${i === 0 ? 650 : 400}">${s.label}</text>`;
+      svg += `<line x1="${xOf(0)}" y1="${cy}" x2="${x}" y2="${cy}" stroke="${s.col}" stroke-width="8" stroke-opacity="0.28" stroke-linecap="round"/>`;
+      svg += `<line x1="${x1}" y1="${cy}" x2="${x2}" y2="${cy}" stroke="${s.col}" stroke-width="2.5"/>`;
+      svg += `<circle cx="${x}" cy="${cy}" r="5" fill="${s.col}"/>`;
+      svg += `<text x="${W - 8}" y="${cy + 4}" text-anchor="end" fill="var(--fg)" font-size="11.5" font-weight="${i === 0 ? 700 : 500}" class="svg-mono">+${s.val.toFixed(3)} (${s.pct})</text>`;
+      svg += `</g>`;
+    });
+
+    svg += `</svg>`;
+    wrap.innerHTML = svg;
+    bindTips(wrap);
+  }
+  renderFig2();
+
+  // ===== FIGURE 3A: Z1 OPENING 24 FRAMES STRIP =====
+  function renderFig3A() {
+    const wrap = document.getElementById("fig3a-svg-wrap");
+    const frames = [
+      "stone","tree","card","card",
+      "gate","gate","gate","gate","gate","gate","gate","gate",
+      "moon","moon","moon","moon","moon","moon","moon",
+      "foot","page","page","page","page"
+    ];
+    const palette = {
+      stone: "#64748b",
+      tree: "#0d9488",
+      card: "#d97706",
+      gate: "#2563eb",
+      moon: "#7c3aed",
+      foot: "#db2777",
+      page: "#059669"
+    };
+    const runs = [
+      { word: "stone", start: 0, len: 1 },
+      { word: "tree", start: 1, len: 1 },
+      { word: "card", start: 2, len: 2 },
+      { word: "gate ×8", wordKey: "gate", start: 4, len: 8 },
+      { word: "moon ×7", wordKey: "moon", start: 12, len: 7 },
+      { word: "foot", start: 19, len: 1 },
+      { word: "page ×4", wordKey: "page", start: 20, len: 4 }
+    ];
+
+    const W = 640, H = 188, ml = 12, mr = 12;
+    const cw = (W - ml - mr) / 24;
+    let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Zebra finch Z1 opening 24 frames">`;
+
+    svg += `<text x="${ml}" y="16" fill="var(--muted)" font-size="11">Each tile = 1 continuous 5 ms SongMAE frame (24 frames = 120 ms) · colored by nearest of 202,048 LLM tokens</text>`;
+
+    // Draw 24 individual frame cells (distinct subtle shading to show continuous non-identical vectors)
+    frames.forEach((w, i) => {
+      const x = ml + i * cw;
+      const col = palette[w];
+      const op = 0.72 + ((i * 37) % 5) * 0.06;
+      svg += `<g class="bar-hover" data-tip-head="Z1 Frame #${i} (${i * 5}–${(i + 1) * 5} ms)" data-tip-val="Nearest vocab token: ${w}" data-tip-sub="Continuous vector (0 identical adjacent pairs across 102,000 frames)">`;
+      svg += `<rect x="${x + 1}" y="26" width="${cw - 2}" height="42" rx="3" fill="${col}" fill-opacity="${op.toFixed(2)}"/>`;
+      svg += `<text x="${x + cw / 2}" y="51" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="600" class="svg-mono">${i}</text>`;
+      svg += `</g>`;
+    });
+
+    // Run brackets below
+    runs.forEach((r, idx) => {
+      const x1 = ml + r.start * cw + 2;
+      const x2 = ml + (r.start + r.len) * cw - 2;
+      const xm = (x1 + x2) / 2;
+      const col = palette[r.wordKey || r.word];
+      const stagger = (r.len === 1 && idx % 2 === 1) ? 14 : 0;
+      svg += `<line x1="${x1}" y1="74" x2="${x2}" y2="74" stroke="${col}" stroke-width="2.5" stroke-linecap="round"/>`;
+      svg += `<text x="${xm}" y="${90 + stagger}" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="650" class="svg-mono">${r.word}</text>`;
+    });
+
+    // Bottom geometry summary boxes
+    const stats = [
+      { k: "Nearest 24 Anchors", v: "102k / 102k", s: "vs 35 random" },
+      { k: "Inverse Error", v: "< 8.5e-8", s: "1,536-D lossless" },
+      { k: "Intra-Word Var Kept", v: "51.8%", s: "Z1 gate 6↔199: 0.256" },
+      { k: "Cosine Preservation", v: "< 1.57e-8", s: "50.95M frame pairs" }
+    ];
+    const bw = (W - ml - mr - 24) / 4;
+    stats.forEach((st, i) => {
+      const x = ml + i * (bw + 8);
+      svg += `<rect x="${x}" y="118" width="${bw}" height="62" rx="5" fill="var(--surface)" stroke="var(--border)"/>`;
+      svg += `<text x="${x + 9}" y="135" fill="var(--muted)" font-size="10.5" font-weight="600">${st.k}</text>`;
+      svg += `<text x="${x + 9}" y="155" fill="var(--fg)" font-size="14" font-weight="700" class="svg-mono">${st.v}</text>`;
+      svg += `<text x="${x + 9}" y="171" fill="var(--muted)" font-size="10.5">${st.s}</text>`;
+    });
+
+    svg += `</svg>`;
+    wrap.innerHTML = svg;
+    bindTips(wrap);
+  }
+  renderFig3A();
+
+  // ===== FIGURE 3B: BIRDSONG DISSOCIATION CHART =====
+  function renderFig3B() {
+    const wrap = document.getElementById("fig3b-svg-wrap");
+    const f1Rows = [
+      { label: "Overt Free · Bare Stream", val: 0.025, col: "var(--bad)", sub: "Boilerplate 10×0.5s chunks A–J (9/12 dev, 71/90 held-out)" },
+      { label: "Overt Free · Wrong Bird", val: 0.136, col: "var(--other)", sub: "Reusing another song's answer of same species" },
+      { label: "Overt Free · 100 ms Clock", val: 0.150, col: "var(--extra)", sub: "630 / 632 accepted endpoints land directly on clock ticks" },
+      { label: "Scrambled Segs · List Order", val: 0.324, col: "var(--other)", sub: "Scoring Glimmer's letters against printed position" },
+      { label: "Scrambled Segs · Sound-Mapped", val: 0.547, col: "var(--accent)", bold: true, sub: "Same letters mapped to actual sounds (beats 9,999/9,999 perms, max 0.380)" },
+      { label: "Acoustic · Energy + Ward", val: 0.689, col: "var(--c)", sub: "Plain SongMAE Ward clustering on energy segments" },
+      { label: "Acoustic · Ward (Thirds)", val: 0.752, col: "var(--good)", bold: true, sub: "Begin/mid/end thirds beats prior Astra+neighbors (0.743)" }
+    ];
+    const aucRows = [
+      { label: "Shuffled Time (Control)", val: 0.497, col: "var(--other)", sub: "Chance = 0.500" },
+      { label: "16 Text Heads · Bare Stream", val: 0.626, col: "var(--accent)", bold: true, sub: "Beats shuffled on 12/12 clips · 46/58 non-adjacent repeat jumps" },
+      { label: "SongMAE Input Cosine", val: 0.664, col: "var(--good)", sub: "Same lag-matched pairs (0.2–3.5s) · 57/58 repeat jumps" }
+    ];
+
+    const W = 640, H = 318, ml = 196, mr = 64;
+    const pw = W - ml - mr;
+    const xF1 = v => ml + (v / 0.85) * pw;
+    const xAuc = v => ml + ((v - 0.40) / 0.35) * pw;
+
+    let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Birdsong overt vs internal dissociation chart">`;
+
+    // Part 1: Joint F1
+    svg += `<text x="4" y="14" fill="var(--muted)" font-size="11" font-weight="600" letter-spacing="0.03em">JOINT F1 (SEGMENTATION + SYLLABLE TYPE)</text>`;
+    const top1 = 22, rh = 24;
+    [0, 0.25, 0.5, 0.75].forEach(t => {
+      const x = xF1(t);
+      svg += `<line x1="${x}" y1="${top1}" x2="${x}" y2="${top1 + f1Rows.length * rh}" stroke="var(--grid)"/>`;
+      svg += `<text x="${x}" y="${top1 + f1Rows.length * rh + 13}" text-anchor="middle" fill="var(--muted)" font-size="10" class="svg-mono">${t.toFixed(2)}</text>`;
+    });
+
+    f1Rows.forEach((r, i) => {
+      const y = top1 + i * rh + 4;
+      const xEnd = xF1(r.val);
+      svg += `<g class="bar-hover" data-tip-head="${r.label}" data-tip-val="${r.val.toFixed(3)} Joint F1" data-tip-sub="${r.sub}">`;
+      svg += `<text x="${ml - 8}" y="${y + 12}" text-anchor="end" fill="var(--fg)" font-size="11.5" font-weight="${r.bold ? 650 : 400}">${r.label}</text>`;
+      svg += `<rect x="${ml}" y="${y}" width="${Math.max(3, xEnd - ml)}" height="16" rx="3" fill="${r.col}" opacity="${r.bold ? 1 : 0.82}"/>`;
+      svg += `<text x="${xEnd + 6}" y="${y + 12}" fill="var(--fg)" font-size="11.5" font-weight="${r.bold ? 700 : 500}" class="svg-mono">${r.val.toFixed(3)}</text>`;
+      svg += `</g>`;
+    });
+
+    // Part 2: Internal Attention Recurrence AUC
+    const top2 = top1 + f1Rows.length * rh + 34;
+    svg += `<line x1="4" y1="${top2 - 14}" x2="${W - 4}" y2="${top2 - 14}" stroke="var(--border)"/>`;
+    svg += `<text x="4" y="${top2 - 2}" fill="var(--muted)" font-size="11" font-weight="600" letter-spacing="0.03em">INTERNAL ATTENTION RECURRENCE · FIXED-LAG AUC (0.2–3.5s)</text>`;
+    const barTop2 = top2 + 6;
+    [0.45, 0.50, 0.60, 0.70].forEach(t => {
+      const x = xAuc(t);
+      const isChance = t === 0.50;
+      svg += `<line x1="${x}" y1="${barTop2}" x2="${x}" y2="${barTop2 + aucRows.length * rh}" stroke="${isChance ? 'var(--muted)' : 'var(--grid)'}" stroke-dasharray="${isChance ? '3 3' : ''}"/>`;
+      svg += `<text x="${x}" y="${barTop2 + aucRows.length * rh + 13}" text-anchor="middle" fill="var(--muted)" font-size="10" class="svg-mono">${t.toFixed(2)}</text>`;
+    });
+
+    aucRows.forEach((r, i) => {
+      const y = barTop2 + i * rh + 4;
+      const xEnd = xAuc(r.val);
+      svg += `<g class="bar-hover" data-tip-head="${r.label}" data-tip-val="${r.val.toFixed(3)} AUC" data-tip-sub="${r.sub}">`;
+      svg += `<text x="${ml - 8}" y="${y + 12}" text-anchor="end" fill="var(--fg)" font-size="11.5" font-weight="${r.bold ? 650 : 400}">${r.label}</text>`;
+      svg += `<rect x="${ml}" y="${y}" width="${Math.max(3, xEnd - ml)}" height="16" rx="3" fill="${r.col}" opacity="${r.bold ? 1 : 0.85}"/>`;
+      svg += `<text x="${xEnd + 6}" y="${y + 12}" fill="var(--fg)" font-size="11.5" font-weight="${r.bold ? 700 : 500}" class="svg-mono">${r.val.toFixed(3)}</text>`;
+      svg += `</g>`;
+    });
+
+    svg += `</svg>`;
+    wrap.innerHTML = svg;
+    bindTips(wrap);
+  }
+  renderFig3B();
+
+  // ===== FIGURE 4: SYNTHETIC-TTS SPEECH BRIDGE CHART =====
+  function renderFig4() {
+    const wrap = document.getElementById("fig4-svg-wrap");
+    const partA = [
+      { label: "Repeat Direction Word", val: 91.76, col: "var(--accent)", sub: "Same frozen continuous vector · Speech Commands v2 (n=1,639)" },
+      { label: "Compass Direction", val: 91.52, col: "var(--accent)", sub: "Maps spoken up/right/down/left → North/East/South/West" },
+      { label: "Map Board 1 / Board 2", val: 91.70, col: "var(--accent)", sub: "91.70% on both shifted 4-object boards (99.94% board-update sensitivity)" },
+      { label: "All 4 Tasks Simultaneously", val: 91.40, ci: [89.13, 93.50], col: "var(--good)", bold: true, sub: "1,498 / 1,639 · matches nearest-synthetic-prototype ceiling (91.58%)" },
+      { label: "Shifted Key (New Dict)", val: 91.03, col: "var(--c)", sub: "Cyclic 1-word synthetic shift: 2.50% on orig key → 91.03% on new key" },
+      { label: "Scrambled Coordinates", val: 28.07, col: "var(--other)", sub: "Control: destroys Procrustes alignment (centroid alone = 25.14%)" },
+      { label: "Shifted Key (Orig Grade)", val: 2.50, col: "var(--bad)", sub: "Confirms semantic binding is governed by the 4-word synthetic map" }
+    ];
+    const partB = [
+      { label: "Usual Rule", cont: 73.39, text: 100.0, ci: [67.7, 78.6], sub: "364 / 496 pairs · constant-reply baseline = 42.74%" },
+      { label: "Reversed Rule", cont: 59.48, text: 75.0, ci: null, sub: "Even literal text misses 2/8 reversed combos (off+yes, stop+yes)" },
+      { label: "Both Rules Right", cont: 50.40, text: 75.0, ci: [45.2, 55.4], sub: "250 / 496 pairs · byte-identical audio slots, instruction flipped" },
+      { label: "All 4 (2 Replies × 2 Rules)", cont: 29.84, text: 50.0, ci: [24.6, 35.1], sub: "74 / 248 requests · spoken yes→no flips 211/248 answers" }
+    ];
+
+    const W = 720, H = 376, ml = 186, mr = 74;
+    const pw = W - ml - mr;
+    const xOf = v => ml + (v / 105) * pw;
+
+    let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Synthetic TTS speech bridge accuracy chart">`;
+
+    // Part A: 4-word multi-task
+    svg += `<text x="4" y="14" fill="var(--muted)" font-size="11" font-weight="600" letter-spacing="0.03em">A · 4-WORD SINGLE-SLOT MULTI-TASK (4 eSpeak CLIPS → 1,639 HUMAN CLIPS)</text>`;
+    const topA = 22, rhA = 25;
+    [0, 25, 50, 75, 100].forEach(t => {
+      const x = xOf(t);
+      svg += `<line x1="${x}" y1="${topA}" x2="${x}" y2="${topA + partA.length * rhA}" stroke="var(--grid)"/>`;
+    });
+    // Nearest-prototype ceiling line (91.58%)
+    const xCeil = xOf(91.58);
+    svg += `<line x1="${xCeil}" y1="${topA}" x2="${xCeil}" y2="${topA + partA.length * rhA}" stroke="var(--good)" stroke-dasharray="3 2" stroke-width="1.2"/>`;
+    svg += `<text x="${xCeil - 5}" y="${topA + partA.length * rhA - 6}" text-anchor="end" fill="var(--good)" font-size="10" font-weight="600" class="svg-mono">nearest-proto ceiling 91.58%</text>`;
+
+    partA.forEach((r, i) => {
+      const y = topA + i * rhA + 4;
+      const xEnd = xOf(r.val);
+      svg += `<g class="bar-hover" data-tip-head="${r.label}" data-tip-val="${r.val.toFixed(2)}%${r.ci ? ` (95% CI ${r.ci[0]}–${r.ci[1]}%)` : ''}" data-tip-sub="${r.sub}">`;
+      svg += `<text x="${ml - 8}" y="${y + 12}" text-anchor="end" fill="var(--fg)" font-size="11.5" font-weight="${r.bold ? 650 : 400}">${r.label}</text>`;
+      svg += `<rect x="${ml}" y="${y}" width="${Math.max(3, xEnd - ml)}" height="16" rx="3" fill="${r.col}" opacity="${r.bold ? 1 : 0.85}"/>`;
+      if (r.ci) {
+        const c1 = xOf(r.ci[0]), c2 = xOf(r.ci[1]), cy = y + 8;
+        svg += `<line x1="${c1}" y1="${cy}" x2="${c2}" y2="${cy}" stroke="var(--fg)" stroke-width="1.6"/>`;
+      }
+      svg += `<text x="${(r.ci ? xOf(r.ci[1]) : xEnd) + 6}" y="${y + 12}" fill="var(--fg)" font-size="11.5" font-weight="${r.bold ? 700 : 500}" class="svg-mono">${r.val.toFixed(2)}%</text>`;
+      svg += `</g>`;
+    });
+
+    // Part B: 2-slot rule switching vs literal text ceiling
+    const topB = topA + partA.length * rhA + 30;
+    svg += `<line x1="4" y1="${topB - 14}" x2="${W - 4}" y2="${topB - 14}" stroke="var(--border)"/>`;
+    svg += `<text x="4" y="${topB - 1}" fill="var(--muted)" font-size="11" font-weight="600" letter-spacing="0.03em">B · 2-SLOT 6-WORD RULE SWITCHING (496 PAIRS) · SOLID = CONTINUOUS AUDIO, OUTLINE = LITERAL TEXT CEILING</text>`;
+    const barTopB = topB + 8, rhB = 30;
+    [0, 25, 50, 75, 100].forEach(t => {
+      const x = xOf(t);
+      svg += `<line x1="${x}" y1="${barTopB}" x2="${x}" y2="${barTopB + partB.length * rhB}" stroke="var(--grid)"/>`;
+      svg += `<text x="${x}" y="${barTopB + partB.length * rhB + 15}" text-anchor="middle" fill="var(--muted)" font-size="10.5" class="svg-mono">${t}%</text>`;
+    });
+
+    partB.forEach((r, i) => {
+      const y = barTopB + i * rhB + 5;
+      const xC = xOf(r.cont), xT = xOf(r.text);
+      svg += `<g class="bar-hover" data-tip-head="2-Slot · ${r.label}" data-tip-val="Continuous: ${r.cont.toFixed(2)}% vs Literal Text: ${r.text.toFixed(0)}%" data-tip-sub="${r.sub}">`;
+      svg += `<text x="${ml - 8}" y="${y + 14}" text-anchor="end" fill="var(--fg)" font-size="11.5" font-weight="${i === 0 ? 650 : 400}">${r.label}</text>`;
+      // Literal text ceiling ghost bar
+      svg += `<rect x="${ml}" y="${y}" width="${xT - ml}" height="19" rx="3" fill="var(--surface)" stroke="var(--muted)" stroke-dasharray="3 2" stroke-width="1"/>`;
+      // Continuous audio bar
+      svg += `<rect x="${ml}" y="${y + 2}" width="${xC - ml}" height="15" rx="2.5" fill="var(--accent)"/>`;
+      if (r.ci) {
+        const c1 = xOf(r.ci[0]), c2 = xOf(r.ci[1]), cy = y + 9.5;
+        svg += `<line x1="${c1}" y1="${cy}" x2="${c2}" y2="${cy}" stroke="var(--fg)" stroke-width="1.6"/>`;
+      }
+      svg += `<text x="${xT + 6}" y="${y + 13.5}" fill="var(--fg)" font-size="11" class="svg-mono">${r.cont.toFixed(1)}% / ${r.text.toFixed(0)}%</text>`;
+      svg += `</g>`;
+    });
+
+    svg += `</svg>`;
+    wrap.innerHTML = svg;
+    bindTips(wrap);
+  }
+  renderFig4();
+
+  // ===== FIGURE 5: SORTABLE / FILTERABLE PRIOR-ART MATRIX =====
+  // Values: 2 = Yes, 1 = Partial, 0 = No
+  const PRIOR_ROWS = [
+    {
+      name: "Ours (WordSpace)", venue: "This work · Dec 2026", cat: "critical mech token", ours: true,
+      zero: 2, audio: 2, proc: 2, arb: 2, cos: 2, head: 2, spill: 2, bias: 2,
+      delta: "Unifies semantic-free arbitrary-word Procrustes (invariant cosines <1e-7), 237-pair bias bound, spilled anchors, causal text-head gating & 4-clip TTS speech bridge."
+    },
+    {
+      name: "ICRL (Zhang et al.)", venue: "NeurIPS 2025 · 2509.17552", cat: "critical",
+      zero: 2, audio: 2, proc: 0, arb: 0, cos: 0, head: 0, spill: 0, bias: 0,
+      delta: "Code audit: OT-Embed/OT-PCA is coordinatewise affine moment matching (s_j x_j + b_j) on domain tokens — distorts pairwise cosines; no Procrustes or orientation control."
+    },
+    {
+      name: "Kielian et al.", venue: "Nov 2026 · 2611.36942", cat: "critical token",
+      zero: 2, audio: 2, proc: 2, arb: 0, cos: 0, head: 0, spill: 0, bias: 0,
+      delta: "Uses tens of thousands of semantically shared anchors; finds 0.00% speech bridge success without real audio. Our 4–6 clip TTS bridge is a direct constructive counterpoint."
+    },
+    {
+      name: "Catalan", venue: "Dec 2026 · 2612.22508", cat: "critical",
+      zero: 2, audio: 0, proc: 2, arb: 0, cos: 0, head: 0, spill: 0, bias: 0,
+      delta: "Procrustes + random-rotation control at mid-layer, but requires 825 semantically paired factual texts + a trained VLM donor; no arbitrary words or fixed within-episode cosines."
+    },
+    {
+      name: "StateBridge (Peng et al.)", venue: "COLM 2026 · 2608.13317", cat: "critical token",
+      zero: 2, audio: 0, proc: 2, arb: 0, cos: 0, head: 0, spill: 0, bias: 0,
+      delta: "Closed-form Procrustes + norm scaling into frozen LLM input embeddings, but for LLM-to-LLM linguistic hidden states with semantic correspondence; no sensory audio."
+    },
+    {
+      name: "Fedorchenko & Alumäe (SLAM-ASR)", venue: "Nov 2026 · 2611.24721", cat: "critical mech",
+      zero: 0, audio: 2, proc: 0, arb: 0, cos: 0, head: 1, spill: 0, bias: 0,
+      delta: "Proves text induction heads read continuous speech in SLAM-ASR, but relies on a supervised trained ASR projector; no zero-training rotation gating those heads."
+    },
+    {
+      name: "Huang et al.", venue: "ICML 2026 · 2601.20796", cat: "critical mech",
+      zero: 0, audio: 0, proc: 0, arb: 0, cos: 0, head: 1, spill: 0, bias: 0,
+      delta: "Dissects multimodal ICL induction heads in trained VLMs & synthetic transformers via head knockout; does not test frozen text-only LLMs or isometric orientation."
+    },
+    {
+      name: "Plato's Key (Cheng et al.)", venue: "Nov 2026 · Hazy Research", cat: "token",
+      zero: 2, audio: 0, proc: 2, arb: 0, cos: 0, head: 0, spill: 0, bias: 0,
+      delta: "Mid-layer LLM-to-LLM Procrustes + scale using semantically paired factual prompts; no audio, no arbitrary unrelated anchors, no mechanistic patching."
+    },
+    {
+      name: "LQAE (Liu et al.)", venue: "NeurIPS 2023 · 2302.00902", cat: "token",
+      zero: 0, audio: 0, proc: 0, arb: 1, cos: 0, head: 0, spill: 0, bias: 0,
+      delta: "Maps images onto unrelated LLM words for frozen-LLM ICL, but trains a VQ-VAE and discretizes inputs into hard token IDs (vs our lossless continuous isometry)."
+    }
+  ];
+
+  const pState = { cat: "all", q: "", sortKey: null, sortDir: -1 };
+
+  function badge(v) {
+    if (v === 2) return `<span class="mk-yes" title="Yes">✓</span>`;
+    if (v === 1) return `<span class="mk-part" title="Partial">~</span>`;
+    return `<span class="mk-no" title="No">—</span>`;
+  }
+
+  function renderPrior() {
+    const q = pState.q.trim().toLowerCase();
+    let rows = PRIOR_ROWS.filter(r => {
+      if (pState.cat !== "all" && !r.ours && !r.cat.includes(pState.cat)) return false;
+      if (q && !(r.name + " " + r.venue + " " + r.delta).toLowerCase().includes(q)) return false;
+      return true;
+    });
+
+    if (pState.sortKey) {
+      const k = pState.sortKey, dir = pState.sortDir;
+      rows = rows.slice().sort((a, b) => {
+        if (k === "name") return dir * a.name.localeCompare(b.name);
+        return dir * (a[k] - b[k]) || (b.ours ? 1 : 0) - (a.ours ? 1 : 0);
+      });
+    }
+
+    document.getElementById("prior-tbody").innerHTML = rows.map(r => `
+      <tr class="${r.ours ? 'ours' : ''}">
+        <td><strong>${r.name}</strong><span class="sub-id">${r.venue}</span></td>
+        <td class="center">${badge(r.zero)}</td>
+        <td class="center">${badge(r.audio)}</td>
+        <td class="center">${badge(r.proc)}</td>
+        <td class="center">${badge(r.arb)}</td>
+        <td class="center">${badge(r.cos)}</td>
+        <td class="center">${badge(r.head)}</td>
+        <td class="center">${badge(r.spill)}</td>
+        <td class="center">${badge(r.bias)}</td>
+        <td class="wrap-cell">${r.delta}</td>
+      </tr>
+    `).join("");
+
+    document.querySelectorAll("#prior-table thead th.sortable").forEach(th => {
+      th.classList.toggle("sorted", th.dataset.key === pState.sortKey);
+    });
+  }
+
+  document.querySelectorAll("#prior-filters .btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#prior-filters .btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      pState.cat = btn.dataset.cat;
+      renderPrior();
+    });
+  });
+  document.getElementById("prior-search").addEventListener("input", e => {
+    pState.q = e.target.value;
+    renderPrior();
+  });
+  document.querySelectorAll("#prior-table thead th.sortable").forEach(th => {
+    th.addEventListener("click", () => {
+      const k = th.dataset.key;
+      if (pState.sortKey === k) pState.sortDir = -pState.sortDir;
+      else { pState.sortKey = k; pState.sortDir = k === "name" ? 1 : -1; }
+      renderPrior();
+    });
+  });
+  renderPrior();
+})();
+</script>
+</body>
+</html>
