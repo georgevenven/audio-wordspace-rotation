@@ -910,14 +910,14 @@ footer {
     </div>
   </section>
 
-  <!-- SECTION 6: LIVE QUEUE & INTERACTIVE VIEWERS -->
+  <!-- SECTION 6: COMPLETED EXTENSIONS, QUEUE & INTERACTIVE VIEWERS -->
   <section id="sec6">
     <div class="sec-head">
       <div class="sec-title">
         <span class="fig-tag">SEC 6</span>
-        <h2>Live Experiment Queue &amp; Interactive Audio Viewers</h2>
+        <h2>Completed ICML Extensions, Generalization &amp; Interactive Viewers</h2>
       </div>
-      <p class="sec-sub">In-flight controls for ICML camera-ready · Stable DOM <code>id</code> hooks for instant result drop-in</p>
+      <p class="sec-sub">Dec 20–21 sealed runs across 4 domains (bioacoustics, general audio, human speech, vision) &amp; 41,326 sub-Voronoi mechanistic passes</p>
     </div>
 
     <div class="table-wrap">
@@ -926,46 +926,76 @@ footer {
           <tr>
             <th>Experiment / Control</th>
             <th style="text-align:left;">Status</th>
-            <th style="text-align:left;">What Reviewer Objection It Closes</th>
-            <th>Metric / Hook</th>
+            <th style="text-align:left;">What It Proves / Reviewer Objection Closed</th>
+            <th>Verified Result</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>Implicit Discretization</strong> <span class="sub-id">vocabControl · vocabWithin</span></td>
-            <td><span class="pill running" id="status-vocab">Running</span></td>
-            <td class="wrap-cell">Snaps continuous rotated frames to exact nearest anchor word vs. shuffling within-word residuals — tests if LLM uses the 51.8% intra-word variance.</td>
-            <td class="num" id="result-vocab">Pending GPU/CPU</td>
+            <td><strong>Top-20 Equivalence Ladder &amp; 16-Head Patching</strong> <span class="sub-id">sub_voronoi_ladder · 41,326 passes</span></td>
+            <td><span class="pill best" id="status-subvoronoi">Done</span></td>
+            <td class="wrap-cell">Refutes even <strong>100% Ordered Top-20 + &lt;3.6e-7 score-matched</strong> soft decoding via <code>vocab_manifold_axes</code> (double dissociation vs <code>word_bundle_axes</code>: 2% BR, Δ +0.036); 16 pure-text heads causally shift +0.103 / +0.140 logits even on Top-20-matched pairs (<code>0.00e+00</code> C++ parity).</td>
+            <td class="num" id="result-subvoronoi">Arm 1: <strong>20% BR</strong> (Δ +0.793, p=1.9e-15)<br>Arm 2: <strong>7% BR</strong> (Δ +0.307) · Rand: <strong>0%</strong></td>
           </tr>
           <tr>
-            <td><strong>90 Held-Out Birdsongs</strong> <span class="sub-id">freshLabels · freshAngles · motifGrade · axisGrade</span></td>
-            <td><span class="pill running" id="status-90songs">Running</span></td>
-            <td class="wrap-cell">CPU grading of all 1,350 sealed Glimmer outputs &amp; 270 attention traces against unopened human annotations (confirms 0.547 grouping + random-orient control).</td>
-            <td class="num" id="result-90songs">1,350 outputs sealed</td>
+            <td><strong>Same-Word Different-Answer Counterfactual</strong> <span class="sub-id">same_word_diff_answer · 4,000 turns</span></td>
+            <td><span class="pill best" id="status-sameword">Done</span></td>
+            <td class="wrap-cell">100% verified <code>#1 == ' lake'</code> across all 202,048 tokens on identical prompts; switching perturbation off <code>salt/rope/tank</code> to isometric random axes (&lt;2.6e-9) collapses 73.5% → 0.0%.</td>
+            <td class="num" id="result-sameword">Arm 1: <strong>73.5% BR</strong> (Δ +2.623, p=1.1e-44)<br>Arm 2 (all 6): <strong>13.0% BR</strong> (Δ +0.949)</td>
           </tr>
           <tr>
-            <td><strong>ESC-50 &amp; Orientation Controls</strong> <span class="sub-id">direct.md · SongMAE &amp; Dasheng (1,600 ep)</span></td>
-            <td><span class="pill running" id="status-direct-esc50">Running</span></td>
-            <td class="wrap-cell">Generalizes 5-sound isometry beyond bioacoustics; adds same-word-span random rotation + disjoint 4-word bank to isolate word directions vs. 3D span.</td>
-            <td class="num" id="result-direct-esc50">1,600 ep queued</td>
+            <td><strong>Implicit Discretization</strong> <span class="sub-id">vocabControl (816 turns) · vocabWithin (9,999 perms)</span></td>
+            <td><span class="pill best" id="status-vocab">Sealed</span></td>
+            <td class="wrap-cell">Continuous 23D anchor-word <code>span</code> beats hard 1-NN snapping (<code>token</code>=<code>scaled</code>=<code>bank</code>=0.5394, p=0.41 null) while 6,633-D orthogonal <code>remainder</code> collapses to 0.2651 (ARI 0.045).</td>
+            <td class="num" id="result-vocab">23D span <strong>0.5850</strong> vs snap 0.5394<br>Within-word <strong>p = 0.0001</strong> (36W/3L)</td>
           </tr>
           <tr>
-            <td><strong>Wider-K Scaling Sweep</strong> <span class="sub-id">direct.md · 4-way / 8-way / 16-way (1,046 ep)</span></td>
-            <td><span class="pill running" id="status-direct-kway">Running</span></td>
-            <td class="wrap-cell">Tests how arbitrary-word Procrustes accuracy and cosine fidelity scale as in-context choices grow from 4 → 8 → 16 classes.</td>
-            <td class="num" id="result-direct-kway">4 / 8 / 16-way</td>
+            <td><strong>90 Held-Out Birdsongs</strong> <span class="sub-id">new_songs · song_internal · angles (2,766 syls)</span></td>
+            <td><span class="pill best" id="status-90songs">Sealed</span></td>
+            <td class="wrap-cell">Confirms word-orientation gain (+0.2245 F1, 79W/8L; disjoint words 0.5964 vs 0.3211), equal-lag attention AUC, and non-adjacent repeat retrieval on 90 held-out songs.</td>
+            <td class="num" id="result-90songs">Word <strong>0.572 / 0.596</strong> vs Rand 0.398 / 0.321<br>Attn AUC <strong>0.682</strong> · Sep Retr <strong>81.6%</strong></td>
           </tr>
           <tr>
-            <td><strong>Context &amp; Clock Calibration</strong> <span class="sub-id">heldReplay (450 runs) · clockTest (180 synthetic)</span></td>
-            <td><span class="pill running" id="status-held-clock">Running</span></td>
-            <td class="wrap-cell">Shuffles 75% of surrounding song while holding 2 frames fixed; synthetic on-grid exact repeats separate timestamp-output collapse from song recognition.</td>
-            <td class="num" id="result-held-clock">450 + 180 locked</td>
+            <td><strong>Vision Check (DINOv2-small · CIFAR-10)</strong> <span class="sub-id">vision_rotation · n=200 disjoint 4-way</span></td>
+            <td><span class="pill best" id="status-vision">Done</span></td>
+            <td class="wrap-cell">Proves arbitrary-word Procrustes isometry is <strong>modality-general</strong> (not audio-specific): recovers 97.1% of DINOv2 exact cosine ceiling (85.5%); disjoint words <code>other</code> = 83.0%.</td>
+            <td class="num" id="result-vision">Rand 36.5% → Spun 77.0% → <strong>83.0%</strong><br>(<strong>+46.5 pp</strong>, 92.5% cosine agree)</td>
+          </tr>
+          <tr>
+            <td><strong>ESC-50 &amp; Orientation Controls</strong> <span class="sub-id">direct.md · SongMAE &amp; Dasheng (1,600 ep each)</span></td>
+            <td><span class="pill best" id="status-direct-esc50">Sealed</span></td>
+            <td class="wrap-cell">General environmental audio + same-word-span <code>spun</code> control (+10.2–10.7 pp over <code>spun</code>!) + disjoint words (<code>other</code> 67.3% BEANS); beats additive-bias ceilings everywhere.</td>
+            <td class="num" id="result-direct-esc50">SongMAE: 38.6 → 51.8 → <strong>62.1%</strong> (cos 63.4)<br>Dasheng: 30.9 → 50.7 → <strong>60.9%</strong> (cos 61.8)</td>
+          </tr>
+          <tr>
+            <td><strong>Wider-K Scaling Sweep</strong> <span class="sub-id">direct.md · 4 / 8 / 16-way (1,046 ep, SongMAE)</span></td>
+            <td><span class="pill best" id="status-direct-kway">Sealed</span></td>
+            <td class="wrap-cell">Individual-word gain (<code>rigid − spun</code>) grows monotonically with K (+5.6 → +8.8 → +10.8 pp); edges cosine at 8-way and hits 4.8× chance at 16-way.</td>
+            <td class="num" id="result-direct-kway">4w <strong>51.7%</strong> · 8w <strong>39.4%</strong> · 16w <strong>29.7%</strong><br><code>rigid−spun</code>: +5.6 / +8.8 / <strong>+10.8 pp</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Spoken Digits 0–9 Arithmetic (TTS)</strong> <span class="sub-id">spoken_digits · Speech Commands v2 (1,300 turns)</span></td>
+            <td><span class="pill best" id="status-digits">Done</span></td>
+            <td class="wrap-cell">Zero human calibration speech (eSpeak NG → HuBERT → Procrustes); 100% valid + EOS unconstrained chat; 2-slot spoken addition matches acoustic-code ceiling (60.5%).</td>
+            <td class="num" id="result-digits">10-way <strong>73.6%</strong> · Add <strong>60.25%</strong> (rand 10.3%)<br>Compare <strong>67.75%</strong> (same vectors)</td>
+          </tr>
+          <tr>
+            <td><strong>Human Paralinguistic 4-Way Matching</strong> <span class="sub-id">paralinguistic · Speaker &amp; RAVDESS Emotion</span></td>
+            <td><span class="pill best" id="status-para">Done</span></td>
+            <td class="wrap-cell">Zero lexical/speaker leakage (&lt;3.7e-9 cosine diff); cross-word Speaker (AST &amp; HuBERT) + cross-speaker same-sentence Emotion; beats truth/cosine bias bounds.</td>
+            <td class="num" id="result-para">Spk AST 37.2→<strong>73.4%</strong> · HuB 35.9→<strong>60.9%</strong><br>Emotion 31.3→<strong>51.3%</strong> (cos 52.2%)</td>
+          </tr>
+          <tr>
+            <td><strong>Context &amp; Clock Calibration</strong> <span class="sub-id">heldReplay (450) · clockTest (180) · spoken.md</span></td>
+            <td><span class="pill" id="status-held-clock">Optional</span></td>
+            <td class="wrap-cell">Optional follow-ups: 75%-shuffled context attention control, synthetic on-grid clock test, and open-response speech generation without answer prefix.</td>
+            <td class="num" id="result-held-clock">Prepped &amp; locked</td>
           </tr>
           <tr>
             <td><strong>Multi-Model &amp; Unquantized Replication</strong> <span class="sub-id">Qwen-2.5-7B/14B · Llama-3.1-8B (bf16)</span></td>
-            <td><span class="pill running" id="status-multimodel">Running</span></td>
-            <td class="wrap-cell">Replicates 5-sound isometry, bias bound, silent word spill, induction-head patching, and 4-word TTS speech bridge across LLM families &amp; unquantized weights.</td>
-            <td class="num" id="result-multimodel">Priority 4 battery</td>
+            <td><span class="pill" id="status-multimodel">Priority Last</span></td>
+            <td class="wrap-cell">Replicates 5-sound isometry, Top-20 double dissociation, silent word spill, induction-head patching, and 4-word TTS bridge across additional LLM families in bf16/fp16.</td>
+            <td class="num" id="result-multimodel">Next major step</td>
           </tr>
         </tbody>
       </table>

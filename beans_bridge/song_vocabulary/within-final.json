@@ -1,0 +1,678 @@
+{
+ "direction": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 149,
+   "informative": 23,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 6673,
+   "same_both": 5867,
+   "expected_both": 5756.435311240483,
+   "changed_grading": 0,
+   "changes_possible": 39
+  },
+  "observance": 0.5729562814143914,
+  "expected": 0.5590335879898352,
+  "null95": [
+   0.5552990180744548,
+   0.5630916360083573
+  ],
+  "maximum": 0.5663638878915198,
+  "at_least": 0,
+  "randomizations": 9999,
+  "p": 0.0001,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.013922693424556279,
+   "bird_mean": 0.013922693424556279,
+   "ci95": [
+    0.007103899225117609,
+    0.021155405380994474
+   ],
+   "p_flip": 0.0002,
+   "wins": 36,
+   "losses": 3,
+   "ties": 51,
+   "leave_bird_out": [
+    0.011299676579819236,
+    0.015464885796183237
+   ],
+   "by_species": {
+    "bf": 0.010333105375656912,
+    "canary": 0.01575828709666004,
+    "zf": 0.01567668780135189
+   }
+  }
+ },
+ "primary": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 150,
+   "informative": 23,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 6689,
+   "same_both": 5884,
+   "expected_both": 5771.5686445738165,
+   "changed_grading": 0,
+   "changes_possible": 40
+  },
+  "observance": 0.5722028796492958,
+  "expected": 0.5587784484019891,
+  "null95": [
+   0.5549852106247057,
+   0.5628513496796458
+  ],
+  "maximum": 0.5659195330846093,
+  "at_least": 0,
+  "randomizations": 9999,
+  "p": 0.0001,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.013424431247306837,
+   "bird_mean": 0.013424431247306835,
+   "ci95": [
+    0.006766372928988254,
+    0.020493775296981185
+   ],
+   "p_flip": 0.00026,
+   "wins": 36,
+   "losses": 4,
+   "ties": 50,
+   "leave_bird_out": [
+    0.010989693006410135,
+    0.014950387118071404
+   ],
+   "by_species": {
+    "bf": 0.010333105375656912,
+    "canary": 0.014741262626832185,
+    "zf": 0.015198925739431407
+   }
+  }
+ },
+ "honest": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 146,
+   "informative": 26,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 6579,
+   "same_both": 5789,
+   "expected_both": 5674.084434047501,
+   "changed_grading": 0,
+   "changes_possible": 39
+  },
+  "observance": 0.5747931225333482,
+  "expected": 0.560519413036376,
+  "null95": [
+   0.5564443921611774,
+   0.5648265340364784
+  ],
+  "maximum": 0.5705631059919966,
+  "at_least": 0,
+  "randomizations": 9999,
+  "p": 0.0001,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.014273709496972249,
+   "bird_mean": 0.014273709496972254,
+   "ci95": [
+    0.007008371216999642,
+    0.02184097354551918
+   ],
+   "p_flip": 0.0007,
+   "wins": 35,
+   "losses": 4,
+   "ties": 51,
+   "leave_bird_out": [
+    0.01171578255842293,
+    0.015859778877651203
+   ],
+   "by_species": {
+    "bf": 0.011072084746230778,
+    "canary": 0.01709509929798227,
+    "zf": 0.014653944446703709
+   }
+  }
+ },
+ "repeat": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 149,
+   "informative": 23,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 6641,
+   "same_both": 5887,
+   "expected_both": 5757.252968776199,
+   "changed_grading": 0,
+   "changes_possible": 38
+  },
+  "observance": 0.580238942158829,
+  "expected": 0.5657645817267193,
+  "null95": [
+   0.5617180102223792,
+   0.5700314184228296
+  ],
+  "maximum": 0.5740111889328329,
+  "at_least": 0,
+  "randomizations": 9999,
+  "p": 0.0001,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.014474360432109732,
+   "bird_mean": 0.014474360432109734,
+   "ci95": [
+    0.007136057429926602,
+    0.023096609444501492
+   ],
+   "p_flip": 3e-05,
+   "wins": 33,
+   "losses": 5,
+   "ties": 52,
+   "leave_bird_out": [
+    0.011295845043565293,
+    0.016258399990550405
+   ],
+   "by_species": {
+    "bf": 0.009805198671191142,
+    "canary": 0.014365610917479548,
+    "zf": 0.019252271707658516
+   }
+  }
+ },
+ "control": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 343,
+   "informative": 21,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 3053,
+   "same_both": 2871,
+   "expected_both": 2786.770048943461,
+   "changed_grading": 0,
+   "changes_possible": 37
+  },
+  "observance": 0.39843669632508344,
+  "expected": 0.3888597669771163,
+  "null95": [
+   0.3844217570772034,
+   0.39347448562058146
+  ],
+  "maximum": 0.3971983083063612,
+  "at_least": 0,
+  "randomizations": 9999,
+  "p": 0.0001,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.009576929347967127,
+   "bird_mean": 0.009576929347967129,
+   "ci95": [
+    0.0023074877478819764,
+    0.017994428183829823
+   ],
+   "p_flip": 0.03806,
+   "wins": 25,
+   "losses": 12,
+   "ties": 53,
+   "leave_bird_out": [
+    0.005100127431628344,
+    0.01054944460425976
+   ],
+   "by_species": {
+    "bf": 0.001901011350950398,
+    "canary": 0.020070522229083957,
+    "zf": 0.006759254463867037
+   }
+  }
+ },
+ "length": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 30,
+   "informative": 1,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 7798,
+   "same_both": 6780,
+   "expected_both": 6780.236467236467,
+   "changed_grading": 0,
+   "changes_possible": 2
+  },
+  "observance": 0.3790598256651338,
+  "expected": 0.3793436680761677,
+  "null95": [
+   0.3789022212522103,
+   0.37970670944952156
+  ],
+  "maximum": 0.3800219182753687,
+  "at_least": 9673,
+  "randomizations": 9999,
+  "p": 0.9674,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": -0.00028384241103385216,
+   "bird_mean": -0.0002838424110338522,
+   "ci95": [
+    -0.0006788070454011425,
+    3.394275601327925e-18
+   ],
+   "p_flip": 0.49851,
+   "wins": 0,
+   "losses": 2,
+   "ties": 88,
+   "leave_bird_out": [
+    -0.00031932271241308336,
+    -0.000125012501250123
+   ],
+   "by_species": {
+    "bf": -0.000333366670000305,
+    "canary": -0.0005181605631012405,
+    "zf": -1.1102230246251566e-17
+   }
+  }
+ },
+ "constant": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 30,
+   "informative": 1,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 7798,
+   "same_both": 6780,
+   "expected_both": 6780.236467236467,
+   "changed_grading": 0,
+   "changes_possible": 2
+  },
+  "observance": 0.3790598256651338,
+  "expected": 0.3793436680761677,
+  "null95": [
+   0.3789022212522103,
+   0.37970670944952156
+  ],
+  "maximum": 0.3800219182753687,
+  "at_least": 9673,
+  "randomizations": 9999,
+  "p": 0.9674,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": -0.00028384241103385216,
+   "bird_mean": -0.0002838424110338522,
+   "ci95": [
+    -0.0006788070454011425,
+    3.394275601327925e-18
+   ],
+   "p_flip": 0.49851,
+   "wins": 0,
+   "losses": 2,
+   "ties": 88,
+   "leave_bird_out": [
+    -0.00031932271241308336,
+    -0.000125012501250123
+   ],
+   "by_species": {
+    "bf": -0.000333366670000305,
+    "canary": -0.0005181605631012405,
+    "zf": -1.1102230246251566e-17
+   }
+  }
+ },
+ "ward": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 45,
+   "informative": 20,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 7387,
+   "same_both": 6490,
+   "expected_both": 6364.237531863849,
+   "changed_grading": 0,
+   "changes_possible": 35
+  },
+  "observance": 0.6565474838236292,
+  "expected": 0.6358222973282524,
+  "null95": [
+   0.631568191306581,
+   0.640517720541315
+  ],
+  "maximum": 0.6443250354233462,
+  "at_least": 0,
+  "randomizations": 9999,
+  "p": 0.0001,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.020725186495376913,
+   "bird_mean": 0.020725186495376913,
+   "ci95": [
+    0.011551080767471937,
+    0.031072787639451507
+   ],
+   "p_flip": 7e-05,
+   "wins": 33,
+   "losses": 2,
+   "ties": 55,
+   "leave_bird_out": [
+    0.017851611493955574,
+    0.022989933710695864
+   ],
+   "by_species": {
+    "bf": 0.011883058555890396,
+    "canary": 0.016207634007657377,
+    "zf": 0.03408486692258297
+   }
+  }
+ },
+ "nearest": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 0,
+   "informative": 0,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 8269,
+   "same_both": 7088,
+   "expected_both": 7088.0,
+   "changed_grading": 0,
+   "changes_possible": 0
+  },
+  "observance": 0.5393758810165736,
+  "expected": 0.5393758810165735,
+  "null95": [
+   0.5393758810165736,
+   0.5393758810165736
+  ],
+  "maximum": 0.5393758810165736,
+  "at_least": 9999,
+  "randomizations": 9999,
+  "p": 1.0,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 1.0793834961633467e-18,
+   "bird_mean": 1.0793834961633467e-18,
+   "ci95": [
+    -1.61907524424502e-17,
+    1.7732728865540693e-17
+   ],
+   "p_flip": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 90,
+   "leave_bird_out": [
+    -2.7117516406074227e-18,
+    6.4184768611141866e-18
+   ],
+   "by_species": {
+    "bf": 2.7755575615628914e-17,
+    "canary": -1.3415194880887308e-17,
+    "zf": -1.1102230246251566e-17
+   }
+  }
+ },
+ "token": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 1,
+   "informative": 1,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 8241,
+   "same_both": 7080,
+   "expected_both": 7074.896551724138,
+   "changed_grading": 0,
+   "changes_possible": 1
+  },
+  "observance": 0.5393758810165736,
+  "expected": 0.5392917842878123,
+  "null95": [
+   0.5392334308741235,
+   0.5393758810165736
+  ],
+  "maximum": 0.5393758810165736,
+  "at_least": 4096,
+  "randomizations": 9999,
+  "p": 0.4097,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 8.409672876119832e-05,
+   "bird_mean": 8.409672876119832e-05,
+   "ci95": [
+    -4.934324553889585e-18,
+    0.00025229018628358026
+   ],
+   "p_flip": 1.0,
+   "wins": 1,
+   "losses": 0,
+   "ties": 89,
+   "leave_bird_out": [
+    6.4184768611141866e-18,
+    9.460881985634846e-05
+   ],
+   "by_species": {
+    "bf": 2.7755575615628914e-17,
+    "canary": 0.0002522901862835783,
+    "zf": -1.1102230246251566e-17
+   }
+  }
+ },
+ "scaled": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 1,
+   "informative": 1,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 8241,
+   "same_both": 7080,
+   "expected_both": 7074.896551724138,
+   "changed_grading": 0,
+   "changes_possible": 1
+  },
+  "observance": 0.5393758810165736,
+  "expected": 0.5392917842878123,
+  "null95": [
+   0.5392334308741235,
+   0.5393758810165736
+  ],
+  "maximum": 0.5393758810165736,
+  "at_least": 4096,
+  "randomizations": 9999,
+  "p": 0.4097,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 8.409672876119832e-05,
+   "bird_mean": 8.409672876119832e-05,
+   "ci95": [
+    -4.934324553889585e-18,
+    0.00025229018628358026
+   ],
+   "p_flip": 1.0,
+   "wins": 1,
+   "losses": 0,
+   "ties": 89,
+   "leave_bird_out": [
+    6.4184768611141866e-18,
+    9.460881985634846e-05
+   ],
+   "by_species": {
+    "bf": 2.7755575615628914e-17,
+    "canary": 0.0002522901862835783,
+    "zf": -1.1102230246251566e-17
+   }
+  }
+ },
+ "span": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 106,
+   "informative": 20,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 7076,
+   "same_both": 6106,
+   "expected_both": 6053.373092213292,
+   "changed_grading": 0,
+   "changes_possible": 34
+  },
+  "observance": 0.5850143816361926,
+  "expected": 0.5746746688182005,
+  "null95": [
+   0.571121931111478,
+   0.5783190408760891
+  ],
+  "maximum": 0.5823037873570192,
+  "at_least": 0,
+  "randomizations": 9999,
+  "p": 0.0001,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.01033971281799211,
+   "bird_mean": 0.01033971281799211,
+   "ci95": [
+    0.005016363028856273,
+    0.016328747701680343
+   ],
+   "p_flip": 0.00096,
+   "wins": 28,
+   "losses": 6,
+   "ties": 56,
+   "leave_bird_out": [
+    0.008789410154747046,
+    0.011508893478065815
+   ],
+   "by_species": {
+    "bf": 0.0077719579511265294,
+    "canary": 0.009379375115613263,
+    "zf": 0.013867805387236542
+   }
+  }
+ },
+ "remainder": {
+  "totals": {
+   "n": 2886,
+   "n_ref": 2766,
+   "duplicated_rows": 2458,
+   "bins": 516,
+   "matched_bins": 423,
+   "mixed_reference": 76,
+   "mixed_letters": 411,
+   "informative": 10,
+   "pairs": 8269,
+   "same_truth": 7088,
+   "same_letter": 632,
+   "same_both": 613,
+   "expected_both": 584.1723532970357,
+   "changed_grading": 0,
+   "changes_possible": 32
+  },
+  "observance": 0.2650895996260049,
+  "expected": 0.2597990353667545,
+  "null95": [
+   0.256759329781931,
+   0.26306628950228256
+  ],
+  "maximum": 0.26526790638125475,
+  "at_least": 1,
+  "randomizations": 9999,
+  "p": 0.0002,
+  "paired": {
+   "n": 90,
+   "birds": 43,
+   "clip_mean": 0.005290564259250372,
+   "bird_mean": 0.005290564259250371,
+   "ci95": [
+    0.0019194585739868023,
+    0.009030423721294775
+   ],
+   "p_flip": 0.00708,
+   "wins": 25,
+   "losses": 7,
+   "ties": 58,
+   "leave_bird_out": [
+    0.004085650155886751,
+    0.005940180178177371
+   ],
+   "by_species": {
+    "bf": 0.0008501091491105996,
+    "canary": 0.0050230767645240565,
+    "zf": 0.009998506864116458
+   }
+  }
+ }
+}

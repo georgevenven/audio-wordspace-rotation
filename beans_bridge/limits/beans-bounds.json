@@ -1,0 +1,110 @@
+{
+ "pooled/random/truth": {
+  "n": 598,
+  "pairs": 9823,
+  "old_pairs": 0.723913264786725,
+  "word_pairs": 0.8698971800875497,
+  "old": 198,
+  "word": 404,
+  "original": {
+   "ceiling": 361,
+   "excess": 43,
+   "count": 237
+  },
+  "slack": {
+   "ceiling": 374,
+   "excess": 30,
+   "count": 224
+  }
+ },
+ "pooled/random/nearest": {
+  "n": 598,
+  "pairs": 9863,
+  "old_pairs": 0.8234816992801379,
+  "word_pairs": 0.9905708202372503,
+  "old": 240,
+  "word": 538,
+  "original": {
+   "ceiling": 404,
+   "excess": 134,
+   "count": 194
+  },
+  "slack": {
+   "ceiling": 434,
+   "excess": 104,
+   "count": 164
+  }
+ },
+ "pooled/spun/truth": {
+  "n": 598,
+  "pairs": 9823,
+  "old_pairs": 0.8275475923852184,
+  "word_pairs": 0.8698971800875497,
+  "old": 340,
+  "word": 404,
+  "original": {
+   "ceiling": 410,
+   "excess": -6,
+   "count": 188
+  },
+  "slack": {
+   "ceiling": 420,
+   "excess": -16,
+   "count": 178
+  }
+ },
+ "pooled/spun/nearest": {
+  "n": 598,
+  "pairs": 9863,
+  "old_pairs": 0.9221332251850349,
+  "word_pairs": 0.9905708202372503,
+  "old": 424,
+  "word": 538,
+  "original": {
+   "ceiling": 487,
+   "excess": 51,
+   "count": 111
+  },
+  "slack": {
+   "ceiling": 495,
+   "excess": 43,
+   "count": 103
+  }
+ },
+ "song/random/truth": {
+  "n": 598,
+  "pairs": 9823,
+  "old_pairs": 0.6817672808714242,
+  "word_pairs": 0.7999592792425939,
+  "old": 196,
+  "word": 347,
+  "original": {
+   "ceiling": 342,
+   "excess": 5,
+   "count": 256
+  },
+  "slack": {
+   "ceiling": 355,
+   "excess": -8,
+   "count": 243
+  }
+ },
+ "song/random/nearest": {
+  "n": 598,
+  "pairs": 9830,
+  "old_pairs": 0.791556459816887,
+  "word_pairs": 0.9915564598168871,
+  "old": 232,
+  "word": 543,
+  "original": {
+   "ceiling": 385,
+   "excess": 158,
+   "count": 213
+  },
+  "slack": {
+   "ceiling": 413,
+   "excess": 130,
+   "count": 185
+  }
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "songmae/random/truth": {
+  "n": 1600,
+  "pairs": 239383,
+  "old_pairs": 0.7340955706963318,
+  "word_pairs": 0.8302260394430683,
+  "old": 618,
+  "word": 993,
+  "original": {
+   "ceiling": 843,
+   "excess": 150,
+   "count": 757
+  },
+  "slack": {
+   "ceiling": 880,
+   "excess": 113,
+   "count": 720
+  }
+ },
+ "songmae/random/nearest": {
+  "n": 1600,
+  "pairs": 239589,
+  "old_pairs": 0.8507840510207063,
+  "word_pairs": 0.9893442520316041,
+  "old": 740,
+  "word": 1427,
+  "original": {
+   "ceiling": 1015,
+   "excess": 412,
+   "count": 585
+  },
+  "slack": {
+   "ceiling": 1077,
+   "excess": 350,
+   "count": 523
+  }
+ },
+ "songmae/spun/truth": {
+  "n": 1600,
+  "pairs": 239383,
+  "old_pairs": 0.784358120668552,
+  "word_pairs": 0.8302260394430683,
+  "old": 829,
+  "word": 993,
+  "original": {
+   "ceiling": 919,
+   "excess": 74,
+   "count": 681
+  },
+  "slack": {
+   "ceiling": 935,
+   "excess": 58,
+   "count": 665
+  }
+ },
+ "songmae/spun/nearest": {
+  "n": 1600,
+  "pairs": 239589,
+  "old_pairs": 0.9158308603483466,
+  "word_pairs": 0.9893442520316041,
+  "old": 1112,
+  "word": 1427,
+  "original": {
+   "ceiling": 1198,
+   "excess": 229,
+   "count": 402
+  },
+  "slack": {
+   "ceiling": 1217,
+   "excess": 210,
+   "count": 383
+  }
+ },
+ "dasheng/random/truth": {
+  "n": 1600,
+  "pairs": 239383,
+  "old_pairs": 0.6302619651353688,
+  "word_pairs": 0.8220362348203506,
+  "old": 495,
+  "word": 974,
+  "original": {
+   "ceiling": 818,
+   "excess": 156,
+   "count": 782
+  },
+  "slack": {
+   "ceiling": 824,
+   "excess": 150,
+   "count": 776
+  }
+ },
+ "dasheng/random/nearest": {
+  "n": 1600,
+  "pairs": 239250,
+  "old_pairs": 0.7515862068965518,
+  "word_pairs": 0.9873312434691746,
+  "old": 555,
+  "word": 1419,
+  "original": {
+   "ceiling": 866,
+   "excess": 553,
+   "count": 734
+  },
+  "slack": {
+   "ceiling": 899,
+   "excess": 520,
+   "count": 701
+  }
+ },
+ "dasheng/spun/truth": {
+  "n": 1600,
+  "pairs": 239383,
+  "old_pairs": 0.7789713555264993,
+  "word_pairs": 0.8220362348203506,
+  "old": 811,
+  "word": 974,
+  "original": {
+   "ceiling": 900,
+   "excess": 74,
+   "count": 700
+  },
+  "slack": {
+   "ceiling": 920,
+   "excess": 54,
+   "count": 680
+  }
+ },
+ "dasheng/spun/nearest": {
+  "n": 1600,
+  "pairs": 239250,
+  "old_pairs": 0.9172580982236155,
+  "word_pairs": 0.9873312434691746,
+  "old": 1097,
+  "word": 1419,
+  "original": {
+   "ceiling": 1195,
+   "excess": 224,
+   "count": 405
+  },
+  "slack": {
+   "ceiling": 1216,
+   "excess": 203,
+   "count": 384
+  }
+ }
+}

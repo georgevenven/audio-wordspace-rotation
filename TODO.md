@@ -4,23 +4,16 @@ Prioritized checklist to turn the current findings ([FINDINGS.md](FINDINGS.md)) 
 
 ---
 
-## Priority 1 — Finish Already-Prepped & Queued Glimmer 1.5 30B Runs
+## Priority 1 — Completed Glimmer 1.5 30B Runs (ALL DONE!)
 
-- [ ] **Grade the 90 held-out birdsongs (CPU-only — all 1,350 outputs & 270 attention traces already saved)**
-  - Run `freshUnits`, `axisPredict`, `freshLabels`, `freshAngles`, `motifGrade`, `axisGrade` against the unopened human annotations (`beans_bridge/docs/song-validation.md`).
-  - Confirm whether scrambled-order segment grouping (`0.547` vs `0.324` on dev) and word-vs-random orientation hold on the 90 fresh songs.
-- [ ] **Close the #1 reviewer objection: Implicit Discretization (`vocabControl` & `vocabWithin`)**
-  - Test whether Glimmer actually uses the ~52% continuous intra-word directional variance, or whether snapping each rotated vector to its nearest discrete anchor word embedding gives the same performance.
-  - Run same-anchor counterfactual swaps / within-word residual shuffling (`beans_bridge/docs/song-within-word.md`).
-- [ ] **Run `heldReplay` (context attention control) & `clockTest` (synthetic easy-mode timing)**
-  - `heldReplay`: keep the two compared frames fixed while shuffling 75% of surrounding song (`beans_bridge/docs/song-context.md`).
-  - `clockTest`: 180 synthetic exact-repeat songs with on-grid boundaries (`beans_bridge/docs/song-counting.md`) to cleanly separate timing-output failure from real-song recognition.
-- [ ] **Finish the `direct.md` generalization & orientation controls**
-  - **ESC-50 (1,600 episodes)** separately for `SongMAE` and `Dasheng`.
-  - **Wider-K scaling (1,046 song episodes)** across **4-way, 8-way, and 16-way** in-context examples.
-  - **Same-word-span random rotation control** (rotate randomly *inside* the exact 3D word subspace to separate subspace effects from individual word-direction alignment) + disjoint 4-word bank.
-- [ ] **Open-response speech generation (`docs/spoken.md`)**
-  - Re-run the synthetic-TTS HuBERT speech tasks without the assistant answer prefix or 4-token logit restriction.
+- [x] **Grade the 90 held-out birdsongs (SEALED):** Word orientation beats random by `+0.174` to `+0.275` F1 (`primary` 0.5722, `alternative` 0.5964, `chronological` 0.6073 vs `control` 0.3984 / `baseline` 0.3211 / `printed` 0.3375; `ward` 0.6565); equal-lag attention AUC `0.6817` vs `0.4970` shuffled (81W/1L); separated repeat retrieval `81.60%` vs `58.84%` random.
+- [x] **`vocabWithin` + `vocabControl` (SEALED, 816 GPU turns + 9,999 perms):** Refutes implicit discretization at **$p = 0.0001$**; continuous 23D `span` (**0.5850 F1 / 0.5340 ARI**) beats hard 1-NN snapping (**0.5394 / 0.4151**) while orthogonal `remainder` collapses (**0.2651 / 0.0450**).
+- [x] **Same-Word Different-Answer Counterfactuals (`same_word_diff_answer/`, 4,000 turns):** Arm 1 `73.5%` both-right vs `0.0%` isometric random/snapped ($p=1.12\times 10^{-44}$); Arm 2 (all 6 slots in `' lake'`) `13.0%` both-right, $\Delta=+0.949$ (`95% > 0`).
+- [x] **Top-20 Equivalence Ladder, $\alpha \in [0.1, 0.9]$ Sweep & 16-Head Patching (`sub_voronoi_ladder/`, 41,326 passes):** Refutes even **100% Ordered Top-20 + `<3.6e-7` score-matched** decoding via `vocab_manifold_axes` (Arm 1: `20% BR`, $\Delta=+0.793$, $p=1.91\times 10^{-15}$; double dissociation vs `word_bundle_axes` `2% BR`, $\Delta=+0.036$); 16 pure-text heads causally shift `+0.103` (Query-Swap) & `+0.140` (Label-Swap) even on Top-20-matched pairs (`0.00e+00` C++ parity).
+- [x] **`direct.md` Generalization Sweeps (SEALED):** Same-span `spun` vs `rigid` (`+10.7 pp` BEANS, `+10.3 pp` ESC-50 SongMAE, `+10.2 pp` ESC-50 Dasheng); disjoint words `other` (`67.3%`); 4/8/16-way scaling (`rigid - spun` grows `+5.6 → +8.8 → +10.8 pp`; 16-way `29.7%` = 4.8× chance).
+- [x] **Non-Bioacoustic Audio & Speech Benchmarks (DONE):** Spoken Digits `0–9` via synthetic eSpeak TTS (`73.6%` 10-way, **60.25%** 2-slot spoken addition matching `60.50%` ceiling, `67.75%` comparison); Paralinguistic 4-way Speaker (AST `37.2%→73.4%`, HuBERT `35.9%→60.9%`) & Emotion (RAVDESS `31.3%→51.3%`).
+- [x] **Vision Sanity Check (`vision_rotation/`, DONE):** Frozen `DINOv2-small` on CIFAR-10 (`n=200`): `36.5%` random → `77.0%` spun → **83.0%** rigid (**+46.5 pp**, 92.5% agree vs `85.5%` cosine ceiling; `other` `83.0%`).
+- [ ] *(Optional minor cleanup)* Run `heldReplay`, `clockTest`, and `spoken.md` open-response speech.
 
 ---
 

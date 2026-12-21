@@ -1,0 +1,443 @@
+{
+ "model": "facebook/dinov2-small",
+ "dataset": "CIFAR-10 test",
+ "n": 200,
+ "max_cosine_error": 1.2439823920962212e-08,
+ "metrics": {
+  "cosine": {
+   "mean": 0.855,
+   "ci95": [
+    0.805,
+    0.905
+   ],
+   "total": 171,
+   "plus": 171,
+   "minus": 0
+  },
+  "rigid_valid": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "rigid_complete": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "rigid_correct": {
+   "mean": 0.83,
+   "ci95": [
+    0.775,
+    0.88
+   ],
+   "total": 166,
+   "plus": 166,
+   "minus": 0
+  },
+  "rigid_agrees": {
+   "mean": 0.925,
+   "ci95": [
+    0.885,
+    0.96
+   ],
+   "total": 185,
+   "plus": 185,
+   "minus": 0
+  },
+  "rigid_first_correct": {
+   "mean": 0.83,
+   "ci95": [
+    0.775,
+    0.88
+   ],
+   "total": 166,
+   "plus": 166,
+   "minus": 0
+  },
+  "rigid_forced_correct": {
+   "mean": 0.83,
+   "ci95": [
+    0.775,
+    0.88
+   ],
+   "total": 166,
+   "plus": 166,
+   "minus": 0
+  },
+  "rigid_mass": {
+   "mean": 0.9923217581231835,
+   "ci95": [
+    0.9919734890687565,
+    0.9926527032784064
+   ]
+  },
+  "spun_valid": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "spun_complete": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "spun_correct": {
+   "mean": 0.77,
+   "ci95": [
+    0.71,
+    0.83
+   ],
+   "total": 154,
+   "plus": 154,
+   "minus": 0
+  },
+  "spun_agrees": {
+   "mean": 0.775,
+   "ci95": [
+    0.715,
+    0.83
+   ],
+   "total": 155,
+   "plus": 155,
+   "minus": 0
+  },
+  "spun_first_correct": {
+   "mean": 0.77,
+   "ci95": [
+    0.71,
+    0.83
+   ],
+   "total": 154,
+   "plus": 154,
+   "minus": 0
+  },
+  "spun_forced_correct": {
+   "mean": 0.77,
+   "ci95": [
+    0.71,
+    0.83
+   ],
+   "total": 154,
+   "plus": 154,
+   "minus": 0
+  },
+  "spun_mass": {
+   "mean": 0.9913879407465006,
+   "ci95": [
+    0.9909329806053974,
+    0.991831902055298
+   ]
+  },
+  "over_spun": {
+   "mean": 0.06,
+   "ci95": [
+    0.0,
+    0.12
+   ],
+   "total": 12,
+   "plus": 24,
+   "minus": 12
+  },
+  "match_over_spun": {
+   "mean": 0.15,
+   "ci95": [
+    0.09,
+    0.21
+   ],
+   "total": 30,
+   "plus": 35,
+   "minus": 5
+  },
+  "other_valid": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "other_complete": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "other_correct": {
+   "mean": 0.83,
+   "ci95": [
+    0.775,
+    0.88
+   ],
+   "total": 166,
+   "plus": 166,
+   "minus": 0
+  },
+  "other_agrees": {
+   "mean": 0.93,
+   "ci95": [
+    0.895,
+    0.96
+   ],
+   "total": 186,
+   "plus": 186,
+   "minus": 0
+  },
+  "other_first_correct": {
+   "mean": 0.83,
+   "ci95": [
+    0.775,
+    0.88
+   ],
+   "total": 166,
+   "plus": 166,
+   "minus": 0
+  },
+  "other_forced_correct": {
+   "mean": 0.83,
+   "ci95": [
+    0.775,
+    0.88
+   ],
+   "total": 166,
+   "plus": 166,
+   "minus": 0
+  },
+  "other_mass": {
+   "mean": 0.9914065294556752,
+   "ci95": [
+    0.9909141121747022,
+    0.9918742399338442
+   ]
+  },
+  "over_other": {
+   "mean": 0.0,
+   "ci95": [
+    -0.04,
+    0.04
+   ],
+   "total": 0,
+   "plus": 8,
+   "minus": 8
+  },
+  "match_over_other": {
+   "mean": -0.005,
+   "ci95": [
+    -0.045,
+    0.04
+   ],
+   "total": -1,
+   "plus": 9,
+   "minus": 10
+  },
+  "random_valid": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "random_complete": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "random_correct": {
+   "mean": 0.365,
+   "ci95": [
+    0.3,
+    0.435
+   ],
+   "total": 73,
+   "plus": 73,
+   "minus": 0
+  },
+  "random_agrees": {
+   "mean": 0.385,
+   "ci95": [
+    0.315,
+    0.45
+   ],
+   "total": 77,
+   "plus": 77,
+   "minus": 0
+  },
+  "random_first_correct": {
+   "mean": 0.365,
+   "ci95": [
+    0.3,
+    0.435
+   ],
+   "total": 73,
+   "plus": 73,
+   "minus": 0
+  },
+  "random_forced_correct": {
+   "mean": 0.365,
+   "ci95": [
+    0.3,
+    0.435
+   ],
+   "total": 73,
+   "plus": 73,
+   "minus": 0
+  },
+  "random_mass": {
+   "mean": 0.9853155425721322,
+   "ci95": [
+    0.9846644658899094,
+    0.9859319793028011
+   ]
+  },
+  "over_random": {
+   "mean": 0.465,
+   "ci95": [
+    0.385,
+    0.545
+   ],
+   "total": 93,
+   "plus": 102,
+   "minus": 9
+  },
+  "match_over_random": {
+   "mean": 0.54,
+   "ci95": [
+    0.465,
+    0.62
+   ],
+   "total": 108,
+   "plus": 115,
+   "minus": 7
+  },
+  "broken_valid": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "broken_complete": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "total": 200,
+   "plus": 200,
+   "minus": 0
+  },
+  "broken_correct": {
+   "mean": 0.24,
+   "ci95": [
+    0.18,
+    0.3
+   ],
+   "total": 48,
+   "plus": 48,
+   "minus": 0
+  },
+  "broken_agrees": {
+   "mean": 0.27,
+   "ci95": [
+    0.21,
+    0.33
+   ],
+   "total": 54,
+   "plus": 54,
+   "minus": 0
+  },
+  "broken_first_correct": {
+   "mean": 0.24,
+   "ci95": [
+    0.18,
+    0.3
+   ],
+   "total": 48,
+   "plus": 48,
+   "minus": 0
+  },
+  "broken_forced_correct": {
+   "mean": 0.24,
+   "ci95": [
+    0.18,
+    0.3
+   ],
+   "total": 48,
+   "plus": 48,
+   "minus": 0
+  },
+  "broken_mass": {
+   "mean": 0.9920478527449155,
+   "ci95": [
+    0.9917036575330664,
+    0.9923886196128764
+   ]
+  },
+  "over_broken": {
+   "mean": 0.59,
+   "ci95": [
+    0.51,
+    0.665
+   ],
+   "total": 118,
+   "plus": 126,
+   "minus": 8
+  },
+  "match_over_broken": {
+   "mean": 0.655,
+   "ci95": [
+    0.575,
+    0.73
+   ],
+   "total": 131,
+   "plus": 139,
+   "minus": 8
+  },
+  "over_cosine": {
+   "mean": -0.025,
+   "ci95": [
+    -0.06,
+    0.005
+   ],
+   "total": -5,
+   "plus": 3,
+   "minus": 8
+  }
+ }
+}
