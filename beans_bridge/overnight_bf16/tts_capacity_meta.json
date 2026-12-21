@@ -1,0 +1,62 @@
+{
+  "words": [
+    "up",
+    "right",
+    "down",
+    "left",
+    "yes",
+    "no",
+    "go",
+    "stop",
+    "on",
+    "off",
+    "zero",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "bed",
+    "bird",
+    "cat",
+    "dog",
+    "happy",
+    "house",
+    "tree",
+    "wow",
+    "backward",
+    "follow",
+    "forward",
+    "learn",
+    "visual",
+    "marvin",
+    "sheila"
+  ],
+  "n_words": 35,
+  "n_clips": 700,
+  "per_word": 20,
+  "n_speakers": 249,
+  "acoustic_ceilings": {
+    "4": {
+      "n": 80,
+      "cosine_proto_acc": 0.9
+    },
+    "10": {
+      "n": 200,
+      "cosine_proto_acc": 0.79
+    },
+    "20": {
+      "n": 400,
+      "cosine_proto_acc": 0.72
+    },
+    "35": {
+      "n": 700,
+      "cosine_proto_acc": 0.65
+    }
+  },
+  "elapsed_sec": 9.301858040969819
+}

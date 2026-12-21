@@ -1,0 +1,1854 @@
+{
+  "qwen25_7b": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "run4": {
+      "spoken_digits": {
+        "geometry": {
+          "word_radius": 0.7725777226460742,
+          "cond_proto": 2.282890505970605,
+          "cond_words": 1.6308485709078044
+        },
+        "single": {
+          "n": 500,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_plain_cos_acc": 0.766,
+          "acoustic_polar_acc": 0.76,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.742,
+              "ci95": [
+                0.7023263800950122,
+                0.7806324110671937
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.742,
+              "ci95": [
+                0.7023263800950122,
+                0.7806324110671937
+              ],
+              "n": 500
+            }
+          },
+          "scrambled": {
+            "unconstrained": {
+              "mean": 0.082,
+              "ci95": [
+                0.05846774193548387,
+                0.10827099737532804
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.082,
+              "ci95": [
+                0.05846774193548387,
+                0.10827099737532804
+              ],
+              "n": 500
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.04,
+              "ci95": [
+                0.024,
+                0.057539682539682536
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.726,
+              "ci95": [
+                0.6878727634194831,
+                0.7636363636363637
+              ],
+              "n": 500
+            },
+            "forced": {
+              "mean": 0.04,
+              "ci95": [
+                0.024,
+                0.057539682539682536
+              ],
+              "n": 500
+            }
+          }
+        },
+        "add": {
+          "n": 400,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_polar_acc": 0.5975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.5825,
+              "ci95": [
+                0.5340050377833753,
+                0.6293670536207847
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.085,
+              "ci95": [
+                0.05764411027568922,
+                0.11306532663316583
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.05,
+              "ci95": [
+                0.030071428571428572,
+                0.07231920199501247
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.5825,
+              "ci95": [
+                0.5346296528387017,
+                0.63
+              ],
+              "n": 400
+            }
+          }
+        },
+        "compare": {
+          "n": 400,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_polar_acc": 0.7975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.8025,
+              "ci95": [
+                0.7625,
+                0.8417085427135679
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.8025,
+              "ci95": [
+                0.7625,
+                0.8417085427135679
+              ],
+              "n": 400
+            }
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.475,
+              "ci95": [
+                0.42643391521197005,
+                0.5236967106044412
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.475,
+              "ci95": [
+                0.42643391521197005,
+                0.5236967106044412
+              ],
+              "n": 400
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.7925,
+              "ci95": [
+                0.7512437810945274,
+                0.8316595353002637
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.765,
+              "ci95": [
+                0.7236180904522613,
+                0.8059701492537313
+              ],
+              "n": 400
+            },
+            "forced": {
+              "mean": 0.7925,
+              "ci95": [
+                0.7512437810945274,
+                0.8316595353002637
+              ],
+              "n": 400
+            }
+          }
+        }
+      },
+      "capacity_curve": {
+        "excluded_multi_token_words": [
+          "sheila"
+        ],
+        "prefix": "Word:",
+        "curve": [
+          {
+            "V": 4,
+            "n_clips": 80,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left"
+            ],
+            "geometry": {
+              "word_radius": 0.7468083748845914,
+              "cond_proto": 1.2606793967959256,
+              "cond_words": 1.3286570448776158
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.9,
+            "acoustic_polar_acc": 0.9,
+            "mapped_unconstrained": {
+              "mean": 0.9,
+              "ci95": [
+                0.825,
+                0.9625
+              ],
+              "n": 80
+            },
+            "mapped_agrees_polar": 1.0,
+            "mapped_valid_rate": 1.0,
+            "scrambled_unconstrained": {
+              "mean": 0.275,
+              "ci95": [
+                0.175,
+                0.375
+              ],
+              "n": 80
+            },
+            "mapped_forced": {
+              "mean": 0.9,
+              "ci95": [
+                0.825,
+                0.9625
+              ],
+              "n": 80
+            },
+            "scrambled_forced": {
+              "mean": 0.275,
+              "ci95": [
+                0.175,
+                0.375
+              ],
+              "n": 80
+            }
+          },
+          {
+            "V": 10,
+            "n_clips": 200,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off"
+            ],
+            "geometry": {
+              "word_radius": 0.8659742058014036,
+              "cond_proto": 3.0160386545852145,
+              "cond_words": 1.4658357290388424
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.79,
+            "acoustic_polar_acc": 0.775,
+            "mapped_unconstrained": {
+              "mean": 0.81,
+              "ci95": [
+                0.755,
+                0.86
+              ],
+              "n": 200
+            },
+            "mapped_agrees_polar": 0.935,
+            "mapped_valid_rate": 1.0,
+            "scrambled_unconstrained": {
+              "mean": 0.09,
+              "ci95": [
+                0.05,
+                0.13
+              ],
+              "n": 200
+            },
+            "mapped_forced": {
+              "mean": 0.81,
+              "ci95": [
+                0.755,
+                0.86
+              ],
+              "n": 200
+            },
+            "scrambled_forced": {
+              "mean": 0.09,
+              "ci95": [
+                0.05,
+                0.13
+              ],
+              "n": 200
+            }
+          },
+          {
+            "V": 20,
+            "n_clips": 400,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine"
+            ],
+            "geometry": {
+              "word_radius": 0.8800276096766158,
+              "cond_proto": 4.342169412252179,
+              "cond_words": 2.2834097598847354
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.72,
+            "acoustic_polar_acc": 0.72,
+            "mapped_unconstrained": {
+              "mean": 0.7225,
+              "ci95": [
+                0.6781326781326781,
+                0.7660098522167488
+              ],
+              "n": 400
+            },
+            "mapped_agrees_polar": 0.8575,
+            "mapped_valid_rate": 0.985,
+            "scrambled_unconstrained": {
+              "mean": 0.06,
+              "ci95": [
+                0.03731343283582089,
+                0.0847457627118644
+              ],
+              "n": 400
+            },
+            "mapped_forced": {
+              "mean": 0.7275,
+              "ci95": [
+                0.6835443037974683,
+                0.7702020202020202
+              ],
+              "n": 400
+            },
+            "scrambled_forced": {
+              "mean": 0.06,
+              "ci95": [
+                0.03731343283582089,
+                0.0847457627118644
+              ],
+              "n": 400
+            }
+          },
+          {
+            "V": 34,
+            "n_clips": 680,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine",
+              "bed",
+              "bird",
+              "cat",
+              "dog",
+              "happy",
+              "house",
+              "tree",
+              "wow",
+              "backward",
+              "follow",
+              "forward",
+              "learn",
+              "visual",
+              "marvin"
+            ],
+            "geometry": {
+              "word_radius": 0.9025562822631741,
+              "cond_proto": 5.720984306192829,
+              "cond_words": 2.4728978375874564
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.6455882352941177,
+            "acoustic_polar_acc": 0.6588235294117647,
+            "mapped_unconstrained": {
+              "mean": 0.6235294117647059,
+              "ci95": [
+                0.5804093567251462,
+                0.6666666666666666
+              ],
+              "n": 680
+            },
+            "mapped_agrees_polar": 0.7191176470588235,
+            "mapped_valid_rate": 0.8823529411764706,
+            "scrambled_unconstrained": {
+              "mean": 0.023529411764705882,
+              "ci95": [
+                0.012874616799509504,
+                0.036337209302325583
+              ],
+              "n": 680
+            }
+          }
+        ]
+      },
+      "elapsed_sec": 77.1271270653233
+    }
+  },
+  "llama31_8b": {
+    "model_id": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+    "run4": {
+      "spoken_digits": {
+        "geometry": {
+          "word_radius": 0.3951825617770972,
+          "cond_proto": 2.282890505970605,
+          "cond_words": 2.4249544097711992
+        },
+        "single": {
+          "n": 500,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_plain_cos_acc": 0.766,
+          "acoustic_polar_acc": 0.76,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.72,
+              "ci95": [
+                0.6826347305389222,
+                0.7569721115537849
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.72,
+              "ci95": [
+                0.6826347305389222,
+                0.7569721115537849
+              ],
+              "n": 500
+            }
+          },
+          "scrambled": {
+            "unconstrained": {
+              "mean": 0.08,
+              "ci95": [
+                0.056483668511270076,
+                0.10547667342799188
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.08,
+              "ci95": [
+                0.056483668511270076,
+                0.10547667342799188
+              ],
+              "n": 500
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.038,
+              "ci95": [
+                0.022132796780684104,
+                0.054878048780487805
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.726,
+              "ci95": [
+                0.6876166502946955,
+                0.7638888888888888
+              ],
+              "n": 500
+            },
+            "forced": {
+              "mean": 0.038,
+              "ci95": [
+                0.022132796780684104,
+                0.054878048780487805
+              ],
+              "n": 500
+            }
+          }
+        },
+        "add": {
+          "n": 400,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_polar_acc": 0.5975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.555,
+              "ci95": [
+                0.5062344139650873,
+                0.6034934759061942
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.0925,
+              "ci95": [
+                0.065,
+                0.12219451371571072
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.0675,
+              "ci95": [
+                0.04466501240694789,
+                0.09273182957393483
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.56,
+              "ci95": [
+                0.5113350125944585,
+                0.6080402010050251
+              ],
+              "n": 400
+            }
+          }
+        },
+        "compare": {
+          "n": 400,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_polar_acc": 0.7975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.7925,
+              "ci95": [
+                0.7512562814070352,
+                0.8312342569269522
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.7925,
+              "ci95": [
+                0.7518610421836228,
+                0.8312342569269522
+              ],
+              "n": 400
+            }
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.5025,
+              "ci95": [
+                0.4525,
+                0.551650352325989
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.5025,
+              "ci95": [
+                0.4525,
+                0.551650352325989
+              ],
+              "n": 400
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.7825,
+              "ci95": [
+                0.7406483790523691,
+                0.8229426433915212
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.7275,
+              "ci95": [
+                0.6842105263157895,
+                0.77
+              ],
+              "n": 400
+            },
+            "forced": {
+              "mean": 0.7825,
+              "ci95": [
+                0.7406483790523691,
+                0.8229426433915212
+              ],
+              "n": 400
+            }
+          }
+        }
+      },
+      "capacity_curve": {
+        "excluded_multi_token_words": [
+          "sheila"
+        ],
+        "prefix": "Word:",
+        "curve": [
+          {
+            "V": 4,
+            "n_clips": 80,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left"
+            ],
+            "geometry": {
+              "word_radius": 0.40453135114674527,
+              "cond_proto": 1.2606793967959256,
+              "cond_words": 1.4491849501068281
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.9,
+            "acoustic_polar_acc": 0.9,
+            "mapped_unconstrained": {
+              "mean": 0.9,
+              "ci95": [
+                0.825,
+                0.9625
+              ],
+              "n": 80
+            },
+            "mapped_agrees_polar": 0.975,
+            "mapped_valid_rate": 1.0,
+            "scrambled_unconstrained": {
+              "mean": 0.2875,
+              "ci95": [
+                0.1875,
+                0.3875
+              ],
+              "n": 80
+            },
+            "mapped_forced": {
+              "mean": 0.9,
+              "ci95": [
+                0.825,
+                0.9625
+              ],
+              "n": 80
+            },
+            "scrambled_forced": {
+              "mean": 0.2875,
+              "ci95": [
+                0.1875,
+                0.3875
+              ],
+              "n": 80
+            }
+          },
+          {
+            "V": 10,
+            "n_clips": 200,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off"
+            ],
+            "geometry": {
+              "word_radius": 0.4646698577048782,
+              "cond_proto": 3.0160386545852145,
+              "cond_words": 1.6426304987248055
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.79,
+            "acoustic_polar_acc": 0.775,
+            "mapped_unconstrained": {
+              "mean": 0.805,
+              "ci95": [
+                0.75,
+                0.86
+              ],
+              "n": 200
+            },
+            "mapped_agrees_polar": 0.905,
+            "mapped_valid_rate": 1.0,
+            "scrambled_unconstrained": {
+              "mean": 0.09,
+              "ci95": [
+                0.05,
+                0.13
+              ],
+              "n": 200
+            },
+            "mapped_forced": {
+              "mean": 0.805,
+              "ci95": [
+                0.75,
+                0.86
+              ],
+              "n": 200
+            },
+            "scrambled_forced": {
+              "mean": 0.09,
+              "ci95": [
+                0.05,
+                0.13
+              ],
+              "n": 200
+            }
+          },
+          {
+            "V": 20,
+            "n_clips": 400,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine"
+            ],
+            "geometry": {
+              "word_radius": 0.472762126674231,
+              "cond_proto": 4.342169412252179,
+              "cond_words": 3.4861996445345778
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.72,
+            "acoustic_polar_acc": 0.72,
+            "mapped_unconstrained": {
+              "mean": 0.72,
+              "ci95": [
+                0.676923076923077,
+                0.7626305427152884
+              ],
+              "n": 400
+            },
+            "mapped_agrees_polar": 0.8675,
+            "mapped_valid_rate": 0.995,
+            "scrambled_unconstrained": {
+              "mean": 0.05,
+              "ci95": [
+                0.03007518796992481,
+                0.07142857142857142
+              ],
+              "n": 400
+            },
+            "mapped_forced": {
+              "mean": 0.72,
+              "ci95": [
+                0.676923076923077,
+                0.7626305427152884
+              ],
+              "n": 400
+            },
+            "scrambled_forced": {
+              "mean": 0.0525,
+              "ci95": [
+                0.03209876543209877,
+                0.07463046214709579
+              ],
+              "n": 400
+            }
+          },
+          {
+            "V": 34,
+            "n_clips": 680,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine",
+              "bed",
+              "bird",
+              "cat",
+              "dog",
+              "happy",
+              "house",
+              "tree",
+              "wow",
+              "backward",
+              "follow",
+              "forward",
+              "learn",
+              "visual",
+              "marvin"
+            ],
+            "geometry": {
+              "word_radius": 0.5269398782045386,
+              "cond_proto": 5.720984306192829,
+              "cond_words": 3.8271942398401175
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.6455882352941177,
+            "acoustic_polar_acc": 0.6588235294117647,
+            "mapped_unconstrained": {
+              "mean": 0.625,
+              "ci95": [
+                0.5833333333333334,
+                0.6676300578034682
+              ],
+              "n": 680
+            },
+            "mapped_agrees_polar": 0.7617647058823529,
+            "mapped_valid_rate": 0.9691176470588235,
+            "scrambled_unconstrained": {
+              "mean": 0.026470588235294117,
+              "ci95": [
+                0.014991381554731616,
+                0.03896103896103896
+              ],
+              "n": 680
+            }
+          }
+        ]
+      },
+      "elapsed_sec": 56.60754496511072
+    }
+  },
+  "mistral_7b": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "run4": {
+      "spoken_digits": {
+        "geometry": {
+          "word_radius": 0.11046187439865011,
+          "cond_proto": 2.282890505970605,
+          "cond_words": 2.1054351967331133
+        },
+        "single": {
+          "n": 500,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_plain_cos_acc": 0.766,
+          "acoustic_polar_acc": 0.76,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.722,
+              "ci95": [
+                0.6817288801571709,
+                0.7609586809992733
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.716,
+              "ci95": [
+                0.675146771037182,
+                0.7559055118110236
+              ],
+              "n": 500
+            }
+          },
+          "scrambled": {
+            "unconstrained": {
+              "mean": 0.058,
+              "ci95": [
+                0.037698412698412696,
+                0.08064516129032258
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.064,
+              "ci95": [
+                0.04356005165733964,
+                0.08610900862390138
+              ],
+              "n": 500
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.036,
+              "ci95": [
+                0.021068775408733295,
+                0.053361104122196856
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.74,
+              "ci95": [
+                0.7034068136272545,
+                0.7755122489877714
+              ],
+              "n": 500
+            },
+            "forced": {
+              "mean": 0.036,
+              "ci95": [
+                0.020699664895092954,
+                0.05327868852459016
+              ],
+              "n": 500
+            }
+          }
+        },
+        "add": {
+          "n": 400,
+          "prefix": "Answer:",
+          "literal_acc": 0.98,
+          "acoustic_polar_acc": 0.5975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.5175,
+              "ci95": [
+                0.4688279301745636,
+                0.5653266331658291
+              ],
+              "n": 400
+            },
+            "valid_rate": 0.98
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.0725,
+              "ci95": [
+                0.047619047619047616,
+                0.09798994974874371
+              ],
+              "n": 400
+            },
+            "valid_rate": 0.9725
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.05,
+              "ci95": [
+                0.03,
+                0.07213930348258707
+              ],
+              "n": 400
+            },
+            "valid_rate": 0.9875,
+            "shifted_target_acc": {
+              "mean": 0.5475,
+              "ci95": [
+                0.49875311720698257,
+                0.5954773869346733
+              ],
+              "n": 400
+            }
+          }
+        },
+        "compare": {
+          "n": 400,
+          "prefix": "Answer:",
+          "literal_acc": 0.99,
+          "acoustic_polar_acc": 0.7975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.7925,
+              "ci95": [
+                0.7506234413965087,
+                0.830865195433412
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.79,
+              "ci95": [
+                0.7475,
+                0.8287841191066998
+              ],
+              "n": 400
+            }
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.4825,
+              "ci95": [
+                0.43358395989974935,
+                0.5314861460957179
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.4825,
+              "ci95": [
+                0.43358395989974935,
+                0.5314861460957179
+              ],
+              "n": 400
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.7875,
+              "ci95": [
+                0.745,
+                0.8275
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.74,
+              "ci95": [
+                0.6975,
+                0.7819660537482318
+              ],
+              "n": 400
+            },
+            "forced": {
+              "mean": 0.79,
+              "ci95": [
+                0.7480815272963065,
+                0.8295739348370927
+              ],
+              "n": 400
+            }
+          }
+        }
+      },
+      "capacity_curve": {
+        "excluded_multi_token_words": [
+          "wow",
+          "marvin",
+          "sheila"
+        ],
+        "prefix": "Word:",
+        "curve": [
+          {
+            "V": 4,
+            "n_clips": 80,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left"
+            ],
+            "geometry": {
+              "word_radius": 0.10829953705839337,
+              "cond_proto": 1.2606793967959256,
+              "cond_words": 1.400729047105599
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.9,
+            "acoustic_polar_acc": 0.9,
+            "mapped_unconstrained": {
+              "mean": 0.8875,
+              "ci95": [
+                0.8125,
+                0.95
+              ],
+              "n": 80
+            },
+            "mapped_agrees_polar": 0.9875,
+            "mapped_valid_rate": 1.0,
+            "scrambled_unconstrained": {
+              "mean": 0.2375,
+              "ci95": [
+                0.15,
+                0.3375
+              ],
+              "n": 80
+            },
+            "mapped_forced": {
+              "mean": 0.8875,
+              "ci95": [
+                0.8125,
+                0.95
+              ],
+              "n": 80
+            },
+            "scrambled_forced": {
+              "mean": 0.2375,
+              "ci95": [
+                0.15,
+                0.3375
+              ],
+              "n": 80
+            }
+          },
+          {
+            "V": 10,
+            "n_clips": 200,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off"
+            ],
+            "geometry": {
+              "word_radius": 0.12350466171090328,
+              "cond_proto": 3.0160386545852145,
+              "cond_words": 1.5956248336108958
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.79,
+            "acoustic_polar_acc": 0.775,
+            "mapped_unconstrained": {
+              "mean": 0.78,
+              "ci95": [
+                0.72,
+                0.835
+              ],
+              "n": 200
+            },
+            "mapped_agrees_polar": 0.925,
+            "mapped_valid_rate": 1.0,
+            "scrambled_unconstrained": {
+              "mean": 0.055,
+              "ci95": [
+                0.025,
+                0.09
+              ],
+              "n": 200
+            },
+            "mapped_forced": {
+              "mean": 0.78,
+              "ci95": [
+                0.72,
+                0.835
+              ],
+              "n": 200
+            },
+            "scrambled_forced": {
+              "mean": 0.06,
+              "ci95": [
+                0.03,
+                0.095
+              ],
+              "n": 200
+            }
+          },
+          {
+            "V": 20,
+            "n_clips": 400,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine"
+            ],
+            "geometry": {
+              "word_radius": 0.12802957369490994,
+              "cond_proto": 4.342169412252179,
+              "cond_words": 3.113879247623554
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.72,
+            "acoustic_polar_acc": 0.72,
+            "mapped_unconstrained": {
+              "mean": 0.715,
+              "ci95": [
+                0.6716791979949874,
+                0.7577319587628866
+              ],
+              "n": 400
+            },
+            "mapped_agrees_polar": 0.865,
+            "mapped_valid_rate": 0.985,
+            "scrambled_unconstrained": {
+              "mean": 0.04,
+              "ci95": [
+                0.022443890274314215,
+                0.06
+              ],
+              "n": 400
+            },
+            "mapped_forced": {
+              "mean": 0.715,
+              "ci95": [
+                0.6716791979949874,
+                0.7577319587628866
+              ],
+              "n": 400
+            },
+            "scrambled_forced": {
+              "mean": 0.04,
+              "ci95": [
+                0.022443890274314215,
+                0.06
+              ],
+              "n": 400
+            }
+          },
+          {
+            "V": 32,
+            "n_clips": 640,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine",
+              "bed",
+              "bird",
+              "cat",
+              "dog",
+              "happy",
+              "house",
+              "tree",
+              "backward",
+              "follow",
+              "forward",
+              "learn",
+              "visual"
+            ],
+            "geometry": {
+              "word_radius": 0.1387175430787009,
+              "cond_proto": 5.584286540825188,
+              "cond_words": 3.397287459018011
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.6546875,
+            "acoustic_polar_acc": 0.6546875,
+            "mapped_unconstrained": {
+              "mean": 0.6234375,
+              "ci95": [
+                0.5775696963754616,
+                0.6688896780776693
+              ],
+              "n": 640
+            },
+            "mapped_agrees_polar": 0.8078125,
+            "mapped_valid_rate": 0.965625,
+            "scrambled_unconstrained": {
+              "mean": 0.0171875,
+              "ci95": [
+                0.007874015748031496,
+                0.027649769585253458
+              ],
+              "n": 640
+            },
+            "mapped_forced": {
+              "mean": 0.628125,
+              "ci95": [
+                0.5828308633306232,
+                0.6731707317073171
+              ],
+              "n": 640
+            },
+            "scrambled_forced": {
+              "mean": 0.01875,
+              "ci95": [
+                0.009244992295839754,
+                0.02965570943163095
+              ],
+              "n": 640
+            }
+          }
+        ]
+      },
+      "elapsed_sec": 52.15451653720811
+    }
+  },
+  "gemma2_9b": {
+    "model_id": "unsloth/gemma-2-9b-it",
+    "run4": {
+      "spoken_digits": {
+        "geometry": {
+          "word_radius": 53.23111893685221,
+          "cond_proto": 2.282890505970605,
+          "cond_words": 2.9657377495601067
+        },
+        "single": {
+          "n": 500,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_plain_cos_acc": 0.766,
+          "acoustic_polar_acc": 0.76,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.706,
+              "ci95": [
+                0.665383867105657,
+                0.7454563672800145
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.706,
+              "ci95": [
+                0.665383867105657,
+                0.7454563672800145
+              ],
+              "n": 500
+            }
+          },
+          "scrambled": {
+            "unconstrained": {
+              "mean": 0.086,
+              "ci95": [
+                0.0622485793797597,
+                0.11133200795228629
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.086,
+              "ci95": [
+                0.0622485793797597,
+                0.11133200795228629
+              ],
+              "n": 500
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.038,
+              "ci95": [
+                0.022222222222222223,
+                0.055445544554455446
+              ],
+              "n": 500
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.704,
+              "ci95": [
+                0.6646700574754106,
+                0.7425828753088074
+              ],
+              "n": 500
+            },
+            "forced": {
+              "mean": 0.038,
+              "ci95": [
+                0.022222222222222223,
+                0.055445544554455446
+              ],
+              "n": 500
+            }
+          }
+        },
+        "add": {
+          "n": 400,
+          "prefix": "",
+          "literal_acc": 1.0,
+          "acoustic_polar_acc": 0.5975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.4925,
+              "ci95": [
+                0.44360902255639095,
+                0.5411471321695761
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.1025,
+              "ci95": [
+                0.07268170426065163,
+                0.13316582914572864
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.06,
+              "ci95": [
+                0.0375,
+                0.08436724565756824
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.485,
+              "ci95": [
+                0.43609022556390975,
+                0.533498759305211
+              ],
+              "n": 400
+            }
+          }
+        },
+        "compare": {
+          "n": 400,
+          "prefix": "",
+          "literal_acc": 0.99,
+          "acoustic_polar_acc": 0.7975,
+          "mapped": {
+            "unconstrained": {
+              "mean": 0.7875,
+              "ci95": [
+                0.7462311557788944,
+                0.826302729528536
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.7875,
+              "ci95": [
+                0.7462311557788944,
+                0.826302729528536
+              ],
+              "n": 400
+            }
+          },
+          "scrambled_b": {
+            "unconstrained": {
+              "mean": 0.4675,
+              "ci95": [
+                0.41854636591478694,
+                0.5163727959697733
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "forced": {
+              "mean": 0.4675,
+              "ci95": [
+                0.41854636591478694,
+                0.5163727959697733
+              ],
+              "n": 400
+            }
+          },
+          "shifted": {
+            "unconstrained": {
+              "mean": 0.7125,
+              "ci95": [
+                0.6674996898263027,
+                0.755613799255011
+              ],
+              "n": 400
+            },
+            "valid_rate": 1.0,
+            "shifted_target_acc": {
+              "mean": 0.68,
+              "ci95": [
+                0.6340852130325815,
+                0.7243107769423559
+              ],
+              "n": 400
+            },
+            "forced": {
+              "mean": 0.7125,
+              "ci95": [
+                0.6674996898263027,
+                0.755613799255011
+              ],
+              "n": 400
+            }
+          }
+        }
+      },
+      "capacity_curve": {
+        "excluded_multi_token_words": [
+          "sheila"
+        ],
+        "prefix": "Word:",
+        "curve": [
+          {
+            "V": 4,
+            "n_clips": 80,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left"
+            ],
+            "geometry": {
+              "word_radius": 63.865845431498045,
+              "cond_proto": 1.2606793967959256,
+              "cond_words": 1.3130050870179297
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.9,
+            "acoustic_polar_acc": 0.9,
+            "mapped_unconstrained": {
+              "mean": 0.8875,
+              "ci95": [
+                0.8125,
+                0.95
+              ],
+              "n": 80
+            },
+            "mapped_agrees_polar": 0.9875,
+            "mapped_valid_rate": 1.0,
+            "scrambled_unconstrained": {
+              "mean": 0.2625,
+              "ci95": [
+                0.1625,
+                0.3625
+              ],
+              "n": 80
+            },
+            "mapped_forced": {
+              "mean": 0.8875,
+              "ci95": [
+                0.8125,
+                0.95
+              ],
+              "n": 80
+            },
+            "scrambled_forced": {
+              "mean": 0.2625,
+              "ci95": [
+                0.1625,
+                0.3625
+              ],
+              "n": 80
+            }
+          },
+          {
+            "V": 10,
+            "n_clips": 200,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off"
+            ],
+            "geometry": {
+              "word_radius": 73.67932111200052,
+              "cond_proto": 3.0160386545852145,
+              "cond_words": 1.5956030503683145
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.79,
+            "acoustic_polar_acc": 0.775,
+            "mapped_unconstrained": {
+              "mean": 0.79,
+              "ci95": [
+                0.735,
+                0.845
+              ],
+              "n": 200
+            },
+            "mapped_agrees_polar": 0.925,
+            "mapped_valid_rate": 0.995,
+            "scrambled_unconstrained": {
+              "mean": 0.09,
+              "ci95": [
+                0.05,
+                0.13
+              ],
+              "n": 200
+            },
+            "mapped_forced": {
+              "mean": 0.79,
+              "ci95": [
+                0.735,
+                0.845
+              ],
+              "n": 200
+            },
+            "scrambled_forced": {
+              "mean": 0.09,
+              "ci95": [
+                0.05,
+                0.13
+              ],
+              "n": 200
+            }
+          },
+          {
+            "V": 20,
+            "n_clips": 400,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine"
+            ],
+            "geometry": {
+              "word_radius": 70.49568706546532,
+              "cond_proto": 4.342169412252179,
+              "cond_words": 4.225643649814427
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.72,
+            "acoustic_polar_acc": 0.72,
+            "mapped_unconstrained": {
+              "mean": 0.6925,
+              "ci95": [
+                0.6483790523690773,
+                0.7365853658536585
+              ],
+              "n": 400
+            },
+            "mapped_agrees_polar": 0.8275,
+            "mapped_valid_rate": 0.9475,
+            "scrambled_unconstrained": {
+              "mean": 0.04,
+              "ci95": [
+                0.022388059701492536,
+                0.0594059405940594
+              ],
+              "n": 400
+            },
+            "mapped_forced": {
+              "mean": 0.7075,
+              "ci95": [
+                0.6642156862745098,
+                0.75
+              ],
+              "n": 400
+            },
+            "scrambled_forced": {
+              "mean": 0.0425,
+              "ci95": [
+                0.024630541871921183,
+                0.06265664160401002
+              ],
+              "n": 400
+            }
+          },
+          {
+            "V": 34,
+            "n_clips": 680,
+            "words": [
+              "up",
+              "right",
+              "down",
+              "left",
+              "yes",
+              "no",
+              "go",
+              "stop",
+              "on",
+              "off",
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine",
+              "bed",
+              "bird",
+              "cat",
+              "dog",
+              "happy",
+              "house",
+              "tree",
+              "wow",
+              "backward",
+              "follow",
+              "forward",
+              "learn",
+              "visual",
+              "marvin"
+            ],
+            "geometry": {
+              "word_radius": 81.11241738907493,
+              "cond_proto": 5.720984306192829,
+              "cond_words": 5.001435870523376
+            },
+            "literal_acc": 1.0,
+            "acoustic_cosine_acc": 0.6455882352941177,
+            "acoustic_polar_acc": 0.6588235294117647,
+            "mapped_unconstrained": {
+              "mean": 0.5647058823529412,
+              "ci95": [
+                0.5220583005606225,
+                0.608698825769597
+              ],
+              "n": 680
+            },
+            "mapped_agrees_polar": 0.6823529411764706,
+            "mapped_valid_rate": 0.775,
+            "scrambled_unconstrained": {
+              "mean": 0.0058823529411764705,
+              "ci95": [
+                0.001430615164520744,
+                0.012121212121212121
+              ],
+              "n": 680
+            },
+            "mapped_forced": {
+              "mean": 0.6044117647058823,
+              "ci95": [
+                0.561119293078056,
+                0.6482346032936805
+              ],
+              "n": 680
+            },
+            "scrambled_forced": {
+              "mean": 0.033823529411764704,
+              "ci95": [
+                0.02148997134670487,
+                0.04755043227665706
+              ],
+              "n": 680
+            }
+          }
+        ]
+      },
+      "elapsed_sec": 104.32354018418118
+    }
+  }
+}

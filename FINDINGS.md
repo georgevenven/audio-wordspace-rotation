@@ -181,7 +181,25 @@ All 4 classic unquantized `torch.bfloat16` open-weight families (**Qwen2.5-7B-In
 - **Spilled silent anchor words (`lake/salt/rope/tank`):** Positive on 5/5 models under `rigid` (`37/200` Qwen2.5; `30/200` = **100% of non-EOS continuations** on Llama-3.1; `9/200` Gemma-2; `2/200` Mistral-7B; `560/600` Glimmer) and **`0/200`** under `random` on all 5 models.
 - **Strict 100% Ordered Top-20 + `<4e-7` score-matched `vocab_manifold_axes` vs isometric `random_axes`:** Replicates on **5/5 families** ($p \le 2.4\times 10^{-3}$ on all four `bf16` models), peaking on **Gemma-2-9B at 43/100 both-right vs 0 flipped ($p = 2.27\times 10^{-13}$)**, paired $\Delta = +6.749$ (`95% > 0`, `manifold − random = +5.196`, $p = 3.64\times 10^{-17}$).
 - **16 Pure-Text Induction Heads carry 61%–85% of full causal shift in `bf16`:** Label-swap `o_proj` patching beats layer/KV-matched controls on BOTH BEANS-Next `rigid` (**84.2%** Qwen2.5, **85.4%** Gemma-2, **74.0%** Mistral-7B, **61.4%** Llama-3.1; all $p \le 2.3\times 10^{-37}$) AND 100%-Top-20-matched `vocab_manifold_axes` (**76.7%** Gemma-2 `+5.085` vs `+0.304`, $p=5.1\times 10^{-25}$; **79.7%** Qwen2.5 $p=6.3\times 10^{-6}$; **76.4%** Mistral-7B $p=4.8\times 10^{-7}$; **60.6%** Llama-3.1 $p=5.0\times 10^{-9}$).
-- **4-Word Synthetic-TTS HuBERT Speech Bridge (`n=1,639` real human clips; ceiling `91.58%`):** All 5/5 models match the acoustic ceiling on word repeat (`91.0%–91.8%`) and compass (`90.7%–91.6%`), and hit **91.5%–94.3%** of each model's own literal-text ceiling on spatial grid navigation (`map`/`remap`).
+### 7.6 Overnight Suite: ICRL Head-to-Head, Scaling/Base-vs-Instruct, $U_k$ Rank Cliff, TTS 34-Word Capacity & Sealed Glimmer Controls (`beans_bridge/overnight_bf16/REPORT.md`)
+All 9 sequential unquantized `bf16` models passed **`0.00e+00`** exact `input_ids`/`inputs_embeds` parity, `_hf_cache` cleaned (`64G` free):
+- **Direct Head-to-Head vs. ICRL (`arXiv:2509.17552`, NeurIPS 2025 — `icrl_zeropad`, `icrl_randproj`, `icrl_ot_embed`, `icrl_ot_pca`):** Our **`rigid`** beats the best ICRL baseline by **+22.3 to +58.0 pp on ALL 16 model × dataset cells**:
+  - **BEANS-Next (`cos=69.5%`):** best ICRL `27.8%–41.5%` vs **`rigid` `63.2%–68.2%`** (`+26.7` to `+37.7 pp`).
+  - **ESC-50 SongMAE (`62.5%`) & Dasheng (`61.2%`):** best ICRL `25.8%–37.8%` vs **`rigid` `56.8%–60.5%`** (`+22.3` to `+32.5 pp`).
+  - **CIFAR-10 DINOv2 (`85.5%`):** best ICRL `26.5%–34.5%` vs **`rigid` `80.5%–84.5%`** (**+50.0 to +58.0 pp**).
+- **Scaling Law (`0.5B → 7B`, Qwen2.5-Instruct) & Base vs. Instruct (`bf16`):**
+  - Sharp emergence from `0.5B` (BEANS `22.2%`, Vision `26.5%`, yet silent anchors **already spill `135/200` vs `0/200`**!) → `1.5B` (`54.7%` BEANS, `68.0%` Vision) → `3B` (`62.7%` / `80.0%`) → `7B` (`66.3%` / `83.5%`).
+  - **Not an RLHF/chat-template artifact:** **Qwen2.5-7B Base** (plain completion, zero chat tags) hits **64.33%** BEANS (`48.5%` rand), **74.0%** Vision, **`80/200`** spill; **Llama-3.1-8B Base** hits **45.17%** vs `10.67%` rand (**+34.5 pp**), **53.5%** vs `13.5%` Vision, **`190/200` vs `0/200`** spill.
+- **Readable Lexical Manifold Rank ($U_k$ Cliff) & Layerwise Attention Anatomy (`uk_and_layers.json`):**
+  - Sub-Voronoi readability peaks at **$U_{64}$–$U_{256}$** (`Gemma-2`: **62/0 BR, $\Delta=+9.38$**, 100% T20; `Mistral`: **51/0 BR, $\Delta=+9.17$**; `Qwen2.5`: **44 BR, $\Delta=+10.95$**; `Llama-3.1`: **29 BR, $\Delta=+1.11$**) and **drops off a cliff above $k = 512\text{–}1024$** (`Qwen2.5` `+5.02→+0.17`, `Llama-3.1` `+0.48→+0.056`).
+  - Layerwise peak attention contrast in the 16 pure-text heads (`rigid` vs `random`): **72.1×** on Llama-3.1 (L16), **59.6×** on Qwen2.5 (L22), **17.3×** on Mistral-7B (L19), **2.6×** on Gemma-2 (L28).
+- **Multi-Model Spoken Digits Arithmetic (`0–9`) & 4→34-Word Synthetic-TTS Capacity Curve (`speech_multimodel_capacity.json`):**
+  - All 4 `bf16` models replicate zero-human-speech spoken arithmetic (`Qwen2.5` **74.2%** single / **58.25%** add / **80.25%** compare; `Llama-3.1` `72.0 / 55.5 / 79.3%`; `Mistral-7B` `72.2 / 51.8 / 79.3%`; `Gemma-2` `70.6 / 49.3 / 78.8%`; scrambled `5.8%–10.3%`).
+  - Scaling closed-form rank-$(V-1)$ polar Procrustes from **4 → 10 → 20 → 34 Speech Commands v2 words** tracks the acoustic polar ceiling (`90.0% → 77.5% → 72.0% → 65.9%`) all the way to **34 words** (**62.50%** Llama-3.1, **62.35%** Qwen2.5, **62.34%** Mistral-7B, **56.47%** Gemma-2 vs `0.6%–2.7%` scrambled).
+- **Sealed Glimmer Controls (`spoken.md`, `heldReplay`, `clockTest`):**
+  - `spoken.md` (35,762 open-response zero-prefix replies, 100% valid + EOS): **91.34%** all-4, **91.15%** all-6 (adding `opposite` & `clock`; 99.0% coherence), and open-response boosts 2-slot rule-switching from `29.8%` → **50.81%** (`+21.0 pp`).
+  - `heldReplay` (`song_context`, 450 passes, `0.0` replay error): permuting context drops recurrence AUC by **−0.127** (`−0.173` isolated, $p=10^{-5}$).
+  - `clockTest` (`song_counting`, 180 synthetic exact-repeat songs): bare streams collapse (`0.13–0.23`), while clock marks jump to **0.64–0.72** (`0.883` blocks).
 
 ---
 

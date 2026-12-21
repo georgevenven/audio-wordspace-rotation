@@ -13,7 +13,12 @@ Prioritized checklist to turn the current findings ([FINDINGS.md](FINDINGS.md)) 
 - [x] **`direct.md` Generalization Sweeps (SEALED):** Same-span `spun` vs `rigid` (`+10.7 pp` BEANS, `+10.3 pp` ESC-50 SongMAE, `+10.2 pp` ESC-50 Dasheng); disjoint words `other` (`67.3%`); 4/8/16-way scaling (`rigid - spun` grows `+5.6 → +8.8 → +10.8 pp`; 16-way `29.7%` = 4.8× chance).
 - [x] **Non-Bioacoustic Audio & Speech Benchmarks (DONE):** Spoken Digits `0–9` via synthetic eSpeak TTS (`73.6%` 10-way, **60.25%** 2-slot spoken addition matching `60.50%` ceiling, `67.75%` comparison); Paralinguistic 4-way Speaker (AST `37.2%→73.4%`, HuBERT `35.9%→60.9%`) & Emotion (RAVDESS `31.3%→51.3%`).
 - [x] **Vision Sanity Check (`vision_rotation/`, DONE):** Frozen `DINOv2-small` on CIFAR-10 (`n=200`): `36.5%` random → `77.0%` spun → **83.0%** rigid (**+46.5 pp**, 92.5% agree vs `85.5%` cosine ceiling; `other` `83.0%`).
-- [ ] *(Optional minor cleanup)* Run `heldReplay`, `clockTest`, and `spoken.md` open-response speech.
+- [x] **Sealed Glimmer Controls (`heldReplay`, `clockTest`, `spoken.md` — ALL DONE):** `spoken.md` (35,762 open-response replies) hits **91.34%** all-4 / **91.15%** all-6 and boosts 2-slot rule-switching `29.8%→50.8%`; `heldReplay` confirms sequence-context integration (`−0.127` AUC, $p=10^{-5}$); `clockTest` cleanly separates counting collapse (`0.13–0.23`) from clocked exact-repeat parsing (`0.64–0.72`, `0.883` blocks).
+- [x] **Overnight `bf16` Extensions (`overnight_bf16/` — ALL 4 RUNS DONE across 9 `bf16` models):**
+  - **ICRL Head-to-Head:** Beats best ICRL baseline (`OT-Embed`/`OT-PCA`/`Zero-Pad`/`RandProj`) by **+22.3 to +58.0 pp** on all 16 model × dataset cells (BEANS, ESC-50 SongMAE/Dasheng, CIFAR-10).
+  - **Scaling Law (`0.5B→7B`) + Base vs. Instruct:** Emerges sharply at `1.5B` (`22.2%→54.7%→62.7%→66.3%` BEANS; silent anchors already spill `135/200` at `0.5B`); **Base models** replicate cleanly (`Qwen2.5-7B Base` `64.3%`, `Llama-3.1-8B Base` `45.2%` vs `10.7%`, `190/200` spill).
+  - **$U_k$ Lexical-Manifold Cliff & Layerwise Anatomy:** Peaks at **$U_{64}$–$U_{256}$** (`Gemma-2` 62/0 BR $\Delta=+9.38$; `Mistral` 51/0 BR $\Delta=+9.17$) and drops sharply above $k=512\text{–}1024$; 16-head peak attention contrast is **59.6×** (Qwen L22) / **72.1×** (Llama L16) / **17.3×** (Mistral L19).
+  - **Multi-Model Spoken Digits & `4→34`-Word TTS Capacity Curve:** All 4 `bf16` models replicate 2-slot spoken addition (`49.3%–58.3%`) & comparison (`78.8%–80.3%`), and track the acoustic ceiling all the way to **34 Speech Commands words** (`62.5%` Llama / `62.4%` Qwen / `62.3%` Mistral vs `~2%` scrambled).
 
 ---
 

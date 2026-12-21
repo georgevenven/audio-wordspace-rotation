@@ -986,10 +986,34 @@ footer {
             <td class="num" id="result-para">Spk AST 37.2→<strong>73.4%</strong> · HuB 35.9→<strong>60.9%</strong><br>Emotion 31.3→<strong>51.3%</strong> (cos 52.2%)</td>
           </tr>
           <tr>
-            <td><strong>Context &amp; Clock Calibration</strong> <span class="sub-id">heldReplay (450) · clockTest (180) · spoken.md</span></td>
-            <td><span class="pill" id="status-held-clock">Optional</span></td>
-            <td class="wrap-cell">Optional follow-ups: 75%-shuffled context attention control, synthetic on-grid clock test, and open-response speech generation without answer prefix.</td>
-            <td class="num" id="result-held-clock">Prepped &amp; locked</td>
+            <td><strong>Head-to-Head vs. ICRL (NeurIPS 2025)</strong> <span class="sub-id">overnight_bf16 · 4 models × 4 benchmarks</span></td>
+            <td><span class="pill best" id="status-icrl">16 / 16 Wins</span></td>
+            <td class="wrap-cell">Exact ICRL baselines (<code>OT-Embed</code>, <code>OT-PCA</code>, <code>Zero-Pad</code>, <code>RandProj</code>) vs our <code>rigid</code> on BEANS-Next, ESC-50 (SongMAE &amp; Dasheng), and CIFAR-10 DINOv2 across all 4 classic <code>bf16</code> LLMs.</td>
+            <td class="num" id="result-icrl">BEANS: <strong>+26.7–37.7 pp</strong> · ESC: <strong>+22.3–32.5 pp</strong><br>CIFAR-10 Vision: <strong>+50.0–58.0 pp</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Scaling Law (0.5B→7B) &amp; Base vs. Instruct</strong> <span class="sub-id">overnight_bf16 · Qwen2.5 &amp; Llama-3.1 Base</span></td>
+            <td><span class="pill best" id="status-scaling">Done</span></td>
+            <td class="wrap-cell">Sharp emergence at <code>1.5B</code> (<code>0.5B</code> already spills anchors <code>135/200</code> vs <code>0/200</code>!); <strong>Base models</strong> replicate with zero chat tags (<code>Qwen-7B Base</code> 64.3%, <code>Llama-8B Base</code> 45.2% vs 10.7% rand, <code>190/200</code> spill).</td>
+            <td class="num" id="result-scaling">0.5B→7B: <strong>22→55→63→66%</strong><br>Base: <strong>64.3%</strong> (Qwen) · <strong>+34.5 pp</strong> (Llama)</td>
+          </tr>
+          <tr>
+            <td><strong>Readable Manifold Cliff (Uₖ) &amp; Layer Anatomy</strong> <span class="sub-id">overnight_bf16 · k=4..d &amp; eager attention</span></td>
+            <td><span class="pill best" id="status-uk">Done</span></td>
+            <td class="wrap-cell">Sub-Voronoi readability peaks at <strong>U₆₄–U₂₅₆</strong> (Gemma-2 62/0 BR Δ+9.38, Mistral 51/0 BR Δ+9.17) and drops sharply above k=512–1024; 16-head peak attention contrast hits <strong>59.6×</strong> (Qwen L22) / <strong>72.1×</strong> (Llama L16).</td>
+            <td class="num" id="result-uk">Peak: <strong>U₆₄–U₂₅₆</strong> · Cliff: <strong>&gt;U₅₁₂</strong><br>Attn ratio: <strong>17×–72×</strong> (rigid/rand)</td>
+          </tr>
+          <tr>
+            <td><strong>Multi-Model Spoken Digits &amp; 34-Word TTS Capacity</strong> <span class="sub-id">overnight_bf16 · V=4→10→20→34 words</span></td>
+            <td><span class="pill best" id="status-capacity">Done</span></td>
+            <td class="wrap-cell">All 4 <code>bf16</code> models replicate zero-human-speech spoken addition (49–58%) &amp; comparison (79–80%), and scale cleanly to <strong>34 Speech Commands words</strong> tracking the 65.9% polar ceiling (scrambled ~2%).</td>
+            <td class="num" id="result-capacity">Add: <strong>58.3%</strong> Qwen · Comp: <strong>80.3%</strong><br>V=34: <strong>62.5%</strong> Llama / <strong>62.4%</strong> Qwen</td>
+          </tr>
+          <tr>
+            <td><strong>Sealed Glimmer Controls (heldReplay · clockTest · spoken)</strong> <span class="sub-id">35,762 open-response + 450 + 180</span></td>
+            <td><span class="pill best" id="status-held-clock">Sealed</span></td>
+            <td class="wrap-cell"><code>spoken.md</code> zero-prefix hits <strong>91.3%</strong> all-4 / <strong>91.2%</strong> all-6 &amp; boosts 2-slot rule-switching 29.8→<strong>50.8%</strong>; <code>heldReplay</code> proves context integration (−0.127 AUC, p=10⁻⁵); <code>clockTest</code> isolates counting vs song noise (0.13→0.72/0.88).</td>
+            <td class="num" id="result-held-clock">Open-6: <strong>91.2%</strong> · Switch: <strong>+21.0 pp</strong><br>Context Δ: <strong>−0.127</strong> · Clock: <strong>0.72/0.88</strong></td>
           </tr>
           <tr>
             <td><strong>Multi-Model &amp; Unquantized Replication</strong> <span class="sub-id">multimodel · Qwen2.5 · Llama-3.1 · Mistral-7B · Gemma-2 (bf16)</span></td>
