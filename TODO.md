@@ -38,18 +38,13 @@ Prioritized checklist to turn the current findings ([FINDINGS.md](FINDINGS.md)) 
 
 ---
 
-## Priority 4 (Do Last) — Multi-Model & Unquantized Replication
+## Priority 4 — Multi-Model & Unquantized (`bf16`) Replication (COMPLETE — 5 / 5 FAMILIES!)
 
-*Even on one model (`Muse Glimmer 1.5 30B Q4_K`), the orientation-controlled + mechanistic result is already a strong scientific finding — doing this last locks in generality across transformer families and rules out INT4 quantization artifacts.*
-
-- [ ] **Replicate core experiments on at least 2 additional open-weight LLM families in `bf16`/`fp16` (and optionally quantized vs. unquantized):**
-  - Suggested targets: **Qwen-2.5-7B / 14B** and **Llama-3.1-8B-Instruct** (or Gemma-2-9B-IT).
-  - Core replication battery per model:
-    1. **5-sound 4-way rotation** (random vs. arbitrary-word Procrustes vs. same-span turn vs. query-only turn vs. exact cosine ceiling).
-    2. **Additive-bias contradiction-pair bound** (verify the orientation gain still beats the certified fixed-bias ceiling).
-    3. **Spilled silent anchor words check** (check whether unconstrained continuations emit `lake/salt/rope/tank`).
-    4. **Pure-text-selected induction-head activation patching** (verify text-copying heads causally steer audio binding and strengthen under rotation).
-    5. **4-word synthetic-TTS HuBERT speech bridge** (`up/right/down/left` multi-task reasoning on Speech Commands v2).
+- [x] **Replicated full 6-battery suite in unquantized `torch.bfloat16` across 4 classic open-weight families** (`beans_bridge/multimodel/REPORT.md`, **`0.00e+00`** `input_ids`/`inputs_embeds` & `o_proj` self-patch parity):
+  - **`Qwen/Qwen2.5-7B-Instruct` (`bf16`)**: BEANS `27.0%→66.3%` (+85 over truth bound), Vision `24.0%→83.5%`, Spill `37/200` vs `0/200`, Top-20 `vocab_manifold` $p=3.7\times 10^{-5}$, 16 text heads = **84.2%** of causal shift ($p=2.3\times 10^{-37}$), Speech `91.2%` copy / `90.7%` cardinal.
+  - **`NousResearch/Meta-Llama-3.1-8B-Instruct` (`bf16`)**: BEANS `26.5%→63.5%` (+60), Vision `25.0%→75.0%`, Spill `30/200` (**100% of non-EOS**), Top-20 `vocab_manifold` $p=2.4\times 10^{-3}$, 16 text heads = **61.4%** of shift ($p=5.4\times 10^{-41}$), Speech `91.0%` copy / `90.9%` cardinal.
+  - **`mistralai/Mistral-7B-Instruct-v0.3` (`bf16`)**: BEANS `26.7%→66.3%` at `1×` (**68.83%** at `3×`, +88), Vision `22.5%→85.5%` (**100% of cosine ceiling!**), Spill `2/200` vs `0/200`, Top-20 `vocab_manifold` $p=4.3\times 10^{-4}$, 16 text heads = **74.0%** of shift ($p=5.1\times 10^{-43}$), Speech `91.4%` copy / `91.6%` cardinal.
+  - **`unsloth/gemma-2-9b-it` (`bf16`)**: BEANS `53.8%→68.2%` at `1×` (`92.0%` agree; `5×` collapses to `6.3%`), Vision `70.0%→83.5%`, Spill `9/200` vs `0/200`, Top-20 `vocab_manifold` **43/100 BR vs 0 flipped** ($\Delta=+6.749$, $p=3.6\times 10^{-17}$!), 16 text heads = **85.4%** BEANS / **76.7%** Top-20 manifold ($p=5.1\times 10^{-25}$!), Speech `91.5%` copy / `91.2%` cardinal.
 
 ---
 

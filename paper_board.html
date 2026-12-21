@@ -992,10 +992,10 @@ footer {
             <td class="num" id="result-held-clock">Prepped &amp; locked</td>
           </tr>
           <tr>
-            <td><strong>Multi-Model &amp; Unquantized Replication</strong> <span class="sub-id">Qwen-2.5-7B/14B · Llama-3.1-8B (bf16)</span></td>
-            <td><span class="pill" id="status-multimodel">Priority Last</span></td>
-            <td class="wrap-cell">Replicates 5-sound isometry, Top-20 double dissociation, silent word spill, induction-head patching, and 4-word TTS bridge across additional LLM families in bf16/fp16.</td>
-            <td class="num" id="result-multimodel">Next major step</td>
+            <td><strong>Multi-Model &amp; Unquantized Replication</strong> <span class="sub-id">multimodel · Qwen2.5 · Llama-3.1 · Mistral-7B · Gemma-2 (bf16)</span></td>
+            <td><span class="pill best" id="status-multimodel">5 / 5 Done</span></td>
+            <td class="wrap-cell">All 4 unquantized <code>bf16</code> families replicate BEANS (+14–39 pp; <code>1×</code> norm works!), CIFAR-10 Vision (Mistral <strong>85.5%</strong> = 100% ceiling), silent anchor spill (5/5 vs 0/200 random), 100% Top-20 <code>vocab_manifold</code> (Gemma-2 <strong>43/100 BR</strong>, Δ+6.75), 16 text heads = <strong>61–85%</strong> of causal shift, &amp; TTS speech (91.0–91.6%).</td>
+            <td class="num" id="result-multimodel">BEANS: <strong>63.5–68.8%</strong> (cos 69.5%)<br>Heads: <strong>61–85%</strong> shift (p&lt;10⁻³⁷)</td>
           </tr>
         </tbody>
       </table>

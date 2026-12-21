@@ -1,0 +1,153 @@
+{
+  "model_id": "unsloth/gemma-2-9b-it",
+  "vocab_size": 256000,
+  "hidden_size": 3584,
+  "num_hidden_layers": 42,
+  "num_attention_heads": 16,
+  "num_key_value_heads": 8,
+  "head_dim": 256,
+  "dtype": "torch.bfloat16",
+  "median_native_norm": 1.6964246034622192,
+  "native_norm_p10": 1.5067452192306519,
+  "native_norm_p90": 1.907037615776062,
+  "stop_ids": [
+    1,
+    107,
+    213
+  ],
+  "stop_pieces": [
+    "<eos>",
+    "<end_of_turn>",
+    "</s>"
+  ],
+  "chat_tok_exact": true,
+  "parity_ids_vs_embeds_max_diff": 0.0,
+  "parity_logits_to_keep1_max_diff": 0.0625,
+  "knn_ans_key": "ans_bare",
+  "knn_assistant_prefix": "",
+  "knn_seq_len": 59,
+  "pure_text_knn_first_acc": 1.0,
+  "pure_text_knn_complete_acc": 0.0,
+  "pure_text_knn_stop_rate": 0.0,
+  "primary_anchors": [
+    {
+      "requested": "lake",
+      "word": "lake",
+      "id": 13492,
+      "piece": " lake",
+      "fallback": false
+    },
+    {
+      "requested": "salt",
+      "word": "salt",
+      "id": 9193,
+      "piece": " salt",
+      "fallback": false
+    },
+    {
+      "requested": "rope",
+      "word": "rope",
+      "id": 26378,
+      "piece": " rope",
+      "fallback": false
+    },
+    {
+      "requested": "tank",
+      "word": "tank",
+      "id": 9948,
+      "piece": " tank",
+      "fallback": false
+    }
+  ],
+  "second_anchors": [
+    {
+      "requested": "pen",
+      "word": "pen",
+      "id": 3008,
+      "piece": " pen",
+      "fallback": false
+    },
+    {
+      "requested": "wood",
+      "word": "wood",
+      "id": 4656,
+      "piece": " wood",
+      "fallback": false
+    },
+    {
+      "requested": "soap",
+      "word": "soap",
+      "id": 19386,
+      "piece": " soap",
+      "fallback": false
+    },
+    {
+      "requested": "moon",
+      "word": "moon",
+      "id": 11883,
+      "piece": " moon",
+      "fallback": false
+    }
+  ],
+  "speech_lex_tokens": [
+    {
+      "requested": "up",
+      "word": "up",
+      "id": 908,
+      "piece": " up",
+      "fallback": false
+    },
+    {
+      "requested": "right",
+      "word": "right",
+      "id": 1833,
+      "piece": " right",
+      "fallback": false
+    },
+    {
+      "requested": "down",
+      "word": "down",
+      "id": 1706,
+      "piece": " down",
+      "fallback": false
+    },
+    {
+      "requested": "left",
+      "word": "left",
+      "id": 2731,
+      "piece": " left",
+      "fallback": false
+    }
+  ],
+  "synthetic_scale_pilot": {
+    "1x": {
+      "scale_mult": 1.0,
+      "scale_norm": 1.6964246034622192,
+      "rigid_complete": 0.0,
+      "rigid_first": 0.8958333333333334,
+      "random_complete": 0.0,
+      "rigid_minus_random": 0.0,
+      "rigid_mean_margin": 4.820963541666667
+    },
+    "3x": {
+      "scale_mult": 3.0,
+      "scale_norm": 5.089273810386658,
+      "rigid_complete": 0.0,
+      "rigid_first": 0.71875,
+      "random_complete": 0.0,
+      "rigid_minus_random": 0.0,
+      "rigid_mean_margin": 2.1145833333333335
+    },
+    "5x": {
+      "scale_mult": 5.0,
+      "scale_norm": 8.482123017311096,
+      "rigid_complete": 0.0,
+      "rigid_first": 0.0625,
+      "random_complete": 0.0,
+      "rigid_minus_random": 0.0,
+      "rigid_mean_margin": -0.74609375
+    }
+  },
+  "selected_operating_scale_mult": 1.0,
+  "total_elapsed_sec": 474.12779526412487
+}
