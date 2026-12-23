@@ -201,6 +201,23 @@ All 9 sequential unquantized `bf16` models passed **`0.00e+00`** exact `input_id
   - `heldReplay` (`song_context`, 450 passes, `0.0` replay error): permuting context drops recurrence AUC by **−0.127** (`−0.173` isolated, $p=10^{-5}$).
   - `clockTest` (`song_counting`, 180 synthetic exact-repeat songs): bare streams collapse (`0.13–0.23`), while clock marks jump to **0.64–0.72** (`0.883` blocks).
 
+### 7.7 Dec 22 Extensions: 50-Way ESC-50 Few-Shot, Leakage-Free TTA Audit, Canonical 5-Split Fitted Alignment & Zero-Example Eval (In Progress)
+- **50-Way $K$-Shot ESC-50 Matched-Episode Benchmark (`beans_bridge/esc50_fewshot/`, $K \in \{1,2,4,8,16\}$, 15 episodes/$K$ across 5 folds $\times$ 3 seeds):**
+  - **Acoustic feature baselines (`baselines.json`):** Dasheng `1-NN` `26.1% → 55.7%`, `Nearest Centroid` `26.1% → 50.6%`, `LogReg` `30.0% → 74.4%` (`K=1→16`); SongMAE `1-NN` `24.6% → 52.9%` (`27.7% → 56.6%` centered), `Nearest Centroid` `24.6% → 49.5%` (`27.7% → 51.7%` centered), `LogReg` `29.1% → 68.2%`.
+  - **Qwen2.5-7B-Instruct (`bf16`, `scale_mult=1.0`, `qwen25_7b_results.json`):** Rigid word-space alignment scales cleanly with shots (`our_diverse_anchors`: Dasheng `3.32% → 5.57% → 8.47% → 12.67% → 15.77%`, SongMAE `3.38% → 5.78% → 10.88% → 14.97% → 17.58%`; `our_per_ref`: `3.32% → 13.10%` Dasheng / `3.38% → 14.28%` SongMAE), beating `random_rotation` (`2.13% → 5.48%` / `2.50% → 5.98%`), `icrl_ot_embed` (`2.25% → 5.68%` / `2.12% → 7.10%`), and `scrambled_extra_labels` (`~2.0%–2.3%`, chance = `2.0%`), while remaining well below direct acoustic 1-NN/LogReg at 50-way scale.
+  - **Partial Glimmer-30B (`scale_mult=5.0`, Dasheng, `glimmer_results.json`):** `K=1` (`n=15`): `our_diverse_anchors` `6.43%` vs `random_rotation` `3.62%` / `icrl_ot_embed` `4.45%`; `K=2` (`n=15`): `13.93%` (`our_per_ref` `12.45%`) vs `9.48%` / `10.98%`; `K=4` (`n=11` partial): `our_per_ref` `18.93%` / `our_diverse_anchors` `18.59%` vs `12.14%` / `15.18%`.
+  - **`scale_mult` fairness audit:** In `common_esc50.py`, `icrl_ot_embed` matches the native token embedding marginal std directly (pinned at `1×` norm) regardless of `scale_mult`; thus `Qwen2.5-7B` (`1×`) is strictly norm-matched, whereas Glimmer (`5×`) gives `our_*`/`random_rotation` a `5×` norm multiplier while `icrl_ot_embed` stays at `1×`.
+- **Leakage-Free Separate-Centering Synthetic-to-Real Audio Audit (`beans_bridge/tta_alignment/`, AudioLDM1 `cvssp/audioldm-s-full-v2`, 300 synth clips = 6/class):**
+  - Separate-centering (`synth` and `real` centered independently without test leakage) yields 50-way zero-shot accuracy of **14.45%** for Dasheng (`13.50%` raw; `36.40%` Top-5; `35.05%` 5-way macro) and **15.35%** for SongMAE (`10.00%` raw), far below the real 5-fold centroid upper bound (`51.85%` centered / `53.50%` raw Dasheng; `51.50%` centered / `51.45%` raw SongMAE) — establishing the current synthetic-TTA acoustic fidelity ceiling.
+- **Canonical 5 Rotating Stratified 40/10 ESC-50 Splits & Pure-CPU Real-Audio Fitted Maps (`beans_bridge/icl_alignment/fitted_maps.json`):**
+  - Defined 5 canonical rotating 40-seen / 10-unseen splits (`c % 5 == split_id`, 2 unseen classes per coarse ESC-50 category, covering all 50 classes without overlap across splits).
+  - Evaluating unseen 10-way zero-example retrieval (`N=1600` seen clips, Qwen2.5-7B class targets):
+    - **`embed_tokens`:** Dasheng Ridge **29.50%** Top-1 (`61.00%` Top-3, `78.35%` Top-5) / Procrustes **22.70%**; SongMAE Procrustes **23.10%** / Ridge **24.05%**.
+    - **`hidden_l14` (mid-layer peak):** Dasheng Ridge **35.75%** Top-1 / **75.35%** Top-3 / **90.90%** Top-5 (Procrustes `25.35%`); SongMAE Ridge **28.75%** Top-1 / `66.75%` Top-3 / `83.85%` Top-5 (Procrustes `27.20%`).
+- **Full 29-Layer Zero-Example Qwen2.5-7B Evaluation (`beans_bridge/zero_example_align/` — IN PROGRESS):**
+  - **Phase 1 Oracle text-injection sanity check (`phase1_oracle.json`, COMPLETE):** Verified exact **`0.0`** max-abs hook parity across `embed_tokens`, `L0`, `L7`, `L14`, `L21`, and `L27`; oracle text-vector injection achieves **100%** raw Top-1 at `embed_tokens`/`L0`/`L7` and **90%** at `L14` (calibrated `90%–100%` through `L14`), confirming clean mid-layer readout.
+  - **Phase 2+ (RUNNING):** Full 29-layer seen-only selection, 100-shuffle permutation null distribution, and $n=50$ class-level zero-example Qwen2.5-7B evaluation are currently in progress.
+
 ---
 
 # Part II — Prior-Art & Novelty Deep Search (Through December 2026)

@@ -43,4 +43,8 @@ beans_bridge/tools/pitch/
 beans_bridge/tools/build-tools/
 local_logs/
 *.log
+*.err
+_hf_cache/
+_pkgs/
+synth_wavs/
 .DS_Store

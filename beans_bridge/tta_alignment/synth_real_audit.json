@@ -1,0 +1,1360 @@
+{
+  "tta_model": "cvssp/audioldm-s-full-v2",
+  "num_inference_steps": 35,
+  "clip_duration_s": 5.0,
+  "clips_per_class": 6,
+  "total_esc50_synth_clips": 300,
+  "prompt_templates": [
+    "clear audio recording of {cls}",
+    "sound of {cls}",
+    "{cls} sound effect",
+    "realistic field recording of {cls}",
+    "close-up sound of {cls}",
+    "ambient audio of {cls}"
+  ],
+  "dasheng": {
+    "encoder": "dasheng",
+    "diag_cos_mean": 0.620539634776252,
+    "off_diag_cos_mean": 0.44435337927694146,
+    "cos_gap": 0.1761862554993105,
+    "proto_to_centroid_top1": 0.12,
+    "proto_to_centroid_top5": 0.46,
+    "real_2000_50way_zs_raw": 0.135,
+    "real_2000_50way_zs_centered": 0.146,
+    "real_2000_50way_zs_top5": 0.336,
+    "real_2000_5way_macro_raw": 0.3155,
+    "real_2000_5way_macro_centered": 0.3515,
+    "top10_best_classes": [
+      {
+        "class_id": 28,
+        "class_name": "snoring",
+        "macro_id": 2,
+        "synth_real_cos": 0.8616340483343967,
+        "best_matched_real": "snoring",
+        "zs_50way_acc": 0.85,
+        "zs_50way_acc_centered": 0.65
+      },
+      {
+        "class_id": 30,
+        "class_name": "door wood knock",
+        "macro_id": 3,
+        "synth_real_cos": 0.7905712416363233,
+        "best_matched_real": "door wood knock",
+        "zs_50way_acc": 0.65,
+        "zs_50way_acc_centered": 0.5
+      },
+      {
+        "class_id": 46,
+        "class_name": "church bells",
+        "macro_id": 4,
+        "synth_real_cos": 0.7756293623797679,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.475,
+        "zs_50way_acc_centered": 0.575
+      },
+      {
+        "class_id": 12,
+        "class_name": "crackling fire",
+        "macro_id": 1,
+        "synth_real_cos": 0.765681219825838,
+        "best_matched_real": "crackling fire",
+        "zs_50way_acc": 0.3,
+        "zs_50way_acc_centered": 0.25
+      },
+      {
+        "class_id": 11,
+        "class_name": "sea waves",
+        "macro_id": 1,
+        "synth_real_cos": 0.7489231169317965,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.9,
+        "zs_50way_acc_centered": 0.725
+      },
+      {
+        "class_id": 4,
+        "class_name": "frog",
+        "macro_id": 0,
+        "synth_real_cos": 0.7461497726865225,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.1
+      },
+      {
+        "class_id": 13,
+        "class_name": "crickets",
+        "macro_id": 1,
+        "synth_real_cos": 0.7144774324939132,
+        "best_matched_real": "clock alarm",
+        "zs_50way_acc": 0.15,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 20,
+        "class_name": "crying baby",
+        "macro_id": 2,
+        "synth_real_cos": 0.7127416936027209,
+        "best_matched_real": "crying baby",
+        "zs_50way_acc": 0.6,
+        "zs_50way_acc_centered": 0.8
+      },
+      {
+        "class_id": 16,
+        "class_name": "wind",
+        "macro_id": 1,
+        "synth_real_cos": 0.7088178904634865,
+        "best_matched_real": "engine",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.3
+      },
+      {
+        "class_id": 48,
+        "class_name": "fireworks",
+        "macro_id": 4,
+        "synth_real_cos": 0.7050018091426248,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.05
+      }
+    ],
+    "bottom10_worst_classes": [
+      {
+        "class_id": 21,
+        "class_name": "sneezing",
+        "macro_id": 2,
+        "synth_real_cos": 0.544778176589299,
+        "best_matched_real": "pig",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 36,
+        "class_name": "vacuum cleaner",
+        "macro_id": 3,
+        "synth_real_cos": 0.5442849511183939,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 41,
+        "class_name": "chainsaw",
+        "macro_id": 4,
+        "synth_real_cos": 0.533812067722853,
+        "best_matched_real": "vacuum cleaner",
+        "zs_50way_acc": 0.225,
+        "zs_50way_acc_centered": 0.45
+      },
+      {
+        "class_id": 10,
+        "class_name": "rain",
+        "macro_id": 1,
+        "synth_real_cos": 0.5288604841194631,
+        "best_matched_real": "can opening",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 37,
+        "class_name": "clock alarm",
+        "macro_id": 3,
+        "synth_real_cos": 0.524900326520318,
+        "best_matched_real": "clapping",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 24,
+        "class_name": "coughing",
+        "macro_id": 2,
+        "synth_real_cos": 0.5200002145742972,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 45,
+        "class_name": "train",
+        "macro_id": 4,
+        "synth_real_cos": 0.4897567711176999,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 40,
+        "class_name": "helicopter",
+        "macro_id": 4,
+        "synth_real_cos": 0.4871453114298937,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 3,
+        "class_name": "cow",
+        "macro_id": 0,
+        "synth_real_cos": 0.4811378652289939,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 7,
+        "class_name": "insects",
+        "macro_id": 0,
+        "synth_real_cos": 0.1897745161525257,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      }
+    ],
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "dog",
+        "macro_id": 0,
+        "synth_real_cos": 0.58915830072279,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 1,
+        "class_name": "rooster",
+        "macro_id": 0,
+        "synth_real_cos": 0.6299738308868557,
+        "best_matched_real": "dog",
+        "zs_50way_acc": 0.175,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 2,
+        "class_name": "pig",
+        "macro_id": 0,
+        "synth_real_cos": 0.6693799748537517,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 3,
+        "class_name": "cow",
+        "macro_id": 0,
+        "synth_real_cos": 0.4811378652289939,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 4,
+        "class_name": "frog",
+        "macro_id": 0,
+        "synth_real_cos": 0.7461497726865225,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.1
+      },
+      {
+        "class_id": 5,
+        "class_name": "cat",
+        "macro_id": 0,
+        "synth_real_cos": 0.6366126385263453,
+        "best_matched_real": "can opening",
+        "zs_50way_acc": 0.15,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 6,
+        "class_name": "hen",
+        "macro_id": 0,
+        "synth_real_cos": 0.6250188430083907,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.15,
+        "zs_50way_acc_centered": 0.1
+      },
+      {
+        "class_id": 7,
+        "class_name": "insects",
+        "macro_id": 0,
+        "synth_real_cos": 0.1897745161525257,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 8,
+        "class_name": "sheep",
+        "macro_id": 0,
+        "synth_real_cos": 0.5702424755173653,
+        "best_matched_real": "clock alarm",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 9,
+        "class_name": "crow",
+        "macro_id": 0,
+        "synth_real_cos": 0.6524097898358621,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 10,
+        "class_name": "rain",
+        "macro_id": 1,
+        "synth_real_cos": 0.5288604841194631,
+        "best_matched_real": "can opening",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 11,
+        "class_name": "sea waves",
+        "macro_id": 1,
+        "synth_real_cos": 0.7489231169317965,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.9,
+        "zs_50way_acc_centered": 0.725
+      },
+      {
+        "class_id": 12,
+        "class_name": "crackling fire",
+        "macro_id": 1,
+        "synth_real_cos": 0.765681219825838,
+        "best_matched_real": "crackling fire",
+        "zs_50way_acc": 0.3,
+        "zs_50way_acc_centered": 0.25
+      },
+      {
+        "class_id": 13,
+        "class_name": "crickets",
+        "macro_id": 1,
+        "synth_real_cos": 0.7144774324939132,
+        "best_matched_real": "clock alarm",
+        "zs_50way_acc": 0.15,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 14,
+        "class_name": "chirping birds",
+        "macro_id": 1,
+        "synth_real_cos": 0.5635556110353164,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.175
+      },
+      {
+        "class_id": 15,
+        "class_name": "water drops",
+        "macro_id": 1,
+        "synth_real_cos": 0.6795462534202629,
+        "best_matched_real": "can opening",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.225
+      },
+      {
+        "class_id": 16,
+        "class_name": "wind",
+        "macro_id": 1,
+        "synth_real_cos": 0.7088178904634865,
+        "best_matched_real": "engine",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.3
+      },
+      {
+        "class_id": 17,
+        "class_name": "pouring water",
+        "macro_id": 1,
+        "synth_real_cos": 0.66622161130513,
+        "best_matched_real": "clock alarm",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 18,
+        "class_name": "toilet flush",
+        "macro_id": 1,
+        "synth_real_cos": 0.6464505111343712,
+        "best_matched_real": "pouring water",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 19,
+        "class_name": "thunderstorm",
+        "macro_id": 1,
+        "synth_real_cos": 0.5598536293278182,
+        "best_matched_real": "crackling fire",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 20,
+        "class_name": "crying baby",
+        "macro_id": 2,
+        "synth_real_cos": 0.7127416936027209,
+        "best_matched_real": "crying baby",
+        "zs_50way_acc": 0.6,
+        "zs_50way_acc_centered": 0.8
+      },
+      {
+        "class_id": 21,
+        "class_name": "sneezing",
+        "macro_id": 2,
+        "synth_real_cos": 0.544778176589299,
+        "best_matched_real": "pig",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 22,
+        "class_name": "clapping",
+        "macro_id": 2,
+        "synth_real_cos": 0.6575774323228392,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.2,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 23,
+        "class_name": "breathing",
+        "macro_id": 2,
+        "synth_real_cos": 0.5741286892856482,
+        "best_matched_real": "airplane",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 24,
+        "class_name": "coughing",
+        "macro_id": 2,
+        "synth_real_cos": 0.5200002145742972,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 25,
+        "class_name": "footsteps",
+        "macro_id": 2,
+        "synth_real_cos": 0.6443656801621154,
+        "best_matched_real": "engine",
+        "zs_50way_acc": 0.275,
+        "zs_50way_acc_centered": 0.275
+      },
+      {
+        "class_id": 26,
+        "class_name": "laughing",
+        "macro_id": 2,
+        "synth_real_cos": 0.5737156652469053,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 27,
+        "class_name": "brushing teeth",
+        "macro_id": 2,
+        "synth_real_cos": 0.6026686993248567,
+        "best_matched_real": "pouring water",
+        "zs_50way_acc": 0.2,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 28,
+        "class_name": "snoring",
+        "macro_id": 2,
+        "synth_real_cos": 0.8616340483343967,
+        "best_matched_real": "snoring",
+        "zs_50way_acc": 0.85,
+        "zs_50way_acc_centered": 0.65
+      },
+      {
+        "class_id": 29,
+        "class_name": "drinking sipping",
+        "macro_id": 2,
+        "synth_real_cos": 0.6364680023264808,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 30,
+        "class_name": "door wood knock",
+        "macro_id": 3,
+        "synth_real_cos": 0.7905712416363233,
+        "best_matched_real": "door wood knock",
+        "zs_50way_acc": 0.65,
+        "zs_50way_acc_centered": 0.5
+      },
+      {
+        "class_id": 31,
+        "class_name": "mouse click",
+        "macro_id": 3,
+        "synth_real_cos": 0.5998412416720553,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 32,
+        "class_name": "keyboard typing",
+        "macro_id": 3,
+        "synth_real_cos": 0.6859188808323957,
+        "best_matched_real": "brushing teeth",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 33,
+        "class_name": "door wood creaks",
+        "macro_id": 3,
+        "synth_real_cos": 0.6998382551842687,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 34,
+        "class_name": "can opening",
+        "macro_id": 3,
+        "synth_real_cos": 0.6745837659699743,
+        "best_matched_real": "clock alarm",
+        "zs_50way_acc": 0.25,
+        "zs_50way_acc_centered": 0.375
+      },
+      {
+        "class_id": 35,
+        "class_name": "washing machine",
+        "macro_id": 3,
+        "synth_real_cos": 0.5645910794439362,
+        "best_matched_real": "keyboard typing",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 36,
+        "class_name": "vacuum cleaner",
+        "macro_id": 3,
+        "synth_real_cos": 0.5442849511183939,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 37,
+        "class_name": "clock alarm",
+        "macro_id": 3,
+        "synth_real_cos": 0.524900326520318,
+        "best_matched_real": "clapping",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 38,
+        "class_name": "clock tick",
+        "macro_id": 3,
+        "synth_real_cos": 0.562111484912964,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 39,
+        "class_name": "glass breaking",
+        "macro_id": 3,
+        "synth_real_cos": 0.5864902574304733,
+        "best_matched_real": "pouring water",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 40,
+        "class_name": "helicopter",
+        "macro_id": 4,
+        "synth_real_cos": 0.4871453114298937,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 41,
+        "class_name": "chainsaw",
+        "macro_id": 4,
+        "synth_real_cos": 0.533812067722853,
+        "best_matched_real": "vacuum cleaner",
+        "zs_50way_acc": 0.225,
+        "zs_50way_acc_centered": 0.45
+      },
+      {
+        "class_id": 42,
+        "class_name": "siren",
+        "macro_id": 4,
+        "synth_real_cos": 0.6585453486458706,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 43,
+        "class_name": "car horn",
+        "macro_id": 4,
+        "synth_real_cos": 0.6646009290737875,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 44,
+        "class_name": "engine",
+        "macro_id": 4,
+        "synth_real_cos": 0.6474002730187494,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 45,
+        "class_name": "train",
+        "macro_id": 4,
+        "synth_real_cos": 0.4897567711176999,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 46,
+        "class_name": "church bells",
+        "macro_id": 4,
+        "synth_real_cos": 0.7756293623797679,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.475,
+        "zs_50way_acc_centered": 0.575
+      },
+      {
+        "class_id": 47,
+        "class_name": "airplane",
+        "macro_id": 4,
+        "synth_real_cos": 0.5766317228971596,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 48,
+        "class_name": "fireworks",
+        "macro_id": 4,
+        "synth_real_cos": 0.7050018091426248,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 49,
+        "class_name": "hand saw",
+        "macro_id": 4,
+        "synth_real_cos": 0.5550025894167322,
+        "best_matched_real": "pouring water",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.175
+      }
+    ]
+  },
+  "songmae": {
+    "encoder": "songmae",
+    "diag_cos_mean": 0.7984447609096698,
+    "off_diag_cos_mean": 0.7574594884735519,
+    "cos_gap": 0.040985272436117826,
+    "proto_to_centroid_top1": 0.1,
+    "proto_to_centroid_top5": 0.42,
+    "real_2000_50way_zs_raw": 0.1,
+    "real_2000_50way_zs_centered": 0.154,
+    "real_2000_50way_zs_top5": 0.2875,
+    "real_2000_5way_macro_raw": 0.301,
+    "real_2000_5way_macro_centered": 0.3935,
+    "top10_best_classes": [
+      {
+        "class_id": 0,
+        "class_name": "dog",
+        "macro_id": 0,
+        "synth_real_cos": 0.9052260291735865,
+        "best_matched_real": "drinking sipping",
+        "zs_50way_acc": 0.35,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 30,
+        "class_name": "door wood knock",
+        "macro_id": 3,
+        "synth_real_cos": 0.8909685585520353,
+        "best_matched_real": "dog",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.8
+      },
+      {
+        "class_id": 33,
+        "class_name": "door wood creaks",
+        "macro_id": 3,
+        "synth_real_cos": 0.8829117329258113,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 15,
+        "class_name": "water drops",
+        "macro_id": 1,
+        "synth_real_cos": 0.8691130753207277,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.375,
+        "zs_50way_acc_centered": 0.3
+      },
+      {
+        "class_id": 2,
+        "class_name": "pig",
+        "macro_id": 0,
+        "synth_real_cos": 0.86735679741085,
+        "best_matched_real": "pig",
+        "zs_50way_acc": 0.325,
+        "zs_50way_acc_centered": 0.325
+      },
+      {
+        "class_id": 3,
+        "class_name": "cow",
+        "macro_id": 0,
+        "synth_real_cos": 0.8673000667136773,
+        "best_matched_real": "cow",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 4,
+        "class_name": "frog",
+        "macro_id": 0,
+        "synth_real_cos": 0.8640201741756093,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 5,
+        "class_name": "cat",
+        "macro_id": 0,
+        "synth_real_cos": 0.8639651010908298,
+        "best_matched_real": "coughing",
+        "zs_50way_acc": 0.225,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 6,
+        "class_name": "hen",
+        "macro_id": 0,
+        "synth_real_cos": 0.8637787509701819,
+        "best_matched_real": "dog",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 19,
+        "class_name": "thunderstorm",
+        "macro_id": 1,
+        "synth_real_cos": 0.8597705175620257,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.075
+      }
+    ],
+    "bottom10_worst_classes": [
+      {
+        "class_id": 41,
+        "class_name": "chainsaw",
+        "macro_id": 4,
+        "synth_real_cos": 0.7406285428789386,
+        "best_matched_real": "chainsaw",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.425
+      },
+      {
+        "class_id": 24,
+        "class_name": "coughing",
+        "macro_id": 2,
+        "synth_real_cos": 0.7388003120803863,
+        "best_matched_real": "crow",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 34,
+        "class_name": "can opening",
+        "macro_id": 3,
+        "synth_real_cos": 0.7326834223329756,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 18,
+        "class_name": "toilet flush",
+        "macro_id": 1,
+        "synth_real_cos": 0.7298480071180653,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 37,
+        "class_name": "clock alarm",
+        "macro_id": 3,
+        "synth_real_cos": 0.7210514166995639,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.1
+      },
+      {
+        "class_id": 36,
+        "class_name": "vacuum cleaner",
+        "macro_id": 3,
+        "synth_real_cos": 0.7147736695570006,
+        "best_matched_real": "cow",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 17,
+        "class_name": "pouring water",
+        "macro_id": 1,
+        "synth_real_cos": 0.6996836052864939,
+        "best_matched_real": "sheep",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 39,
+        "class_name": "glass breaking",
+        "macro_id": 3,
+        "synth_real_cos": 0.6953679850301351,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 27,
+        "class_name": "brushing teeth",
+        "macro_id": 2,
+        "synth_real_cos": 0.6907780028596167,
+        "best_matched_real": "clapping",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.4
+      },
+      {
+        "class_id": 21,
+        "class_name": "sneezing",
+        "macro_id": 2,
+        "synth_real_cos": 0.6352626863921039,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      }
+    ],
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "dog",
+        "macro_id": 0,
+        "synth_real_cos": 0.9052260291735865,
+        "best_matched_real": "drinking sipping",
+        "zs_50way_acc": 0.35,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 1,
+        "class_name": "rooster",
+        "macro_id": 0,
+        "synth_real_cos": 0.7923867179472313,
+        "best_matched_real": "cow",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 2,
+        "class_name": "pig",
+        "macro_id": 0,
+        "synth_real_cos": 0.86735679741085,
+        "best_matched_real": "pig",
+        "zs_50way_acc": 0.325,
+        "zs_50way_acc_centered": 0.325
+      },
+      {
+        "class_id": 3,
+        "class_name": "cow",
+        "macro_id": 0,
+        "synth_real_cos": 0.8673000667136773,
+        "best_matched_real": "cow",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 4,
+        "class_name": "frog",
+        "macro_id": 0,
+        "synth_real_cos": 0.8640201741756093,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 5,
+        "class_name": "cat",
+        "macro_id": 0,
+        "synth_real_cos": 0.8639651010908298,
+        "best_matched_real": "coughing",
+        "zs_50way_acc": 0.225,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 6,
+        "class_name": "hen",
+        "macro_id": 0,
+        "synth_real_cos": 0.8637787509701819,
+        "best_matched_real": "dog",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 7,
+        "class_name": "insects",
+        "macro_id": 0,
+        "synth_real_cos": 0.7453036207790108,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 8,
+        "class_name": "sheep",
+        "macro_id": 0,
+        "synth_real_cos": 0.7614561833388802,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 9,
+        "class_name": "crow",
+        "macro_id": 0,
+        "synth_real_cos": 0.8101126051621574,
+        "best_matched_real": "dog",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.175
+      },
+      {
+        "class_id": 10,
+        "class_name": "rain",
+        "macro_id": 1,
+        "synth_real_cos": 0.7597327060229773,
+        "best_matched_real": "helicopter",
+        "zs_50way_acc": 0.575,
+        "zs_50way_acc_centered": 0.175
+      },
+      {
+        "class_id": 11,
+        "class_name": "sea waves",
+        "macro_id": 1,
+        "synth_real_cos": 0.7990450116048634,
+        "best_matched_real": "airplane",
+        "zs_50way_acc": 0.725,
+        "zs_50way_acc_centered": 0.225
+      },
+      {
+        "class_id": 12,
+        "class_name": "crackling fire",
+        "macro_id": 1,
+        "synth_real_cos": 0.7529975786251448,
+        "best_matched_real": "engine",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.3
+      },
+      {
+        "class_id": 13,
+        "class_name": "crickets",
+        "macro_id": 1,
+        "synth_real_cos": 0.7956154494923618,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 14,
+        "class_name": "chirping birds",
+        "macro_id": 1,
+        "synth_real_cos": 0.8331523917530543,
+        "best_matched_real": "frog",
+        "zs_50way_acc": 0.275,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 15,
+        "class_name": "water drops",
+        "macro_id": 1,
+        "synth_real_cos": 0.8691130753207277,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.375,
+        "zs_50way_acc_centered": 0.3
+      },
+      {
+        "class_id": 16,
+        "class_name": "wind",
+        "macro_id": 1,
+        "synth_real_cos": 0.7949255411276199,
+        "best_matched_real": "thunderstorm",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 17,
+        "class_name": "pouring water",
+        "macro_id": 1,
+        "synth_real_cos": 0.6996836052864939,
+        "best_matched_real": "sheep",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 18,
+        "class_name": "toilet flush",
+        "macro_id": 1,
+        "synth_real_cos": 0.7298480071180653,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 19,
+        "class_name": "thunderstorm",
+        "macro_id": 1,
+        "synth_real_cos": 0.8597705175620257,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 20,
+        "class_name": "crying baby",
+        "macro_id": 2,
+        "synth_real_cos": 0.8093068672533632,
+        "best_matched_real": "siren",
+        "zs_50way_acc": 0.325,
+        "zs_50way_acc_centered": 0.875
+      },
+      {
+        "class_id": 21,
+        "class_name": "sneezing",
+        "macro_id": 2,
+        "synth_real_cos": 0.6352626863921039,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 22,
+        "class_name": "clapping",
+        "macro_id": 2,
+        "synth_real_cos": 0.7928380356573288,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 23,
+        "class_name": "breathing",
+        "macro_id": 2,
+        "synth_real_cos": 0.8277960183982433,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 24,
+        "class_name": "coughing",
+        "macro_id": 2,
+        "synth_real_cos": 0.7388003120803863,
+        "best_matched_real": "crow",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 25,
+        "class_name": "footsteps",
+        "macro_id": 2,
+        "synth_real_cos": 0.8224103069656412,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 26,
+        "class_name": "laughing",
+        "macro_id": 2,
+        "synth_real_cos": 0.8474285462742388,
+        "best_matched_real": "crow",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 27,
+        "class_name": "brushing teeth",
+        "macro_id": 2,
+        "synth_real_cos": 0.6907780028596167,
+        "best_matched_real": "clapping",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.4
+      },
+      {
+        "class_id": 28,
+        "class_name": "snoring",
+        "macro_id": 2,
+        "synth_real_cos": 0.8326681607676756,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.425
+      },
+      {
+        "class_id": 29,
+        "class_name": "drinking sipping",
+        "macro_id": 2,
+        "synth_real_cos": 0.7781040726210011,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 30,
+        "class_name": "door wood knock",
+        "macro_id": 3,
+        "synth_real_cos": 0.8909685585520353,
+        "best_matched_real": "dog",
+        "zs_50way_acc": 0.1,
+        "zs_50way_acc_centered": 0.8
+      },
+      {
+        "class_id": 31,
+        "class_name": "mouse click",
+        "macro_id": 3,
+        "synth_real_cos": 0.8072695612876906,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 32,
+        "class_name": "keyboard typing",
+        "macro_id": 3,
+        "synth_real_cos": 0.7845174006587958,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.15
+      },
+      {
+        "class_id": 33,
+        "class_name": "door wood creaks",
+        "macro_id": 3,
+        "synth_real_cos": 0.8829117329258113,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.125,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 34,
+        "class_name": "can opening",
+        "macro_id": 3,
+        "synth_real_cos": 0.7326834223329756,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 35,
+        "class_name": "washing machine",
+        "macro_id": 3,
+        "synth_real_cos": 0.7414394530740653,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 36,
+        "class_name": "vacuum cleaner",
+        "macro_id": 3,
+        "synth_real_cos": 0.7147736695570006,
+        "best_matched_real": "cow",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 37,
+        "class_name": "clock alarm",
+        "macro_id": 3,
+        "synth_real_cos": 0.7210514166995639,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.1
+      },
+      {
+        "class_id": 38,
+        "class_name": "clock tick",
+        "macro_id": 3,
+        "synth_real_cos": 0.8590157327772852,
+        "best_matched_real": "fireworks",
+        "zs_50way_acc": 0.225,
+        "zs_50way_acc_centered": 0.2
+      },
+      {
+        "class_id": 39,
+        "class_name": "glass breaking",
+        "macro_id": 3,
+        "synth_real_cos": 0.6953679850301351,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.075
+      },
+      {
+        "class_id": 40,
+        "class_name": "helicopter",
+        "macro_id": 4,
+        "synth_real_cos": 0.8154864654066529,
+        "best_matched_real": "airplane",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 41,
+        "class_name": "chainsaw",
+        "macro_id": 4,
+        "synth_real_cos": 0.7406285428789386,
+        "best_matched_real": "chainsaw",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.425
+      },
+      {
+        "class_id": 42,
+        "class_name": "siren",
+        "macro_id": 4,
+        "synth_real_cos": 0.7889572402374097,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 43,
+        "class_name": "car horn",
+        "macro_id": 4,
+        "synth_real_cos": 0.8355871819956124,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.05
+      },
+      {
+        "class_id": 44,
+        "class_name": "engine",
+        "macro_id": 4,
+        "synth_real_cos": 0.7784225073130511,
+        "best_matched_real": "airplane",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.2
+      },
+      {
+        "class_id": 45,
+        "class_name": "train",
+        "macro_id": 4,
+        "synth_real_cos": 0.7914476611740034,
+        "best_matched_real": "airplane",
+        "zs_50way_acc": 0.0,
+        "zs_50way_acc_centered": 0.0
+      },
+      {
+        "class_id": 46,
+        "class_name": "church bells",
+        "macro_id": 4,
+        "synth_real_cos": 0.8528021030751404,
+        "best_matched_real": "church bells",
+        "zs_50way_acc": 0.375,
+        "zs_50way_acc_centered": 0.425
+      },
+      {
+        "class_id": 47,
+        "class_name": "airplane",
+        "macro_id": 4,
+        "synth_real_cos": 0.8533088889781166,
+        "best_matched_real": "airplane",
+        "zs_50way_acc": 0.075,
+        "zs_50way_acc_centered": 0.025
+      },
+      {
+        "class_id": 48,
+        "class_name": "fireworks",
+        "macro_id": 4,
+        "synth_real_cos": 0.8438817165956298,
+        "best_matched_real": "airplane",
+        "zs_50way_acc": 0.025,
+        "zs_50way_acc_centered": 0.125
+      },
+      {
+        "class_id": 49,
+        "class_name": "hand saw",
+        "macro_id": 4,
+        "synth_real_cos": 0.7815338649886212,
+        "best_matched_real": "door wood creaks",
+        "zs_50way_acc": 0.05,
+        "zs_50way_acc_centered": 0.45
+      }
+    ]
+  },
+  "bioacoustics": {
+    "taxa": [
+      "bird",
+      "frog",
+      "insect",
+      "mammal"
+    ],
+    "beans_n_clips": 200,
+    "beans_synth_to_real_cos_diag": [
+      0.5644057201729037,
+      0.5403125287618515,
+      0.7216786004164303,
+      0.49741718654153766
+    ],
+    "beans_synth_to_real_cos_matrix": [
+      [
+        0.5644057201729037,
+        0.6269921830761557,
+        0.5744623980807801,
+        0.4929267587554952
+      ],
+      [
+        0.4160975423492982,
+        0.5403125287618515,
+        0.21656643419771499,
+        0.4281407645548272
+      ],
+      [
+        0.608570003466289,
+        0.3349632333331113,
+        0.7216786004164303,
+        0.4522364699980396
+      ],
+      [
+        0.5491856712047856,
+        0.6842361453672746,
+        0.49675182783873123,
+        0.49741718654153766
+      ]
+    ],
+    "beans_4way_zs_raw": 0.325,
+    "beans_4way_zs_centered": 0.32,
+    "esc50_animal_n_clips": 480,
+    "esc50_animal_4way_zs_raw": 0.19791666666666666,
+    "esc50_animal_4way_zs_centered": 0.2833333333333333
+  },
+  "elapsed_seconds": 148.4
+}
