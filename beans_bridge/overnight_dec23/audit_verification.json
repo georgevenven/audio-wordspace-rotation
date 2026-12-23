@@ -1,0 +1,1525 @@
+{
+  "n_checks_passed": 152,
+  "checks": [
+    [
+      "Job1 Dasheng old_300 (other40)",
+      0.3400000000000001,
+      [
+        0.26299999999999996,
+        0.42099999999999993
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job1 Dasheng clean (other40)",
+      0.2545,
+      [
+        0.18150000000000002,
+        0.3324999999999999
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job3 esc50 L7 a_same_dataset",
+      0.2545,
+      [
+        0.18150000000000002,
+        0.3324999999999999
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job3 esc50 L7 b_cross_dataset_primary",
+      0.23550000000000001,
+      [
+        0.1665,
+        0.311
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job3 esc50 L7 c_synth_only_zero_real",
+      0.23800000000000002,
+      [
+        0.1655,
+        0.31749999999999995
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job3 fsd50k L7 a_same_dataset",
+      0.21441462525767876,
+      [
+        0.1717024536682015,
+        0.2607303770949991
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job3 fsd50k L7 b_cross_dataset_primary",
+      0.20520101738217342,
+      [
+        0.16405933917004256,
+        0.24838248663401913
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job3 fsd50k L7 c_synth_only_zero_real",
+      0.19559908693738884,
+      [
+        0.15443883702030584,
+        0.24014534481004313
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 primary_mid_mode_b (raw)",
+      0.142,
+      [
+        0.09250000000000001,
+        0.1975
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 primary_mid_mode_b (cal)",
+      0.166,
+      [
+        0.12450000000000001,
+        0.21101249999999985
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 primary_mid_mode_c_zero_real (raw)",
+      0.1355,
+      [
+        0.08950000000000001,
+        0.18601249999999978
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 primary_mid_mode_c_zero_real (cal)",
+      0.1625,
+      [
+        0.13,
+        0.1985
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 input_embed_mode_b (cal)",
+      0.11800000000000001,
+      [
+        0.0795,
+        0.1605
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 cpu_lookup_mid_mode_b (cal)",
+      0.2595,
+      [
+        0.182,
+        0.34451249999999983
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 no_audio_null (cal)",
+      0.1,
+      [
+        0.02,
+        0.18
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 text_oracle_mid (cal)",
+      0.9995,
+      [
+        0.9984999999999999,
+        1.0
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 2w primary_mid_mode_b (raw_bal)",
+      0.53,
+      [
+        0.5005,
+        0.5609999999999999
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 2w primary_mid_mode_b (cal_bal)",
+      0.565,
+      [
+        0.5185,
+        0.6125
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.581,
+      [
+        0.528,
+        0.638
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 2w input_embed_mode_b (cal_bal)",
+      0.5135,
+      [
+        0.47,
+        0.5575
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng esc50 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.65,
+      [
+        0.59,
+        0.7105
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k primary_mid_mode_b (raw)",
+      0.15811902183873414,
+      [
+        0.12270965625221365,
+        0.1973836108845648
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k primary_mid_mode_b (cal)",
+      0.18169145423961242,
+      [
+        0.15029375880060686,
+        0.2155861879583339
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k primary_mid_mode_c_zero_real (raw)",
+      0.15553471831182927,
+      [
+        0.11852252434759797,
+        0.19762565602220633
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k primary_mid_mode_c_zero_real (cal)",
+      0.17534207703135046,
+      [
+        0.14070819223570585,
+        0.21392560771784086
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k input_embed_mode_b (cal)",
+      0.14012200455748897,
+      [
+        0.10196542769202852,
+        0.1831826055965828
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k cpu_lookup_mid_mode_b (cal)",
+      0.22973852718313809,
+      [
+        0.18239377719322927,
+        0.2798053370223565
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k no_audio_null (cal)",
+      0.1,
+      [
+        0.044444444444444446,
+        0.16666666666666666
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k text_oracle_mid (cal)",
+      0.9614618245538182,
+      [
+        0.9383289710603143,
+        0.9812463674388339
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k 2w primary_mid_mode_b (raw_bal)",
+      0.5040831021400869,
+      [
+        0.43268841971663835,
+        0.5804821594199464
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k 2w primary_mid_mode_b (cal_bal)",
+      0.5368719097933906,
+      [
+        0.4771698574277329,
+        0.6092572197077741
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.5137653841549452,
+      [
+        0.45840632227037903,
+        0.5722886172840365
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k 2w input_embed_mode_b (cal_bal)",
+      0.5546735856814418,
+      [
+        0.49135172429750157,
+        0.6199540912777806
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b dasheng fsd50k 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.5358652576127574,
+      [
+        0.4853253673625211,
+        0.5873150194649349
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 primary_mid_mode_b (raw)",
+      0.10500000000000002,
+      [
+        0.0565,
+        0.1605124999999998
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 primary_mid_mode_b (cal)",
+      0.1195,
+      [
+        0.09200000000000001,
+        0.15
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 primary_mid_mode_c_zero_real (raw)",
+      0.11400000000000002,
+      [
+        0.067,
+        0.16699999999999995
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 primary_mid_mode_c_zero_real (cal)",
+      0.13399999999999998,
+      [
+        0.10400000000000001,
+        0.166
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 input_embed_mode_b (cal)",
+      0.13150000000000003,
+      [
+        0.07350000000000001,
+        0.19700000000000004
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 cpu_lookup_mid_mode_b (cal)",
+      0.18450000000000003,
+      [
+        0.11698750000000001,
+        0.2585
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 no_audio_null (cal)",
+      0.1,
+      [
+        0.02,
+        0.18
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 text_oracle_mid (cal)",
+      0.914,
+      [
+        0.8680000000000001,
+        0.953
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 2w primary_mid_mode_b (raw_bal)",
+      0.501,
+      [
+        0.4955,
+        0.507
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 2w primary_mid_mode_b (cal_bal)",
+      0.4655,
+      [
+        0.4255,
+        0.5055
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.513,
+      [
+        0.4704875,
+        0.557
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 2w input_embed_mode_b (cal_bal)",
+      0.5665,
+      [
+        0.523,
+        0.6154999999999999
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae esc50 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.6335,
+      [
+        0.5714874999999999,
+        0.6955
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k primary_mid_mode_b (raw)",
+      0.11161400445560364,
+      [
+        0.08066395340349981,
+        0.14616707906332715
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k primary_mid_mode_b (cal)",
+      0.1432668651160712,
+      [
+        0.12505406876251943,
+        0.1629422555676434
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k primary_mid_mode_c_zero_real (raw)",
+      0.11129306237272482,
+      [
+        0.08019606272558964,
+        0.14684500558965224
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k primary_mid_mode_c_zero_real (cal)",
+      0.15315962319030316,
+      [
+        0.12766482813617624,
+        0.18084332852144122
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k input_embed_mode_b (cal)",
+      0.14594973063231034,
+      [
+        0.10435796163119318,
+        0.19144723101033026
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k cpu_lookup_mid_mode_b (cal)",
+      0.2283013690386684,
+      [
+        0.17351743665669764,
+        0.2860685517387873
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k no_audio_null (cal)",
+      0.1,
+      [
+        0.044444444444444446,
+        0.16666666666666666
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k text_oracle_mid (cal)",
+      0.9008017674692183,
+      [
+        0.861861576303894,
+        0.9368328170769541
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k 2w primary_mid_mode_b (raw_bal)",
+      0.5238443998877467,
+      [
+        0.4965653635678837,
+        0.5615999423963134
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k 2w primary_mid_mode_b (cal_bal)",
+      0.5284028538391736,
+      [
+        0.4661628698624782,
+        0.591027159470084
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.5428772173855588,
+      [
+        0.4862142073967336,
+        0.5987015764946266
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k 2w input_embed_mode_b (cal_bal)",
+      0.5191301949555488,
+      [
+        0.45319758811173133,
+        0.5945642855841362
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 qwen25_7b songmae fsd50k 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.5739697568449724,
+      [
+        0.5180443263119667,
+        0.6341823175175139
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 primary_mid_mode_b (raw)",
+      0.19099999999999998,
+      [
+        0.135,
+        0.252
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 primary_mid_mode_b (cal)",
+      0.22400000000000003,
+      [
+        0.1705,
+        0.28201249999999983
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 primary_mid_mode_c_zero_real (raw)",
+      0.1945,
+      [
+        0.1355,
+        0.258
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 primary_mid_mode_c_zero_real (cal)",
+      0.22899999999999995,
+      [
+        0.17300000000000001,
+        0.29000000000000004
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 input_embed_mode_b (cal)",
+      0.21499999999999997,
+      [
+        0.16149999999999998,
+        0.2705
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 cpu_lookup_mid_mode_b (cal)",
+      0.2695,
+      [
+        0.19649999999999998,
+        0.3475
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 no_audio_null (cal)",
+      0.1,
+      [
+        0.02,
+        0.18
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 text_oracle_mid (cal)",
+      0.9944999999999999,
+      [
+        0.9869999999999999,
+        1.0
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 2w primary_mid_mode_b (raw_bal)",
+      0.6175,
+      [
+        0.559,
+        0.681
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 2w primary_mid_mode_b (cal_bal)",
+      0.625,
+      [
+        0.564,
+        0.6884999999999999
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.6224999999999999,
+      [
+        0.573,
+        0.6765000000000001
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 2w input_embed_mode_b (cal_bal)",
+      0.5990000000000001,
+      [
+        0.54,
+        0.657
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng esc50 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.665,
+      [
+        0.6055,
+        0.725
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k primary_mid_mode_b (raw)",
+      0.16624544633964855,
+      [
+        0.12360863206677282,
+        0.21301563059060047
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k primary_mid_mode_b (cal)",
+      0.2049503599835957,
+      [
+        0.16436142381778404,
+        0.24879680347345184
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k primary_mid_mode_c_zero_real (raw)",
+      0.15898743614166683,
+      [
+        0.11960086232838114,
+        0.2021314105190852
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k primary_mid_mode_c_zero_real (cal)",
+      0.2079206213593338,
+      [
+        0.16511892896328956,
+        0.253273023152069
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k input_embed_mode_b (cal)",
+      0.18406380990570684,
+      [
+        0.14477768475578515,
+        0.2248677958433192
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k cpu_lookup_mid_mode_b (cal)",
+      0.23992567292222222,
+      [
+        0.19258277893331102,
+        0.29029162322587876
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k no_audio_null (cal)",
+      0.1,
+      [
+        0.044444444444444446,
+        0.16666666666666666
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k text_oracle_mid (cal)",
+      0.9802040196403442,
+      [
+        0.9627464797763745,
+        0.994116900132172
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k 2w primary_mid_mode_b (raw_bal)",
+      0.5599829922658767,
+      [
+        0.500204067553582,
+        0.6303782806991601
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k 2w primary_mid_mode_b (cal_bal)",
+      0.5510145087152747,
+      [
+        0.48453580860171375,
+        0.6226786997694146
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.5452743487391565,
+      [
+        0.46433033351710745,
+        0.6289694431792847
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k 2w input_embed_mode_b (cal_bal)",
+      0.5943440673916845,
+      [
+        0.537139792417109,
+        0.657048926736259
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b dasheng fsd50k 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.6012491780650405,
+      [
+        0.5335699400524254,
+        0.6665165558558575
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 primary_mid_mode_b (raw)",
+      0.12899999999999998,
+      [
+        0.09300000000000003,
+        0.17101249999999982
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 primary_mid_mode_b (cal)",
+      0.126,
+      [
+        0.098,
+        0.157
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 primary_mid_mode_c_zero_real (raw)",
+      0.12750000000000003,
+      [
+        0.09348749999999999,
+        0.16849999999999998
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 primary_mid_mode_c_zero_real (cal)",
+      0.127,
+      [
+        0.09450000000000001,
+        0.16699999999999998
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 input_embed_mode_b (cal)",
+      0.16949999999999998,
+      [
+        0.11600000000000002,
+        0.23
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 cpu_lookup_mid_mode_b (cal)",
+      0.18200000000000002,
+      [
+        0.1154875,
+        0.25550000000000006
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 no_audio_null (cal)",
+      0.1,
+      [
+        0.02,
+        0.18
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 text_oracle_mid (cal)",
+      0.9944999999999999,
+      [
+        0.9869999999999999,
+        1.0
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 2w primary_mid_mode_b (raw_bal)",
+      0.5009999999999999,
+      [
+        0.45449999999999996,
+        0.5425
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 2w primary_mid_mode_b (cal_bal)",
+      0.579,
+      [
+        0.5295000000000001,
+        0.6310124999999999
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.5569999999999999,
+      [
+        0.5115000000000001,
+        0.6075
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 2w input_embed_mode_b (cal_bal)",
+      0.5765,
+      [
+        0.5255000000000001,
+        0.6345000000000001
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae esc50 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.6034999999999999,
+      [
+        0.5465000000000001,
+        0.6665000000000001
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k primary_mid_mode_b (raw)",
+      0.12335407263071375,
+      [
+        0.09002050632502902,
+        0.16033558833602435
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k primary_mid_mode_b (cal)",
+      0.16126811226014234,
+      [
+        0.13124838806613714,
+        0.1940709620697703
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k primary_mid_mode_c_zero_real (raw)",
+      0.12244319005305325,
+      [
+        0.08690394574883012,
+        0.1623842633898928
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k primary_mid_mode_c_zero_real (cal)",
+      0.1604183389300305,
+      [
+        0.12994859917050344,
+        0.19459126277713484
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k input_embed_mode_b (cal)",
+      0.17615721217830801,
+      [
+        0.13595633624765874,
+        0.21944468724905894
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k cpu_lookup_mid_mode_b (cal)",
+      0.2448994182416643,
+      [
+        0.19097258584411897,
+        0.30209708611906116
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k no_audio_null (cal)",
+      0.1,
+      [
+        0.044444444444444446,
+        0.16666666666666666
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k text_oracle_mid (cal)",
+      0.9802040196403442,
+      [
+        0.9627464797763745,
+        0.994116900132172
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k 2w primary_mid_mode_b (raw_bal)",
+      0.5362240016891745,
+      [
+        0.5023704535354352,
+        0.5780119118623359
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k 2w primary_mid_mode_b (cal_bal)",
+      0.5658079531534559,
+      [
+        0.5070042931564486,
+        0.624618590617495
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k 2w primary_mid_mode_c_zero_real (cal_bal)",
+      0.5300892043778134,
+      [
+        0.45532422413077905,
+        0.6011419262263958
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k 2w input_embed_mode_b (cal_bal)",
+      0.6324617438348076,
+      [
+        0.5530866747281894,
+        0.7088705557832775
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job4 llama31_8b songmae fsd50k 2w cpu_lookup_mid_mode_b (cal_bal)",
+      0.5721500921106442,
+      [
+        0.5100704550326883,
+        0.6369281227055583
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job5 CLAP esc50 10w",
+      0.955,
+      [
+        0.9124874999999999,
+        0.9869999999999999
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job5 CLAP esc50 2w",
+      0.9710000000000001,
+      [
+        0.932,
+        0.996
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job5 RealMap dasheng esc50 way10_cpu",
+      0.27149999999999996,
+      [
+        0.1925,
+        0.3545
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job5 RealMap dasheng esc50 way10_qwen_raw",
+      0.1505,
+      [
+        0.10098750000000001,
+        0.205
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job5 RealMap dasheng esc50 way10_qwen_cal",
+      0.18749999999999997,
+      [
+        0.1464875,
+        0.23149999999999998
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job5 RealMap songmae esc50 way10_cpu",
+      0.26349999999999996,
+      [
+        0.1805,
+        0.3534999999999999
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job5 RealMap songmae esc50 way10_qwen_raw",
+      0.1275,
+      [
+        0.07600000000000001,
+        0.18601249999999983
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job5 RealMap songmae esc50 way10_qwen_cal",
+      0.16149999999999998,
+      [
+        0.131,
+        0.19400000000000003
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job5 CLAP fsd50k 10w",
+      0.9285313914964008,
+      [
+        0.9015731439590872,
+        0.9513617722231761
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job5 CLAP fsd50k 2w",
+      0.9707539392197254,
+      [
+        0.9510772016126954,
+        0.9871765833746371
+      ],
+      16,
+      "50%"
+    ],
+    [
+      "Job5 RealMap dasheng fsd50k way10_cpu",
+      0.3300842501937379,
+      [
+        0.27490531489779785,
+        0.39011699492999663
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job5 RealMap dasheng fsd50k way10_qwen_raw",
+      0.20438797438947517,
+      [
+        0.16333924648602044,
+        0.24893268191851015
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job5 RealMap dasheng fsd50k way10_qwen_cal",
+      0.23964006024754533,
+      [
+        0.2010172460951259,
+        0.2818361106335899
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job5 RealMap songmae fsd50k way10_cpu",
+      0.29894418954314517,
+      [
+        0.24218060558877344,
+        0.35814082082806986
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job5 RealMap songmae fsd50k way10_qwen_raw",
+      0.12851236599803317,
+      [
+        0.09552214354234208,
+        0.16528358233657342
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job5 RealMap songmae fsd50k way10_qwen_cal",
+      0.21617099877972742,
+      [
+        0.18301502909454087,
+        0.2524009683847918
+      ],
+      90,
+      "10%"
+    ],
+    [
+      "Job6 Qwen M=873 primary_mid_mode_b (raw)",
+      0.1595,
+      [
+        0.1105,
+        0.215
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job6 Qwen M=873 primary_mid_mode_b (cal)",
+      0.18600000000000003,
+      [
+        0.1414875,
+        0.23351249999999982
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job6 Qwen M=873 primary_mid_mode_c_zero_real (raw)",
+      0.16850000000000004,
+      [
+        0.11549999999999999,
+        0.228
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job6 Qwen M=873 primary_mid_mode_c_zero_real (cal)",
+      0.17799999999999996,
+      [
+        0.131,
+        0.231
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job6 Qwen M=873 input_embed_mode_b (cal)",
+      0.18049999999999997,
+      [
+        0.13,
+        0.23701249999999982
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job6 Qwen M=873 cpu_lookup_mid_mode_b (cal)",
+      0.2995,
+      [
+        0.2205,
+        0.38301249999999987
+      ],
+      50,
+      "10%"
+    ],
+    [
+      "Job6 Qwen M=873 2w primary_mid_mode_b (raw_bal)",
+      0.5934999999999999,
+      [
+        0.547,
+        0.6405
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job6 Qwen M=873 2w primary_mid_mode_b (cal_bal)",
+      0.5875,
+      [
+        0.5315,
+        0.643
+      ],
+      25,
+      "50%"
+    ],
+    [
+      "Job7 living qwen_audio_mode_b_raw (bal=50.1%)",
+      0.6004999999999999,
+      [
+        0.46049999999999996,
+        0.74
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 living qwen_audio_mode_b_cal (bal=53.9%)",
+      0.4825,
+      [
+        0.396,
+        0.5720124999999999
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 living cpu_lookup_10way_then_qwen_text (bal=59.3%)",
+      0.618,
+      [
+        0.5385,
+        0.695
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 living cpu_lookup_163open_then_qwen_text (bal=62.8%)",
+      0.6425,
+      [
+        0.5895,
+        0.696
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 machine qwen_audio_mode_b_raw (bal=50.0%)",
+      0.72,
+      [
+        0.6,
+        0.84
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 machine qwen_audio_mode_b_cal (bal=55.3%)",
+      0.6405,
+      [
+        0.5654875,
+        0.7155
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 machine cpu_lookup_10way_then_qwen_text (bal=59.5%)",
+      0.6920000000000001,
+      [
+        0.6079874999999999,
+        0.7739999999999999
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 machine cpu_lookup_163open_then_qwen_text (bal=55.1%)",
+      0.7240000000000001,
+      [
+        0.6214999999999999,
+        0.821
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 indoors qwen_audio_mode_b_raw (bal=50.2%)",
+      0.621,
+      [
+        0.48200000000000004,
+        0.742
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 indoors qwen_audio_mode_b_cal (bal=59.3%)",
+      0.6375,
+      [
+        0.5619875,
+        0.7114999999999999
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 indoors cpu_lookup_10way_then_qwen_text (bal=62.8%)",
+      0.639,
+      [
+        0.555,
+        0.7204999999999999
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 indoors cpu_lookup_163open_then_qwen_text (bal=54.5%)",
+      0.6015,
+      [
+        0.5220000000000001,
+        0.6815000000000001
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 dangerous qwen_audio_mode_b_raw (bal=50.0%)",
+      0.96,
+      [
+        0.9,
+        1.0
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 dangerous qwen_audio_mode_b_cal (bal=45.7%)",
+      0.6125,
+      [
+        0.5635,
+        0.6605
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 dangerous cpu_lookup_10way_then_qwen_text (bal=76.9%)",
+      0.97,
+      [
+        0.934,
+        0.9925
+      ],
+      50,
+      "50% bal"
+    ],
+    [
+      "Job7 dangerous cpu_lookup_163open_then_qwen_text (bal=50.0%)",
+      0.9595,
+      [
+        0.8995000000000001,
+        1.0
+      ],
+      50,
+      "50% bal"
+    ]
+  ]
+}
