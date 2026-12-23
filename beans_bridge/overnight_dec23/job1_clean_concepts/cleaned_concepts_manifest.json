@@ -1,0 +1,1846 @@
+{
+  "protocol": "PROTOCOL.md Job 1",
+  "total_start": 300,
+  "n_dropped_a_explicit": 11,
+  "n_dropped_b_conservative": 77,
+  "n_dropped_c_synth_acoustic": 49,
+  "n_removed_total": 137,
+  "n_kept": 163,
+  "n_kept_extreme_cos050": 63,
+  "synth_acoustic_cutoff_rule": "max_synth_dasheng_cos > 0.70 OR top 15% closest surviving (centered synthetic Dasheng vs synthetic ESC-50; ZERO real ESC-50 audio)",
+  "max_kept_synth_dasheng_cos": 0.6913030516012393,
+  "dropped_a": [
+    {
+      "idx": 34,
+      "concept": "oven timer dinging",
+      "reason": "explicit (a): clock alarm"
+    },
+    {
+      "idx": 36,
+      "concept": "pendulum swinging",
+      "reason": "explicit (a): clock tick"
+    },
+    {
+      "idx": 49,
+      "concept": "telephone ringing",
+      "reason": "explicit (a): clock alarm"
+    },
+    {
+      "idx": 56,
+      "concept": "blowing nose",
+      "reason": "explicit (a): sneezing"
+    },
+    {
+      "idx": 84,
+      "concept": "throat clearing",
+      "reason": "explicit (a): coughing"
+    },
+    {
+      "idx": 87,
+      "concept": "whimpering",
+      "reason": "explicit (a): crying baby"
+    },
+    {
+      "idx": 130,
+      "concept": "metronome beat",
+      "reason": "explicit (a): clock tick"
+    },
+    {
+      "idx": 165,
+      "concept": "creek babbling",
+      "reason": "explicit (a): pouring water"
+    },
+    {
+      "idx": 266,
+      "concept": "coyote yipping",
+      "reason": "explicit (a): dog"
+    },
+    {
+      "idx": 282,
+      "concept": "magpie chattering",
+      "reason": "explicit (a): crow"
+    },
+    {
+      "idx": 298,
+      "concept": "wild boar grunting",
+      "reason": "explicit (a): pig"
+    }
+  ],
+  "dropped_b": [
+    {
+      "idx": 3,
+      "concept": "bacon frying",
+      "reason": "conservative (b): crackling fire (sizzling/crackling)"
+    },
+    {
+      "idx": 5,
+      "concept": "blender whirring",
+      "reason": "conservative (b): vacuum cleaner/washing machine (appliance motor)"
+    },
+    {
+      "idx": 8,
+      "concept": "camera shutter snapping",
+      "reason": "conservative (b): mouse click (sharp click)"
+    },
+    {
+      "idx": 14,
+      "concept": "coffee grinder",
+      "reason": "conservative (b): vacuum cleaner/washing machine (appliance motor)"
+    },
+    {
+      "idx": 17,
+      "concept": "corkscrew pulling",
+      "reason": "conservative (b): can opening (container opening)"
+    },
+    {
+      "idx": 18,
+      "concept": "corn kernels bursting",
+      "reason": "conservative (b): crackling fire/fireworks (popping/crackling)"
+    },
+    {
+      "idx": 22,
+      "concept": "electric shaver buzzing",
+      "reason": "conservative (b): vacuum cleaner/insects (electric buzzing motor)"
+    },
+    {
+      "idx": 26,
+      "concept": "hole puncher",
+      "reason": "conservative (b): mouse click/keyboard typing (office click)"
+    },
+    {
+      "idx": 27,
+      "concept": "ice crusher",
+      "reason": "conservative (b): washing machine/glass breaking (appliance crushing)"
+    },
+    {
+      "idx": 29,
+      "concept": "light switch flipping",
+      "reason": "conservative (b): mouse click (sharp mechanical click)"
+    },
+    {
+      "idx": 31,
+      "concept": "matchstick striking",
+      "reason": "conservative (b): crackling fire (fire ignition)"
+    },
+    {
+      "idx": 32,
+      "concept": "microwave beeping",
+      "reason": "conservative (b): clock alarm (electronic alarm beep)"
+    },
+    {
+      "idx": 35,
+      "concept": "padlock latching",
+      "reason": "conservative (b): mouse click/can opening (metallic click)"
+    },
+    {
+      "idx": 41,
+      "concept": "rolling pin thumping",
+      "reason": "conservative (b): door wood knock (wood thumping)"
+    },
+    {
+      "idx": 44,
+      "concept": "soup boiling",
+      "reason": "conservative (b): pouring water/water drops (bubbling liquid)"
+    },
+    {
+      "idx": 46,
+      "concept": "stapler punching",
+      "reason": "conservative (b): mouse click/keyboard typing (office click)"
+    },
+    {
+      "idx": 57,
+      "concept": "blowing soap bubbles",
+      "reason": "conservative (b): water drops/pouring water (bubbling)"
+    },
+    {
+      "idx": 59,
+      "concept": "chewing crunchy food",
+      "reason": "conservative (b): drinking sipping/brushing teeth (mouth sound)"
+    },
+    {
+      "idx": 63,
+      "concept": "finger tapping desk",
+      "reason": "conservative (b): door wood knock (wood tapping)"
+    },
+    {
+      "idx": 64,
+      "concept": "gavel banging",
+      "reason": "conservative (b): door wood knock (wood knocking)"
+    },
+    {
+      "idx": 65,
+      "concept": "groaning",
+      "reason": "conservative (b): crying baby (human vocal distress)"
+    },
+    {
+      "idx": 66,
+      "concept": "grunting",
+      "reason": "conservative (b): pig (grunting sound-alike)"
+    },
+    {
+      "idx": 72,
+      "concept": "lip smacking",
+      "reason": "conservative (b): drinking sipping (mouth sound)"
+    },
+    {
+      "idx": 79,
+      "concept": "screaming",
+      "reason": "conservative (b): crying baby (human vocal distress)"
+    },
+    {
+      "idx": 80,
+      "concept": "shushing",
+      "reason": "conservative (b): breathing (airflow hiss)"
+    },
+    {
+      "idx": 150,
+      "concept": "triangle ringing",
+      "reason": "conservative (b): church bells (metallic bell ringing)"
+    },
+    {
+      "idx": 161,
+      "concept": "avalanche rumbling",
+      "reason": "conservative (b): thunderstorm (low environmental rumble)"
+    },
+    {
+      "idx": 166,
+      "concept": "earthquake tremor",
+      "reason": "conservative (b): thunderstorm (low environmental rumble)"
+    },
+    {
+      "idx": 167,
+      "concept": "frozen lake booming",
+      "reason": "conservative (b): thunderstorm (low booming)"
+    },
+    {
+      "idx": 170,
+      "concept": "glacier calving",
+      "reason": "conservative (b): thunderstorm (booming crack)"
+    },
+    {
+      "idx": 171,
+      "concept": "hot spring bubbling",
+      "reason": "conservative (b): pouring water/water drops/toilet flush (bubbling water)"
+    },
+    {
+      "idx": 177,
+      "concept": "river rapids",
+      "reason": "conservative (b): sea waves/pouring water (flowing water)"
+    },
+    {
+      "idx": 182,
+      "concept": "tree branch snapping",
+      "reason": "conservative (b): crackling fire (wood snapping)"
+    },
+    {
+      "idx": 183,
+      "concept": "twigs snapping",
+      "reason": "conservative (b): crackling fire (wood crackling)"
+    },
+    {
+      "idx": 185,
+      "concept": "arcade joystick",
+      "reason": "conservative (b): mouse click/keyboard typing (switch clicking)"
+    },
+    {
+      "idx": 194,
+      "concept": "bowling pins crashing",
+      "reason": "conservative (b): glass breaking (loud crashing impact)"
+    },
+    {
+      "idx": 210,
+      "concept": "starting pistol",
+      "reason": "conservative (b): fireworks (impulsive bang)"
+    },
+    {
+      "idx": 212,
+      "concept": "treadmill belt",
+      "reason": "conservative (b): washing machine/engine (motorized belt)"
+    },
+    {
+      "idx": 215,
+      "concept": "air compressor pumping",
+      "reason": "conservative (b): engine (motorized compressor)"
+    },
+    {
+      "idx": 216,
+      "concept": "angle grinder sparks",
+      "reason": "conservative (b): chainsaw/hand saw (abrasive rotary tool)"
+    },
+    {
+      "idx": 218,
+      "concept": "busy phone signal",
+      "reason": "conservative (b): clock alarm (electronic alert tone)"
+    },
+    {
+      "idx": 220,
+      "concept": "conveyor belt humming",
+      "reason": "conservative (b): engine/washing machine (continuous machinery)"
+    },
+    {
+      "idx": 222,
+      "concept": "crosswalk beeping",
+      "reason": "conservative (b): clock alarm (periodic electronic beep)"
+    },
+    {
+      "idx": 223,
+      "concept": "elevator ding",
+      "reason": "conservative (b): clock alarm/church bells (bell ding)"
+    },
+    {
+      "idx": 224,
+      "concept": "escalator humming",
+      "reason": "conservative (b): engine/washing machine (continuous machinery)"
+    },
+    {
+      "idx": 226,
+      "concept": "file rasping metal",
+      "reason": "conservative (b): hand saw (manual scraping/sawing)"
+    },
+    {
+      "idx": 227,
+      "concept": "forklift reversing beep",
+      "reason": "conservative (b): clock alarm (periodic warning beep)"
+    },
+    {
+      "idx": 228,
+      "concept": "garage shutter rolling",
+      "reason": "conservative (b): train/engine (heavy rolling metal)"
+    },
+    {
+      "idx": 229,
+      "concept": "geiger counter",
+      "reason": "conservative (b): clock tick/mouse click (rapid clicking)"
+    },
+    {
+      "idx": 231,
+      "concept": "hydraulic press",
+      "reason": "conservative (b): engine (industrial machinery)"
+    },
+    {
+      "idx": 232,
+      "concept": "jackhammer pounding",
+      "reason": "conservative (b): chainsaw/engine (heavy pneumatic tool)"
+    },
+    {
+      "idx": 233,
+      "concept": "lathe turning metal",
+      "reason": "conservative (b): chainsaw/engine (rotary machine)"
+    },
+    {
+      "idx": 235,
+      "concept": "morse code beeping",
+      "reason": "conservative (b): clock alarm (electronic tone beeps)"
+    },
+    {
+      "idx": 241,
+      "concept": "power drill whirring",
+      "reason": "conservative (b): chainsaw/vacuum cleaner (rotary power tool)"
+    },
+    {
+      "idx": 247,
+      "concept": "seatbelt buckling",
+      "reason": "conservative (b): mouse click (mechanical click)"
+    },
+    {
+      "idx": 248,
+      "concept": "ship fog signal",
+      "reason": "conservative (b): car horn (loud horn blast)"
+    },
+    {
+      "idx": 252,
+      "concept": "telephone dial tone",
+      "reason": "conservative (b): clock alarm (continuous phone tone)"
+    },
+    {
+      "idx": 253,
+      "concept": "turn signal blinker",
+      "reason": "conservative (b): clock tick (periodic relay click)"
+    },
+    {
+      "idx": 259,
+      "concept": "baboon grunting",
+      "reason": "conservative (b): pig (grunting sound-alike)"
+    },
+    {
+      "idx": 265,
+      "concept": "cougar screaming",
+      "reason": "conservative (b): cat (feline relative)"
+    },
+    {
+      "idx": 269,
+      "concept": "duck quacking",
+      "reason": "conservative (b): chirping birds/crow/rooster/hen (avian)"
+    },
+    {
+      "idx": 270,
+      "concept": "eagle screeching",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 273,
+      "concept": "flamingo squawking",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 276,
+      "concept": "hawk shrieking",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 277,
+      "concept": "hippo grunting",
+      "reason": "conservative (b): pig (grunting sound-alike)"
+    },
+    {
+      "idx": 279,
+      "concept": "kookaburra calling",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 280,
+      "concept": "lion roaring",
+      "reason": "conservative (b): cat (feline relative)"
+    },
+    {
+      "idx": 281,
+      "concept": "loon wailing",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 284,
+      "concept": "moose bellowing",
+      "reason": "conservative (b): cow (large ungulate bellowing)"
+    },
+    {
+      "idx": 285,
+      "concept": "ostrich booming",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 287,
+      "concept": "owl hooting",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 288,
+      "concept": "parrot squawking",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 289,
+      "concept": "peacock calling",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 290,
+      "concept": "penguin braying",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 293,
+      "concept": "seagull squawking",
+      "reason": "conservative (b): chirping birds/crow (avian)"
+    },
+    {
+      "idx": 295,
+      "concept": "turkey gobbling",
+      "reason": "conservative (b): rooster/hen (poultry relative)"
+    },
+    {
+      "idx": 299,
+      "concept": "woodpecker drumming",
+      "reason": "conservative (b): chirping birds/door wood knock (avian/wood tapping)"
+    }
+  ],
+  "dropped_c": [
+    {
+      "idx": 1,
+      "concept": "aerosol spray mist",
+      "max_synth_dasheng_cos": 0.8239611940965801,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8240 to synth 'insects')"
+    },
+    {
+      "idx": 2,
+      "concept": "aluminum foil crinkling",
+      "max_synth_dasheng_cos": 0.8609320424429183,
+      "nearest_synth_esc50": "rain",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8609 to synth 'rain')"
+    },
+    {
+      "idx": 13,
+      "concept": "cheese grater scraping",
+      "max_synth_dasheng_cos": 0.7397053284668458,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7397 to synth 'insects')"
+    },
+    {
+      "idx": 15,
+      "concept": "coin spinning",
+      "max_synth_dasheng_cos": 0.8044650386427548,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8045 to synth 'insects')"
+    },
+    {
+      "idx": 33,
+      "concept": "mortar and pestle grinding",
+      "max_synth_dasheng_cos": 0.7134312673151947,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7134 to synth 'insects')"
+    },
+    {
+      "idx": 38,
+      "concept": "plastic bag rustling",
+      "max_synth_dasheng_cos": 0.917651058715822,
+      "nearest_synth_esc50": "rain",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.9177 to synth 'rain')"
+    },
+    {
+      "idx": 39,
+      "concept": "pressure cooker hissing",
+      "max_synth_dasheng_cos": 0.8850460259027253,
+      "nearest_synth_esc50": "crickets",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8850 to synth 'crickets')"
+    },
+    {
+      "idx": 47,
+      "concept": "suitcase rolling",
+      "max_synth_dasheng_cos": 0.7885735701027323,
+      "nearest_synth_esc50": "footsteps",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7886 to synth 'footsteps')"
+    },
+    {
+      "idx": 69,
+      "concept": "humming choir",
+      "max_synth_dasheng_cos": 0.7650872084280133,
+      "nearest_synth_esc50": "church bells",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7651 to synth 'church bells')"
+    },
+    {
+      "idx": 77,
+      "concept": "rubbing hands together",
+      "max_synth_dasheng_cos": 0.7236399435351161,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7236 to synth 'insects')"
+    },
+    {
+      "idx": 78,
+      "concept": "scratching fabric",
+      "max_synth_dasheng_cos": 0.7058323854094977,
+      "nearest_synth_esc50": "rain",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7058 to synth 'rain')"
+    },
+    {
+      "idx": 96,
+      "concept": "bassoon playing",
+      "max_synth_dasheng_cos": 0.7017737110505198,
+      "nearest_synth_esc50": "church bells",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7018 to synth 'church bells')"
+    },
+    {
+      "idx": 99,
+      "concept": "cabasa shaking",
+      "max_synth_dasheng_cos": 0.8023338497161091,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8023 to synth 'insects')"
+    },
+    {
+      "idx": 109,
+      "concept": "double bass plucking",
+      "max_synth_dasheng_cos": 0.7021404572356594,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7021 to synth 'wind')"
+    },
+    {
+      "idx": 117,
+      "concept": "grand piano arpeggio",
+      "max_synth_dasheng_cos": 0.7295361218739287,
+      "nearest_synth_esc50": "church bells",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7295 to synth 'church bells')"
+    },
+    {
+      "idx": 125,
+      "concept": "kazoo buzzing",
+      "max_synth_dasheng_cos": 0.7251528625567051,
+      "nearest_synth_esc50": "vacuum cleaner",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7252 to synth 'vacuum cleaner')"
+    },
+    {
+      "idx": 126,
+      "concept": "lute plucking",
+      "max_synth_dasheng_cos": 0.7554858830861007,
+      "nearest_synth_esc50": "church bells",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7555 to synth 'church bells')"
+    },
+    {
+      "idx": 128,
+      "concept": "maracas shaking",
+      "max_synth_dasheng_cos": 0.8983439686270662,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8983 to synth 'insects')"
+    },
+    {
+      "idx": 142,
+      "concept": "steel drum melody",
+      "max_synth_dasheng_cos": 0.7259945204109272,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7260 to synth 'wind')"
+    },
+    {
+      "idx": 146,
+      "concept": "tambourine shaking",
+      "max_synth_dasheng_cos": 0.8840366601785408,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8840 to synth 'insects')"
+    },
+    {
+      "idx": 148,
+      "concept": "timpani roll",
+      "max_synth_dasheng_cos": 0.853846622741689,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8538 to synth 'wind')"
+    },
+    {
+      "idx": 153,
+      "concept": "tuba bass note",
+      "max_synth_dasheng_cos": 0.830919207191881,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8309 to synth 'wind')"
+    },
+    {
+      "idx": 157,
+      "concept": "vibraslap rattling",
+      "max_synth_dasheng_cos": 0.7456142619087445,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7456 to synth 'insects')"
+    },
+    {
+      "idx": 160,
+      "concept": "zither plucking",
+      "max_synth_dasheng_cos": 0.731838676015993,
+      "nearest_synth_esc50": "church bells",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7318 to synth 'church bells')"
+    },
+    {
+      "idx": 164,
+      "concept": "cave echoing",
+      "max_synth_dasheng_cos": 0.7108913135832096,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7109 to synth 'wind')"
+    },
+    {
+      "idx": 172,
+      "concept": "kelp rattling",
+      "max_synth_dasheng_cos": 0.800472735782913,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8005 to synth 'insects')"
+    },
+    {
+      "idx": 173,
+      "concept": "lava bubbling",
+      "max_synth_dasheng_cos": 0.7841938498647553,
+      "nearest_synth_esc50": "crackling fire",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7842 to synth 'crackling fire')"
+    },
+    {
+      "idx": 175,
+      "concept": "pebbles rattling",
+      "max_synth_dasheng_cos": 0.8309532427971946,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8310 to synth 'insects')"
+    },
+    {
+      "idx": 176,
+      "concept": "pine cones falling",
+      "max_synth_dasheng_cos": 0.8703948680656631,
+      "nearest_synth_esc50": "rain",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8704 to synth 'rain')"
+    },
+    {
+      "idx": 178,
+      "concept": "rockslide tumbling",
+      "max_synth_dasheng_cos": 0.7343889837817412,
+      "nearest_synth_esc50": "sea waves",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7344 to synth 'sea waves')"
+    },
+    {
+      "idx": 180,
+      "concept": "sandstone crumbling",
+      "max_synth_dasheng_cos": 0.7947564613378326,
+      "nearest_synth_esc50": "rain",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7948 to synth 'rain')"
+    },
+    {
+      "idx": 191,
+      "concept": "bicycle chain pedaling",
+      "max_synth_dasheng_cos": 0.745348498461894,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7453 to synth 'insects')"
+    },
+    {
+      "idx": 205,
+      "concept": "roller skates gliding",
+      "max_synth_dasheng_cos": 0.7355509096994267,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7356 to synth 'wind')"
+    },
+    {
+      "idx": 208,
+      "concept": "soccer ball kick",
+      "max_synth_dasheng_cos": 0.7101138337115027,
+      "nearest_synth_esc50": "footsteps",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7101 to synth 'footsteps')"
+    },
+    {
+      "idx": 214,
+      "concept": "air brake hissing",
+      "max_synth_dasheng_cos": 0.7990888558729481,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7991 to synth 'insects')"
+    },
+    {
+      "idx": 217,
+      "concept": "bolt cutter snapping",
+      "max_synth_dasheng_cos": 0.7205348246401375,
+      "nearest_synth_esc50": "vacuum cleaner",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7205 to synth 'vacuum cleaner')"
+    },
+    {
+      "idx": 219,
+      "concept": "chisel striking stone",
+      "max_synth_dasheng_cos": 0.7875778364274522,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7876 to synth 'insects')"
+    },
+    {
+      "idx": 225,
+      "concept": "factory steam release",
+      "max_synth_dasheng_cos": 0.7585516889944501,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7586 to synth 'insects')"
+    },
+    {
+      "idx": 234,
+      "concept": "metal welding hissing",
+      "max_synth_dasheng_cos": 0.8695204848665548,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8695 to synth 'insects')"
+    },
+    {
+      "idx": 243,
+      "concept": "rake scraping gravel",
+      "max_synth_dasheng_cos": 0.7516493999689444,
+      "nearest_synth_esc50": "rain",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7516 to synth 'rain')"
+    },
+    {
+      "idx": 246,
+      "concept": "sandblaster hissing",
+      "max_synth_dasheng_cos": 0.8289359335843797,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8289 to synth 'insects')"
+    },
+    {
+      "idx": 254,
+      "concept": "wheelbarrow rolling",
+      "max_synth_dasheng_cos": 0.7541582782242708,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7542 to synth 'wind')"
+    },
+    {
+      "idx": 255,
+      "concept": "windshield wipers swishing",
+      "max_synth_dasheng_cos": 0.7612588666403073,
+      "nearest_synth_esc50": "wind",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7613 to synth 'wind')"
+    },
+    {
+      "idx": 256,
+      "concept": "wrench ratcheting",
+      "max_synth_dasheng_cos": 0.7993192412820469,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7993 to synth 'insects')"
+    },
+    {
+      "idx": 260,
+      "concept": "badger hissing",
+      "max_synth_dasheng_cos": 0.7952168642891262,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.7952 to synth 'insects')"
+    },
+    {
+      "idx": 261,
+      "concept": "bat sonar squealing",
+      "max_synth_dasheng_cos": 0.7313844919386876,
+      "nearest_synth_esc50": "vacuum cleaner",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7314 to synth 'vacuum cleaner')"
+    },
+    {
+      "idx": 263,
+      "concept": "chimpanzee chattering",
+      "max_synth_dasheng_cos": 0.7204584113434611,
+      "nearest_synth_esc50": "frog",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7205 to synth 'frog')"
+    },
+    {
+      "idx": 264,
+      "concept": "cobra hissing",
+      "max_synth_dasheng_cos": 0.7355770567533957,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70 (cos=0.7356 to synth 'insects')"
+    },
+    {
+      "idx": 292,
+      "concept": "rattlesnake rattling",
+      "max_synth_dasheng_cos": 0.8850399157111715,
+      "nearest_synth_esc50": "insects",
+      "reason": "synthetic acoustic (c): cos>0.70+top15% (cos=0.8850 to synth 'insects')"
+    }
+  ],
+  "kept_concepts": [
+    {
+      "orig_idx": 0,
+      "concept": "adhesive tape ripping",
+      "max_synth_dasheng_cos": 0.6718605078835826,
+      "nearest_synth_esc50": "crackling fire"
+    },
+    {
+      "orig_idx": 4,
+      "concept": "balloon inflating",
+      "max_synth_dasheng_cos": 0.6488360265965336,
+      "nearest_synth_esc50": "glass breaking"
+    },
+    {
+      "orig_idx": 6,
+      "concept": "book pages flipping",
+      "max_synth_dasheng_cos": 0.5411654274625441,
+      "nearest_synth_esc50": "crackling fire"
+    },
+    {
+      "orig_idx": 7,
+      "concept": "bubble wrap snapping",
+      "max_synth_dasheng_cos": 0.620975090769495,
+      "nearest_synth_esc50": "insects"
+    },
+    {
+      "orig_idx": 9,
+      "concept": "cardboard box folding",
+      "max_synth_dasheng_cos": 0.4701591547087506,
+      "nearest_synth_esc50": "keyboard typing"
+    },
+    {
+      "orig_idx": 10,
+      "concept": "cash register drawer",
+      "max_synth_dasheng_cos": 0.577637348627066,
+      "nearest_synth_esc50": "toilet flush"
+    },
+    {
+      "orig_idx": 11,
+      "concept": "ceramic marble rolling",
+      "max_synth_dasheng_cos": 0.44875214048609213,
+      "nearest_synth_esc50": "keyboard typing"
+    },
+    {
+      "orig_idx": 12,
+      "concept": "chalk writing on blackboard",
+      "max_synth_dasheng_cos": 0.6019507132653046,
+      "nearest_synth_esc50": "thunderstorm"
+    },
+    {
+      "orig_idx": 16,
+      "concept": "copier scanning",
+      "max_synth_dasheng_cos": 0.3688418789158067,
+      "nearest_synth_esc50": "train"
+    },
+    {
+      "orig_idx": 19,
+      "concept": "dice shaking in cup",
+      "max_synth_dasheng_cos": 0.6719356145187831,
+      "nearest_synth_esc50": "pouring water"
+    },
+    {
+      "orig_idx": 20,
+      "concept": "dominoes toppling",
+      "max_synth_dasheng_cos": 0.3699219768225227,
+      "nearest_synth_esc50": "pouring water"
+    },
+    {
+      "orig_idx": 21,
+      "concept": "drawer sliding",
+      "max_synth_dasheng_cos": 0.4665111981295984,
+      "nearest_synth_esc50": "coughing"
+    },
+    {
+      "orig_idx": 23,
+      "concept": "eraser rubbing paper",
+      "max_synth_dasheng_cos": 0.6368845819476514,
+      "nearest_synth_esc50": "insects"
+    },
+    {
+      "orig_idx": 24,
+      "concept": "fax modem screeching",
+      "max_synth_dasheng_cos": 0.43436061646819524,
+      "nearest_synth_esc50": "clock alarm"
+    },
+    {
+      "orig_idx": 25,
+      "concept": "garlic press",
+      "max_synth_dasheng_cos": 0.44581324425127955,
+      "nearest_synth_esc50": "mouse click"
+    },
+    {
+      "orig_idx": 28,
+      "concept": "knife chopping vegetables",
+      "max_synth_dasheng_cos": 0.5079567705477054,
+      "nearest_synth_esc50": "keyboard typing"
+    },
+    {
+      "orig_idx": 30,
+      "concept": "marker drawing on paper",
+      "max_synth_dasheng_cos": 0.5584063847606491,
+      "nearest_synth_esc50": "keyboard typing"
+    },
+    {
+      "orig_idx": 37,
+      "concept": "pepper mill grinding",
+      "max_synth_dasheng_cos": 0.6579591578961127,
+      "nearest_synth_esc50": "insects"
+    },
+    {
+      "orig_idx": 40,
+      "concept": "printer feeding paper",
+      "max_synth_dasheng_cos": 0.5125648886270143,
+      "nearest_synth_esc50": "clapping"
+    },
+    {
+      "orig_idx": 42,
+      "concept": "shopping cart rolling",
+      "max_synth_dasheng_cos": 0.6088437604582111,
+      "nearest_synth_esc50": "rain"
+    },
+    {
+      "orig_idx": 43,
+      "concept": "shuffling playing cards",
+      "max_synth_dasheng_cos": 0.5281920724405124,
+      "nearest_synth_esc50": "crackling fire"
+    },
+    {
+      "orig_idx": 45,
+      "concept": "spray bottle spritzing",
+      "max_synth_dasheng_cos": 0.6536402303111952,
+      "nearest_synth_esc50": "crackling fire"
+    },
+    {
+      "orig_idx": 48,
+      "concept": "tea kettle whistling",
+      "max_synth_dasheng_cos": 0.6773554230338789,
+      "nearest_synth_esc50": "frog"
+    },
+    {
+      "orig_idx": 50,
+      "concept": "velcro ripping",
+      "max_synth_dasheng_cos": 0.6406293866868306,
+      "nearest_synth_esc50": "crackling fire"
+    },
+    {
+      "orig_idx": 51,
+      "concept": "velvet curtain drawing",
+      "max_synth_dasheng_cos": 0.6520602711978128,
+      "nearest_synth_esc50": "rain"
+    },
+    {
+      "orig_idx": 52,
+      "concept": "wooden spoon stirring",
+      "max_synth_dasheng_cos": 0.44089103540448527,
+      "nearest_synth_esc50": "clock alarm"
+    },
+    {
+      "orig_idx": 53,
+      "concept": "zipper pulling",
+      "max_synth_dasheng_cos": 0.48331194331501937,
+      "nearest_synth_esc50": "drinking sipping"
+    },
+    {
+      "orig_idx": 54,
+      "concept": "audience murmuring",
+      "max_synth_dasheng_cos": 0.6511362086980235,
+      "nearest_synth_esc50": "fireworks"
+    },
+    {
+      "orig_idx": 55,
+      "concept": "beatboxing",
+      "max_synth_dasheng_cos": 0.3856576128658705,
+      "nearest_synth_esc50": "sneezing"
+    },
+    {
+      "orig_idx": 58,
+      "concept": "cheering crowd",
+      "max_synth_dasheng_cos": 0.6322654483911347,
+      "nearest_synth_esc50": "laughing"
+    },
+    {
+      "orig_idx": 60,
+      "concept": "choir chanting",
+      "max_synth_dasheng_cos": 0.4689297517396272,
+      "nearest_synth_esc50": "crow"
+    },
+    {
+      "orig_idx": 61,
+      "concept": "coach whistle",
+      "max_synth_dasheng_cos": 0.5276123650872311,
+      "nearest_synth_esc50": "siren"
+    },
+    {
+      "orig_idx": 62,
+      "concept": "crowd chanting",
+      "max_synth_dasheng_cos": 0.6913030516012393,
+      "nearest_synth_esc50": "crow"
+    },
+    {
+      "orig_idx": 67,
+      "concept": "human whistling shrill",
+      "max_synth_dasheng_cos": 0.48636919850703125,
+      "nearest_synth_esc50": "rooster"
+    },
+    {
+      "orig_idx": 68,
+      "concept": "humming a melody",
+      "max_synth_dasheng_cos": 0.6766816525273558,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 70,
+      "concept": "kissing sound",
+      "max_synth_dasheng_cos": 0.5953265006803803,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 71,
+      "concept": "knuckle cracking",
+      "max_synth_dasheng_cos": 0.5643186650819685,
+      "nearest_synth_esc50": "pouring water"
+    },
+    {
+      "orig_idx": 73,
+      "concept": "murmuring crowd",
+      "max_synth_dasheng_cos": 0.6233051455005454,
+      "nearest_synth_esc50": "fireworks"
+    },
+    {
+      "orig_idx": 74,
+      "concept": "opera singing",
+      "max_synth_dasheng_cos": 0.59831907929164,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 75,
+      "concept": "rap vocal rhythm",
+      "max_synth_dasheng_cos": 0.5572942851771258,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 76,
+      "concept": "referee whistle",
+      "max_synth_dasheng_cos": 0.6857834607835873,
+      "nearest_synth_esc50": "insects"
+    },
+    {
+      "orig_idx": 81,
+      "concept": "snapping fingers",
+      "max_synth_dasheng_cos": 0.49506584337107695,
+      "nearest_synth_esc50": "keyboard typing"
+    },
+    {
+      "orig_idx": 82,
+      "concept": "snapping wet towel",
+      "max_synth_dasheng_cos": 0.4294377917564295,
+      "nearest_synth_esc50": "water drops"
+    },
+    {
+      "orig_idx": 83,
+      "concept": "stadium crowd roaring",
+      "max_synth_dasheng_cos": 0.659394088656343,
+      "nearest_synth_esc50": "laughing"
+    },
+    {
+      "orig_idx": 85,
+      "concept": "throat singing",
+      "max_synth_dasheng_cos": 0.5102674467610123,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 86,
+      "concept": "tongue trilling",
+      "max_synth_dasheng_cos": 0.5527735160207794,
+      "nearest_synth_esc50": "pig"
+    },
+    {
+      "orig_idx": 88,
+      "concept": "whistling a tune",
+      "max_synth_dasheng_cos": 0.4499162193276095,
+      "nearest_synth_esc50": "car horn"
+    },
+    {
+      "orig_idx": 89,
+      "concept": "accordion bellows",
+      "max_synth_dasheng_cos": 0.38239542954318934,
+      "nearest_synth_esc50": "siren"
+    },
+    {
+      "orig_idx": 90,
+      "concept": "acoustic guitar strumming",
+      "max_synth_dasheng_cos": 0.6181530049147751,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 91,
+      "concept": "bagpipes droning",
+      "max_synth_dasheng_cos": 0.4737771908362757,
+      "nearest_synth_esc50": "vacuum cleaner"
+    },
+    {
+      "orig_idx": 92,
+      "concept": "balalaika strumming",
+      "max_synth_dasheng_cos": 0.6373135607598821,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 93,
+      "concept": "banjo picking",
+      "max_synth_dasheng_cos": 0.6075554966203576,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 94,
+      "concept": "bass drum thump",
+      "max_synth_dasheng_cos": 0.6043410344627054,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 95,
+      "concept": "bass guitar groove",
+      "max_synth_dasheng_cos": 0.6802589140390132,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 97,
+      "concept": "bongo drums",
+      "max_synth_dasheng_cos": 0.4946250138600679,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 98,
+      "concept": "brass bugle call",
+      "max_synth_dasheng_cos": 0.5695353034747467,
+      "nearest_synth_esc50": "crow"
+    },
+    {
+      "orig_idx": 100,
+      "concept": "cajon drumming",
+      "max_synth_dasheng_cos": 0.6409341928149099,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 101,
+      "concept": "celesta notes",
+      "max_synth_dasheng_cos": 0.4906322536841643,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 102,
+      "concept": "cello playing",
+      "max_synth_dasheng_cos": 0.6832220169083083,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 103,
+      "concept": "clarinet melody",
+      "max_synth_dasheng_cos": 0.6124538800717185,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 104,
+      "concept": "conga drums",
+      "max_synth_dasheng_cos": 0.6759098975520489,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 105,
+      "concept": "cornet solo",
+      "max_synth_dasheng_cos": 0.6730488230531412,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 106,
+      "concept": "cymbal crash",
+      "max_synth_dasheng_cos": 0.4490537070221755,
+      "nearest_synth_esc50": "frog"
+    },
+    {
+      "orig_idx": 107,
+      "concept": "didgeridoo drone",
+      "max_synth_dasheng_cos": 0.26804932950543725,
+      "nearest_synth_esc50": "clock alarm"
+    },
+    {
+      "orig_idx": 108,
+      "concept": "djembe drumming",
+      "max_synth_dasheng_cos": 0.6508625882186161,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 110,
+      "concept": "dulcimer strumming",
+      "max_synth_dasheng_cos": 0.6645579872999758,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 111,
+      "concept": "electric guitar riff",
+      "max_synth_dasheng_cos": 0.5642759154588636,
+      "nearest_synth_esc50": "airplane"
+    },
+    {
+      "orig_idx": 112,
+      "concept": "electric organ riff",
+      "max_synth_dasheng_cos": 0.6721759817521087,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 113,
+      "concept": "erhu bowing",
+      "max_synth_dasheng_cos": 0.5554285770343886,
+      "nearest_synth_esc50": "crow"
+    },
+    {
+      "orig_idx": 114,
+      "concept": "flute melody",
+      "max_synth_dasheng_cos": 0.6865723422505144,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 115,
+      "concept": "glockenspiel notes",
+      "max_synth_dasheng_cos": 0.6532928479808482,
+      "nearest_synth_esc50": "glass breaking"
+    },
+    {
+      "orig_idx": 116,
+      "concept": "gong strike",
+      "max_synth_dasheng_cos": 0.528362002284591,
+      "nearest_synth_esc50": "airplane"
+    },
+    {
+      "orig_idx": 118,
+      "concept": "guiro scraping",
+      "max_synth_dasheng_cos": 0.5354205710393214,
+      "nearest_synth_esc50": "crickets"
+    },
+    {
+      "orig_idx": 119,
+      "concept": "harmonica blues",
+      "max_synth_dasheng_cos": 0.4215979001924755,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 120,
+      "concept": "harp arpeggio",
+      "max_synth_dasheng_cos": 0.6861755136940595,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 121,
+      "concept": "hi-hat rhythmic",
+      "max_synth_dasheng_cos": 0.6597745606811577,
+      "nearest_synth_esc50": "insects"
+    },
+    {
+      "orig_idx": 122,
+      "concept": "hurdy gurdy drone",
+      "max_synth_dasheng_cos": 0.5207862073131146,
+      "nearest_synth_esc50": "train"
+    },
+    {
+      "orig_idx": 123,
+      "concept": "jaw harp twang",
+      "max_synth_dasheng_cos": 0.41028410918439084,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 124,
+      "concept": "kalimba plucking",
+      "max_synth_dasheng_cos": 0.2570275487829803,
+      "nearest_synth_esc50": "clock tick"
+    },
+    {
+      "orig_idx": 127,
+      "concept": "mandolin tremolo",
+      "max_synth_dasheng_cos": 0.5297531249048438,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 129,
+      "concept": "marimba chord",
+      "max_synth_dasheng_cos": 0.5361797367212049,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 131,
+      "concept": "music box melody",
+      "max_synth_dasheng_cos": 0.48763736155041637,
+      "nearest_synth_esc50": "clapping"
+    },
+    {
+      "orig_idx": 132,
+      "concept": "oboe reed note",
+      "max_synth_dasheng_cos": 0.5414528873592308,
+      "nearest_synth_esc50": "car horn"
+    },
+    {
+      "orig_idx": 133,
+      "concept": "ocarina melody",
+      "max_synth_dasheng_cos": 0.5301179537707884,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 134,
+      "concept": "pan flute",
+      "max_synth_dasheng_cos": 0.4696082277733441,
+      "nearest_synth_esc50": "siren"
+    },
+    {
+      "orig_idx": 135,
+      "concept": "piano chord",
+      "max_synth_dasheng_cos": 0.638550450902536,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 136,
+      "concept": "piccolo trill",
+      "max_synth_dasheng_cos": 0.396450003298346,
+      "nearest_synth_esc50": "sheep"
+    },
+    {
+      "orig_idx": 137,
+      "concept": "pipe organ chord",
+      "max_synth_dasheng_cos": 0.632057474441402,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 138,
+      "concept": "recorder flute playing",
+      "max_synth_dasheng_cos": 0.47640081602124223,
+      "nearest_synth_esc50": "siren"
+    },
+    {
+      "orig_idx": 139,
+      "concept": "saxophone solo",
+      "max_synth_dasheng_cos": 0.6404964516731024,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 140,
+      "concept": "shamisen plucking",
+      "max_synth_dasheng_cos": 0.5393521602442723,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 141,
+      "concept": "sitar resonance",
+      "max_synth_dasheng_cos": 0.5463235236659636,
+      "nearest_synth_esc50": "car horn"
+    },
+    {
+      "orig_idx": 143,
+      "concept": "synthesizer pad",
+      "max_synth_dasheng_cos": 0.4757985040760448,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 144,
+      "concept": "tabla rhythm",
+      "max_synth_dasheng_cos": 0.5892025258050597,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 145,
+      "concept": "taiko drum strike",
+      "max_synth_dasheng_cos": 0.5613236271100963,
+      "nearest_synth_esc50": "train"
+    },
+    {
+      "orig_idx": 147,
+      "concept": "theremin tone",
+      "max_synth_dasheng_cos": 0.4216935132104427,
+      "nearest_synth_esc50": "car horn"
+    },
+    {
+      "orig_idx": 149,
+      "concept": "tom drum fill",
+      "max_synth_dasheng_cos": 0.3831347081570958,
+      "nearest_synth_esc50": "mouse click"
+    },
+    {
+      "orig_idx": 151,
+      "concept": "trombone slide",
+      "max_synth_dasheng_cos": 0.670472262220821,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 152,
+      "concept": "trumpet fanfare",
+      "max_synth_dasheng_cos": 0.624201446041384,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 154,
+      "concept": "tuning fork hum",
+      "max_synth_dasheng_cos": 0.480645287423873,
+      "nearest_synth_esc50": "frog"
+    },
+    {
+      "orig_idx": 155,
+      "concept": "ukulele strumming",
+      "max_synth_dasheng_cos": 0.5983522798385955,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 156,
+      "concept": "vibraphone resonance",
+      "max_synth_dasheng_cos": 0.32833362528627524,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 158,
+      "concept": "viola playing",
+      "max_synth_dasheng_cos": 0.33534006648080594,
+      "nearest_synth_esc50": "siren"
+    },
+    {
+      "orig_idx": 159,
+      "concept": "xylophone melody",
+      "max_synth_dasheng_cos": 0.49718496286489094,
+      "nearest_synth_esc50": "clapping"
+    },
+    {
+      "orig_idx": 162,
+      "concept": "boulder rolling",
+      "max_synth_dasheng_cos": 0.43380066293022745,
+      "nearest_synth_esc50": "drinking sipping"
+    },
+    {
+      "orig_idx": 163,
+      "concept": "canyon echoing",
+      "max_synth_dasheng_cos": 0.42539934666794316,
+      "nearest_synth_esc50": "chirping birds"
+    },
+    {
+      "orig_idx": 168,
+      "concept": "geothermal vent hissing",
+      "max_synth_dasheng_cos": 0.3262431193172447,
+      "nearest_synth_esc50": "frog"
+    },
+    {
+      "orig_idx": 169,
+      "concept": "geyser hissing",
+      "max_synth_dasheng_cos": 0.6143676803262008,
+      "nearest_synth_esc50": "insects"
+    },
+    {
+      "orig_idx": 174,
+      "concept": "mud bubbling",
+      "max_synth_dasheng_cos": 0.49887547703577095,
+      "nearest_synth_esc50": "drinking sipping"
+    },
+    {
+      "orig_idx": 179,
+      "concept": "sand sliding",
+      "max_synth_dasheng_cos": 0.5096193856478861,
+      "nearest_synth_esc50": "cow"
+    },
+    {
+      "orig_idx": 181,
+      "concept": "stalactite ringing",
+      "max_synth_dasheng_cos": 0.5305369123273851,
+      "nearest_synth_esc50": "glass breaking"
+    },
+    {
+      "orig_idx": 184,
+      "concept": "air hockey puck",
+      "max_synth_dasheng_cos": 0.4672280136242306,
+      "nearest_synth_esc50": "rain"
+    },
+    {
+      "orig_idx": 186,
+      "concept": "archery bow twang",
+      "max_synth_dasheng_cos": 0.47090666827809535,
+      "nearest_synth_esc50": "sheep"
+    },
+    {
+      "orig_idx": 187,
+      "concept": "arrow hitting target",
+      "max_synth_dasheng_cos": 0.42098003853598565,
+      "nearest_synth_esc50": "mouse click"
+    },
+    {
+      "orig_idx": 188,
+      "concept": "badminton shuttlecock",
+      "max_synth_dasheng_cos": 0.41572791183762936,
+      "nearest_synth_esc50": "sheep"
+    },
+    {
+      "orig_idx": 189,
+      "concept": "baseball bat crack",
+      "max_synth_dasheng_cos": 0.2737319098571386,
+      "nearest_synth_esc50": "rooster"
+    },
+    {
+      "orig_idx": 190,
+      "concept": "basketball bouncing",
+      "max_synth_dasheng_cos": 0.6356782319285679,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 192,
+      "concept": "bicycle spokes spinning",
+      "max_synth_dasheng_cos": 0.6861758335439303,
+      "nearest_synth_esc50": "vacuum cleaner"
+    },
+    {
+      "orig_idx": 193,
+      "concept": "billiard balls clacking",
+      "max_synth_dasheng_cos": 0.40086811781731363,
+      "nearest_synth_esc50": "dog"
+    },
+    {
+      "orig_idx": 195,
+      "concept": "boxing glove punch",
+      "max_synth_dasheng_cos": 0.6087172154761297,
+      "nearest_synth_esc50": "mouse click"
+    },
+    {
+      "orig_idx": 196,
+      "concept": "dart hitting dartboard",
+      "max_synth_dasheng_cos": 0.3525279851609693,
+      "nearest_synth_esc50": "door wood creaks"
+    },
+    {
+      "orig_idx": 197,
+      "concept": "foosball rods sliding",
+      "max_synth_dasheng_cos": 0.5857159817565051,
+      "nearest_synth_esc50": "glass breaking"
+    },
+    {
+      "orig_idx": 198,
+      "concept": "golf club swinging",
+      "max_synth_dasheng_cos": 0.506321618554735,
+      "nearest_synth_esc50": "sheep"
+    },
+    {
+      "orig_idx": 199,
+      "concept": "hockey puck slap",
+      "max_synth_dasheng_cos": 0.4518882707769878,
+      "nearest_synth_esc50": "clock tick"
+    },
+    {
+      "orig_idx": 200,
+      "concept": "ice skates carving",
+      "max_synth_dasheng_cos": 0.23937318939040714,
+      "nearest_synth_esc50": "cat"
+    },
+    {
+      "orig_idx": 201,
+      "concept": "jump rope whipping",
+      "max_synth_dasheng_cos": 0.5602065233474927,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 202,
+      "concept": "pinball flippers",
+      "max_synth_dasheng_cos": 0.4305960081695905,
+      "nearest_synth_esc50": "clock alarm"
+    },
+    {
+      "orig_idx": 203,
+      "concept": "ping pong rally",
+      "max_synth_dasheng_cos": 0.6128601415672017,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 204,
+      "concept": "pool cue striking",
+      "max_synth_dasheng_cos": 0.44638650804550256,
+      "nearest_synth_esc50": "church bells"
+    },
+    {
+      "orig_idx": 206,
+      "concept": "skateboard rolling",
+      "max_synth_dasheng_cos": 0.6747637616672997,
+      "nearest_synth_esc50": "sea waves"
+    },
+    {
+      "orig_idx": 207,
+      "concept": "skiing on snow",
+      "max_synth_dasheng_cos": 0.6426909694971091,
+      "nearest_synth_esc50": "sea waves"
+    },
+    {
+      "orig_idx": 209,
+      "concept": "squash ball bounce",
+      "max_synth_dasheng_cos": 0.6203785388168466,
+      "nearest_synth_esc50": "airplane"
+    },
+    {
+      "orig_idx": 211,
+      "concept": "tennis racket hitting ball",
+      "max_synth_dasheng_cos": 0.35816920159224264,
+      "nearest_synth_esc50": "door wood knock"
+    },
+    {
+      "orig_idx": 213,
+      "concept": "volleyball spike",
+      "max_synth_dasheng_cos": 0.4849234817359278,
+      "nearest_synth_esc50": "airplane"
+    },
+    {
+      "orig_idx": 221,
+      "concept": "crane winch winding",
+      "max_synth_dasheng_cos": 0.66218114750976,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 230,
+      "concept": "hammer pounding nail",
+      "max_synth_dasheng_cos": 0.28225293953627273,
+      "nearest_synth_esc50": "clock tick"
+    },
+    {
+      "orig_idx": 236,
+      "concept": "nail gun firing",
+      "max_synth_dasheng_cos": 0.5350413336885576,
+      "nearest_synth_esc50": "clock tick"
+    },
+    {
+      "orig_idx": 237,
+      "concept": "oar paddling",
+      "max_synth_dasheng_cos": 0.4257311544414921,
+      "nearest_synth_esc50": "footsteps"
+    },
+    {
+      "orig_idx": 238,
+      "concept": "paint roller rolling",
+      "max_synth_dasheng_cos": 0.4066784520831881,
+      "nearest_synth_esc50": "crow"
+    },
+    {
+      "orig_idx": 239,
+      "concept": "parking brake ratcheting",
+      "max_synth_dasheng_cos": 0.45215404865128905,
+      "nearest_synth_esc50": "vacuum cleaner"
+    },
+    {
+      "orig_idx": 240,
+      "concept": "pickaxe striking rock",
+      "max_synth_dasheng_cos": 0.4517131781009547,
+      "nearest_synth_esc50": "clock tick"
+    },
+    {
+      "orig_idx": 242,
+      "concept": "radio static tuning",
+      "max_synth_dasheng_cos": 0.4050939673332626,
+      "nearest_synth_esc50": "laughing"
+    },
+    {
+      "orig_idx": 244,
+      "concept": "rivet gun",
+      "max_synth_dasheng_cos": 0.5516579710908203,
+      "nearest_synth_esc50": "keyboard typing"
+    },
+    {
+      "orig_idx": 245,
+      "concept": "rope pulley hoisting",
+      "max_synth_dasheng_cos": 0.5762843553042626,
+      "nearest_synth_esc50": "hand saw"
+    },
+    {
+      "orig_idx": 249,
+      "concept": "shovel digging dirt",
+      "max_synth_dasheng_cos": 0.40238640898393885,
+      "nearest_synth_esc50": "drinking sipping"
+    },
+    {
+      "orig_idx": 250,
+      "concept": "sonar ping",
+      "max_synth_dasheng_cos": 0.5150671085771195,
+      "nearest_synth_esc50": "clock alarm"
+    },
+    {
+      "orig_idx": 251,
+      "concept": "staple gun",
+      "max_synth_dasheng_cos": 0.6134410661644254,
+      "nearest_synth_esc50": "mouse click"
+    },
+    {
+      "orig_idx": 257,
+      "concept": "alligator hissing",
+      "max_synth_dasheng_cos": 0.4529867416013987,
+      "nearest_synth_esc50": "pig"
+    },
+    {
+      "orig_idx": 258,
+      "concept": "alpaca humming",
+      "max_synth_dasheng_cos": 0.6479746010480962,
+      "nearest_synth_esc50": "wind"
+    },
+    {
+      "orig_idx": 262,
+      "concept": "camel groaning",
+      "max_synth_dasheng_cos": 0.6221337446671654,
+      "nearest_synth_esc50": "snoring"
+    },
+    {
+      "orig_idx": 267,
+      "concept": "dolphin whistling",
+      "max_synth_dasheng_cos": 0.5396569841371828,
+      "nearest_synth_esc50": "hen"
+    },
+    {
+      "orig_idx": 268,
+      "concept": "donkey braying",
+      "max_synth_dasheng_cos": 0.5897594851002266,
+      "nearest_synth_esc50": "laughing"
+    },
+    {
+      "orig_idx": 271,
+      "concept": "elephant trumpeting",
+      "max_synth_dasheng_cos": 0.6045052056060471,
+      "nearest_synth_esc50": "crow"
+    },
+    {
+      "orig_idx": 272,
+      "concept": "ferret dooking",
+      "max_synth_dasheng_cos": 0.531184906944274,
+      "nearest_synth_esc50": "airplane"
+    },
+    {
+      "orig_idx": 274,
+      "concept": "gibbon whooping",
+      "max_synth_dasheng_cos": 0.5351368706059516,
+      "nearest_synth_esc50": "rooster"
+    },
+    {
+      "orig_idx": 275,
+      "concept": "gorilla chest beating",
+      "max_synth_dasheng_cos": 0.6608133695331044,
+      "nearest_synth_esc50": "crackling fire"
+    },
+    {
+      "orig_idx": 278,
+      "concept": "horse galloping",
+      "max_synth_dasheng_cos": 0.5173109962015915,
+      "nearest_synth_esc50": "keyboard typing"
+    },
+    {
+      "orig_idx": 283,
+      "concept": "monkey screeching",
+      "max_synth_dasheng_cos": 0.39271416883350674,
+      "nearest_synth_esc50": "chirping birds"
+    },
+    {
+      "orig_idx": 286,
+      "concept": "otter squealing",
+      "max_synth_dasheng_cos": 0.564175317131907,
+      "nearest_synth_esc50": "laughing"
+    },
+    {
+      "orig_idx": 291,
+      "concept": "raccoon chittering",
+      "max_synth_dasheng_cos": 0.6218684632430818,
+      "nearest_synth_esc50": "cat"
+    },
+    {
+      "orig_idx": 294,
+      "concept": "squirrel chattering",
+      "max_synth_dasheng_cos": 0.6898850458711809,
+      "nearest_synth_esc50": "insects"
+    },
+    {
+      "orig_idx": 296,
+      "concept": "walrus bellowing",
+      "max_synth_dasheng_cos": 0.4426824731458121,
+      "nearest_synth_esc50": "cow"
+    },
+    {
+      "orig_idx": 297,
+      "concept": "whale singing",
+      "max_synth_dasheng_cos": 0.4359381047199252,
+      "nearest_synth_esc50": "pig"
+    }
+  ],
+  "kept_extreme_cos050_idx": [
+    9,
+    11,
+    16,
+    20,
+    21,
+    24,
+    25,
+    52,
+    53,
+    55,
+    60,
+    67,
+    81,
+    82,
+    88,
+    89,
+    91,
+    97,
+    101,
+    106,
+    107,
+    119,
+    123,
+    124,
+    131,
+    134,
+    136,
+    138,
+    143,
+    147,
+    149,
+    154,
+    156,
+    158,
+    159,
+    162,
+    163,
+    168,
+    174,
+    184,
+    186,
+    187,
+    188,
+    189,
+    193,
+    196,
+    199,
+    200,
+    202,
+    204,
+    211,
+    213,
+    230,
+    237,
+    238,
+    239,
+    240,
+    242,
+    249,
+    257,
+    283,
+    296,
+    297
+  ]
+}
