@@ -34,13 +34,15 @@ LLM_CONFIGS = {
         "local_only": True,
         "cleanup_cache": False,
         "max_scan_layer": 16,  # Embed + L0..L15
+        "use_chat_template": False,
     },
     "llama31_8b": {
         "repo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
         "cache_dir": str(BASE / "beans_bridge" / "overnight_dec23" / "_tmp_llama_cache"),
-        "local_only": False,
+        "local_only": True,  # already downloaded to _tmp_llama_cache!
         "cleanup_cache": True,
-        "max_scan_layer": 20,  # Embed + L0..L19 (32 layers total)
+        "max_scan_layer": 16,  # Embed + L0..L14 (cliff is L9->L11!)
+        "use_chat_template": True,
     },
     "mistral_7b": {
         "repo": "mistralai/Mistral-7B-Instruct-v0.3",
@@ -48,6 +50,7 @@ LLM_CONFIGS = {
         "local_only": False,
         "cleanup_cache": True,
         "max_scan_layer": 20,
+        "use_chat_template": True,
     },
 }
 
@@ -153,22 +156,36 @@ def find_placeholder_pos(tok, prompt_text, placeholder_word="something"):
 
 
 class LLMInjector:
-    def __init__(self, model, tok, placeholder="something"):
+    def __init__(self, model, tok, placeholder="something", use_chat_template=False):
         self.model = model
         self.tok = tok
         self.placeholder = placeholder
+        self.use_chat_template = use_chat_template
         self.E_layer = model.get_input_embeddings()
         self.E_cpu = self.E_layer.weight.detach().float().cpu().numpy()
         self.n_layers = len(model.model.layers)
         self.dim = self.E_cpu.shape[1]
 
-        # Determine exact prompt ending + letter token IDs (check whether bare 'A' or ' A' gets higher logit)
+        if self.use_chat_template:
+            raw_pref = tok.apply_chat_template(
+                [{"role": "user", "content": "You hear a single sound:"}],
+                tokenize=False,
+                add_generation_prompt=False,
+            )
+            # Strip trailing end-of-turn marker so prefix ends right at 'You hear a single sound:'
+            idx_end = raw_pref.rfind("You hear a single sound:")
+            self.prefix_text = raw_pref[: idx_end + len("You hear a single sound:")]
+            self.add_special = False
+        else:
+            self.prefix_text = "You hear a single sound:"
+            self.add_special = True
+
+        # Determine exact prompt ending + letter token IDs
         bare10, sp10 = resolve_letter_token_ids(tok, LETTERS_10)
         test_prompt = self.build_10way_prompt([f"sound {i}" for i in range(10)])
-        inp = tok(test_prompt, return_tensors="pt").to("cuda")
+        inp_ids = torch.tensor([tok.encode(test_prompt, add_special_tokens=self.add_special)], device="cuda")
         with torch.no_grad():
-            logits = model(**inp).logits[0, -1].float().cpu().numpy()
-        # Compare max logit over bare vs space-prefixed letters
+            logits = model(input_ids=inp_ids).logits[0, -1].float().cpu().numpy()
         s_bare = float(np.max(logits[bare10])) if bare10 else -1e9
         s_sp = float(np.max(logits[sp10])) if sp10 else -1e9
         if s_bare >= s_sp and bare10 is not None:
@@ -179,16 +196,45 @@ class LLMInjector:
             self.letter10_ids = sp10
             self.letter2_ids = sp10[:2]
             self.letter_mode = "space"
-        print(f"  [LLM] dim={self.dim}, n_layers={self.n_layers}, letter_mode={self.letter_mode} (bare={s_bare:.2f}, sp={s_sp:.2f})", flush=True)
+        print(f"  [LLM] dim={self.dim}, n_layers={self.n_layers}, chat={self.use_chat_template}, letter_mode={self.letter_mode} (bare={s_bare:.2f}, sp={s_sp:.2f})", flush=True)
+
+    def _find_pos(self, prompt_text):
+        assert prompt_text.startswith(self.prefix_text), f"Prefix mismatch: {prompt_text[:80]!r} vs {self.prefix_text!r}"
+        p_ids = self.tok.encode(self.prefix_text, add_special_tokens=self.add_special)
+        full_ids = self.tok.encode(prompt_text, add_special_tokens=self.add_special)
+        pos = len(p_ids)
+        dec = self.tok.decode([full_ids[pos]]).strip().lower()
+        assert self.placeholder in dec, f"Placeholder mismatch at pos={pos}: decoded={dec!r}"
+        return full_ids, pos
 
     def build_10way_prompt(self, option_names):
         lines = [f"You hear a single sound: {self.placeholder}.", "Which of the following 10 sounds is this?"]
         for ch, name in zip(LETTERS_10, option_names):
             lines.append(f"{ch}. {name}")
+        if self.use_chat_template:
+            lines.append("Reply with only the single letter (A-J).")
+            return self.tok.apply_chat_template(
+                [{"role": "user", "content": "\n".join(lines)}],
+                tokenize=False,
+                add_generation_prompt=True,
+            )
         lines.append("Answer with only the letter:\n")
         return "\n".join(lines)
 
     def build_2way_prompt(self, name_a, name_b):
+        if self.use_chat_template:
+            body = (
+                f"You hear a single sound: {self.placeholder}.\n"
+                f"Which of these 2 sounds is this?\n"
+                f"A. {name_a}\n"
+                f"B. {name_b}\n"
+                f"Reply with only the single letter (A or B)."
+            )
+            return self.tok.apply_chat_template(
+                [{"role": "user", "content": body}],
+                tokenize=False,
+                add_generation_prompt=True,
+            )
         return (
             f"You hear a single sound: {self.placeholder}.\n"
             f"Which of these 2 sounds is this?\n"
@@ -200,13 +246,12 @@ class LLMInjector:
     @torch.no_grad()
     def extract_prompt_ctx_reps(self, names, max_layer_count):
         """Extract [embed_tokens, L0, ..., L_{max_layer_count-2}] for list of concept names."""
-        prefix = "You hear a single sound:"
         reps = np.zeros((max_layer_count, len(names), self.dim), dtype=np.float32)
         for ci, name in enumerate(names):
             c_ids = self.tok.encode(" " + name, add_special_tokens=False)
             reps[0, ci] = self.E_cpu[c_ids].mean(axis=0)
-            inp = self.tok(f"{prefix} {name}", return_tensors="pt").to("cuda")
-            out = self.model(**inp, output_hidden_states=True)
+            ids = torch.tensor([self.tok.encode(f"{self.prefix_text} {name}", add_special_tokens=self.add_special)], device="cuda")
+            out = self.model(input_ids=ids, output_hidden_states=True)
             for l_idx in range(max_layer_count - 1):
                 reps[l_idx + 1, ci] = out.hidden_states[l_idx + 1][0, -1, :].float().cpu().numpy()
         return reps
@@ -216,8 +261,8 @@ class LLMInjector:
         """Verify 0.00e+00 max logit diff when hooking embed and layers[L] with self-states."""
         prompt = self.build_10way_prompt(["dog", "cat", "rain", "wind", "pig", "cow", "frog", "hen", "crow", "sheep"])
         prompt_real = prompt.replace(f": {self.placeholder}.", ": dog.")
-        ids = self.tok.encode(prompt_real, add_special_tokens=True)
-        pos = len(self.tok.encode("You hear a single sound:", add_special_tokens=True))
+        ids = self.tok.encode(prompt_real, add_special_tokens=self.add_special)
+        pos = len(self.tok.encode(self.prefix_text, add_special_tokens=self.add_special))
         inp_t = torch.tensor([ids], device="cuda")
         out_ref = self.model(input_ids=inp_t, output_hidden_states=True)
         logits_ref = out_ref.logits[0, -1].float()
@@ -254,7 +299,7 @@ class LLMInjector:
         """Run one fixed prompt text with N different injected vectors at layer_idx (-1=embed, 0..=layer output, None=no injection).
         Returns (N, len(letter_ids)) float32 logits.
         """
-        full_ids, pos = find_placeholder_pos(self.tok, prompt_text, self.placeholder)
+        full_ids, pos = self._find_pos(prompt_text)
         N = len(inject_vecs) if inject_vecs is not None else 1
         out_logits = np.zeros((N, len(letter_ids)), dtype=np.float32)
         base_ids = torch.tensor(full_ids, device="cuda", dtype=torch.long)
@@ -843,7 +888,7 @@ def main():
         cfg["repo"], dtype=torch.bfloat16, device_map="cuda", cache_dir=cfg["cache_dir"], local_files_only=cfg["local_only"]
     ).eval()
 
-    inj = LLMInjector(model, tok)
+    inj = LLMInjector(model, tok, use_chat_template=cfg["use_chat_template"])
     parity = inj.verify_hook_parity()
 
     max_l = cfg["max_scan_layer"]
