@@ -1,0 +1,3782 @@
+{
+  "target_n": 300,
+  "total_unique_candidates": 391,
+  "layer1_passed": 374,
+  "layer1_dropped_count": 17,
+  "layer2_dropped_count": 74,
+  "cutoff_audit_max_cos": 0.33353234890212646,
+  "esc50_internal_L8_nn_median": 0.2362319107652704,
+  "kept_stats": {
+    "L8_median": 0.1933170783634618,
+    "L8_max": 0.33353234890212646,
+    "emb_median": 0.10559012986467986,
+    "emb_max": 0.3334064482699323
+  },
+  "domain_counts": {
+    "household_office": 54,
+    "human_vocal_body": 35,
+    "musical_instruments": 72,
+    "nature_earth": 23,
+    "sports_games": 30,
+    "tools_industrial_urban": 43,
+    "wildlife": 43
+  },
+  "concepts_300": [
+    {
+      "concept": "adhesive tape ripping",
+      "domain": "household_office",
+      "max_cos_L8": 0.292781076806198,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.09231304948868374,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.292781076806198,
+      "concept_id": 0
+    },
+    {
+      "concept": "aerosol spray mist",
+      "domain": "household_office",
+      "max_cos_L8": 0.18873357415848005,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.08151049801824202,
+      "nearest_esc_emb": "water drops",
+      "audit_max_cos": 0.18873357415848005,
+      "concept_id": 1
+    },
+    {
+      "concept": "aluminum foil crinkling",
+      "domain": "household_office",
+      "max_cos_L8": 0.30820612053811475,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.30797385009692474,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.30820612053811475,
+      "concept_id": 2
+    },
+    {
+      "concept": "bacon frying",
+      "domain": "household_office",
+      "max_cos_L8": 0.17682890548306412,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.13052864366047592,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.17682890548306412,
+      "concept_id": 3
+    },
+    {
+      "concept": "balloon inflating",
+      "domain": "household_office",
+      "max_cos_L8": 0.19978346803134422,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.14319650476737023,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.19978346803134422,
+      "concept_id": 4
+    },
+    {
+      "concept": "blender whirring",
+      "domain": "household_office",
+      "max_cos_L8": 0.3188701822022249,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.09846225343004267,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3188701822022249,
+      "concept_id": 5
+    },
+    {
+      "concept": "book pages flipping",
+      "domain": "household_office",
+      "max_cos_L8": 0.1995412468341439,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.07305558838769985,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.1995412468341439,
+      "concept_id": 6
+    },
+    {
+      "concept": "bubble wrap snapping",
+      "domain": "household_office",
+      "max_cos_L8": 0.2996922793404171,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.09984242900048018,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2996922793404171,
+      "concept_id": 7
+    },
+    {
+      "concept": "camera shutter snapping",
+      "domain": "household_office",
+      "max_cos_L8": 0.25077574846086725,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.09379301158840737,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.25077574846086725,
+      "concept_id": 8
+    },
+    {
+      "concept": "cardboard box folding",
+      "domain": "household_office",
+      "max_cos_L8": 0.24388410633160612,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.12120893278347344,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.24388410633160612,
+      "concept_id": 9
+    },
+    {
+      "concept": "cash register drawer",
+      "domain": "household_office",
+      "max_cos_L8": 0.14977517889181283,
+      "nearest_esc_L8": "washing machine",
+      "max_cos_emb": 0.08800925209499666,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.14977517889181283,
+      "concept_id": 10
+    },
+    {
+      "concept": "ceramic marble rolling",
+      "domain": "household_office",
+      "max_cos_L8": 0.17878520903662407,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.1022190278629144,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.17878520903662407,
+      "concept_id": 11
+    },
+    {
+      "concept": "chalk writing on blackboard",
+      "domain": "household_office",
+      "max_cos_L8": 0.1508477529202531,
+      "nearest_esc_L8": "brushing teeth",
+      "max_cos_emb": 0.11445386964977439,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.1508477529202531,
+      "concept_id": 12
+    },
+    {
+      "concept": "cheese grater scraping",
+      "domain": "household_office",
+      "max_cos_L8": 0.22034512009913607,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.10202375591087584,
+      "nearest_esc_emb": "pouring water",
+      "audit_max_cos": 0.22034512009913607,
+      "concept_id": 13
+    },
+    {
+      "concept": "coffee grinder",
+      "domain": "household_office",
+      "max_cos_L8": 0.2910949795685357,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.08408273818293573,
+      "nearest_esc_emb": "toilet flush",
+      "audit_max_cos": 0.2910949795685357,
+      "concept_id": 14
+    },
+    {
+      "concept": "coin spinning",
+      "domain": "household_office",
+      "max_cos_L8": 0.20871306310345084,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.12827340666407028,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.20871306310345084,
+      "concept_id": 15
+    },
+    {
+      "concept": "copier scanning",
+      "domain": "household_office",
+      "max_cos_L8": 0.2697477160438648,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.09356086891254484,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2697477160438648,
+      "concept_id": 16
+    },
+    {
+      "concept": "corkscrew pulling",
+      "domain": "household_office",
+      "max_cos_L8": 0.19417044061638006,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.2770495951082263,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.2770495951082263,
+      "concept_id": 17
+    },
+    {
+      "concept": "corn kernels bursting",
+      "domain": "household_office",
+      "max_cos_L8": 0.2927214843930069,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.14397120943280903,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.2927214843930069,
+      "concept_id": 18
+    },
+    {
+      "concept": "dice shaking in cup",
+      "domain": "household_office",
+      "max_cos_L8": 0.1779473840389131,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.07986278395792618,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.1779473840389131,
+      "concept_id": 19
+    },
+    {
+      "concept": "dominoes toppling",
+      "domain": "household_office",
+      "max_cos_L8": 0.20678518787118197,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.17109850354336853,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.20678518787118197,
+      "concept_id": 20
+    },
+    {
+      "concept": "drawer sliding",
+      "domain": "household_office",
+      "max_cos_L8": 0.22077476655340014,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.1321633087724428,
+      "nearest_esc_emb": "brushing teeth",
+      "audit_max_cos": 0.22077476655340014,
+      "concept_id": 21
+    },
+    {
+      "concept": "electric shaver buzzing",
+      "domain": "household_office",
+      "max_cos_L8": 0.14304649005639813,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.08891103714771484,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.14304649005639813,
+      "concept_id": 22
+    },
+    {
+      "concept": "eraser rubbing paper",
+      "domain": "household_office",
+      "max_cos_L8": 0.19398878537088637,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.12866027248732698,
+      "nearest_esc_emb": "hand saw",
+      "audit_max_cos": 0.19398878537088637,
+      "concept_id": 23
+    },
+    {
+      "concept": "fax modem screeching",
+      "domain": "household_office",
+      "max_cos_L8": 0.32797598171066183,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.09858823017026887,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.32797598171066183,
+      "concept_id": 24
+    },
+    {
+      "concept": "garlic press",
+      "domain": "household_office",
+      "max_cos_L8": 0.16976000881184589,
+      "nearest_esc_L8": "hand saw",
+      "max_cos_emb": 0.12542969522679207,
+      "nearest_esc_emb": "mouse click",
+      "audit_max_cos": 0.16976000881184589,
+      "concept_id": 25
+    },
+    {
+      "concept": "hole puncher",
+      "domain": "household_office",
+      "max_cos_L8": 0.20413447491445968,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.11059939887236417,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.20413447491445968,
+      "concept_id": 26
+    },
+    {
+      "concept": "ice crusher",
+      "domain": "household_office",
+      "max_cos_L8": 0.19113951308955518,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.0678553388639486,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.19113951308955518,
+      "concept_id": 27
+    },
+    {
+      "concept": "knife chopping vegetables",
+      "domain": "household_office",
+      "max_cos_L8": 0.18569715918699986,
+      "nearest_esc_L8": "brushing teeth",
+      "max_cos_emb": 0.0891535354373343,
+      "nearest_esc_emb": "door wood knock",
+      "audit_max_cos": 0.18569715918699986,
+      "concept_id": 28
+    },
+    {
+      "concept": "light switch flipping",
+      "domain": "household_office",
+      "max_cos_L8": 0.22187662561892985,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.1408786166106975,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.22187662561892985,
+      "concept_id": 29
+    },
+    {
+      "concept": "marker drawing on paper",
+      "domain": "household_office",
+      "max_cos_L8": 0.1505340393578282,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.14552196191287253,
+      "nearest_esc_emb": "can opening",
+      "audit_max_cos": 0.1505340393578282,
+      "concept_id": 30
+    },
+    {
+      "concept": "matchstick striking",
+      "domain": "household_office",
+      "max_cos_L8": 0.2071804242444416,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.1271775395095316,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2071804242444416,
+      "concept_id": 31
+    },
+    {
+      "concept": "microwave beeping",
+      "domain": "household_office",
+      "max_cos_L8": 0.19122598742363678,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.0936857988199647,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.19122598742363678,
+      "concept_id": 32
+    },
+    {
+      "concept": "mortar and pestle grinding",
+      "domain": "household_office",
+      "max_cos_L8": 0.21765650952855922,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.11342751849255797,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.21765650952855922,
+      "concept_id": 33
+    },
+    {
+      "concept": "oven timer dinging",
+      "domain": "household_office",
+      "max_cos_L8": 0.2292797122073208,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.10955968930670805,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.2292797122073208,
+      "concept_id": 34
+    },
+    {
+      "concept": "padlock latching",
+      "domain": "household_office",
+      "max_cos_L8": 0.1980895653529223,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.138210811314835,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.1980895653529223,
+      "concept_id": 35
+    },
+    {
+      "concept": "pendulum swinging",
+      "domain": "household_office",
+      "max_cos_L8": 0.14324157005023805,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.06472783722276323,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.14324157005023805,
+      "concept_id": 36
+    },
+    {
+      "concept": "pepper mill grinding",
+      "domain": "household_office",
+      "max_cos_L8": 0.1906572680419946,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.06875480777745799,
+      "nearest_esc_emb": "brushing teeth",
+      "audit_max_cos": 0.1906572680419946,
+      "concept_id": 37
+    },
+    {
+      "concept": "plastic bag rustling",
+      "domain": "household_office",
+      "max_cos_L8": 0.29698225176052934,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3334064482699323,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3334064482699323,
+      "concept_id": 38
+    },
+    {
+      "concept": "pressure cooker hissing",
+      "domain": "household_office",
+      "max_cos_L8": 0.2288937532510661,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.10758422236010122,
+      "nearest_esc_emb": "washing machine",
+      "audit_max_cos": 0.2288937532510661,
+      "concept_id": 39
+    },
+    {
+      "concept": "printer feeding paper",
+      "domain": "household_office",
+      "max_cos_L8": 0.16457465236519087,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.10667083607003833,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.16457465236519087,
+      "concept_id": 40
+    },
+    {
+      "concept": "rolling pin thumping",
+      "domain": "household_office",
+      "max_cos_L8": 0.2739688469970506,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.12962259645609742,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2739688469970506,
+      "concept_id": 41
+    },
+    {
+      "concept": "shopping cart rolling",
+      "domain": "household_office",
+      "max_cos_L8": 0.15939964441157112,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.0766597466178355,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.15939964441157112,
+      "concept_id": 42
+    },
+    {
+      "concept": "shuffling playing cards",
+      "domain": "household_office",
+      "max_cos_L8": 0.17128781102987137,
+      "nearest_esc_L8": "brushing teeth",
+      "max_cos_emb": 0.12495994878200417,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.17128781102987137,
+      "concept_id": 43
+    },
+    {
+      "concept": "soup boiling",
+      "domain": "household_office",
+      "max_cos_L8": 0.17216001541590822,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.0951599644666569,
+      "nearest_esc_emb": "toilet flush",
+      "audit_max_cos": 0.17216001541590822,
+      "concept_id": 44
+    },
+    {
+      "concept": "spray bottle spritzing",
+      "domain": "household_office",
+      "max_cos_L8": 0.2866741192247916,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.3312581604479907,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3312581604479907,
+      "concept_id": 45
+    },
+    {
+      "concept": "stapler punching",
+      "domain": "household_office",
+      "max_cos_L8": 0.18708592598011045,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.10566186515234162,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.18708592598011045,
+      "concept_id": 46
+    },
+    {
+      "concept": "suitcase rolling",
+      "domain": "household_office",
+      "max_cos_L8": 0.1850722318788741,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.07854018643790228,
+      "nearest_esc_emb": "footsteps",
+      "audit_max_cos": 0.1850722318788741,
+      "concept_id": 47
+    },
+    {
+      "concept": "tea kettle whistling",
+      "domain": "household_office",
+      "max_cos_L8": 0.2636263841859593,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.27739981085958487,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.27739981085958487,
+      "concept_id": 48
+    },
+    {
+      "concept": "telephone ringing",
+      "domain": "household_office",
+      "max_cos_L8": 0.23326810543558119,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.08280549893223615,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.23326810543558119,
+      "concept_id": 49
+    },
+    {
+      "concept": "velcro ripping",
+      "domain": "household_office",
+      "max_cos_L8": 0.2783736472877773,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.06687149980258265,
+      "nearest_esc_emb": "crow",
+      "audit_max_cos": 0.2783736472877773,
+      "concept_id": 50
+    },
+    {
+      "concept": "velvet curtain drawing",
+      "domain": "household_office",
+      "max_cos_L8": 0.19862225311461074,
+      "nearest_esc_L8": "can opening",
+      "max_cos_emb": 0.06531650067981398,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.19862225311461074,
+      "concept_id": 51
+    },
+    {
+      "concept": "wooden spoon stirring",
+      "domain": "household_office",
+      "max_cos_L8": 0.1955313637202876,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.11117239047812369,
+      "nearest_esc_emb": "door wood knock",
+      "audit_max_cos": 0.1955313637202876,
+      "concept_id": 52
+    },
+    {
+      "concept": "zipper pulling",
+      "domain": "household_office",
+      "max_cos_L8": 0.1858740135844853,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.07038696672539316,
+      "nearest_esc_emb": "brushing teeth",
+      "audit_max_cos": 0.1858740135844853,
+      "concept_id": 53
+    },
+    {
+      "concept": "audience murmuring",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.21078271450139333,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09270515643993024,
+      "nearest_esc_emb": "can opening",
+      "audit_max_cos": 0.21078271450139333,
+      "concept_id": 54
+    },
+    {
+      "concept": "beatboxing",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.19027554235108304,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.084877565988723,
+      "nearest_esc_emb": "footsteps",
+      "audit_max_cos": 0.19027554235108304,
+      "concept_id": 55
+    },
+    {
+      "concept": "blowing nose",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.33353234890212646,
+      "nearest_esc_L8": "brushing teeth",
+      "max_cos_emb": 0.08067781730312305,
+      "nearest_esc_emb": "breathing",
+      "audit_max_cos": 0.33353234890212646,
+      "concept_id": 56
+    },
+    {
+      "concept": "blowing soap bubbles",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1713347445184036,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.10790962596730608,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.1713347445184036,
+      "concept_id": 57
+    },
+    {
+      "concept": "cheering crowd",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1498343737988469,
+      "nearest_esc_L8": "crying baby",
+      "max_cos_emb": 0.10911381339739261,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.1498343737988469,
+      "concept_id": 58
+    },
+    {
+      "concept": "chewing crunchy food",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.20633858193780108,
+      "nearest_esc_L8": "brushing teeth",
+      "max_cos_emb": 0.07498542969979939,
+      "nearest_esc_emb": "pouring water",
+      "audit_max_cos": 0.20633858193780108,
+      "concept_id": 59
+    },
+    {
+      "concept": "choir chanting",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.21819649208652717,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.13382199279865487,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.21819649208652717,
+      "concept_id": 60
+    },
+    {
+      "concept": "coach whistle",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.3151377088515006,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.09730492144267636,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.3151377088515006,
+      "concept_id": 61
+    },
+    {
+      "concept": "crowd chanting",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.16412271285120847,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.10177592049046877,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.16412271285120847,
+      "concept_id": 62
+    },
+    {
+      "concept": "finger tapping desk",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.15335129185118235,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.10666801299406128,
+      "nearest_esc_emb": "brushing teeth",
+      "audit_max_cos": 0.15335129185118235,
+      "concept_id": 63
+    },
+    {
+      "concept": "gavel banging",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.31270820708696906,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.10177722084232602,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.31270820708696906,
+      "concept_id": 64
+    },
+    {
+      "concept": "groaning",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.2753170049042227,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.12446789460330802,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.2753170049042227,
+      "concept_id": 65
+    },
+    {
+      "concept": "grunting",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.27184031281602733,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.12492824018906046,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.27184031281602733,
+      "concept_id": 66
+    },
+    {
+      "concept": "human whistling shrill",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.17762055458754933,
+      "nearest_esc_L8": "siren",
+      "max_cos_emb": 0.25526037537488644,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.25526037537488644,
+      "concept_id": 67
+    },
+    {
+      "concept": "humming a melody",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.10229130004917728,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.08533910628936241,
+      "nearest_esc_emb": "breathing",
+      "audit_max_cos": 0.10229130004917728,
+      "concept_id": 68
+    },
+    {
+      "concept": "humming choir",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.10154269939584189,
+      "nearest_esc_L8": "crackling fire",
+      "max_cos_emb": 0.15269328075396235,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.15269328075396235,
+      "concept_id": 69
+    },
+    {
+      "concept": "kissing sound",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1272951812873817,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09036593222932462,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.1272951812873817,
+      "concept_id": 70
+    },
+    {
+      "concept": "knuckle cracking",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.22553077338825167,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.13020316454344943,
+      "nearest_esc_emb": "crickets",
+      "audit_max_cos": 0.22553077338825167,
+      "concept_id": 71
+    },
+    {
+      "concept": "lip smacking",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.19461709849777206,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.1424178496598706,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.19461709849777206,
+      "concept_id": 72
+    },
+    {
+      "concept": "murmuring crowd",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1790538704803647,
+      "nearest_esc_L8": "crow",
+      "max_cos_emb": 0.0703456224487777,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.1790538704803647,
+      "concept_id": 73
+    },
+    {
+      "concept": "opera singing",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.18613312049871353,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.07654766695853761,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.18613312049871353,
+      "concept_id": 74
+    },
+    {
+      "concept": "rap vocal rhythm",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1335691856914703,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.05743318675519341,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.1335691856914703,
+      "concept_id": 75
+    },
+    {
+      "concept": "referee whistle",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.24973306844170623,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.11700504270201498,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.24973306844170623,
+      "concept_id": 76
+    },
+    {
+      "concept": "rubbing hands together",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.18068840276916492,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.1468093651107595,
+      "nearest_esc_emb": "hand saw",
+      "audit_max_cos": 0.18068840276916492,
+      "concept_id": 77
+    },
+    {
+      "concept": "scratching fabric",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1319413519741372,
+      "nearest_esc_L8": "crackling fire",
+      "max_cos_emb": 0.10737945589117992,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.1319413519741372,
+      "concept_id": 78
+    },
+    {
+      "concept": "screaming",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.28785700733830405,
+      "nearest_esc_L8": "laughing",
+      "max_cos_emb": 0.19375727627998368,
+      "nearest_esc_emb": "crying baby",
+      "audit_max_cos": 0.28785700733830405,
+      "concept_id": 79
+    },
+    {
+      "concept": "shushing",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.15998732827479653,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.1255779630034829,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.15998732827479653,
+      "concept_id": 80
+    },
+    {
+      "concept": "snapping fingers",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.28919808726373675,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.07114584542645662,
+      "nearest_esc_emb": "brushing teeth",
+      "audit_max_cos": 0.28919808726373675,
+      "concept_id": 81
+    },
+    {
+      "concept": "snapping wet towel",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1685860884375855,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.07652578022351986,
+      "nearest_esc_emb": "toilet flush",
+      "audit_max_cos": 0.1685860884375855,
+      "concept_id": 82
+    },
+    {
+      "concept": "stadium crowd roaring",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.14082043377365483,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.08912263666550921,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.14082043377365483,
+      "concept_id": 83
+    },
+    {
+      "concept": "throat clearing",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.26305784041966224,
+      "nearest_esc_L8": "coughing",
+      "max_cos_emb": 0.0907631333395917,
+      "nearest_esc_emb": "breathing",
+      "audit_max_cos": 0.26305784041966224,
+      "concept_id": 84
+    },
+    {
+      "concept": "throat singing",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.1562562278427278,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.15757255753335297,
+      "nearest_esc_emb": "breathing",
+      "audit_max_cos": 0.15757255753335297,
+      "concept_id": 85
+    },
+    {
+      "concept": "tongue trilling",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.16100651013235312,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.10677130770142847,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.16100651013235312,
+      "concept_id": 86
+    },
+    {
+      "concept": "whimpering",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.23876407904261218,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.08401849105812635,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.23876407904261218,
+      "concept_id": 87
+    },
+    {
+      "concept": "whistling a tune",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.11050364597797294,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.29614770029388565,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.29614770029388565,
+      "concept_id": 88
+    },
+    {
+      "concept": "accordion bellows",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.09941214192804904,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.12645906486192265,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.12645906486192265,
+      "concept_id": 89
+    },
+    {
+      "concept": "acoustic guitar strumming",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.3126745615301597,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.08881850871544558,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.3126745615301597,
+      "concept_id": 90
+    },
+    {
+      "concept": "bagpipes droning",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1907100962680175,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09149616823723768,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.1907100962680175,
+      "concept_id": 91
+    },
+    {
+      "concept": "balalaika strumming",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2683006801852539,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.1304671106412067,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2683006801852539,
+      "concept_id": 92
+    },
+    {
+      "concept": "banjo picking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1905994069342213,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.10646494149783306,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.1905994069342213,
+      "concept_id": 93
+    },
+    {
+      "concept": "bass drum thump",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2751650624774988,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.0872636801925176,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2751650624774988,
+      "concept_id": 94
+    },
+    {
+      "concept": "bass guitar groove",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.108998354584491,
+      "nearest_esc_L8": "sea waves",
+      "max_cos_emb": 0.10081745523641307,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.108998354584491,
+      "concept_id": 95
+    },
+    {
+      "concept": "bassoon playing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.3048994228846699,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.07676365337267718,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.3048994228846699,
+      "concept_id": 96
+    },
+    {
+      "concept": "bongo drums",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2199143496816791,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.10004623624980306,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.2199143496816791,
+      "concept_id": 97
+    },
+    {
+      "concept": "brass bugle call",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.14005593071144987,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.12595359189471667,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.14005593071144987,
+      "concept_id": 98
+    },
+    {
+      "concept": "cabasa shaking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.20293348086972174,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.10903054462875846,
+      "nearest_esc_emb": "washing machine",
+      "audit_max_cos": 0.20293348086972174,
+      "concept_id": 99
+    },
+    {
+      "concept": "cajon drumming",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.21537290752170002,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.28911130209650265,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.28911130209650265,
+      "concept_id": 100
+    },
+    {
+      "concept": "celesta notes",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.14306061069554613,
+      "nearest_esc_L8": "water drops",
+      "max_cos_emb": 0.09247700877539118,
+      "nearest_esc_emb": "sea waves",
+      "audit_max_cos": 0.14306061069554613,
+      "concept_id": 101
+    },
+    {
+      "concept": "cello playing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.3317883336035554,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.2734887250218679,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.3317883336035554,
+      "concept_id": 102
+    },
+    {
+      "concept": "clarinet melody",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.150182784509375,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.07888844286728215,
+      "nearest_esc_emb": "vacuum cleaner",
+      "audit_max_cos": 0.150182784509375,
+      "concept_id": 103
+    },
+    {
+      "concept": "conga drums",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2071220000285499,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.06503070381800899,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.2071220000285499,
+      "concept_id": 104
+    },
+    {
+      "concept": "cornet solo",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.11063502182913905,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09140892850857715,
+      "nearest_esc_emb": "car horn",
+      "audit_max_cos": 0.11063502182913905,
+      "concept_id": 105
+    },
+    {
+      "concept": "cymbal crash",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.17703244489363387,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.31786982829804533,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.31786982829804533,
+      "concept_id": 106
+    },
+    {
+      "concept": "didgeridoo drone",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1072731461699257,
+      "nearest_esc_L8": "siren",
+      "max_cos_emb": 0.14106476094378634,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.14106476094378634,
+      "concept_id": 107
+    },
+    {
+      "concept": "djembe drumming",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2424520334444576,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.09707991982019451,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.2424520334444576,
+      "concept_id": 108
+    },
+    {
+      "concept": "double bass plucking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2198581281926819,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.1411223081752994,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2198581281926819,
+      "concept_id": 109
+    },
+    {
+      "concept": "dulcimer strumming",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2813028054277152,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.17344422532362674,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.2813028054277152,
+      "concept_id": 110
+    },
+    {
+      "concept": "electric guitar riff",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.12667681888418592,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.07994780768394988,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.12667681888418592,
+      "concept_id": 111
+    },
+    {
+      "concept": "electric organ riff",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.122750362382407,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.06347998310362801,
+      "nearest_esc_emb": "frog",
+      "audit_max_cos": 0.122750362382407,
+      "concept_id": 112
+    },
+    {
+      "concept": "erhu bowing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.16361624392729696,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.3317515752580842,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3317515752580842,
+      "concept_id": 113
+    },
+    {
+      "concept": "flute melody",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.16239850941537518,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.11308878832467861,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.16239850941537518,
+      "concept_id": 114
+    },
+    {
+      "concept": "glockenspiel notes",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.14310978357710402,
+      "nearest_esc_L8": "water drops",
+      "max_cos_emb": 0.12751107131990297,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.14310978357710402,
+      "concept_id": 115
+    },
+    {
+      "concept": "gong strike",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.258952090459144,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.10932111299915569,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.258952090459144,
+      "concept_id": 116
+    },
+    {
+      "concept": "grand piano arpeggio",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.12367181711810751,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.06467629801078544,
+      "nearest_esc_emb": "pig",
+      "audit_max_cos": 0.12367181711810751,
+      "concept_id": 117
+    },
+    {
+      "concept": "guiro scraping",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.18951062153992473,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.11014486226465431,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.18951062153992473,
+      "concept_id": 118
+    },
+    {
+      "concept": "harmonica blues",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.10815037097445905,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.06327834290804098,
+      "nearest_esc_emb": "wind",
+      "audit_max_cos": 0.10815037097445905,
+      "concept_id": 119
+    },
+    {
+      "concept": "harp arpeggio",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.09778460613432127,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.10105662819725508,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.10105662819725508,
+      "concept_id": 120
+    },
+    {
+      "concept": "hi-hat rhythmic",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1386653541169685,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.10551839457701809,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.1386653541169685,
+      "concept_id": 121
+    },
+    {
+      "concept": "hurdy gurdy drone",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.11226284934567429,
+      "nearest_esc_L8": "siren",
+      "max_cos_emb": 0.09008201568129272,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.11226284934567429,
+      "concept_id": 122
+    },
+    {
+      "concept": "jaw harp twang",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.19849188055529537,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.16241457271708032,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.19849188055529537,
+      "concept_id": 123
+    },
+    {
+      "concept": "kalimba plucking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.20200411861754464,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.19854903350876374,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.20200411861754464,
+      "concept_id": 124
+    },
+    {
+      "concept": "kazoo buzzing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.151307044899141,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.07118600004184919,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.151307044899141,
+      "concept_id": 125
+    },
+    {
+      "concept": "lute plucking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.19407891934708327,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.19081457381599784,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.19407891934708327,
+      "concept_id": 126
+    },
+    {
+      "concept": "mandolin tremolo",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.11539953104208334,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.129816848527797,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.129816848527797,
+      "concept_id": 127
+    },
+    {
+      "concept": "maracas shaking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.22206350221792198,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.08659445625242343,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.22206350221792198,
+      "concept_id": 128
+    },
+    {
+      "concept": "marimba chord",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.09800570638991168,
+      "nearest_esc_L8": "mouse click",
+      "max_cos_emb": 0.08290369358104842,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.09800570638991168,
+      "concept_id": 129
+    },
+    {
+      "concept": "metronome beat",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.24332485733318798,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.1539820616260965,
+      "nearest_esc_emb": "can opening",
+      "audit_max_cos": 0.24332485733318798,
+      "concept_id": 130
+    },
+    {
+      "concept": "music box melody",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.16756382772214365,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.07154294486333147,
+      "nearest_esc_emb": "can opening",
+      "audit_max_cos": 0.16756382772214365,
+      "concept_id": 131
+    },
+    {
+      "concept": "oboe reed note",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.11877807716794626,
+      "nearest_esc_L8": "mouse click",
+      "max_cos_emb": 0.24272751649495913,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.24272751649495913,
+      "concept_id": 132
+    },
+    {
+      "concept": "ocarina melody",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.17146332104195103,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.13743660965038518,
+      "nearest_esc_emb": "car horn",
+      "audit_max_cos": 0.17146332104195103,
+      "concept_id": 133
+    },
+    {
+      "concept": "pan flute",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1320796909412598,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.06496841903553469,
+      "nearest_esc_emb": "hen",
+      "audit_max_cos": 0.1320796909412598,
+      "concept_id": 134
+    },
+    {
+      "concept": "piano chord",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.15643116515634456,
+      "nearest_esc_L8": "mouse click",
+      "max_cos_emb": 0.11386744420040043,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.15643116515634456,
+      "concept_id": 135
+    },
+    {
+      "concept": "piccolo trill",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.12731239085667273,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.11356834906076257,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.12731239085667273,
+      "concept_id": 136
+    },
+    {
+      "concept": "pipe organ chord",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.10882189699463853,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.08041276130456682,
+      "nearest_esc_emb": "cow",
+      "audit_max_cos": 0.10882189699463853,
+      "concept_id": 137
+    },
+    {
+      "concept": "recorder flute playing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.3242228711146575,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.0763609134230468,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.3242228711146575,
+      "concept_id": 138
+    },
+    {
+      "concept": "saxophone solo",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.12182630160260749,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.08503195490106827,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.12182630160260749,
+      "concept_id": 139
+    },
+    {
+      "concept": "shamisen plucking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.18461323473957642,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.08750092948448142,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.18461323473957642,
+      "concept_id": 140
+    },
+    {
+      "concept": "sitar resonance",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.10905526328608636,
+      "nearest_esc_L8": "sea waves",
+      "max_cos_emb": 0.10672490582534223,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.10905526328608636,
+      "concept_id": 141
+    },
+    {
+      "concept": "steel drum melody",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.16209510908425387,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.1349961959727776,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.16209510908425387,
+      "concept_id": 142
+    },
+    {
+      "concept": "synthesizer pad",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.09465662751694037,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.0931129271628011,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.09465662751694037,
+      "concept_id": 143
+    },
+    {
+      "concept": "tabla rhythm",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.0922195942352656,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.08530304315581423,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.0922195942352656,
+      "concept_id": 144
+    },
+    {
+      "concept": "taiko drum strike",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2773432092853205,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.0772616488628221,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.2773432092853205,
+      "concept_id": 145
+    },
+    {
+      "concept": "tambourine shaking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.20728728583979317,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.06885415910302833,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.20728728583979317,
+      "concept_id": 146
+    },
+    {
+      "concept": "theremin tone",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1413118777624697,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.11120969695662883,
+      "nearest_esc_emb": "footsteps",
+      "audit_max_cos": 0.1413118777624697,
+      "concept_id": 147
+    },
+    {
+      "concept": "timpani roll",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.14848263315331323,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.11961826171180684,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.14848263315331323,
+      "concept_id": 148
+    },
+    {
+      "concept": "tom drum fill",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.11281548015791208,
+      "nearest_esc_L8": "toilet flush",
+      "max_cos_emb": 0.0696452605879972,
+      "nearest_esc_emb": "clock alarm",
+      "audit_max_cos": 0.11281548015791208,
+      "concept_id": 149
+    },
+    {
+      "concept": "triangle ringing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.30905766094882164,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.07974898516531644,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.30905766094882164,
+      "concept_id": 150
+    },
+    {
+      "concept": "trombone slide",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.11087142286943308,
+      "nearest_esc_L8": "hand saw",
+      "max_cos_emb": 0.06807156400614994,
+      "nearest_esc_emb": "mouse click",
+      "audit_max_cos": 0.11087142286943308,
+      "concept_id": 151
+    },
+    {
+      "concept": "trumpet fanfare",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.18526293244026315,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.06980586878798362,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.18526293244026315,
+      "concept_id": 152
+    },
+    {
+      "concept": "tuba bass note",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.13859149703672807,
+      "nearest_esc_L8": "mouse click",
+      "max_cos_emb": 0.09855836213902755,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.13859149703672807,
+      "concept_id": 153
+    },
+    {
+      "concept": "tuning fork hum",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1693668788916286,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.11170467837996699,
+      "nearest_esc_emb": "clock tick",
+      "audit_max_cos": 0.1693668788916286,
+      "concept_id": 154
+    },
+    {
+      "concept": "ukulele strumming",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.2679631957271207,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.13934394447592008,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2679631957271207,
+      "concept_id": 155
+    },
+    {
+      "concept": "vibraphone resonance",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.09800845375776171,
+      "nearest_esc_L8": "sea waves",
+      "max_cos_emb": 0.0628072255887591,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.09800845375776171,
+      "concept_id": 156
+    },
+    {
+      "concept": "vibraslap rattling",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.28275415369715146,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.32047946908323954,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.32047946908323954,
+      "concept_id": 157
+    },
+    {
+      "concept": "viola playing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.30146615703622986,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.1301592720182206,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.30146615703622986,
+      "concept_id": 158
+    },
+    {
+      "concept": "xylophone melody",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.1606259084086025,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.0893135988775694,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.1606259084086025,
+      "concept_id": 159
+    },
+    {
+      "concept": "zither plucking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.22420039233777497,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.15073346353088832,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.22420039233777497,
+      "concept_id": 160
+    },
+    {
+      "concept": "avalanche rumbling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.23965895706353132,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.07536655511140213,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.23965895706353132,
+      "concept_id": 161
+    },
+    {
+      "concept": "boulder rolling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.1702782929842744,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.1041494118480164,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.1702782929842744,
+      "concept_id": 162
+    },
+    {
+      "concept": "canyon echoing",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.14384122291201681,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09652621629144231,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.14384122291201681,
+      "concept_id": 163
+    },
+    {
+      "concept": "cave echoing",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.13213846471258434,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.0588474671970738,
+      "nearest_esc_emb": "breathing",
+      "audit_max_cos": 0.13213846471258434,
+      "concept_id": 164
+    },
+    {
+      "concept": "creek babbling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.2460335567513953,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.07021756904511157,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.2460335567513953,
+      "concept_id": 165
+    },
+    {
+      "concept": "earthquake tremor",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.19109718706249382,
+      "nearest_esc_L8": "sea waves",
+      "max_cos_emb": 0.13790453825331717,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.19109718706249382,
+      "concept_id": 166
+    },
+    {
+      "concept": "frozen lake booming",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.14301909278238037,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.07881928063617055,
+      "nearest_esc_emb": "vacuum cleaner",
+      "audit_max_cos": 0.14301909278238037,
+      "concept_id": 167
+    },
+    {
+      "concept": "geothermal vent hissing",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.22581301473194168,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.08757229648575789,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.22581301473194168,
+      "concept_id": 168
+    },
+    {
+      "concept": "geyser hissing",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.22731811282088726,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.13855357778787838,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.22731811282088726,
+      "concept_id": 169
+    },
+    {
+      "concept": "glacier calving",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.1331558910269697,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.08304342647286296,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.1331558910269697,
+      "concept_id": 170
+    },
+    {
+      "concept": "hot spring bubbling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.2164069800142647,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.12891560565303445,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.2164069800142647,
+      "concept_id": 171
+    },
+    {
+      "concept": "kelp rattling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.3207783559253228,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3247908425199228,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3247908425199228,
+      "concept_id": 172
+    },
+    {
+      "concept": "lava bubbling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.20549773961233678,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.0822840602566214,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.20549773961233678,
+      "concept_id": 173
+    },
+    {
+      "concept": "mud bubbling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.22669851891083737,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.06425739498162793,
+      "nearest_esc_emb": "rain",
+      "audit_max_cos": 0.22669851891083737,
+      "concept_id": 174
+    },
+    {
+      "concept": "pebbles rattling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.3173769235115026,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.31505850894729304,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3173769235115026,
+      "concept_id": 175
+    },
+    {
+      "concept": "pine cones falling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.20931446741577026,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.08050449503538609,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.20931446741577026,
+      "concept_id": 176
+    },
+    {
+      "concept": "river rapids",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.2745902498618299,
+      "nearest_esc_L8": "sea waves",
+      "max_cos_emb": 0.09441535613534027,
+      "nearest_esc_emb": "wind",
+      "audit_max_cos": 0.2745902498618299,
+      "concept_id": 177
+    },
+    {
+      "concept": "rockslide tumbling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.19028464877582116,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.11261302749051559,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.19028464877582116,
+      "concept_id": 178
+    },
+    {
+      "concept": "sand sliding",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.17873986216219914,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.08053674606713296,
+      "nearest_esc_emb": "door wood knock",
+      "audit_max_cos": 0.17873986216219914,
+      "concept_id": 179
+    },
+    {
+      "concept": "sandstone crumbling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.280881278904601,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.10693451620937428,
+      "nearest_esc_emb": "thunderstorm",
+      "audit_max_cos": 0.280881278904601,
+      "concept_id": 180
+    },
+    {
+      "concept": "stalactite ringing",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.2713746288759939,
+      "nearest_esc_L8": "church bells",
+      "max_cos_emb": 0.10395859276384654,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.2713746288759939,
+      "concept_id": 181
+    },
+    {
+      "concept": "tree branch snapping",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.3117615253010258,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.08954880815133433,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3117615253010258,
+      "concept_id": 182
+    },
+    {
+      "concept": "twigs snapping",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.2861442703082018,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.14911915583043844,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.2861442703082018,
+      "concept_id": 183
+    },
+    {
+      "concept": "air hockey puck",
+      "domain": "sports_games",
+      "max_cos_L8": 0.08535380409646118,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.08211617564274287,
+      "nearest_esc_emb": "airplane",
+      "audit_max_cos": 0.08535380409646118,
+      "concept_id": 184
+    },
+    {
+      "concept": "arcade joystick",
+      "domain": "sports_games",
+      "max_cos_L8": 0.1586406180181259,
+      "nearest_esc_L8": "mouse click",
+      "max_cos_emb": 0.13865837455223434,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.1586406180181259,
+      "concept_id": 185
+    },
+    {
+      "concept": "archery bow twang",
+      "domain": "sports_games",
+      "max_cos_L8": 0.19893459245918754,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.13807788921726716,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.19893459245918754,
+      "concept_id": 186
+    },
+    {
+      "concept": "arrow hitting target",
+      "domain": "sports_games",
+      "max_cos_L8": 0.07804855453522068,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.10044416882729693,
+      "nearest_esc_emb": "mouse click",
+      "audit_max_cos": 0.10044416882729693,
+      "concept_id": 187
+    },
+    {
+      "concept": "badminton shuttlecock",
+      "domain": "sports_games",
+      "max_cos_L8": 0.10970110526879047,
+      "nearest_esc_L8": "rooster",
+      "max_cos_emb": 0.05851623451779771,
+      "nearest_esc_emb": "drinking sipping",
+      "audit_max_cos": 0.10970110526879047,
+      "concept_id": 188
+    },
+    {
+      "concept": "baseball bat crack",
+      "domain": "sports_games",
+      "max_cos_L8": 0.282181259932066,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.31799775818987797,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.31799775818987797,
+      "concept_id": 189
+    },
+    {
+      "concept": "basketball bouncing",
+      "domain": "sports_games",
+      "max_cos_L8": 0.1688180154475616,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.10647069437592228,
+      "nearest_esc_emb": "breathing",
+      "audit_max_cos": 0.1688180154475616,
+      "concept_id": 190
+    },
+    {
+      "concept": "bicycle chain pedaling",
+      "domain": "sports_games",
+      "max_cos_L8": 0.3071016485008626,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.12414317500945593,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.3071016485008626,
+      "concept_id": 191
+    },
+    {
+      "concept": "bicycle spokes spinning",
+      "domain": "sports_games",
+      "max_cos_L8": 0.17736688786253693,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.16239306467503606,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.17736688786253693,
+      "concept_id": 192
+    },
+    {
+      "concept": "billiard balls clacking",
+      "domain": "sports_games",
+      "max_cos_L8": 0.318180710660876,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3265787090375004,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3265787090375004,
+      "concept_id": 193
+    },
+    {
+      "concept": "bowling pins crashing",
+      "domain": "sports_games",
+      "max_cos_L8": 0.3006152353595517,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.08619941005991935,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.3006152353595517,
+      "concept_id": 194
+    },
+    {
+      "concept": "boxing glove punch",
+      "domain": "sports_games",
+      "max_cos_L8": 0.1599984600930152,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.10498917344218978,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.1599984600930152,
+      "concept_id": 195
+    },
+    {
+      "concept": "dart hitting dartboard",
+      "domain": "sports_games",
+      "max_cos_L8": 0.10367709196668791,
+      "nearest_esc_L8": "washing machine",
+      "max_cos_emb": 0.074735091592914,
+      "nearest_esc_emb": "thunderstorm",
+      "audit_max_cos": 0.10367709196668791,
+      "concept_id": 196
+    },
+    {
+      "concept": "foosball rods sliding",
+      "domain": "sports_games",
+      "max_cos_L8": 0.18288627462726922,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.1104626399313268,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.18288627462726922,
+      "concept_id": 197
+    },
+    {
+      "concept": "golf club swinging",
+      "domain": "sports_games",
+      "max_cos_L8": 0.13528497456372462,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.10708282142781309,
+      "nearest_esc_emb": "church bells",
+      "audit_max_cos": 0.13528497456372462,
+      "concept_id": 198
+    },
+    {
+      "concept": "hockey puck slap",
+      "domain": "sports_games",
+      "max_cos_L8": 0.27436589799121475,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.10654193278386602,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.27436589799121475,
+      "concept_id": 199
+    },
+    {
+      "concept": "ice skates carving",
+      "domain": "sports_games",
+      "max_cos_L8": 0.2310543189739843,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.08686278388331739,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.2310543189739843,
+      "concept_id": 200
+    },
+    {
+      "concept": "jump rope whipping",
+      "domain": "sports_games",
+      "max_cos_L8": 0.17098081114443645,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.06890133510750501,
+      "nearest_esc_emb": "frog",
+      "audit_max_cos": 0.17098081114443645,
+      "concept_id": 201
+    },
+    {
+      "concept": "pinball flippers",
+      "domain": "sports_games",
+      "max_cos_L8": 0.1582935353582025,
+      "nearest_esc_L8": "toilet flush",
+      "max_cos_emb": 0.15596787099337842,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.1582935353582025,
+      "concept_id": 202
+    },
+    {
+      "concept": "ping pong rally",
+      "domain": "sports_games",
+      "max_cos_L8": 0.11167228385035051,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.12692958912181546,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.12692958912181546,
+      "concept_id": 203
+    },
+    {
+      "concept": "pool cue striking",
+      "domain": "sports_games",
+      "max_cos_L8": 0.21014324724996306,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.06961511992426914,
+      "nearest_esc_emb": "vacuum cleaner",
+      "audit_max_cos": 0.21014324724996306,
+      "concept_id": 204
+    },
+    {
+      "concept": "roller skates gliding",
+      "domain": "sports_games",
+      "max_cos_L8": 0.20512610118120647,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09793599474082049,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.20512610118120647,
+      "concept_id": 205
+    },
+    {
+      "concept": "skateboard rolling",
+      "domain": "sports_games",
+      "max_cos_L8": 0.15881970046325078,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.1040671846973454,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.15881970046325078,
+      "concept_id": 206
+    },
+    {
+      "concept": "skiing on snow",
+      "domain": "sports_games",
+      "max_cos_L8": 0.13959878399408007,
+      "nearest_esc_L8": "rain",
+      "max_cos_emb": 0.13266889158228765,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.13959878399408007,
+      "concept_id": 207
+    },
+    {
+      "concept": "soccer ball kick",
+      "domain": "sports_games",
+      "max_cos_L8": 0.2243332629506417,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.06334301320664114,
+      "nearest_esc_emb": "dog",
+      "audit_max_cos": 0.2243332629506417,
+      "concept_id": 208
+    },
+    {
+      "concept": "squash ball bounce",
+      "domain": "sports_games",
+      "max_cos_L8": 0.20542843949322745,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.059364054108188964,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.20542843949322745,
+      "concept_id": 209
+    },
+    {
+      "concept": "starting pistol",
+      "domain": "sports_games",
+      "max_cos_L8": 0.1252579699097774,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.09271269433292376,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.1252579699097774,
+      "concept_id": 210
+    },
+    {
+      "concept": "tennis racket hitting ball",
+      "domain": "sports_games",
+      "max_cos_L8": 0.12213316344471085,
+      "nearest_esc_L8": "crying baby",
+      "max_cos_emb": 0.06658557190067282,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.12213316344471085,
+      "concept_id": 211
+    },
+    {
+      "concept": "treadmill belt",
+      "domain": "sports_games",
+      "max_cos_L8": 0.13925579344591085,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.14942249740616073,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.14942249740616073,
+      "concept_id": 212
+    },
+    {
+      "concept": "volleyball spike",
+      "domain": "sports_games",
+      "max_cos_L8": 0.16029387556522545,
+      "nearest_esc_L8": "toilet flush",
+      "max_cos_emb": 0.10192424234015271,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.16029387556522545,
+      "concept_id": 213
+    },
+    {
+      "concept": "air brake hissing",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2710868995802612,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.1254044856933816,
+      "nearest_esc_emb": "wind",
+      "audit_max_cos": 0.2710868995802612,
+      "concept_id": 214
+    },
+    {
+      "concept": "air compressor pumping",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.22891815664847492,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.13661804769660438,
+      "nearest_esc_emb": "pouring water",
+      "audit_max_cos": 0.22891815664847492,
+      "concept_id": 215
+    },
+    {
+      "concept": "angle grinder sparks",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.22790630284150587,
+      "nearest_esc_L8": "crackling fire",
+      "max_cos_emb": 0.07117414143832052,
+      "nearest_esc_emb": "vacuum cleaner",
+      "audit_max_cos": 0.22790630284150587,
+      "concept_id": 216
+    },
+    {
+      "concept": "bolt cutter snapping",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2524096811325265,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.06973203726805788,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.2524096811325265,
+      "concept_id": 217
+    },
+    {
+      "concept": "busy phone signal",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.17827345020569296,
+      "nearest_esc_L8": "clock alarm",
+      "max_cos_emb": 0.1395986016516253,
+      "nearest_esc_emb": "clock alarm",
+      "audit_max_cos": 0.17827345020569296,
+      "concept_id": 218
+    },
+    {
+      "concept": "chisel striking stone",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.13707167277143084,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.09566286422498797,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.13707167277143084,
+      "concept_id": 219
+    },
+    {
+      "concept": "conveyor belt humming",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2013485769361673,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.12962093146626721,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.2013485769361673,
+      "concept_id": 220
+    },
+    {
+      "concept": "crane winch winding",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.26480132953294794,
+      "nearest_esc_L8": "wind",
+      "max_cos_emb": 0.12417876928881033,
+      "nearest_esc_emb": "wind",
+      "audit_max_cos": 0.26480132953294794,
+      "concept_id": 221
+    },
+    {
+      "concept": "crosswalk beeping",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.27232585822395466,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.07278890466886319,
+      "nearest_esc_emb": "hand saw",
+      "audit_max_cos": 0.27232585822395466,
+      "concept_id": 222
+    },
+    {
+      "concept": "elevator ding",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.28170515195474494,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.09995994929261352,
+      "nearest_esc_emb": "toilet flush",
+      "audit_max_cos": 0.28170515195474494,
+      "concept_id": 223
+    },
+    {
+      "concept": "escalator humming",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.19301067397884658,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.05585000439852318,
+      "nearest_esc_emb": "helicopter",
+      "audit_max_cos": 0.19301067397884658,
+      "concept_id": 224
+    },
+    {
+      "concept": "factory steam release",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.15131845148222253,
+      "nearest_esc_L8": "can opening",
+      "max_cos_emb": 0.13968993777457894,
+      "nearest_esc_emb": "engine",
+      "audit_max_cos": 0.15131845148222253,
+      "concept_id": 225
+    },
+    {
+      "concept": "file rasping metal",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.13413183293966882,
+      "nearest_esc_L8": "crackling fire",
+      "max_cos_emb": 0.26237634320996556,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.26237634320996556,
+      "concept_id": 226
+    },
+    {
+      "concept": "forklift reversing beep",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.25162180235853315,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.08023771452933211,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.25162180235853315,
+      "concept_id": 227
+    },
+    {
+      "concept": "garage shutter rolling",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2189040384598992,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.10286645632055637,
+      "nearest_esc_emb": "thunderstorm",
+      "audit_max_cos": 0.2189040384598992,
+      "concept_id": 228
+    },
+    {
+      "concept": "geiger counter",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.19818249242742533,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.0835645740312082,
+      "nearest_esc_emb": "crickets",
+      "audit_max_cos": 0.19818249242742533,
+      "concept_id": 229
+    },
+    {
+      "concept": "hammer pounding nail",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.1876522630117408,
+      "nearest_esc_L8": "hand saw",
+      "max_cos_emb": 0.12351766935395625,
+      "nearest_esc_emb": "thunderstorm",
+      "audit_max_cos": 0.1876522630117408,
+      "concept_id": 230
+    },
+    {
+      "concept": "hydraulic press",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.15539279194136102,
+      "nearest_esc_L8": "washing machine",
+      "max_cos_emb": 0.10632220366879676,
+      "nearest_esc_emb": "mouse click",
+      "audit_max_cos": 0.15539279194136102,
+      "concept_id": 231
+    },
+    {
+      "concept": "jackhammer pounding",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2454577900653371,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.1438007033227854,
+      "nearest_esc_emb": "thunderstorm",
+      "audit_max_cos": 0.2454577900653371,
+      "concept_id": 232
+    },
+    {
+      "concept": "lathe turning metal",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.1500416417794408,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.07828791347035574,
+      "nearest_esc_emb": "hand saw",
+      "audit_max_cos": 0.1500416417794408,
+      "concept_id": 233
+    },
+    {
+      "concept": "metal welding hissing",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.22854608562766068,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.11210726964670642,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.22854608562766068,
+      "concept_id": 234
+    },
+    {
+      "concept": "morse code beeping",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.17658111035246277,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.09922148463666636,
+      "nearest_esc_emb": "can opening",
+      "audit_max_cos": 0.17658111035246277,
+      "concept_id": 235
+    },
+    {
+      "concept": "nail gun firing",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2555281424137201,
+      "nearest_esc_L8": "crackling fire",
+      "max_cos_emb": 0.13567469158019702,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.2555281424137201,
+      "concept_id": 236
+    },
+    {
+      "concept": "oar paddling",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2707545437425484,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.2970990829055678,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.2970990829055678,
+      "concept_id": 237
+    },
+    {
+      "concept": "paint roller rolling",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.15421395816246353,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.09230373700721475,
+      "nearest_esc_emb": "pouring water",
+      "audit_max_cos": 0.15421395816246353,
+      "concept_id": 238
+    },
+    {
+      "concept": "parking brake ratcheting",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2248028711321348,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.08995629203248458,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.2248028711321348,
+      "concept_id": 239
+    },
+    {
+      "concept": "pickaxe striking rock",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.12124827297782104,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.11082949450502266,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.12124827297782104,
+      "concept_id": 240
+    },
+    {
+      "concept": "power drill whirring",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.30955228136675617,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.10933944372892743,
+      "nearest_esc_emb": "washing machine",
+      "audit_max_cos": 0.30955228136675617,
+      "concept_id": 241
+    },
+    {
+      "concept": "radio static tuning",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.17474018416320575,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.07246908608498888,
+      "nearest_esc_emb": "keyboard typing",
+      "audit_max_cos": 0.17474018416320575,
+      "concept_id": 242
+    },
+    {
+      "concept": "rake scraping gravel",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.13389935535859362,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.09665773287692112,
+      "nearest_esc_emb": "brushing teeth",
+      "audit_max_cos": 0.13389935535859362,
+      "concept_id": 243
+    },
+    {
+      "concept": "rivet gun",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.23167789222420354,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.0875592881395336,
+      "nearest_esc_emb": "car horn",
+      "audit_max_cos": 0.23167789222420354,
+      "concept_id": 244
+    },
+    {
+      "concept": "rope pulley hoisting",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.1581560071568056,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09828211034217571,
+      "nearest_esc_emb": "rooster",
+      "audit_max_cos": 0.1581560071568056,
+      "concept_id": 245
+    },
+    {
+      "concept": "sandblaster hissing",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.21253440508433946,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.12252381028168496,
+      "nearest_esc_emb": "hand saw",
+      "audit_max_cos": 0.21253440508433946,
+      "concept_id": 246
+    },
+    {
+      "concept": "seatbelt buckling",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.1948656100713232,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.313641050284187,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.313641050284187,
+      "concept_id": 247
+    },
+    {
+      "concept": "ship fog signal",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2559240198183288,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.11220891185750975,
+      "nearest_esc_emb": "train",
+      "audit_max_cos": 0.2559240198183288,
+      "concept_id": 248
+    },
+    {
+      "concept": "shovel digging dirt",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.1868542931183979,
+      "nearest_esc_L8": "pouring water",
+      "max_cos_emb": 0.08799535643829859,
+      "nearest_esc_emb": "door wood knock",
+      "audit_max_cos": 0.1868542931183979,
+      "concept_id": 249
+    },
+    {
+      "concept": "sonar ping",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.25509234154044397,
+      "nearest_esc_L8": "clock tick",
+      "max_cos_emb": 0.10010503118943792,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.25509234154044397,
+      "concept_id": 250
+    },
+    {
+      "concept": "staple gun",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.2774715321845895,
+      "nearest_esc_L8": "hand saw",
+      "max_cos_emb": 0.08937186460300886,
+      "nearest_esc_emb": "cow",
+      "audit_max_cos": 0.2774715321845895,
+      "concept_id": 251
+    },
+    {
+      "concept": "telephone dial tone",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.11874423136975865,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.09379965430215889,
+      "nearest_esc_emb": "clock tick",
+      "audit_max_cos": 0.11874423136975865,
+      "concept_id": 252
+    },
+    {
+      "concept": "turn signal blinker",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.1713525863602802,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.12535536790324597,
+      "nearest_esc_emb": "can opening",
+      "audit_max_cos": 0.1713525863602802,
+      "concept_id": 253
+    },
+    {
+      "concept": "wheelbarrow rolling",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.15656545616521492,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.08859449196925047,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.15656545616521492,
+      "concept_id": 254
+    },
+    {
+      "concept": "windshield wipers swishing",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.24654237163151524,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.08219667762224261,
+      "nearest_esc_emb": "drinking sipping",
+      "audit_max_cos": 0.24654237163151524,
+      "concept_id": 255
+    },
+    {
+      "concept": "wrench ratcheting",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.24476169782285442,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.1155169468858467,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.24476169782285442,
+      "concept_id": 256
+    },
+    {
+      "concept": "alligator hissing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.18401194714106311,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.10427250365111972,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.18401194714106311,
+      "concept_id": 257
+    },
+    {
+      "concept": "alpaca humming",
+      "domain": "wildlife",
+      "max_cos_L8": 0.17971302214159723,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.08345487112168964,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.17971302214159723,
+      "concept_id": 258
+    },
+    {
+      "concept": "baboon grunting",
+      "domain": "wildlife",
+      "max_cos_L8": 0.23713386071919534,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.13386163396251052,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.23713386071919534,
+      "concept_id": 259
+    },
+    {
+      "concept": "badger hissing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.193623482748077,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.12065876942690736,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.193623482748077,
+      "concept_id": 260
+    },
+    {
+      "concept": "bat sonar squealing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2803883734604417,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.10389326390882997,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.2803883734604417,
+      "concept_id": 261
+    },
+    {
+      "concept": "camel groaning",
+      "domain": "wildlife",
+      "max_cos_L8": 0.25520265114452767,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.08895708281259643,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.25520265114452767,
+      "concept_id": 262
+    },
+    {
+      "concept": "chimpanzee chattering",
+      "domain": "wildlife",
+      "max_cos_L8": 0.16720019333318611,
+      "nearest_esc_L8": "crow",
+      "max_cos_emb": 0.06378756224558542,
+      "nearest_esc_emb": "hen",
+      "audit_max_cos": 0.16720019333318611,
+      "concept_id": 263
+    },
+    {
+      "concept": "cobra hissing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.20671452918020541,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.28080072557012975,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.28080072557012975,
+      "concept_id": 264
+    },
+    {
+      "concept": "cougar screaming",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2016690379991569,
+      "nearest_esc_L8": "laughing",
+      "max_cos_emb": 0.1487205075606934,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.2016690379991569,
+      "concept_id": 265
+    },
+    {
+      "concept": "coyote yipping",
+      "domain": "wildlife",
+      "max_cos_L8": 0.1976277911191223,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.3232569988595978,
+      "nearest_esc_emb": "drinking sipping",
+      "audit_max_cos": 0.3232569988595978,
+      "concept_id": 266
+    },
+    {
+      "concept": "dolphin whistling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.1763335745960653,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.2975723501241229,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.2975723501241229,
+      "concept_id": 267
+    },
+    {
+      "concept": "donkey braying",
+      "domain": "wildlife",
+      "max_cos_L8": 0.23026277655235222,
+      "nearest_esc_L8": "rooster",
+      "max_cos_emb": 0.21017519575755297,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.23026277655235222,
+      "concept_id": 268
+    },
+    {
+      "concept": "duck quacking",
+      "domain": "wildlife",
+      "max_cos_L8": 0.14356476795046702,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.1272413472025495,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.14356476795046702,
+      "concept_id": 269
+    },
+    {
+      "concept": "eagle screeching",
+      "domain": "wildlife",
+      "max_cos_L8": 0.22959947464874203,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.1025517388017005,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.22959947464874203,
+      "concept_id": 270
+    },
+    {
+      "concept": "elephant trumpeting",
+      "domain": "wildlife",
+      "max_cos_L8": 0.18145405857116598,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.08812146612218635,
+      "nearest_esc_emb": "thunderstorm",
+      "audit_max_cos": 0.18145405857116598,
+      "concept_id": 271
+    },
+    {
+      "concept": "ferret dooking",
+      "domain": "wildlife",
+      "max_cos_L8": 0.19138394713891715,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.14329331489554184,
+      "nearest_esc_emb": "can opening",
+      "audit_max_cos": 0.19138394713891715,
+      "concept_id": 272
+    },
+    {
+      "concept": "flamingo squawking",
+      "domain": "wildlife",
+      "max_cos_L8": 0.26287041348610257,
+      "nearest_esc_L8": "crow",
+      "max_cos_emb": 0.3329752680548964,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.3329752680548964,
+      "concept_id": 273
+    },
+    {
+      "concept": "gibbon whooping",
+      "domain": "wildlife",
+      "max_cos_L8": 0.1832038868655689,
+      "nearest_esc_L8": "laughing",
+      "max_cos_emb": 0.11823846590216958,
+      "nearest_esc_emb": "drinking sipping",
+      "audit_max_cos": 0.1832038868655689,
+      "concept_id": 274
+    },
+    {
+      "concept": "gorilla chest beating",
+      "domain": "wildlife",
+      "max_cos_L8": 0.22359950363769202,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.08759641426782093,
+      "nearest_esc_emb": "crickets",
+      "audit_max_cos": 0.22359950363769202,
+      "concept_id": 275
+    },
+    {
+      "concept": "hawk shrieking",
+      "domain": "wildlife",
+      "max_cos_L8": 0.21195357505648418,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.1311754719610329,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.21195357505648418,
+      "concept_id": 276
+    },
+    {
+      "concept": "hippo grunting",
+      "domain": "wildlife",
+      "max_cos_L8": 0.24758759118335502,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.12137268167336605,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.24758759118335502,
+      "concept_id": 277
+    },
+    {
+      "concept": "horse galloping",
+      "domain": "wildlife",
+      "max_cos_L8": 0.17315930127716436,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.30635410303230776,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.30635410303230776,
+      "concept_id": 278
+    },
+    {
+      "concept": "kookaburra calling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.13637294588364537,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.17406529214218544,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.17406529214218544,
+      "concept_id": 279
+    },
+    {
+      "concept": "lion roaring",
+      "domain": "wildlife",
+      "max_cos_L8": 0.15306030654005628,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.12436954781447025,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.15306030654005628,
+      "concept_id": 280
+    },
+    {
+      "concept": "loon wailing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.1845043650633659,
+      "nearest_esc_L8": "siren",
+      "max_cos_emb": 0.12657381541039728,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.1845043650633659,
+      "concept_id": 281
+    },
+    {
+      "concept": "magpie chattering",
+      "domain": "wildlife",
+      "max_cos_L8": 0.20825408611332002,
+      "nearest_esc_L8": "crow",
+      "max_cos_emb": 0.08117060420583905,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.20825408611332002,
+      "concept_id": 282
+    },
+    {
+      "concept": "monkey screeching",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2315115460032787,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.09659410239637531,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.2315115460032787,
+      "concept_id": 283
+    },
+    {
+      "concept": "moose bellowing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.17982551932542193,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.325994022619262,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.325994022619262,
+      "concept_id": 284
+    },
+    {
+      "concept": "ostrich booming",
+      "domain": "wildlife",
+      "max_cos_L8": 0.10636698842637815,
+      "nearest_esc_L8": "can opening",
+      "max_cos_emb": 0.07196178701499541,
+      "nearest_esc_emb": "crickets",
+      "audit_max_cos": 0.10636698842637815,
+      "concept_id": 285
+    },
+    {
+      "concept": "otter squealing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.22622648861271635,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.10895997028211728,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.22622648861271635,
+      "concept_id": 286
+    },
+    {
+      "concept": "owl hooting",
+      "domain": "wildlife",
+      "max_cos_L8": 0.20121921741646304,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.09853233292688747,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.20121921741646304,
+      "concept_id": 287
+    },
+    {
+      "concept": "parrot squawking",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2569878501452598,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.2932308765605046,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.2932308765605046,
+      "concept_id": 288
+    },
+    {
+      "concept": "peacock calling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.13799909185669798,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.12802905484934513,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.13799909185669798,
+      "concept_id": 289
+    },
+    {
+      "concept": "penguin braying",
+      "domain": "wildlife",
+      "max_cos_L8": 0.18231087364500403,
+      "nearest_esc_L8": "rooster",
+      "max_cos_emb": 0.1606344148780309,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.18231087364500403,
+      "concept_id": 290
+    },
+    {
+      "concept": "raccoon chittering",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2857979409968571,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3056962053258753,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3056962053258753,
+      "concept_id": 291
+    },
+    {
+      "concept": "rattlesnake rattling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.26916416923738123,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.31047486858951345,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.31047486858951345,
+      "concept_id": 292
+    },
+    {
+      "concept": "seagull squawking",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2703272685046456,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.29175833881303603,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.29175833881303603,
+      "concept_id": 293
+    },
+    {
+      "concept": "squirrel chattering",
+      "domain": "wildlife",
+      "max_cos_L8": 0.18358988462338016,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.09615082454634391,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.18358988462338016,
+      "concept_id": 294
+    },
+    {
+      "concept": "turkey gobbling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2713019059984141,
+      "nearest_esc_L8": "rooster",
+      "max_cos_emb": 0.10456228171349519,
+      "nearest_esc_emb": "fireworks",
+      "audit_max_cos": 0.2713019059984141,
+      "concept_id": 295
+    },
+    {
+      "concept": "walrus bellowing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.20051964283158644,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3290021394829816,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3290021394829816,
+      "concept_id": 296
+    },
+    {
+      "concept": "whale singing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.15102911281826306,
+      "nearest_esc_L8": "laughing",
+      "max_cos_emb": 0.09632305361584083,
+      "nearest_esc_emb": "laughing",
+      "audit_max_cos": 0.15102911281826306,
+      "concept_id": 297
+    },
+    {
+      "concept": "wild boar grunting",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2610106166789279,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.13663634930420765,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.2610106166789279,
+      "concept_id": 298
+    },
+    {
+      "concept": "woodpecker drumming",
+      "domain": "wildlife",
+      "max_cos_L8": 0.19597422518186147,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.24394224397821368,
+      "nearest_esc_emb": "door wood knock",
+      "audit_max_cos": 0.24394224397821368,
+      "concept_id": 299
+    }
+  ],
+  "dropped_layer1": [
+    {
+      "concept": "sea lion bellowing",
+      "domain": "wildlife",
+      "reason": "\\bsea\\b"
+    },
+    {
+      "concept": "deer snorting",
+      "domain": "wildlife",
+      "reason": "\\bsnor"
+    },
+    {
+      "concept": "buffalo snorting",
+      "domain": "wildlife",
+      "reason": "\\bsnor"
+    },
+    {
+      "concept": "guinea pig wheeking",
+      "domain": "wildlife",
+      "reason": "\\bpig\\b"
+    },
+    {
+      "concept": "flamingo honking",
+      "domain": "wildlife",
+      "reason": "\\bhonk"
+    },
+    {
+      "concept": "panther snarling",
+      "domain": "wildlife",
+      "reason": "\\bpant"
+    },
+    {
+      "concept": "chattering teeth",
+      "domain": "human_vocal_body",
+      "reason": "esc_word:teeth"
+    },
+    {
+      "concept": "espresso machine steaming",
+      "domain": "household_office",
+      "reason": "esc_word:machine"
+    },
+    {
+      "concept": "sewing machine stitching",
+      "domain": "household_office",
+      "reason": "esc_word:machine"
+    },
+    {
+      "concept": "slot machine spinning",
+      "domain": "household_office",
+      "reason": "esc_word:machine"
+    },
+    {
+      "concept": "umbrella opening",
+      "domain": "household_office",
+      "reason": "esc_word:opening"
+    },
+    {
+      "concept": "rowing machine",
+      "domain": "sports_games",
+      "reason": "esc_word:machine"
+    },
+    {
+      "concept": "sandpaper rubbing wood",
+      "domain": "tools_industrial_urban",
+      "reason": "esc_word:wood"
+    },
+    {
+      "concept": "wood planer shaving",
+      "domain": "tools_industrial_urban",
+      "reason": "esc_word:wood"
+    },
+    {
+      "concept": "axe chopping wood",
+      "domain": "tools_industrial_urban",
+      "reason": "esc_word:wood"
+    },
+    {
+      "concept": "vending machine dispensing",
+      "domain": "tools_industrial_urban",
+      "reason": "esc_word:machine"
+    },
+    {
+      "concept": "walkie talkie squelch",
+      "domain": "tools_industrial_urban",
+      "reason": "\\bwalk"
+    }
+  ],
+  "dropped_layer2": [
+    {
+      "concept": "wine cork uncorking",
+      "domain": "household_office",
+      "max_cos_L8": 0.23522210678359726,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3336779638393127,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3336779638393127
+    },
+    {
+      "concept": "paper tearing",
+      "domain": "household_office",
+      "max_cos_L8": 0.33478355133770255,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.11689447695598267,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.33478355133770255
+    },
+    {
+      "concept": "yawning",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.3394448356110605,
+      "nearest_esc_L8": "sneezing",
+      "max_cos_emb": 0.15384052087874167,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.3394448356110605
+    },
+    {
+      "concept": "elk bugling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.14795892780231137,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.34015299983878117,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.34015299983878117
+    },
+    {
+      "concept": "ice cubes clinking",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.2977055115528442,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3403787476341031,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3403787476341031
+    },
+    {
+      "concept": "paper crumpling",
+      "domain": "household_office",
+      "max_cos_L8": 0.262905178452518,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.3466478065989851,
+      "nearest_esc_emb": "crickets",
+      "audit_max_cos": 0.3466478065989851
+    },
+    {
+      "concept": "pencil scribbling",
+      "domain": "household_office",
+      "max_cos_L8": 0.3479705846674106,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.14775010460894997,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.3479705846674106
+    },
+    {
+      "concept": "cornfield rustling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.2754515780590566,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3510895804331936,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3510895804331936
+    },
+    {
+      "concept": "pot lid rattling",
+      "domain": "household_office",
+      "max_cos_L8": 0.35145209169572367,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3444287277406074,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.35145209169572367
+    },
+    {
+      "concept": "anchor chain rattling",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.35198345592558605,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3269711550339097,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.35198345592558605
+    },
+    {
+      "concept": "trampoline springing",
+      "domain": "sports_games",
+      "max_cos_L8": 0.22247159654620374,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3533167087634088,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3533167087634088
+    },
+    {
+      "concept": "anvil clanging",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.22880397562722024,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3535427313955254,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3535427313955254
+    },
+    {
+      "concept": "curling stone sliding",
+      "domain": "sports_games",
+      "max_cos_L8": 0.17311136468156246,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.3537389845406416,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3537389845406416
+    },
+    {
+      "concept": "silverware rattling",
+      "domain": "household_office",
+      "max_cos_L8": 0.31599663126707206,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3539562030451258,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3539562030451258
+    },
+    {
+      "concept": "dry grass rustling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.31294046230642564,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.35492710414990275,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.35492710414990275
+    },
+    {
+      "concept": "coin acceptor clinking",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.35504211117797996,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3471704342358712,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.35504211117797996
+    },
+    {
+      "concept": "woodblock tapping",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.33623174818128615,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.3563891754487869,
+      "nearest_esc_emb": "door wood knock",
+      "audit_max_cos": 0.3563891754487869
+    },
+    {
+      "concept": "poker chips clinking",
+      "domain": "household_office",
+      "max_cos_L8": 0.3207536089221221,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3578037354304342,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3578037354304342
+    },
+    {
+      "concept": "harpsichord playing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.36247103878816367,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.1213556496318245,
+      "nearest_esc_emb": "hand saw",
+      "audit_max_cos": 0.36247103878816367
+    },
+    {
+      "concept": "goose cackling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.29247598524483615,
+      "nearest_esc_L8": "laughing",
+      "max_cos_emb": 0.36268278999605696,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.36268278999605696
+    },
+    {
+      "concept": "snare drum roll",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.18634611994948716,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.36407342096167605,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.36407342096167605
+    },
+    {
+      "concept": "hair blower",
+      "domain": "household_office",
+      "max_cos_L8": 0.3646529465810503,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.0889734391389775,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3646529465810503
+    },
+    {
+      "concept": "rotary phone dialing",
+      "domain": "household_office",
+      "max_cos_L8": 0.291322412702659,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.36466893311145354,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.36466893311145354
+    },
+    {
+      "concept": "window blinds rattling",
+      "domain": "household_office",
+      "max_cos_L8": 0.3651255549092746,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.31304296392890457,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3651255549092746
+    },
+    {
+      "concept": "fencing swords clashing",
+      "domain": "sports_games",
+      "max_cos_L8": 0.206614357547718,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3651512121355798,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3651512121355798
+    },
+    {
+      "concept": "wolf howling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.14314456121358066,
+      "nearest_esc_L8": "laughing",
+      "max_cos_emb": 0.368281763605857,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.368281763605857
+    },
+    {
+      "concept": "steam venting",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.21046204678626554,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.3686023776795744,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.3686023776795744
+    },
+    {
+      "concept": "metal chain rattling",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.3718484322864951,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3436402101705387,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3718484322864951
+    },
+    {
+      "concept": "leaf blower",
+      "domain": "household_office",
+      "max_cos_L8": 0.3743402651523482,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.09802428131494878,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3743402651523482
+    },
+    {
+      "concept": "paper shredder",
+      "domain": "household_office",
+      "max_cos_L8": 0.3754645029920696,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.15051677095442775,
+      "nearest_esc_emb": "sneezing",
+      "audit_max_cos": 0.3754645029920696
+    },
+    {
+      "concept": "castanets clacking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.3231034143515835,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3758106923720177,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.3758106923720177
+    },
+    {
+      "concept": "leaves rustling",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.27157816905376003,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3761873372684408,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3761873372684408
+    },
+    {
+      "concept": "steam whistle",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.378863012267063,
+      "nearest_esc_L8": "car horn",
+      "max_cos_emb": 0.07566577657186066,
+      "nearest_esc_emb": "engine",
+      "audit_max_cos": 0.378863012267063
+    },
+    {
+      "concept": "tire screeching",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.3795945477202589,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.13358930528575397,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3795945477202589
+    },
+    {
+      "concept": "tin foil tearing",
+      "domain": "household_office",
+      "max_cos_L8": 0.3800449178431459,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.08573070913302228,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.3800449178431459
+    },
+    {
+      "concept": "tiger snarling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.17173117164507307,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.38070218263781963,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.38070218263781963
+    },
+    {
+      "concept": "hyena cackling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.3828578400956736,
+      "nearest_esc_L8": "laughing",
+      "max_cos_emb": 0.32105870327254943,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3828578400956736
+    },
+    {
+      "concept": "gym weights clanking",
+      "domain": "sports_games",
+      "max_cos_L8": 0.3286433437769903,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.38345764739470695,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.38345764739470695
+    },
+    {
+      "concept": "gasping",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.34364783034915447,
+      "nearest_esc_L8": "breathing",
+      "max_cos_emb": 0.3857512107248279,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.3857512107248279
+    },
+    {
+      "concept": "frying pan sizzling",
+      "domain": "household_office",
+      "max_cos_L8": 0.21446925800878983,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.3870687787899721,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.3870687787899721
+    },
+    {
+      "concept": "lawn mower",
+      "domain": "household_office",
+      "max_cos_L8": 0.3872978639198106,
+      "nearest_esc_L8": "vacuum cleaner",
+      "max_cos_emb": 0.13773860968400628,
+      "nearest_esc_emb": "cow",
+      "audit_max_cos": 0.3872978639198106
+    },
+    {
+      "concept": "keys jingling",
+      "domain": "household_office",
+      "max_cos_L8": 0.2900019895999373,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.38760868099161616,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.38760868099161616
+    },
+    {
+      "concept": "sledgehammer strike",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.23721634047012752,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.3917187180113837,
+      "nearest_esc_emb": "siren",
+      "audit_max_cos": 0.3917187180113837
+    },
+    {
+      "concept": "boat hull slapping",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.3290504125894158,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.39185042920226243,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.39185042920226243
+    },
+    {
+      "concept": "leopard growling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.22813783348092392,
+      "nearest_esc_L8": "snoring",
+      "max_cos_emb": 0.3956562319112157,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.3956562319112157
+    },
+    {
+      "concept": "bear growling",
+      "domain": "wildlife",
+      "max_cos_L8": 0.21833027160689444,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.4059270068436465,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.4059270068436465
+    },
+    {
+      "concept": "fox yelping",
+      "domain": "wildlife",
+      "max_cos_L8": 0.22342527430219397,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.4082961000905371,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.4082961000905371
+    },
+    {
+      "concept": "booing crowd",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.15953453768100329,
+      "nearest_esc_L8": "crow",
+      "max_cos_emb": 0.408907175788431,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.408907175788431
+    },
+    {
+      "concept": "violin bowing",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.19161476545347642,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.41207506650170356,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.41207506650170356
+    },
+    {
+      "concept": "toaster springing",
+      "domain": "household_office",
+      "max_cos_L8": 0.21547905969715467,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.41617218387027716,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.41617218387027716
+    },
+    {
+      "concept": "gargling",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.23232213363758453,
+      "nearest_esc_L8": "brushing teeth",
+      "max_cos_emb": 0.4168401445120874,
+      "nearest_esc_emb": "crackling fire",
+      "audit_max_cos": 0.4168401445120874
+    },
+    {
+      "concept": "dishes clattering",
+      "domain": "household_office",
+      "max_cos_L8": 0.2644630531361917,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.4183522905119022,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.4183522905119022
+    },
+    {
+      "concept": "turnstile clunking",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.41945321314035017,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.3276696072979889,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.41945321314035017
+    },
+    {
+      "concept": "printing press clanking",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.35465804425660286,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.420459554498479,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.420459554498479
+    },
+    {
+      "concept": "gate latch clanking",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.3930308260357566,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.4216778994942336,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.4216778994942336
+    },
+    {
+      "concept": "scissors snipping",
+      "domain": "household_office",
+      "max_cos_L8": 0.26670984025556504,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.42260711237799076,
+      "nearest_esc_emb": "snoring",
+      "audit_max_cos": 0.42260711237799076
+    },
+    {
+      "concept": "yodeling",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.2388501972821189,
+      "nearest_esc_L8": "sneezing",
+      "max_cos_emb": 0.425777991611305,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.425777991611305
+    },
+    {
+      "concept": "tree trunk groaning",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.4293565387410376,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.1019309292934848,
+      "nearest_esc_emb": "door wood creaks",
+      "audit_max_cos": 0.4293565387410376
+    },
+    {
+      "concept": "burping",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.2704406641226509,
+      "nearest_esc_L8": "coughing",
+      "max_cos_emb": 0.42935948963394555,
+      "nearest_esc_emb": "chirping birds",
+      "audit_max_cos": 0.42935948963394555
+    },
+    {
+      "concept": "lighter flicking",
+      "domain": "household_office",
+      "max_cos_L8": 0.23872501504657478,
+      "nearest_esc_L8": "drinking sipping",
+      "max_cos_emb": 0.4307779187731322,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.4307779187731322
+    },
+    {
+      "concept": "volcano erupting",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.15966658598215025,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.43134835716879866,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.43134835716879866
+    },
+    {
+      "concept": "horse neighing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.2309231023703199,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.4344080818661215,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.4344080818661215
+    },
+    {
+      "concept": "pigeon cooing",
+      "domain": "wildlife",
+      "max_cos_L8": 0.22568601740943653,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.44152033337857044,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.44152033337857044
+    },
+    {
+      "concept": "bamboo clacking",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.336018713741138,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.4422590978331828,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.4422590978331828
+    },
+    {
+      "concept": "egg whisking",
+      "domain": "household_office",
+      "max_cos_L8": 0.19806874955466347,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.44270129117675017,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.44270129117675017
+    },
+    {
+      "concept": "gravel crunching",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.3830358494842326,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.44722853784908084,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.44722853784908084
+    },
+    {
+      "concept": "crowbar prying",
+      "domain": "tools_industrial_urban",
+      "max_cos_L8": 0.18932490281669992,
+      "nearest_esc_L8": "door wood knock",
+      "max_cos_emb": 0.4507804838190383,
+      "nearest_esc_emb": "crow",
+      "audit_max_cos": 0.4507804838190383
+    },
+    {
+      "concept": "hiccuping",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.37633816643479295,
+      "nearest_esc_L8": "sneezing",
+      "max_cos_emb": 0.4575732048695659,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.4575732048695659
+    },
+    {
+      "concept": "snow crunching",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.3110892525084495,
+      "nearest_esc_L8": "door wood creaks",
+      "max_cos_emb": 0.46456416159383346,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.46456416159383346
+    },
+    {
+      "concept": "ice cracking",
+      "domain": "nature_earth",
+      "max_cos_L8": 0.4656626359486723,
+      "nearest_esc_L8": "glass breaking",
+      "max_cos_emb": 0.12095747291702207,
+      "nearest_esc_emb": "glass breaking",
+      "audit_max_cos": 0.4656626359486723
+    },
+    {
+      "concept": "slapping palm",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.3135186704153603,
+      "nearest_esc_L8": "clapping",
+      "max_cos_emb": 0.47155185680414996,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.47155185680414996
+    },
+    {
+      "concept": "claves striking",
+      "domain": "musical_instruments",
+      "max_cos_L8": 0.26841355243795867,
+      "nearest_esc_L8": "keyboard typing",
+      "max_cos_emb": 0.4886340064436615,
+      "nearest_esc_emb": "clapping",
+      "audit_max_cos": 0.4886340064436615
+    },
+    {
+      "concept": "macaw squawking",
+      "domain": "wildlife",
+      "max_cos_L8": 0.27817959000574805,
+      "nearest_esc_L8": "crow",
+      "max_cos_emb": 0.5088168323276974,
+      "nearest_esc_emb": "chainsaw",
+      "audit_max_cos": 0.5088168323276974
+    },
+    {
+      "concept": "whispering",
+      "domain": "human_vocal_body",
+      "max_cos_L8": 0.2858118035717254,
+      "nearest_esc_L8": "coughing",
+      "max_cos_emb": 0.5338812849678002,
+      "nearest_esc_emb": "coughing",
+      "audit_max_cos": 0.5338812849678002
+    }
+  ],
+  "elapsed_seconds": 15.8
+}
