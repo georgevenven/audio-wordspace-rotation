@@ -1,0 +1,438 @@
+{
+  "note": "ALL Step 2 scores below are SELECTION SCORES on 200 held-out synthetic concepts (x10 rotations), NEVER test results. Ridge lambdas were selected strictly via 5-fold synthetic CPU CV. Settings are FROZEN upon Step 3 push and MUST NOT be changed after any real-audio test.",
+  "n_clean_concepts": 873,
+  "n_heldout_synth_concepts": 200,
+  "n_rotations_per_concept": 10,
+  "llms": {
+    "qwen25_7b": {
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "readable_layers": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9",
+        "L10",
+        "L11",
+        "L12",
+        "L13",
+        "L14"
+      ],
+      "oracle_by_layer_synth20": {
+        "embed_tokens": {
+          "li": 0,
+          "hook_l": -1,
+          "raw": 0.5049999999999999,
+          "cal": 0.5225
+        },
+        "L0": {
+          "li": 1,
+          "hook_l": 0,
+          "raw": 0.905,
+          "cal": 0.92
+        },
+        "L1": {
+          "li": 2,
+          "hook_l": 1,
+          "raw": 0.8949999999999999,
+          "cal": 0.9425000000000001
+        },
+        "L2": {
+          "li": 3,
+          "hook_l": 2,
+          "raw": 0.8975,
+          "cal": 0.9325000000000001
+        },
+        "L3": {
+          "li": 4,
+          "hook_l": 3,
+          "raw": 0.8900000000000001,
+          "cal": 0.9175000000000001
+        },
+        "L4": {
+          "li": 5,
+          "hook_l": 4,
+          "raw": 0.8900000000000001,
+          "cal": 0.9199999999999999
+        },
+        "L5": {
+          "li": 6,
+          "hook_l": 5,
+          "raw": 0.8899999999999999,
+          "cal": 0.9025
+        },
+        "L6": {
+          "li": 7,
+          "hook_l": 6,
+          "raw": 0.8575,
+          "cal": 0.895
+        },
+        "L7": {
+          "li": 8,
+          "hook_l": 7,
+          "raw": 0.905,
+          "cal": 0.915
+        },
+        "L8": {
+          "li": 9,
+          "hook_l": 8,
+          "raw": 0.91,
+          "cal": 0.9075
+        },
+        "L9": {
+          "li": 10,
+          "hook_l": 9,
+          "raw": 0.9275,
+          "cal": 0.9300000000000002
+        },
+        "L10": {
+          "li": 11,
+          "hook_l": 10,
+          "raw": 0.8975000000000001,
+          "cal": 0.9275
+        },
+        "L11": {
+          "li": 12,
+          "hook_l": 11,
+          "raw": 0.8699999999999999,
+          "cal": 0.925
+        },
+        "L12": {
+          "li": 13,
+          "hook_l": 12,
+          "raw": 0.8049999999999999,
+          "cal": 0.9075000000000002
+        },
+        "L13": {
+          "li": 14,
+          "hook_l": 13,
+          "raw": 0.74,
+          "cal": 0.9025000000000001
+        },
+        "L14": {
+          "li": 15,
+          "hook_l": 14,
+          "raw": 0.4975,
+          "cal": 0.8141666666666667
+        }
+      },
+      "ridge_lambdas_by_layer_synth_cv": {
+        "embed_tokens": 0.3,
+        "L0": 0.1,
+        "L1": 0.1,
+        "L2": 0.3,
+        "L3": 0.03,
+        "L4": 0.1,
+        "L5": 0.1,
+        "L6": 0.3,
+        "L7": 0.03,
+        "L8": 0.03,
+        "L9": 0.1,
+        "L10": 0.1,
+        "L11": 0.1,
+        "L12": 0.1,
+        "L13": 0.1,
+        "L14": 0.1
+      },
+      "locked_mid": {
+        "layer": "L6",
+        "li": 7,
+        "hook_l": 6,
+        "method": "ridge",
+        "lam": 0.3,
+        "recipe": "radial_s2.0_norm",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.49375,
+        "synth_raw_ci95": [
+          0.44,
+          0.5479999999999999
+        ],
+        "synth_cal": 0.50725,
+        "synth_cal_ci95": [
+          0.45425000000000004,
+          0.5605
+        ],
+        "cpu_cv_200": 0.485
+      },
+      "locked_input": {
+        "layer": "embed_tokens",
+        "li": 0,
+        "hook_l": -1,
+        "method": "ridge",
+        "lam": 0.3,
+        "recipe": "zeromean_s2.0",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.3652500000000001,
+        "synth_raw_ci95": [
+          0.3145,
+          0.41650624999999997
+        ],
+        "synth_cal": 0.38575000000000004,
+        "synth_cal_ci95": [
+          0.33375,
+          0.43849999999999995
+        ],
+        "cpu_cv_200": 0.56
+      },
+      "best_mid_procrustes_selection": {
+        "layer": "L11",
+        "li": 12,
+        "hook_l": 11,
+        "method": "procrustes",
+        "lam": null,
+        "recipe": "radial_s1.5_norm",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.37150000000000005,
+        "synth_raw_ci95": [
+          0.32549999999999996,
+          0.41924999999999996
+        ],
+        "synth_cal": 0.4285833333333333,
+        "synth_cal_ci95": [
+          0.3788333333333334,
+          0.47991666666666666
+        ],
+        "cpu_cv_200": 0.48
+      },
+      "best_mid_ridge_selection": {
+        "layer": "L6",
+        "li": 7,
+        "hook_l": 6,
+        "method": "ridge",
+        "lam": 0.3,
+        "recipe": "radial_s2.0_norm",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.49375,
+        "synth_raw_ci95": [
+          0.44,
+          0.5479999999999999
+        ],
+        "synth_cal": 0.50725,
+        "synth_cal_ci95": [
+          0.45425000000000004,
+          0.5605
+        ],
+        "cpu_cv_200": 0.485
+      }
+    },
+    "llama31_8b": {
+      "repo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+      "readable_layers": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9"
+      ],
+      "oracle_by_layer_synth20": {
+        "embed_tokens": {
+          "li": 0,
+          "hook_l": -1,
+          "raw": 0.7124999999999999,
+          "cal": 0.7466666666666666
+        },
+        "L0": {
+          "li": 1,
+          "hook_l": 0,
+          "raw": 0.79,
+          "cal": 0.8416666666666668
+        },
+        "L1": {
+          "li": 2,
+          "hook_l": 1,
+          "raw": 0.8625,
+          "cal": 0.9075
+        },
+        "L2": {
+          "li": 3,
+          "hook_l": 2,
+          "raw": 0.8275,
+          "cal": 0.885
+        },
+        "L3": {
+          "li": 4,
+          "hook_l": 3,
+          "raw": 0.865,
+          "cal": 0.9249999999999999
+        },
+        "L4": {
+          "li": 5,
+          "hook_l": 4,
+          "raw": 0.835,
+          "cal": 0.8841666666666665
+        },
+        "L5": {
+          "li": 6,
+          "hook_l": 5,
+          "raw": 0.8525,
+          "cal": 0.905
+        },
+        "L6": {
+          "li": 7,
+          "hook_l": 6,
+          "raw": 0.86,
+          "cal": 0.9375
+        },
+        "L7": {
+          "li": 8,
+          "hook_l": 7,
+          "raw": 0.8066666666666666,
+          "cal": 0.9375
+        },
+        "L8": {
+          "li": 9,
+          "hook_l": 8,
+          "raw": 0.7216666666666667,
+          "cal": 0.9375
+        },
+        "L9": {
+          "li": 10,
+          "hook_l": 9,
+          "raw": 0.605,
+          "cal": 0.8825000000000001
+        },
+        "L10": {
+          "li": 11,
+          "hook_l": 10,
+          "raw": 0.45875,
+          "cal": 0.77125
+        },
+        "L11": {
+          "li": 12,
+          "hook_l": 11,
+          "raw": 0.18991666666666668,
+          "cal": 0.35388095238095235
+        },
+        "L12": {
+          "li": 13,
+          "hook_l": 12,
+          "raw": 0.17,
+          "cal": 0.29938690476190477
+        },
+        "L13": {
+          "li": 14,
+          "hook_l": 13,
+          "raw": 0.14308333333333334,
+          "cal": 0.23906150793650793
+        },
+        "L14": {
+          "li": 15,
+          "hook_l": 14,
+          "raw": 0.11750000000000001,
+          "cal": 0.15550793650793648
+        }
+      },
+      "ridge_lambdas_by_layer_synth_cv": {
+        "embed_tokens": 0.3,
+        "L0": 3.0,
+        "L1": 1.0,
+        "L2": 0.03,
+        "L3": 0.3,
+        "L4": 0.03,
+        "L5": 0.1,
+        "L6": 0.1,
+        "L7": 0.3,
+        "L8": 0.03,
+        "L9": 0.1
+      },
+      "locked_mid": {
+        "layer": "L3",
+        "li": 4,
+        "hook_l": 3,
+        "method": "ridge",
+        "lam": 0.3,
+        "recipe": "radial_s2.0_norm",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.4600416666666667,
+        "synth_raw_ci95": [
+          0.41066354166666663,
+          0.511334375
+        ],
+        "synth_cal": 0.5089166666666667,
+        "synth_cal_ci95": [
+          0.45575000000000004,
+          0.5636666666666666
+        ],
+        "cpu_cv_200": 0.51
+      },
+      "locked_input": {
+        "layer": "embed_tokens",
+        "li": 0,
+        "hook_l": -1,
+        "method": "ridge",
+        "lam": 0.3,
+        "recipe": "radial_s5.0_norm",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.36575,
+        "synth_raw_ci95": [
+          0.3195,
+          0.41441666666666666
+        ],
+        "synth_cal": 0.403225,
+        "synth_cal_ci95": [
+          0.35330791666666667,
+          0.45568395833333325
+        ],
+        "cpu_cv_200": 0.57
+      },
+      "best_mid_procrustes_selection": {
+        "layer": "L6",
+        "li": 7,
+        "hook_l": 6,
+        "method": "procrustes",
+        "lam": null,
+        "recipe": "radial_s2.0_norm",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.4042916666666667,
+        "synth_raw_ci95": [
+          0.35574583333333337,
+          0.45433541666666666
+        ],
+        "synth_cal": 0.44458333333333333,
+        "synth_cal_ci95": [
+          0.39125,
+          0.49875
+        ],
+        "cpu_cv_200": 0.505
+      },
+      "best_mid_ridge_selection": {
+        "layer": "L3",
+        "li": 4,
+        "hook_l": 3,
+        "method": "ridge",
+        "lam": 0.3,
+        "recipe": "radial_s2.0_norm",
+        "n_heldout_concepts": 200,
+        "n_rotations_per_concept": 10,
+        "synth_raw": 0.4600416666666667,
+        "synth_raw_ci95": [
+          0.41066354166666663,
+          0.511334375
+        ],
+        "synth_cal": 0.5089166666666667,
+        "synth_cal_ci95": [
+          0.45575000000000004,
+          0.5636666666666666
+        ],
+        "cpu_cv_200": 0.51
+      }
+    }
+  }
+}
