@@ -1,0 +1,8 @@
+{
+  "status": "PASSED",
+  "rotation_cosine_err_in": 4.440892098500626e-16,
+  "rotation_cosine_err_out": 4.753142324176451e-16,
+  "fake_model_2way": 0.5,
+  "fake_model_4way": 0.25,
+  "rhythm_archetypes": "PASSED"
+}
