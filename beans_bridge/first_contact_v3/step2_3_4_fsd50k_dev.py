@@ -288,11 +288,13 @@ def run_odd4_arm(inj, ids, slot_pos, sub, trials, scale_mult, nosig, subspace_ki
 
 def compute_cosine_gap_curves(models_run):
     """Task 4: Chance of choosing Y against cosine gap cos(X, Y) - cos(X, Z) per model,
-    directly from saved per_trial_abx_<model>_fsd50k.csv (L3_same_class, word_with_mean vs destroyed)."""
+    directly from saved per_trial_abx_<model>_fsd50k.csv (L3_same_class, word_with_mean vs destroyed).
+    Reports order-paired (zero-bias primary), single-order raw, and single-order no_signal-calibrated curves.
+    """
     edges = np.array([-1.0, -0.40, -0.25, -0.15, -0.07, 0.0, 0.07, 0.15, 0.25, 0.40, 1.0])
     curve_out = {"edges": edges.tolist(), "models": {}}
 
-    fig, ax = plt.subplots(figsize=(8.2, 5.0), dpi=160)
+    fig, (ax_p, ax_r) = plt.subplots(1, 2, figsize=(13.2, 5.0), dpi=160, sharey=True)
     colors = {
         "qwen25_7b": "#1f77b4",
         "llama31_8b": "#d62728",
@@ -311,7 +313,7 @@ def compute_cosine_gap_curves(models_run):
         if not csv_p.exists():
             continue
         for arm_tag in ["word_with_mean", "destroyed"]:
-            gaps, chose_y_raw, chose_y_cal, prob_y_cal = [], [], [], []
+            gaps, chose_y_paired, chose_y_raw, chose_y_cal, prob_y_paired = [], [], [], [], []
             with csv_p.open() as f:
                 for row in csv.DictReader(f):
                     if row["level"] != "L3_same_class" or row["arm"] != arm_tag:
@@ -321,84 +323,105 @@ def compute_cosine_gap_curves(models_run):
                     l1_o1, l2_o1 = float(row["l1_o1"]), float(row["l2_o1"])
                     l1_o2, l2_o2 = float(row["l1_o2"]), float(row["l2_o2"])
                     ns1, ns2 = float(row["nosig_1"]), float(row["nosig_2"])
-                    # Order 1: Y=candA, Z=candB -> gap = cA - cB
+                    # Order-paired zero-bias margin for candA over candB
+                    mA = 0.5 * ((l1_o1 - l2_o1) + (l2_o2 - l1_o2))
+                    # Decision 1: Y=candA, Z=candB -> gap = cA - cB, paired margin = +mA
                     d1_raw = l1_o1 - l2_o1
                     d1_cal = (l1_o1 - ns1) - (l2_o1 - ns2)
                     gaps.append(cA - cB)
+                    chose_y_paired.append(1.0 if mA > 0 else (0.5 if mA == 0 else 0.0))
+                    prob_y_paired.append(1.0 / (1.0 + np.exp(-np.clip(mA, -30, 30))))
                     chose_y_raw.append(1.0 if d1_raw > 0 else (0.5 if d1_raw == 0 else 0.0))
                     chose_y_cal.append(1.0 if d1_cal > 0 else (0.5 if d1_cal == 0 else 0.0))
-                    prob_y_cal.append(1.0 / (1.0 + np.exp(-np.clip(d1_cal, -30, 30))))
-                    # Order 2: Y=candB, Z=candA -> gap = cB - cA
+                    # Decision 2: Y=candB, Z=candA -> gap = cB - cA, paired margin = -mA
                     d2_raw = l1_o2 - l2_o2
                     d2_cal = (l1_o2 - ns1) - (l2_o2 - ns2)
                     gaps.append(cB - cA)
+                    chose_y_paired.append(1.0 if -mA > 0 else (0.5 if mA == 0 else 0.0))
+                    prob_y_paired.append(1.0 / (1.0 + np.exp(-np.clip(-mA, -30, 30))))
                     chose_y_raw.append(1.0 if d2_raw > 0 else (0.5 if d2_raw == 0 else 0.0))
                     chose_y_cal.append(1.0 if d2_cal > 0 else (0.5 if d2_cal == 0 else 0.0))
-                    prob_y_cal.append(1.0 / (1.0 + np.exp(-np.clip(d2_cal, -30, 30))))
 
             gaps = np.array(gaps)
+            chose_y_paired = np.array(chose_y_paired)
             chose_y_raw = np.array(chose_y_raw)
             chose_y_cal = np.array(chose_y_cal)
-            prob_y_cal = np.array(prob_y_cal)
+            prob_y_paired = np.array(prob_y_paired)
 
             bins_data = []
-            xs, ys, lo_y, hi_y = [], [], [], []
+            xs, ys_p, lo_p, hi_p, ys_r = [], [], [], [], []
             for bi in range(len(edges) - 1):
                 lo, hi = edges[bi], edges[bi + 1]
                 mask = (gaps >= lo) & (gaps < hi if bi < len(edges) - 2 else gaps <= hi)
                 n_b = int(mask.sum())
                 if n_b == 0:
                     continue
-                m_c, se_c, ci_c = bootstrap_ci(chose_y_cal[mask], n_boot=2000, seed=SEED + bi)
+                m_p, _, ci_p = bootstrap_ci(chose_y_paired[mask], n_boot=2000, seed=SEED + bi)
+                m_c, _, ci_c = bootstrap_ci(chose_y_cal[mask], n_boot=2000, seed=SEED + 100 + bi)
                 m_r = float(chose_y_raw[mask].mean())
-                m_p = float(prob_y_cal[mask].mean())
+                m_sp = float(prob_y_paired[mask].mean())
                 x_mid = float(gaps[mask].mean())
                 bins_data.append({
                     "bin": [float(lo), float(hi)],
                     "mean_gap": x_mid,
                     "n_decisions": n_b,
+                    "p_choose_Y_paired": m_p,
+                    "ci95_paired": ci_p,
+                    "mean_sigmoid_Y_paired": m_sp,
+                    "p_choose_Y_raw": m_r,
                     "p_choose_Y_cal": m_c,
                     "ci95_cal": ci_c,
-                    "p_choose_Y_raw": m_r,
-                    "mean_sigmoid_Y_cal": m_p,
                 })
                 xs.append(x_mid)
-                ys.append(m_c)
-                lo_y.append(ci_c[0])
-                hi_y.append(ci_c[1])
+                ys_p.append(m_p)
+                lo_p.append(ci_p[0])
+                hi_p.append(ci_p[1])
+                ys_r.append(m_r)
 
-            rho, pval = spearmanr(gaps, chose_y_cal)
+            rho_p, pval_p = spearmanr(gaps, chose_y_paired)
+            rho_r, pval_r = spearmanr(gaps, chose_y_raw)
+            rho_c, pval_c = spearmanr(gaps, chose_y_cal)
             if mk not in curve_out["models"]:
                 curve_out["models"][mk] = {}
             curve_out["models"][mk][arm_tag] = {
                 "n_decisions": int(len(gaps)),
-                "spearman_rho_cal": float(rho),
-                "spearman_p": float(pval),
+                "spearman_rho_paired": float(rho_p),
+                "spearman_p_paired": float(pval_p),
+                "spearman_rho_raw": float(rho_r),
+                "spearman_p_raw": float(pval_r),
+                "spearman_rho_cal": float(rho_c),
+                "spearman_p_cal": float(pval_c),
                 "bins": bins_data,
             }
             if arm_tag == "word_with_mean":
-                ax.plot(xs, ys, marker="o", linewidth=2.0, color=colors[mk], label=f"{labels[mk]} (rho={rho:.2f})")
-                ax.fill_between(xs, lo_y, hi_y, color=colors[mk], alpha=0.14)
+                ax_p.plot(xs, ys_p, marker="o", linewidth=2.1, color=colors[mk], label=f"{labels[mk]} (rho={rho_p:.2f})")
+                ax_p.fill_between(xs, lo_p, hi_p, color=colors[mk], alpha=0.14)
+                ax_r.plot(xs, ys_r, marker="o", linewidth=2.0, color=colors[mk], label=f"{labels[mk]} (rho={rho_r:.2f})")
             elif mk == models_run[0]:
-                ax.plot(xs, ys, linestyle="--", linewidth=1.3, color="#666666", label=f"Destroyed control ({labels[mk]})")
+                ax_p.plot(xs, ys_p, linestyle="--", linewidth=1.3, color="#666666", label=f"Destroyed ({labels[mk]})")
+                ax_r.plot(xs, ys_r, linestyle="--", linewidth=1.3, color="#666666", label=f"Destroyed ({labels[mk]})")
 
-    # CPU exact step reference
-    ax.step([-0.55, 0.0, 0.55], [0.0, 1.0, 1.0], where="post", color="#111111", linestyle=":", linewidth=1.6, label="CPU cosine (step at 0)")
-    ax.axhline(0.5, color="#aaaaaa", linestyle="-.", linewidth=0.9)
-    ax.axvline(0.0, color="#aaaaaa", linestyle="-.", linewidth=0.9)
-    ax.set_xlim(-0.55, 0.55)
-    ax.set_ylim(-0.02, 1.02)
-    ax.set_xlabel("Cosine gap: cos(X, Y) - cos(X, Z)", fontsize=11)
-    ax.set_ylabel("P(LLM chooses Y)  [calibrated, both orders]", fontsize=11)
-    ax.set_title("FSD50K Dev (L3 Different Clips, n=100 classes): Choice Curve vs Cosine Gap", fontsize=11.5)
-    ax.legend(loc="upper left", fontsize=8.8, frameon=True)
-    ax.grid(True, alpha=0.25)
+    for ax, ttl in [
+        (ax_p, "Order-Paired (Zero Option/Slot Bias — Primary)"),
+        (ax_r, "Single-Order Raw (Shows Raw Slot/Option Offset)"),
+    ]:
+        ax.step([-0.65, 0.0, 0.65], [0.0, 1.0, 1.0], where="post", color="#111111", linestyle=":", linewidth=1.6, label="CPU cosine (step at 0)")
+        ax.axhline(0.5, color="#aaaaaa", linestyle="-.", linewidth=0.9)
+        ax.axvline(0.0, color="#aaaaaa", linestyle="-.", linewidth=0.9)
+        ax.set_xlim(-0.65, 0.65)
+        ax.set_ylim(-0.02, 1.02)
+        ax.set_xlabel("Cosine gap: cos(X, Y) - cos(X, Z)", fontsize=10.5)
+        ax.set_title(ttl, fontsize=11)
+        ax.legend(loc="upper left", fontsize=8.3, frameon=True)
+        ax.grid(True, alpha=0.25)
+    ax_p.set_ylabel("P(LLM chooses Y)", fontsize=11)
+    fig.suptitle("FSD50K Dev (L3 Different Clips, n=100 classes): Choice Curve vs Cosine Gap", fontsize=12)
     fig.tight_layout()
     fig.savefig(V3_DIR / "fig_v3_cosine_gap_curve.png")
     plt.close(fig)
 
     (V3_DIR / "task4_cosine_gap_curve.json").write_text(json.dumps(curve_out, indent=2))
-    print("Saved Task 4 curve JSON & fig_v3_cosine_gap_curve.png", flush=True)
+    print("Saved updated Task 4 curve JSON & fig_v3_cosine_gap_curve.png", flush=True)
 
 
 def main():

@@ -67,7 +67,7 @@ def make_sort6_template():
     for opt, (g1, g2) in zip(OPT10, PARTITIONS_10):
         s1 = ",".join(SLOT6_NAMES[i] for i in g1)
         s2 = ",".join(SLOT6_NAMES[i] for i in g2)
-        lines.append(f"{opt}. {{{s1}}} and {{{s2}}}")
+        lines.append(f"{opt}. ({s1}) and ({s2})")
     lines.append("Reply with only a single letter (A through J).")
     return {"use_chat": True, "text": "\n".join(lines), "assistant_prefix": ""}
 
@@ -300,9 +300,7 @@ def main():
         try:
             inj = V3Injector(model, tok, placeholder=spec["placeholder"], batch_size=spec["batch_size"])
             for k in OPT10 + OPT6:
-                ids_k = tok.encode(k, add_special_tokens=False)
-                assert len(ids_k) == 1, f"Option {k} not single token on {mk}: {ids_k}"
-                inj.opt_ids[k] = int(ids_k[0])
+                assert k in inj.opt_ids, f"Missing option {k} in inj.opt_ids"
 
             E_np = model.model.embed_tokens.weight.detach().float().cpu().numpy()
             sub = build_subspaces_v3(E_np, d_in=768, seed=SEED)

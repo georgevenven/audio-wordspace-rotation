@@ -229,6 +229,8 @@ def extract_untrained_dasheng_esc50():
         print("[5a-4] sender_untrained_dasheng_esc50.npz already exists, skipping.", flush=True)
         return
     print("\n=== [5a-4] Extracting UNTRAINED (random-init) Dasheng on ESC-50 WAVs ===", flush=True)
+    if str(BASE / "extra_pkgs") not in sys.path:
+        sys.path.insert(1, str(BASE / "extra_pkgs"))
     from dasheng.pretrained.pretrained import Dasheng
 
     # Instantiate completely UNTRAINED Dasheng-Base architecture (random weights, ZERO pretrained checkpoint!)
@@ -236,11 +238,6 @@ def extract_untrained_dasheng_esc50():
     np.random.seed(SEED + 5004)
     model = Dasheng(
         embed_dim=768,
-        outputdim=None,
-        patch_size=(64, 4),
-        patch_stride=(64, 4),
-        input_channels=1,
-        target_length=1008,
         depth=12,
         num_heads=12,
     ).cuda().eval()
