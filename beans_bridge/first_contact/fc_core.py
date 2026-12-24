@@ -414,10 +414,11 @@ class TextPatternScorer:
                     inp[i, : len(seq)] = torch.tensor(seq, dtype=torch.long, device="cuda")
                     attn[i, : len(seq)] = 1
                     last_pos.append(len(seq) - 1)
-                logits = self.model(input_ids=inp, attention_mask=attn, use_cache=False).logits
+                hs = self.model.model(input_ids=inp, attention_mask=attn, use_cache=False).last_hidden_state
                 idx_r = torch.arange(len(chunk), device="cuda")
                 lp = torch.tensor(last_pos, device="cuda")
-                out_logits[start : start + len(chunk)] = logits[idx_r, lp][:, self.letter10_ids].float().cpu().numpy()
+                logits_last = self.model.lm_head(hs[idx_r, lp])
+                out_logits[start : start + len(chunk)] = logits_last[:, self.letter10_ids].float().cpu().numpy()
             return out_logits
 
         # Exact prefix KV-cache: tokenize full strings, find exact longest common token prefix!
@@ -457,8 +458,9 @@ class TextPatternScorer:
                 k, v = base_pkv[l_i]
                 batch_pkv.update(k.expand(bs, -1, -1, -1).contiguous(), v.expand(bs, -1, -1, -1).contiguous(), l_i)
 
-            logits = self.model(input_ids=suf_inp, attention_mask=attn, past_key_values=batch_pkv, use_cache=False).logits
+            hs = self.model.model(input_ids=suf_inp, attention_mask=attn, past_key_values=batch_pkv, use_cache=False).last_hidden_state
             idx_r = torch.arange(bs, device="cuda")
             lp = torch.tensor(last_pos, device="cuda")
-            out_logits[start : start + bs] = logits[idx_r, lp][:, self.letter10_ids].float().cpu().numpy()
+            logits_last = self.model.lm_head(hs[idx_r, lp])
+            out_logits[start : start + bs] = logits_last[:, self.letter10_ids].float().cpu().numpy()
         return out_logits

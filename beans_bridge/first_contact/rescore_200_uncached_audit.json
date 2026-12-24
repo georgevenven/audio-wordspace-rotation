@@ -1,0 +1,58 @@
+{
+  "n_clips": 200,
+  "note": "Stage 1 ESC-50 runs already automatically fell back to use_cache=False because KV-cache parity diff (0.25-0.50) exceeded 0.15. This rescores 200 clips strictly uncached & unpadded (bs=1) vs uncached batched (bs=48) and vs saved CSV.",
+  "modes": {
+    "uncached_unpadded_bs1": {
+      "a_raw": 0.09316666666666668,
+      "a_cal": 0.10816666666666666,
+      "a_cal_ci95": [
+        0.08891666666666667,
+        0.12774999999999997
+      ],
+      "c_raw": 0.10325,
+      "c_cal": 0.10479166666666667,
+      "c_cal_ci95": [
+        0.08629166666666667,
+        0.12362604166666666
+      ],
+      "a_minus_c_cal": {
+        "diff": 0.0033749999999999965,
+        "se": 0.00656515239023661,
+        "ci95": [
+          -0.009500000000000003,
+          0.016249999999999997
+        ],
+        "wilcoxon_p": 0.9036766623586877,
+        "n": 50
+      }
+    },
+    "uncached_batched_bs48": {
+      "a_raw": 0.09175000000000001,
+      "a_cal": 0.10549999999999998,
+      "a_cal_ci95": [
+        0.0855,
+        0.12575
+      ],
+      "c_raw": 0.10133333333333333,
+      "c_cal": 0.10416666666666666,
+      "c_cal_ci95": [
+        0.08583125000000001,
+        0.12283541666666666
+      ],
+      "a_minus_c_cal": {
+        "diff": 0.0013333333333333305,
+        "se": 0.007013147678668388,
+        "ci95": [
+          -0.012166666666666668,
+          0.014999999999999996
+        ],
+        "wilcoxon_p": 0.8504646442297497,
+        "n": 50
+      }
+    }
+  },
+  "saved_csv_200_a_cal": 0.10675000000000001,
+  "saved_csv_200_c_cal": 0.10591666,
+  "max_abs_diff_bs1_vs_saved_csv": 0.0014166666666666494,
+  "elapsed_sec": 187.85
+}
