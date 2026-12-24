@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "fixed_letter_fake_model_each_A_to_J": {
+    "A": 0.1,
+    "B": 0.1,
+    "C": 0.1,
+    "D": 0.1,
+    "E": 0.1,
+    "F": 0.1,
+    "G": 0.1,
+    "H": 0.1,
+    "I": 0.1,
+    "J": 0.1
+  },
+  "rotation_cosine_max_abs_err_word_subspace": 1.3322676295501878e-15,
+  "rotation_cosine_max_abs_err_outside_subspace": 1.0824674490095276e-15,
+  "trim_and_clustering_checks": "PASSED"
+}
