@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "orth_errs": {
+    "word": 2.4424906541753444e-15,
+    "random": 1.3322676295501878e-15,
+    "lowest_variance": 2.2991726794999168e-15
+  },
+  "word_vs_low_cross_err": 1.6609977282477928e-16,
+  "cell_checks": {
+    "word_wm1": {
+      "max_norm_err": 7.105427357601002e-15,
+      "max_cos_err": 5.885105614383823e-05
+    },
+    "word_wm0": {
+      "max_norm_err": 2.1316282072803006e-14,
+      "max_cos_err": 1.3322676295501878e-15
+    },
+    "random_wm1": {
+      "max_norm_err": 7.105427357601002e-15,
+      "max_cos_err": 9.829702511057747e-05
+    },
+    "random_wm0": {
+      "max_norm_err": 1.4210854715202004e-14,
+      "max_cos_err": 5.551115123125783e-16
+    },
+    "lowest_variance_wm1": {
+      "max_norm_err": 1.4210854715202004e-14,
+      "max_cos_err": 8.432808505822592e-05
+    },
+    "lowest_variance_wm0": {
+      "max_norm_err": 2.1316282072803006e-14,
+      "max_cos_err": 5.551115123125783e-16
+    }
+  },
+  "fake_abx_paired": 0.5,
+  "fake_abx_single_raw": 0.5,
+  "fake_abx_single_cal": 0.5,
+  "fake_odd4": 0.25,
+  "calibrated_noise_err": 1.1102230246251565e-16
+}
