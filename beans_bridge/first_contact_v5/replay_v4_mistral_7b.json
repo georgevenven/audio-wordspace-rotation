@@ -1,0 +1,9 @@
+{
+ "parity": 0.0,
+ "trials": 200,
+ "logit_abs_diff_median": 0.049283742904663086,
+ "logit_abs_diff_max": 0.26777172088623047,
+ "margin_corr": 0.9935566396517544,
+ "match_pct_v4_saved": 39.75,
+ "match_pct_replayed": 36.0
+}
