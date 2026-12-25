@@ -1,0 +1,91 @@
+{
+ "scale": 1.5,
+ "bias": {
+  "more_768": {
+   "bias": 2.3428397178649902,
+   "bias_first_half": 2.3808512687683105,
+   "bias_second_half": 2.323176383972168,
+   "sd": 1.098565990052835,
+   "option1_rate_raw": 0.982,
+   "digit_top_token": 0.0
+  },
+  "more_768_answer": {
+   "bias": 4.275814056396484,
+   "bias_first_half": 4.343425750732422,
+   "bias_second_half": 4.219098091125488,
+   "sd": 2.010948077259465,
+   "option1_rate_raw": 0.997,
+   "digit_top_token": 1.0
+  },
+  "less_768": {
+   "bias": 0.5025067329406738,
+   "bias_first_half": 0.49773073196411133,
+   "bias_second_half": 0.5092301368713379,
+   "sd": 0.8107354293658798,
+   "option1_rate_raw": 0.7455,
+   "digit_top_token": 0.0
+  },
+  "less_768_answer": {
+   "bias": 2.0384836196899414,
+   "bias_first_half": 1.9909791946411133,
+   "bias_second_half": 2.090216636657715,
+   "sd": 2.778068191943312,
+   "option1_rate_raw": 0.787,
+   "digit_top_token": 1.0
+  },
+  "more_1536": {
+   "bias": 2.2541842460632324,
+   "bias_first_half": 2.28737473487854,
+   "bias_second_half": 2.201033115386963,
+   "sd": 1.055868199919121,
+   "option1_rate_raw": 0.986,
+   "digit_top_token": 0.0
+  },
+  "more_1536_answer": {
+   "bias": 4.251649856567383,
+   "bias_first_half": 4.3035173416137695,
+   "bias_second_half": 4.1996660232543945,
+   "sd": 1.9529253822362302,
+   "option1_rate_raw": 0.9995,
+   "digit_top_token": 1.0
+  },
+  "less_1536": {
+   "bias": 0.7230226993560791,
+   "bias_first_half": 0.7220070362091064,
+   "bias_second_half": 0.7255713939666748,
+   "sd": 0.7150232427605381,
+   "option1_rate_raw": 0.8505,
+   "digit_top_token": 0.0
+  },
+  "less_1536_answer": {
+   "bias": 2.8513927459716797,
+   "bias_first_half": 2.806039810180664,
+   "bias_second_half": 2.8916969299316406,
+   "sd": 2.311662534016208,
+   "option1_rate_raw": 0.892,
+   "digit_top_token": 1.0
+  }
+ },
+ "words": {
+  "more": {
+   "both_orders": 0.72,
+   "asked_once": 0.59,
+   "digit_top_token": 0.0
+  },
+  "more_answer": {
+   "both_orders": 0.82,
+   "asked_once": 0.71,
+   "digit_top_token": 1.0
+  },
+  "less": {
+   "both_orders": 0.2,
+   "asked_once": 0.45,
+   "digit_top_token": 0.0
+  },
+  "less_answer": {
+   "both_orders": 0.28,
+   "asked_once": 0.45,
+   "digit_top_token": 1.0
+  }
+ }
+}

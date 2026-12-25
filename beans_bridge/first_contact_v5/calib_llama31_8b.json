@@ -1,0 +1,49 @@
+{
+ "scale": 2.0,
+ "bias": {
+  "more_768": {
+   "bias": -0.903895378112793,
+   "bias_first_half": -0.9090328216552734,
+   "bias_second_half": -0.9005060195922852,
+   "sd": 0.42592368030624134,
+   "option1_rate_raw": 0.005,
+   "digit_top_token": 1.0
+  },
+  "less_768": {
+   "bias": -0.9407892227172852,
+   "bias_first_half": -0.9373302459716797,
+   "bias_second_half": -0.9431114196777344,
+   "sd": 0.21582720666304503,
+   "option1_rate_raw": 0.0005,
+   "digit_top_token": 1.0
+  },
+  "more_1536": {
+   "bias": -1.0335683822631836,
+   "bias_first_half": -1.0354604721069336,
+   "bias_second_half": -1.0334968566894531,
+   "sd": 0.46661847342030843,
+   "option1_rate_raw": 0.0045,
+   "digit_top_token": 1.0
+  },
+  "less_1536": {
+   "bias": -1.0105724334716797,
+   "bias_first_half": -1.0076885223388672,
+   "bias_second_half": -1.0134944915771484,
+   "sd": 0.20486276016388336,
+   "option1_rate_raw": 0.0,
+   "digit_top_token": 1.0
+  }
+ },
+ "words": {
+  "more": {
+   "both_orders": 0.88,
+   "asked_once": 0.75,
+   "digit_top_token": 1.0
+  },
+  "less": {
+   "both_orders": 0.22,
+   "asked_once": 0.5,
+   "digit_top_token": 1.0
+  }
+ }
+}
