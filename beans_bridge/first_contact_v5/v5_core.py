@@ -112,11 +112,24 @@ class Runner(V4Injector):
             for k in hooks: k.remove()
         return out      # logit(1), logit(2), is one of them the top token of the whole vocabulary, id of the top token
 
+    def to_input(self, v):
+        """V is in raw embedding-weight units. In transformers 5 Gemma's embed_tokens multiplies by sqrt(hidden) itself, so injected vectors need it too."""
+        k = getattr(self.model.model.embed_tokens, "embed_scale", None)
+        return v if k is None else v * k.to(v.dtype)
+
+    @torch.inference_mode()
+    def parity(self):
+        """Injecting the placeholder's own embedding weight must reproduce the plain text prompt."""
+        w = self.model.model.embed_tokens.weight[self.ph_id].float().cpu().numpy(); d = []
+        for q in QUESTIONS:
+            a = self.score_vecs(q, np.tile(w, (1, 3, 1))); b = self.score_words(q, [(self.placeholder.strip(),) * 3]); d.append(np.abs(a[:, :2] - b[:, :2]).max())
+        assert max(d) < 1e-3, f"injection parity failed: {d}"; return float(max(d))
+
     def score_vecs(self, q, V, heads=None, suffix=()):
         ids, pos = self.build_template_ids_and_slots(build_abx_question_template("xyz_12", QUESTIONS[q]), 3); ids = ids + list(suffix)
         base = self.model.model.embed_tokens(torch.tensor([ids], device=self.device))
         def gb(s, e):
-            emb = base.expand(e - s, -1, -1).clone(); emb[:, pos] = torch.as_tensor(V[s:e], dtype=self.dtype, device=self.device)
+            emb = base.expand(e - s, -1, -1).clone(); emb[:, pos] = self.to_input(torch.as_tensor(V[s:e], dtype=self.dtype, device=self.device))
             return dict(inputs_embeds=emb)
         return self._forward(gb, len(V), heads)
 

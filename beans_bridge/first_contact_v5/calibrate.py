@@ -5,7 +5,7 @@ from v5_core import *
 from step1_words_check_v4 import build_word_abx_50
 mk = sys.argv[1]; keep = "--keep" in sys.argv
 model, tok, spec = v4.load_llm_v4(mk)
-r = Runner(model, tok, spec["placeholder"], spec["batch_size"]); E = model.model.embed_tokens.weight.detach().float().cpu().numpy()
+r = Runner(model, tok, spec["placeholder"], spec["batch_size"]); E = model.model.embed_tokens.weight.detach().float().cpu().numpy(); print("parity", r.parity(), flush=True)
 out = {"scale": spec["locked_scale_mult"], "bias": {}, "words": {}}
 for dim in (768, 1536):
     V = embed(random_triplets(dim), build_subspaces_v4(E, dim, SUBSPACE_SEED), spec["locked_scale_mult"])

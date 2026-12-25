@@ -69,3 +69,14 @@ Option logits are read out in float32 (bfloat16 made ties); Mistral has the seco
 
 ## Stop rule
 `run_tests.py` runs once per model. `analyze.py` was written before the tests and checked on fake data with a planted answer. A crash may be rerun with the same trials; any such rerun is reported. No other tests follow.
+
+---
+# Amendment 1 (pushed before the Gemma rerun, after seeing all first-run results)
+
+**What went wrong.** transformers 5.17, used for v5, applies Gemma's embedding scale (×√3584 ≈ 60) inside `embed_tokens`. The older version used in v4 applied it later, to injected vectors as well. In v5, prompt words were scaled and injected vectors were not, so Gemma received vectors about 60 times too small, in calibration and in the tests. This was noticed because Gemma was at chance (first-run "more" 50.8 / 46.8 / 53.6%, "less" 55.3 / 56.2 / 50.9% on FSD50K / birdsong / images), although it scored 69% with the same "less" wording in v4.
+
+**Why it is a bug and not a result.** The check does not use v5 outcomes: injecting a word's own embedding must reproduce the plain text prompt (now exact, 0.0 difference; checked for every model at every load), and rescoring 200 saved v4 trials must reproduce v4's logits (Gemma margin correlation 0.9995, Qwen 0.998; `replay_v4_*.json`). Llama, Mistral and Qwen have no embedding scale, so their first-run results stand and are not rerun.
+
+**What is rerun.** Gemma only: random-vector calibration, then Tests 1 and 3, with the same trials, rotations, heads, pass criteria and decision table. Nothing else changes. The Gemma biases in the table above are void; the new ones are in `calib_gemma2_9b.json`, fixed before the rerun. The invalid outputs are kept as `INVALID_unscaled_*`.
+
+Before that, all four models crashed once on a plotting import, before any trial was scored.

@@ -2,11 +2,12 @@
 import sys, json, csv, time
 from v5_core import *
 from step1_words_check_v4 import build_word_abx_50
+from unittest.mock import MagicMock; sys.modules.update({"matplotlib": MagicMock(), "matplotlib.pyplot": MagicMock()})   # v4 file imports it only for plots; broken in this env
 from run_test6_gemma_mechanism import build_mcq_prompts
 mk = sys.argv[1]; keep = "--keep" in sys.argv; t0 = time.time()
 C = json.loads((HERE / f"calib_{mk}.json").read_text())
 model, tok, spec = v4.load_llm_v4(mk); assert spec["locked_scale_mult"] == C["scale"]
-r = Runner(model, tok, spec["placeholder"], spec["batch_size"]); E = model.model.embed_tokens.weight.detach().float().cpu().numpy()
+r = Runner(model, tok, spec["placeholder"], spec["batch_size"]); E = model.model.embed_tokens.weight.detach().float().cpu().numpy(); print("parity", r.parity(), flush=True)
 arms = [("intact" if n == "v3v4" else "intact_answer", None, sfx) for n, sfx in readouts(mk, tok)]
 if mk == "gemma2_9b":
     arms += [("top20", [(h["layer"], h["head"]) for h in V4_MECH["top20_discovery_heads"]], ())]
